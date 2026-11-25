@@ -5,6 +5,7 @@
 ![Horas](https://img.shields.io/badge/horas-380-3B34C7?style=flat-square)
 ![Inicio](https://img.shields.io/badge/inicio-24%2F11%2F2026-00958C?style=flat-square)
 ![Cierre](https://img.shields.io/badge/cierre-12%2F03%2F2027-D6218C?style=flat-square)
+![Fechas](https://img.shields.io/badge/fechas-cronograma%20CEFI%202026--2027-6C7A89?style=flat-square)
 ![Módulos](https://img.shields.io/badge/m%C3%B3dulos-6-F2A20C?style=flat-square)
 ![HTML](https://img.shields.io/badge/portfolio-HTML%20sin%20dependencias-1D6BFF?style=flat-square)
 
@@ -15,7 +16,8 @@
 Este repositorio reúne el material de arranque del certificado de profesionalidad **SSCE0110
 · Docencia de la Formación Profesional para el Empleo (nivel 3)** y un **portfolio operativo** para
 seguir el temario, los entregables y las evidencias del curso, del **24 de noviembre de 2026**
-al **12 de marzo de 2027**.
+al **12 de marzo de 2027**, con las **fechas del cronograma oficial de CEFI Formación**
+(`CRONOGRAMA CEFI SSCE0110.pdf`) ya incorporadas.
 
 No es solo documentación: [`portfolio.html`](portfolio.html) es una aplicación de una sola página,
 sin instalación ni servidor, que guarda tu progreso en el navegador y lo exporta a Markdown o JSON.
@@ -26,13 +28,14 @@ sin instalación ni servidor, que guarda tu progreso en el navegador y lo export
 
 1. [Ficha del curso](#ficha-del-curso)
 2. [Contenido del repositorio](#contenido-del-repositorio)
-3. [Módulos, horas y ventanas previstas](#módulos-horas-y-ventanas-previstas)
+3. [Módulos, horas y ventanas oficiales](#módulos-horas-y-ventanas-oficiales)
 4. [Calendario y días no lectivos](#calendario-y-días-no-lectivos)
-5. [Cómo usar el portfolio](#cómo-usar-el-portfolio)
-6. [Método de trabajo semanal](#método-de-trabajo-semanal)
-7. [Estado actual y siguientes pasos](#estado-actual-y-siguientes-pasos)
-8. [Publicar en GitHub Pages](#publicar-en-github-pages)
-9. [Autoría y licencia](#autoría-y-licencia)
+5. [Marco normativo y requisitos del formador](#marco-normativo-y-requisitos-del-formador)
+6. [Cómo usar el portfolio](#cómo-usar-el-portfolio)
+7. [Método de trabajo semanal](#método-de-trabajo-semanal)
+8. [Estado actual y siguientes pasos](#estado-actual-y-siguientes-pasos)
+9. [Publicar en GitHub Pages](#publicar-en-github-pages)
+10. [Autoría y licencia](#autoría-y-licencia)
 
 ---
 
@@ -45,18 +48,25 @@ sin instalación ni servidor, que guarda tu progreso en el navegador y lo export
 | Centro | CEFI Formación S.L. · Pol. Ind. Los Taranjales II, 58 · Almonte (Huelva) |
 | Aula y horario | Lunes a viernes · 9:00–15:00 · 6 h/día |
 | Inicio | Martes 24 de noviembre de 2026 |
-| Fin de la teoría (340 h) | Martes 23 de febrero de 2027 |
-| Prácticas MP0353 (40 h) | Del 24 de febrero al 5 de marzo de 2027 · **fechas orientativas** |
+| Fin de la teoría (340 h) | Jueves 18 de febrero de 2027 · 57 sesiones de aula |
+| Bloque PRL del centro | Del 5 al 11 de febrero de 2027 · 5 sesiones · no suma a las 380 h |
+| Recuperación y evaluación | 23 y 24 de febrero de 2027 · 2 sesiones |
+| Prácticas MP0353 (40 h) | Del 25 de febrero al 12 de marzo de 2027 · 11 sesiones |
 | Cierre oficial | Viernes 12 de marzo de 2027 |
+| Días lectivos | 70 · 68 con módulo asignado + 2 sin asignar (19 y 22 de febrero) |
 | Carga total | 380 h = 340 h teórico-prácticas + 40 h de prácticas no laborales |
+| Fuente de las fechas | `CRONOGRAMA CEFI SSCE0110.pdf` (calendario del centro) |
 | Autoría | Aj Fonts · Andalucía · Nov. 2026 |
 
 **Reparto de horas:** MF1442_3 (60) + MF1443_3 (90) + MF1444_3 (100) + MF1445_3 (60) + MF1446_3 (30)
 = **340 h** de teoría; MP0353 = **40 h** de prácticas. Total: **380 h**.
 
-> Las 40 h del MP0353 no son aula: son prácticas profesionales no laborales. El centro o la entidad
-> asignan las fechas definitivas y el lugar, y pueden convalidarse si se acredita experiencia docente.
-> En el portfolio aparecen como bloque separado y marcadas como orientativas.
+> Las 40 h del MP0353 no son aula: son prácticas profesionales no laborales. El cronograma de CEFI
+> las sitúa del **25/02 al 12/03/2027**; el lugar y el reparto diario los confirma el centro, y pueden
+> convalidarse si se acredita experiencia docente. En el portfolio aparecen como bloque propio.
+>
+> El bloque **PRL** (5 sesiones, 5–11 de febrero) es una formación complementaria del centro: no forma
+> parte de los módulos del certificado ni de las 380 h. El portfolio lo muestra como bloque separado.
 ---
 
 ## Contenido del repositorio
@@ -73,42 +83,53 @@ sin instalación ni servidor, que guarda tu progreso en el navegador y lo export
 | [`modulo_MF1445_3.html`](modulo_MF1445_3.html) | Ficha del MF1445_3 | Evaluación, pruebas, rúbricas, análisis y mejora |
 | [`modulo_MF1446_3.html`](modulo_MF1446_3.html) | Ficha del MF1446_3 | Orientación laboral, itinerarios, calidad e innovación |
 | [`modulo_MP0353.html`](modulo_MP0353.html) | Ficha del MP0353 | Prácticas, observación, diario, sesión e informe final |
+| [`MF1442_3/`](MF1442_3/) | Maquetación + presentación demo | Plantilla `.docx`/`.pdf` de la programación y deck `.pptx` de 14 diapositivas, para Google Slides, Canva o PowerPoint |
+| [`formador_RD659_2023.html`](formador_RD659_2023.html) | Requisitos del formador | Las tres vías del art. 168 del RD 659/2023, exenciones, reglas de centro y el nuevo certificado SSC_C_017_5B (RD 86/2026), equivalente al SSCE0110 |
 | [`diario_curso_SSCE0110.html`](diario_curso_SSCE0110.html) | Diario del curso | Registro cronológico de sesiones y avances |
-| [`TXT.txt`](TXT.txt) | Notas de logística | Ruta Sevilla → Almonte, horarios, calendario estimado y gasto de combustible |
+| `CRONOGRAMA CEFI SSCE0110.pdf` | Cronograma oficial del centro | Calendario real de los seis meses: ventanas de cada módulo, PRL, recuperación, prácticas y festivos |
+| [`TXT.txt`](TXT.txt) | Notas de logística | Ruta Sevilla → Almonte, horarios, calendario del centro y gasto de combustible |
 | `ssce0110_juntaAndalucia.pdf` | Documentación oficial | Programa y referencias del certificado (Junta de Andalucía) |
 | `SS-CE0110.pdf` | Ficha oficial | Real Decreto y estructura del certificado |
+| `SS-CE0110_BOE.pdf` | BOE · RD 625/2013 + RD 1697/2011 | Actualiza el Anexo IV (SSCE0110) y fija la tabla de «Prescripción de los formadores» |
+| `LEGISLACIÓN RELACIONADA CON LA FORMACIÓN.pdf` | Normativa de apoyo | LO 5/2002, RD 1128/2003, RD 34/2008, RD 189/2011, Orden ESS/1897/2013, LO 3/2022 y RD 659/2023 |
 
 Todos los HTML son estáticos, sin build ni dependencias locales: se abren directamente en el navegador.
 Solo las tipografías se cargan de Google Fonts (si no hay red, el navegador usa las de respaldo).
 
-## Módulos, horas y ventanas previstas
+## Módulos, horas y ventanas oficiales
 
-| Módulo | Horas | Unidades formativas | Ventana prevista | Entregable clave |
-|---|---:|---|---|---|
-| **MF1442_3** · Programación didáctica | 60 | Módulo completo | 24/11/2026 → 09/12/2026 | Programación didáctica de una UF + matriz de alineación |
-| **MF1443_3** · Materiales y recursos | 90 | Módulo completo | 10/12/2026 → 08/01/2027 | Guía didáctica, screencast y curso Moodle de prueba |
-| **MF1444_3** · Impartición y tutorización | 100 | UF1645 (70 h) + UF1646 (30 h) | 11/01/2027 → 02/02/2027 | Microclase grabada + plan de acción tutorial |
-| **MF1445_3** · Evaluación del aprendizaje | 60 | Módulo completo | 02/02/2027 → 16/02/2027 | Prueba práctica con rúbrica + informe de mejora |
-| **MF1446_3** · Orientación y calidad | 30 | Módulo completo | 16/02/2027 → 23/02/2027 | Itinerario de inserción + cuadro de mando de calidad |
-| **MP0353** · Prácticas no laborales | 40 | Módulo de prácticas | 24/02/2027 → 05/03/2027 *(orientativo)* | Diario de prácticas + sesión impartida + informe final |
-| **Cierre** | — | Evaluación y defensa | 08/03/2027 → 12/03/2027 | Portfolio completo y evidencias |
+| Módulo | Horas | Unidades formativas | Ventana oficial (CEFI) | Sesiones | Entregable clave |
+|---|---:|---|---|---:|---|
+| **MF1442_3** · Programación didáctica | 60 | Módulo completo | 24/11/2026 → 04/12/2026 | 9 | Programación didáctica de una UF + matriz de alineación |
+| **MF1443_3** · Materiales y recursos | 90 | Módulo completo | 09/12/2026 → 23/12/2026 | 11 | Guía didáctica, screencast y curso Moodle de prueba |
+| **MF1444_3** · Impartición y tutorización | 100 | UF1645 (70 h) + UF1646 (30 h) | 28/12/2026 → 22/01/2027 | 16 | Microclase grabada + plan de acción tutorial |
+| **MF1445_3** · Evaluación del aprendizaje | 60 | Módulo completo | 25/01/2027 → 04/02/2027 | 9 | Prueba práctica con rúbrica + informe de mejora |
+| **PRL** · Bloque del centro | — | Prevención de riesgos laborales | 05/02/2027 → 11/02/2027 | 5 | — |
+| **MF1446_3** · Orientación y calidad | 30 | Módulo completo | 12/02/2027 → 18/02/2027 | 5 | Itinerario de inserción + cuadro de mando de calidad |
+| **Recuperación** | — | Evaluación y recuperación | 23/02/2027 → 24/02/2027 | 2 | — |
+| **MP0353** · Prácticas no laborales | 40 | Módulo de prácticas | 25/02/2027 → 12/03/2027 | 11 | Diario de prácticas + sesión impartida + informe final |
+| **Sin módulo** | — | — | 19 y 22 de febrero de 2027 | 2 | — |
 
 **Cómo se leen estas fechas**
 
-- Se calculan con **6 h/día**, de lunes a viernes, descontando los días no lectivos de abajo.
-- Los cambios de módulo pueden caer **a mitad de jornada** (por ejemplo, MF1444_3 termina el 02/02 y
-  MF1445_3 empieza ese mismo día): la fecha indica el último día con horas de ese módulo.
-- Las 340 h de teoría ocupan **57 sesiones** y terminan el **23/02/2027**.
-- El MP0353 ocupa **7 sesiones orientativas** (24/02 → 05/03). Si el centro asigna otras fechas,
-  cámbialas en el portfolio con los campos **Inicio real** y **Fin real** de la tarjeta del módulo.
-- Quedan **5 sesiones de colchón** (08/03 → 12/03) para recuperaciones, evaluación y defensa.
-- Los festivos del **7 y 8 de diciembre** ya están incluidos. Si el centro confirma otro cierre,
-  añádelo en *Ajustar calendario* y pulsa *Aplicar calendario*.
+- La fuente es el **cronograma de CEFI** (`CRONOGRAMA CEFI SSCE0110.pdf`): una página con los seis meses
+  pintados por módulo. El README y el portfolio reproducen ese calendario, no una estimación.
+- Son **70 días lectivos** de lunes a viernes entre el 24/11/2026 y el 12/03/2027, ya descontados los
+  **9 festivos** de la tabla siguiente.
+- **68 sesiones tienen módulo asignado** (57 de aula + 11 de prácticas) y **2 quedan sin asignar**
+  (viernes 19 y lunes 22 de febrero).
+- Las **340 h teórico-prácticas** caben en las **57 sesiones de aula** (≈6 h por sesión) e incluyen el
+  bloque PRL y las dos sesiones de recuperación. Las **40 h del MP0353** se reparten en 11 sesiones
+  (≈3,6 h por sesión) porque son prácticas, no aula.
+- Los módulos **no se solapan**: cada ventana empieza el día lectivo siguiente al cierre de la anterior.
+- Si CEFI mueve una fecha, actualízala aquí y en el portfolio (*Ajustar calendario* para festivos y
+  extremos). Los campos **Inicio real** y **Fin real** de cada tarjeta sirven para anotar lo que pase
+  de verdad en el aula.
 ---
 
 ## Calendario y días no lectivos
 
-**Días no lectivos configurados** (10 en total):
+**Días no lectivos** (9 en total: 8 del cronograma de CEFI + el 1 de marzo):
 
 | Fecha | Día | Motivo |
 |---|---|---|
@@ -116,29 +137,77 @@ Solo las tipografías se cargan de Google Fonts (si no hay red, el navegador usa
 | 08/12/2026 | martes | Inmaculada Concepción |
 | 24/12/2026 | jueves | Nochebuena |
 | 25/12/2026 | viernes | Navidad |
-| 30/12/2026 | miércoles | Cierre del centro |
 | 31/12/2026 | jueves | Nochevieja |
 | 01/01/2027 | viernes | Año Nuevo |
 | 05/01/2027 | martes | Víspera de Reyes |
 | 06/01/2027 | miércoles | Reyes Magos |
 | 01/03/2027 | lunes | Día de Andalucía (trasladado; el 28/02 cae en domingo) |
 
-Con estos festivos quedan **69 días lectivos** en la ventana 24/11/2026 → 12/03/2027:
+Con estos 9 festivos quedan **70 días lectivos** en la ventana 24/11/2026 → 12/03/2027:
 
-- **57 sesiones** para las 340 h de teoría (última: 23/02/2027, con 4 h).
-- **7 sesiones** para las 40 h del MP0353 (24/02 → 05/03, orientativas).
-- **5 sesiones de colchón** (08/03 → 12/03) para evaluación, recuperaciones y defensa del portfolio.
+- **57 sesiones de aula** para las 340 h teórico-prácticas (la última: 18/02/2027). Incluyen las 5 de
+  PRL y las 2 de recuperación.
+- **11 sesiones** para las 40 h del MP0353 (25/02 → 12/03/2027, sin el 1 de marzo).
+- **2 días sin módulo** (19 y 22 de febrero de 2027), tal y como aparecen en el cronograma.
 
-**Dos avisos importantes**
+**Tres avisos importantes**
 
-1. **7 y 8 de diciembre** están incluidos como festivos en toda España (Constitución trasladada e
-   Inmaculada Concepción). Son los que desplazan el final del contenido al 05/03/2027 y dejan
-   5 sesiones de colchón hasta el cierre del 12/03/2027.
-2. **1 de enero** se ha incluido como festivo estatal aunque no estaba en la lista original: ningún
-   centro imparte ese día. El resto de fechas se respeta tal cual.
+1. **Festivos y días lectivos.** El **30 de diciembre es lectivo** (MF1443), tal como figura en el
+   cronograma. El **1 de marzo es festivo en Andalucía** (Día de Andalucía trasladado desde el domingo
+   28/02), aunque el PDF lo pinte como prácticas: se ha añadido como no lectivo, así que quedan
+   **9 festivos y 70 días lectivos**, y el MP0353 pasa a **11 sesiones**.
+2. **Prácticas confirmadas.** El MP0353 ya no es «orientativo»: del **25/02 al 12/03/2027**. Confirma con
+   el centro el lugar (Almonte o Sevilla) y cómo se reparten las 40 h.
+3. **19 y 22 de febrero.** El cronograma no les asigna materia y se dejan **tal cual**: aparecen como
+   *días sin módulo* en el portfolio.
 
 El calendario es **editable** en el portfolio: fechas de inicio y cierre, horas/día y lista de festivos.
-Al pulsar *Aplicar calendario* se recalculan todas las ventanas de los módulos y los contadores.
+Al pulsar *Aplicar calendario* se recalculan los días lectivos, las ventanas de los módulos y los
+contadores. Las ventanas están ancladas al cronograma de CEFI por número de sesión, así que si añades
+un festivo los módulos se desplazan en bloque sin perder el orden.
+
+## Marco normativo y requisitos del formador
+
+El repositorio incluye la normativa con la que se trabaja en el aula:
+
+| Documento | Qué contiene |
+|---|---|
+| [`SS-CE0110_BOE.pdf`](SS-CE0110_BOE.pdf) | **RD 625/2013** (BOE 18/09/2013), cuya disposición final segunda **actualiza el Anexo IV del RD 1697/2011** (SSCE0110), junto con el texto del **RD 1697/2011** (BOE 24/12/2011) |
+| `LEGISLACIÓN RELACIONADA CON LA FORMACIÓN.pdf` | Normas de referencia del centro: LO 5/2002, RD 1128/2003, RD 34/2008, RD 189/2011, Orden ESS/1897/2013, LO 3/2022 y RD 659/2023 |
+
+### Qué se exige para impartir SSCE0110
+
+**Titulación y experiencia** (apartado IV del Anexo IV, en la redacción que fija el RD 625/2013):
+
+| Módulo formativo | Acreditación requerida | Experiencia |
+|---|---|---|
+| MF1442_3 · Programación didáctica | Licenciado, ingeniero, arquitecto o el título de grado correspondiente u otros equivalentes; o diplomado, ingeniero técnico, arquitecto técnico o el título de grado correspondiente | 1 año en la UC |
+| MF1443_3 · Materiales y recursos | Ídem | 1 año |
+| MF1444_3 · Impartición y tutorización | Ídem | 1 año |
+| MF1445_3 · Evaluación | Ídem | 1 año |
+| MF1446_3 · Orientación y calidad | Ídem | 1 año |
+
+**Competencia docente** (art. 5.3): hay que estar en posesión del certificado de profesionalidad de **Formador
+Ocupacional** o del de **Docencia de la FPE** —este SSCE0110—. Quedan exentos:
+
+- Licenciatura en Pedagogía, Psicopedagogía o Maestro en cualquier especialidad, grado en Psicología o
+  Pedagogía, o posgrado oficial en esos ámbitos.
+- Cualquier otra titulación universitaria + CAP, Especialización Didáctica con Certificado de Cualificación
+  Pedagógica, o Máster habilitante de Secundaria, Bachillerato y FP.
+- **600 horas de experiencia docente** contrastada en los últimos 7 años en FPE o en el sistema educativo.
+
+**Cuatro ideas para quedarse**
+
+1. El SSCE0110 **sustituye al certificado de Formador Ocupacional** (RD 1646/1997, derogado): es el título
+   que se pide para acreditar la competencia docente.
+2. La tabla vigente pide, **para cada módulo**, titulación universitaria y **1 año de experiencia** en el
+   ámbito de la unidad de competencia; la competencia docente se acredita aparte (art. 5.3).
+3. Para **teleformación** se exige además formación y experiencia en esa modalidad y en TIC (art. 5.4).
+4. La programación didáctica de los certificados sigue el modelo de la **Orden ESS/1897/2013**; el marco
+   vigente del sistema son la **LO 3/2022** y el **RD 659/2023**.
+
+> Resumen de estudio, no asesoramiento jurídico. Consulta el texto consolidado en el BOE y lo que exija tu
+> comunidad autónoma o el centro antes de presentar documentación.
 
 ## Cómo usar el portfolio
 
@@ -148,7 +217,7 @@ Abre [`portfolio.html`](portfolio.html) en el navegador. No hay instalación, cu
 
 | Sección | Qué hace |
 |---|---|
-| **Calendario** | Timeline de módulos con fechas previstas, estado y días no lectivos. Botón *Ir al módulo de hoy* |
+| **Calendario** | Timeline de módulos con las fechas oficiales de CEFI, los bloques PRL y recuperación, los días sin módulo y los festivos. Botón *Ir al módulo de hoy* |
 | **Módulos** | Tarjetas con horas, UF, progreso, fechas reales, notas y acciones rápidas |
 | **Temario** | Los 51 temas con tres estados: pendiente, en curso y dominado. Buscador y filtros por módulo |
 | **Entregables** | Checklist de los 33 entregables y un campo de evidencia (URL o ruta) por módulo |
@@ -181,15 +250,15 @@ Abre [`portfolio.html`](portfolio.html) en el navegador. No hay instalación, cu
   Ideal para adjuntar al portfolio del MP0353 o subir al repositorio.
 - **Exportar JSON**: copia íntegra para restaurar con *Importar JSON*. Al importar se pide confirmación
   porque la copia sustituye el progreso, las notas y las evidencias actuales.
-- **Calendario .ics**: descarga las ventanas de los módulos, el MP0353 orientativo, el colchón de cierre
-  y los festivos como eventos de día completo, listos para Google Calendar, Outlook o el móvil.
+- **Calendario .ics**: descarga las ventanas de los módulos, el bloque PRL, la recuperación, los días sin
+  módulo y los festivos como eventos de día completo, listos para Google Calendar, Outlook o el móvil.
 - **Imprimir / PDF**: versión limpia para entregar o archivar.
 - **Ajustar calendario**: fechas, horas/día y festivos. *Restaurar por defecto* vuelve al calendario del
   centro.
 
 ### Primeros cinco minutos
 
-1. Abre `portfolio.html` y comprueba que el módulo activo es **MF1442_3** (24/11 → 09/12).
+1. Abre `portfolio.html` y comprueba que el módulo activo es **MF1442_3** (24/11 → 04/12).
 2. En **Temario**, marca el primer tema como *En curso*.
 3. En **Entregables**, abre la tarjeta de MF1442_3 y escribe la ruta donde guardarás la programación.
 4. Pulsa **Exportar JSON** y guarda la copia en tu carpeta del curso.
@@ -234,27 +303,39 @@ mp0353: añade diario de la primera observación
 
 ## Estado actual y siguientes pasos
 
-**Hecho (24/11/2026)**
+**Hecho (25/11/2026)**
 
 - [x] README con ficha, módulos, calendario, método y estado.
 - [x] `portfolio.html` con timeline, temario, entregables, evidencias, notas y exportación MD/JSON/ICS.
-- [x] Calendario calculado: 69 días lectivos (57 de teoría + 7 de prácticas + 5 de cierre).
+- [x] **Cronograma de CEFI integrado**: 70 días lectivos (57 de aula + 11 de prácticas + 2 sin módulo),
+  9 festivos (incluido el 1 de marzo, Día de Andalucía) y las ventanas reales de MF1442 a MP0353, con el
+  bloque PRL y la recuperación.
+- [x] **Marco normativo revisado** con los PDF del BOE (`SS-CE0110_BOE.pdf`) y la lista de legislación del
+  centro: requisitos de titulación y experiencia de los formadores, competencia docente y exenciones.
+- [x] **Plantilla de entrega del MF1442_3** en [`MF1442_3/`](MF1442_3/): maquetación de la programación
+  didáctica (`.docx`/`.pdf`, 14 apartados) y presentación demo (`.pptx`/`.pdf`, 14 diapositivas) con las
+  fechas del cronograma y casillas para rellenar.
+- [x] **Requisitos del formador verificados** en [`formador_RD659_2023.html`](formador_RD659_2023.html):
+  art. 168 del RD 659/2023 (tres vías, exenciones y reglas de centro) y el nuevo certificado
+  SSC_C_017_5B del RD 86/2026, equivalente al SSCE0110.
 - [x] Importación JSON con confirmación e `index.html` de entrada para GitHub Pages.
 - [x] Repositorio publicado en GitHub: `main` sincronizado con `origin/main`.
 
 **En curso**
 
-- [ ] **MF1442_3** (24/11 → 09/12): programación didáctica, matriz de alineación y ficha del grupo.
+- [ ] **MF1442_3** (24/11 → 04/12): programación didáctica, matriz de alineación y ficha del grupo.
 - [ ] Completar el temario del MF1442_3 en el portfolio (10 temas).
 - [ ] Cerrar los 5 entregables del MF1442_3 y enlazarlos en *Entregables*.
 
 **Pendiente**
 
-- [ ] **MF1443_3** (10/12 → 08/01): materiales, Moodle, screencast y SCORM.
-- [ ] **MF1444_3** (11/01 → 02/02): microclase y plan de acción tutorial.
-- [ ] **MF1445_3** (02/02 → 16/02): instrumentos de evaluación y evidencias.
-- [ ] **MF1446_3** (16/02 → 23/02): itinerario de inserción y cuadro de calidad.
-- [ ] **MP0353** (24/02 → 05/03): confirmar centro, tutor y fechas en enero; diario desde el primer día.
+- [ ] **MF1443_3** (09/12 → 23/12): materiales, Moodle, screencast y SCORM.
+- [ ] **MF1444_3** (28/12 → 22/01): microclase y plan de acción tutorial.
+- [ ] **MF1445_3** (25/01 → 04/02): instrumentos de evaluación y evidencias.
+- [ ] **PRL** (05/02 → 11/02): bloque del centro; apuntes y cuestionario de riesgos.
+- [ ] **MF1446_3** (12/02 → 18/02): itinerario de inserción y cuadro de calidad.
+- [ ] **Recuperación** (23 y 24/02): pruebas pendientes y revisión de entregables.
+- [ ] **MP0353** (25/02 → 12/03): confirmar lugar, tutor y reparto diario en enero; diario desde el primer día.
 - [x] Crear las fichas de los módulos MF1443_3 a MF1446_3 y del MP0353 (índice + 5 resúmenes originales; sin copiar el manual comercial).
 - [ ] Preparar la carpeta de evidencias con la estructura de arriba.
 - [ ] Simulacro del test final y defensa del portfolio.
@@ -303,7 +384,7 @@ sitio. **No uses `https://dominio-propio.example/SSCE0110/` para trabajar**: aho
 - Las fichas de los módulos (`modulo_*.html` y `modulos_SSCE0110.html`) son **resúmenes originales de
   estudio**. No reproducen ni adaptan el manual comercial del curso, y no sustituyen la documentación
   oficial ni las instrucciones del centro. Los códigos y la estructura del certificado se apoyan en el
-  Real Decreto 1697/2011 (BOE-A-2011-20102) y en la ficha del certificado SSCE0110.
+  Real Decreto 1697/2011 (BOE-A-2011-20102), el Real Decreto 625/2013 (BOE 18/09/2013) y en la ficha del certificado SSCE0110.
 - Los documentos oficiales (`SS-CE0110.pdf` y `ssce0110_juntaAndalucia.pdf`) pertenecen a sus autores
   (Junta de Andalucía / Ministerio de Educación) y conservan sus condiciones de uso.
 - Las tipografías Fraunces, Inter y JetBrains Mono se distribuyen bajo SIL Open Font License.
@@ -313,5 +394,5 @@ sitio. **No uses `https://dominio-propio.example/SSCE0110/` para trabajar**: aho
 
 ---
 
-<sub>Última revisión: 24/11/2026 · v1.5 · Aj Fonts · Andalucía · Nov. 2026</sub>
+<sub>Última revisión: 25/11/2026 · v1.6 · Aj Fonts · Andalucía · Nov. 2026</sub>
 
