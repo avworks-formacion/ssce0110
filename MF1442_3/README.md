@@ -14,7 +14,11 @@ presentación demo** (15 diapositivas). Todo está en formato editable y tambié
 | `maquetacion_MF1442_3.pdf` | Vista previa del documento | Ver cómo queda antes de escribir; imprimir |
 | `presentacion_demo_MF1442_3.pptx` | Presentación de 15 diapositivas | Rellenar y exponer (PowerPoint, Google Slides, Canva) |
 | `presentacion_demo_MF1442_3.pdf` | Vista previa de la presentación | Ensayar y proyectar sin depender de fuentes |
+| `diapositivas_UA2_MF1442_3.pptx` | UA 2 corregida y ampliada (7 diapositivas) | Exponer la unidad 2 con el material del centro ya corregido |
+| `diapositivas_UA2_MF1442_3.pdf` | Vista previa de la UA 2 | Estudiar o proyectar sin editar |
 | `fuentes/` | Archivos origen (`.fodt`, `.fodp`) y generadores | Regenerar o personalizar la plantilla |
+| `Diapositivas UA2 MF1442.pdf` | Material entregado por el centro (UA 2) | Tres diapositivas: estructura del certificado y del módulo formativo y elementos de la programación |
+| `revision_diapositivas_UA2.md` | Revisión de ese material | Transcripción, verificación normativa y encaje con la ficha del módulo |
 
 ## Cómo abrir cada formato
 
@@ -54,6 +58,29 @@ los que suelen pedir los tribunales. Las tablas ya traen las **fechas reales del
 (24/11 → 04/12/2026) y los **15 entregables** de la checklist, alineados con el temario oficial de las
 cuatro unidades (RD 1697/2011, Anexo IV) que desarrolla el manual del curso.
 
+## Material del centro: UA 2
+
+CEFI entrega las diapositivas de cada unidad de aprendizaje (UA). Las de la **UA 2** están en
+`Diapositivas UA2 MF1442.pdf`: tres láminas sobre la estructura del certificado de profesionalidad, la
+estructura del módulo formativo y los elementos de la programación didáctica.
+
+La revisión completa está en [`revision_diapositivas_UA2.md`](revision_diapositivas_UA2.md): transcripción
+literal, 16 afirmaciones verificadas una a una y encaje con esta carpeta. Resumen:
+
+- **Qué aporta:** el apartado 2.1 de la ficha (perfil profesional y referente formativo) y el paso previo al
+  2.2 (programación didáctica vinculada al certificado).
+- **Qué corregir:** la definición de certificado (es el *instrumento de acreditación oficial* del CNCP), la
+  nota sobre capacidades en entorno real (va con las **capacidades**, no con los criterios de evaluación) y el
+  «± 90 h» del módulo formativo (es el umbral para dividirlo en unidades formativas de 30 h como mínimo, no su
+  duración).
+- **Qué falta:** vías de adquisición, el módulo de prácticas **MP0353**, prescripciones de formadores,
+  requisitos de acceso y el marco vigente (LO 3/2022 y RD 659/2023).
+- **Formato:** son capturas de pantalla sin capa de texto; para buscar o citar, usa la transcripción.
+
+**Nuestra versión.** Todo lo anterior está resuelto en `diapositivas_UA2_MF1442_3.pptx`: siete láminas
+(portada, estructura del certificado, estructura del módulo, cadena UC/MF/UF, vías de adquisición, MP0353 y
+vigencia) con texto real, seleccionable y buscable. Se regenera con `python3 fuentes/generar_diapositivas_ua2.py`.
+
 ## Regenerar los archivos
 
 Los originales están en `fuentes/` como documentos planos de LibreOffice:
@@ -61,8 +88,8 @@ Los originales están en `fuentes/` como documentos planos de LibreOffice:
 ```bash
 cd MF1442_3/fuentes
 soffice --headless --convert-to docx:"MS Word 2007 XML" --outdir .. maquetacion_MF1442_3.fodt
-soffice --headless --convert-to pptx --outdir .. presentacion_demo_MF1442_3.fodp
-soffice --headless --convert-to pdf --outdir .. maquetacion_MF1442_3.fodt presentacion_demo_MF1442_3.fodp
+soffice --headless --convert-to pptx --outdir .. presentacion_demo_MF1442_3.fodp diapositivas_UA2_MF1442_3.fodp
+soffice --headless --convert-to pdf --outdir .. maquetacion_MF1442_3.fodt presentacion_demo_MF1442_3.fodp diapositivas_UA2_MF1442_3.fodp
 ```
 
 Y si quieres cambiar textos y volver a construir todo desde cero:
@@ -71,10 +98,11 @@ Y si quieres cambiar textos y volver a construir todo desde cero:
 cd MF1442_3/fuentes
 python3 generar_maquetacion.py   # escribe el .fodt
 python3 generar_presentacion.py  # escribe el .fodp
+python3 generar_diapositivas_ua2.py  # escribe el .fodp de la UA 2 corregida
 ```
 
-Los generadores parten de `docgen.py` y `deck.py` y necesitan **LibreOffice** y **lxml** para producir los
-`.docx`/`.pptx`. No dependen de internet ni de plantillas externas.
+Los generadores parten de `docgen.py` (documento) y de `deck.py` + `theme.py` (diapositivas), y necesitan
+**LibreOffice** y **lxml** para producir los `.docx`/`.pptx`. No dependen de internet ni de plantillas externas.
 
 `generar_maquetacion.py` lee las 40 preguntas de autoevaluación directamente de `../modulo_MF1442_3.html`
 (apartado 4.3): si cambias una pregunta en la ficha, vuelve a lanzar el generador y el documento se

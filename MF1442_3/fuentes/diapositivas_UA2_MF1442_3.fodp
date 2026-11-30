@@ -1,0 +1,990 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<office:document xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0" xmlns:presentation="urn:oasis:names:tc:opendocument:xmlns:presentation:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" xmlns:xlink="http://www.w3.org/1999/xlink" office:version="1.2" office:mimetype="application/vnd.oasis.opendocument.presentation">
+  <office:font-face-decls>
+    <style:font-face style:name="Liberation Sans" svg:font-family="'Liberation Sans'" style:font-family-generic="swiss" style:font-pitch="variable"/>
+  </office:font-face-decls>
+  <office:styles>
+    <style:style style:name="frTop" style:family="graphic">
+      <style:graphic-properties draw:fill="none" draw:stroke="none" draw:textarea-vertical-align="top"/>
+    </style:style>
+    <style:style style:name="frMid" style:family="graphic">
+      <style:graphic-properties draw:fill="none" draw:stroke="none" draw:textarea-vertical-align="middle"/>
+    </style:style>
+    <style:style style:name="frBot" style:family="graphic">
+      <style:graphic-properties draw:fill="none" draw:stroke="none" draw:textarea-vertical-align="bottom"/>
+    </style:style>
+    <style:style style:name="Accent" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#3B34C7" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="Accent2" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#00958C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="Dark" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#16152B" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="Paper" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FBFAFF" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="CardBg" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#F6F5FB" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CardW" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FFFFFF" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CellBgW" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FFFFFF" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CellBgAlt" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#F6F5FB" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CellBgHead" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#16152B" draw:stroke="solid" draw:stroke-color="#16152B" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="PillIndigo" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#3B34C7" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="PillTeal" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#00958C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="PillMagenta" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#D6218C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="PillAmber" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#F2A20C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+  </office:styles>
+  <office:automatic-styles>
+    <style:page-layout style:name="pm1">
+      <style:page-layout-properties fo:page-width="33.867cm" fo:page-height="19.05cm" style:print-orientation="landscape" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:margin-left="0cm" fo:margin-right="0cm"/>
+      <style:drawing-page-properties draw:fill="solid" draw:fill-color="#FFFFFF"/>
+    </style:page-layout>
+    <text:list-style style:name="LB">
+      <text:list-level-style-bullet text:level="1" text:bullet-char="•">
+        <style:list-level-properties text:space-before="0.55cm" text:min-label-width="0.5cm" fo:text-align="left"/>
+        <style:text-properties fo:font-size="13pt" fo:color="#3B34C7"/>
+      </text:list-level-style-bullet>
+      <text:list-level-style-bullet text:level="2" text:bullet-char="–">
+        <style:list-level-properties text:space-before="1.1cm" text:min-label-width="0.5cm" fo:text-align="left"/>
+        <style:text-properties fo:font-size="12pt" fo:color="#3B34C7"/>
+      </text:list-level-style-bullet>
+    </text:list-style>
+    <style:style style:name="Kicker" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.2cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9.5pt" fo:color="#00958C" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Title" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.15cm" fo:line-height="105%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="26pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="TitleBig" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.2cm" fo:line-height="105%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="33pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Subtitle" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="12.5pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="SubLight" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="12.5pt" fo:color="#C9C7DE" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="H2" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.12cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="15pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Body" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.14cm" fo:line-height="125%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="12pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BodyS" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.12cm" fo:line-height="125%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="11pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Small" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9.5pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Tiny" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.05cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="8.5pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Footer" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="8pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardTitle" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.05cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="12pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardBody" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="125%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="10.5pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BigNum" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="26pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BigNumS" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="23pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="KpiLabel" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="PillText" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellText" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="110%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9.5pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellTextB" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="110%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9.5pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellHeadText" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="8.5pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellSm" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="105%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="8.5pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellSmHead" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="8pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="AccentSpan" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="11pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="TealSpan" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="11pt" fo:color="#00958C" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="WhiteSpan" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="12pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BigWhite" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="33pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="ArrowSpan" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="18pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+  </office:automatic-styles>
+  <office:master-styles>
+    <style:master-page style:name="Default" style:page-layout-name="pm1"/>
+  </office:master-styles>
+  <office:body>
+    <office:presentation>
+      <draw:page draw:name="UA2 Portada" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Dark" draw:name="r" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="Accent" draw:name="r" svg:x="0cm" svg:y="0cm" svg:width="0.55cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="Accent2" draw:name="r" svg:x="0.55cm" svg:y="0cm" svg:width="0.18cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r" svg:x="24.4cm" svg:y="1.75cm" svg:width="7.3cm" svg:height="1.15cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="24.75cm" svg:y="1.97cm" svg:width="6.6cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="PillText">VERSIÓN CORREGIDA</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.3cm" svg:y="3.2cm" svg:width="21.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">SSCE0110 · MF1442_3 · UA 2</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.3cm" svg:y="3.85cm" svg:width="24.0cm" svg:height="6.4cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleBig">Certificados de profesionalidad: del referente al aula</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.3cm" svg:y="8.3cm" svg:width="27.0cm" svg:height="1.4cm">
+          <draw:text-box>
+            <text:p text:style-name="SubLight">Siete diapositivas que corrigen y completan el material del centro · 60 h · nivel 3</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.3cm" svg:y="15.4cm" svg:width="27.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="SubLight">CEFI Formación (Almonte) · 24/11/2026 → 04/12/2026</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.3cm" svg:y="16.35cm" svg:width="28.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Small">Fuente: RD 1697/2011 (anexo IV) y RD 34/2008 · Revisión en revision_diapositivas_UA2.md</text:p>
+          </draw:text-box>
+        </draw:frame>
+      </draw:page>
+      <draw:page draw:name="UA2 Certificado" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="r" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="1.7cm" svg:width="29.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">01 · REFERENTE DEL CERTIFICADO</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="2.3cm" svg:width="29.6cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Estructura del certificado de profesionalidad</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="4.9cm" svg:width="28.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Tres bloques y cada pieza con su nombre oficial: lo que se pregunta y lo que se confunde.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="2.0cm" svg:y="6.1cm" svg:width="9.6cm" svg:height="3.7cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r" svg:x="2.0cm" svg:y="6.1cm" svg:width="0.14cm" svg:height="3.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.45cm" svg:y="6.3999999999999995cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Perfil profesional</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.45cm" svg:y="7.25cm" svg:width="8.65cm" svg:height="2.35cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Referente ocupacional. Competencia general, unidades de competencia con sus realizaciones y criterios de realización, contexto y ocupaciones.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="12.1cm" svg:y="6.1cm" svg:width="9.6cm" svg:height="3.7cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r" svg:x="12.1cm" svg:y="6.1cm" svg:width="0.14cm" svg:height="3.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="12.549999999999999cm" svg:y="6.3999999999999995cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Formación del certificado</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="12.549999999999999cm" svg:y="7.25cm" svg:width="8.65cm" svg:height="2.35cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Referente formativo. Módulos formativos con capacidades, criterios de evaluación y contenidos; y el módulo de formación práctica (MP0353).</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="22.2cm" svg:y="6.1cm" svg:width="9.6cm" svg:height="3.7cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r" svg:x="22.2cm" svg:y="6.1cm" svg:width="0.14cm" svg:height="3.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="22.65cm" svg:y="6.3999999999999995cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Prescripciones</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="22.65cm" svg:y="7.25cm" svg:width="8.65cm" svg:height="2.35cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Formadores de cada módulo (titulación y experiencia) y requisitos mínimos de espacios, instalaciones y equipamiento.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="cert-c0-0" svg:x="2.0cm" svg:y="10.2cm" svg:width="5.2cm" svg:height="0.8cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t0-0" svg:x="2.16cm" svg:y="10.33cm" svg:width="4.88cm" svg:height="0.6000000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Concepto</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="cert-c0-1" svg:x="7.2cm" svg:y="10.2cm" svg:width="24.6cm" svg:height="0.8cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t0-1" svg:x="7.36cm" svg:y="10.33cm" svg:width="24.28cm" svg:height="0.6000000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Definición</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="cert-c1-0" svg:x="2.0cm" svg:y="11.0cm" svg:width="5.2cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t1-0" svg:x="2.16cm" svg:y="11.13cm" svg:width="4.88cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Competencia general</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="cert-c1-1" svg:x="7.2cm" svg:y="11.0cm" svg:width="24.6cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t1-1" svg:x="7.36cm" svg:y="11.13cm" svg:width="24.28cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Cometido y funciones esenciales del profesional, en una frase.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="cert-c2-0" svg:x="2.0cm" svg:y="11.7cm" svg:width="5.2cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t2-0" svg:x="2.16cm" svg:y="11.83cm" svg:width="4.88cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Unidad de competencia</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="cert-c2-1" svg:x="7.2cm" svg:y="11.7cm" svg:width="24.6cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t2-1" svg:x="7.36cm" svg:y="11.83cm" svg:width="24.28cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Cada función profesional; es la unidad mínima que se acredita.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="cert-c3-0" svg:x="2.0cm" svg:y="12.399999999999999cm" svg:width="5.2cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t3-0" svg:x="2.16cm" svg:y="12.53cm" svg:width="4.88cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Realización profesional</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="cert-c3-1" svg:x="7.2cm" svg:y="12.399999999999999cm" svg:width="24.6cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t3-1" svg:x="7.36cm" svg:y="12.53cm" svg:width="24.28cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Elementos de la competencia: el resultado que se espera de la actividad.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="cert-c4-0" svg:x="2.0cm" svg:y="13.099999999999998cm" svg:width="5.2cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t4-0" svg:x="2.16cm" svg:y="13.229999999999999cm" svg:width="4.88cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Criterio de realización</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="cert-c4-1" svg:x="7.2cm" svg:y="13.099999999999998cm" svg:width="24.6cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t4-1" svg:x="7.36cm" svg:y="13.229999999999999cm" svg:width="24.28cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Nivel aceptable de cada realización profesional; guía para evaluar.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="cert-c5-0" svg:x="2.0cm" svg:y="13.799999999999997cm" svg:width="5.2cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t5-0" svg:x="2.16cm" svg:y="13.929999999999998cm" svg:width="4.88cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Capacidad</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="cert-c5-1" svg:x="7.2cm" svg:y="13.799999999999997cm" svg:width="24.6cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t5-1" svg:x="7.36cm" svg:y="13.929999999999998cm" svg:width="24.28cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Resultado de aprendizaje del módulo: lo que la persona debe saber hacer.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="cert-c6-0" svg:x="2.0cm" svg:y="14.499999999999996cm" svg:width="5.2cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t6-0" svg:x="2.16cm" svg:y="14.629999999999997cm" svg:width="4.88cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Criterio de evaluación</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="cert-c6-1" svg:x="7.2cm" svg:y="14.499999999999996cm" svg:width="24.6cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t6-1" svg:x="7.36cm" svg:y="14.629999999999997cm" svg:width="24.28cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Conducta observable que demuestra la capacidad.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="cert-c7-0" svg:x="2.0cm" svg:y="15.199999999999996cm" svg:width="5.2cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t7-0" svg:x="2.16cm" svg:y="15.329999999999997cm" svg:width="4.88cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Contenidos formativos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="cert-c7-1" svg:x="7.2cm" svg:y="15.199999999999996cm" svg:width="24.6cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t7-1" svg:x="7.36cm" svg:y="15.329999999999997cm" svg:width="24.28cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Desarrollo de las capacidades, ordenado en bloques.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="cert-c8-0" svg:x="2.0cm" svg:y="15.899999999999995cm" svg:width="5.2cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t8-0" svg:x="2.16cm" svg:y="16.029999999999994cm" svg:width="4.88cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Contexto</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="cert-c8-1" svg:x="7.2cm" svg:y="15.899999999999995cm" svg:width="24.6cm" svg:height="0.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cert-t8-1" svg:x="7.36cm" svg:y="16.029999999999994cm" svg:width="24.28cm" svg:height="0.49999999999999994cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Ámbito y condiciones en los que se desarrolla la formación.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1442_3 · UA 2 · Diapositivas corregidas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">2</text:p>
+          </draw:text-box>
+        </draw:frame>
+      </draw:page>
+      <draw:page draw:name="UA2 Modulo formativo" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="r" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="1.7cm" svg:width="29.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">02 · REFERENTE FORMATIVO</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="2.3cm" svg:width="29.6cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Estructura del módulo formativo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="4.9cm" svg:width="28.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Lo que declara cada módulo del catálogo (art. 5 del RD 34/2008) y lo que no declara.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="2.0cm" svg:y="6.0cm" svg:width="9.6cm" svg:height="5.7cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r" svg:x="2.0cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="5.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.45cm" svg:y="6.3cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Datos de identificación</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.45cm" svg:y="7.15cm" svg:width="8.65cm" svg:height="4.35cm">
+          <draw:text-box>
+            <text:list text:style-name="LB">
+              <text:list-item>
+                <text:p text:style-name="CardBody">Denominación y código alfanumérico.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Nivel de cualificación (3 en MF1442_3).</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Unidad de competencia asociada: UC1442_3.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Duración en horas: 60 h.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Requisitos de acceso del alumnado.</text:p>
+              </text:list-item>
+            </text:list>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="12.1cm" svg:y="6.0cm" svg:width="9.6cm" svg:height="5.7cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r" svg:x="12.1cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="5.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="12.549999999999999cm" svg:y="6.3cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Especificaciones de la formación</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="12.549999999999999cm" svg:y="7.15cm" svg:width="8.65cm" svg:height="4.35cm">
+          <draw:text-box>
+            <text:list text:style-name="LB">
+              <text:list-item>
+                <text:p text:style-name="CardBody">Capacidades y sus criterios de evaluación.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Capacidades que exigen entorno real de trabajo.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Contenidos que permiten alcanzarlas.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Unidades formativas, si las hay.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Orientaciones metodológicas.</text:p>
+              </text:list-item>
+            </text:list>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="22.2cm" svg:y="6.0cm" svg:width="9.6cm" svg:height="5.7cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r" svg:x="22.2cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="5.7cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="22.65cm" svg:y="6.3cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Parámetros de contexto</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="22.65cm" svg:y="7.15cm" svg:width="8.65cm" svg:height="4.35cm">
+          <draw:text-box>
+            <text:list text:style-name="LB">
+              <text:list-item>
+                <text:p text:style-name="CardBody">Perfil del formador de cada módulo.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Espacios e instalaciones.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Equipamientos.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Criterios de acceso del alumnado.</text:p>
+              </text:list-item>
+            </text:list>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r" svg:x="2.0cm" svg:y="12.2cm" svg:width="29.8cm" svg:height="3.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.4cm" svg:y="12.4cm" svg:width="29.0cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="H2">Dos avisos que la diapositiva del centro no da</text:p>
+            <text:p text:style-name="Small"><text:span text:style-name="AccentSpan">Formación asociada: </text:span>los «MF 1 … N» son la relación de módulos del certificado, no una pieza del módulo; cada MF solo declara su UC asociada.</text:p>
+            <text:p text:style-name="Small"><text:span text:style-name="AccentSpan">Entorno real de trabajo: </text:span>esa nota cuelga de las capacidades, no de los criterios de evaluación; es lo que justifica el MP0353.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1442_3 · UA 2 · Diapositivas corregidas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">3</text:p>
+          </draw:text-box>
+        </draw:frame>
+      </draw:page>
+      <draw:page draw:name="UA2 Cadena" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="r" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="1.7cm" svg:width="29.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">03 · CADENA DE CONCRECIÓN</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="2.3cm" svg:width="29.6cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Del certificado al aula: UC, MF y UF</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="4.9cm" svg:width="28.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">La regla de las 90 horas no es la duración del módulo: dice cuándo puede dividirse.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="2.0cm" svg:y="6.0cm" svg:width="6.9cm" svg:height="3.6cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r" svg:x="2.0cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="3.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.45cm" svg:y="6.3cm" svg:width="6.0cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Certificado</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.45cm" svg:y="7.15cm" svg:width="5.95cm" svg:height="2.25cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Se configura por unidades de competencia y su formación asociada.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="8.9cm" svg:y="7.2cm" svg:width="1.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="ArrowSpan">→</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="9.9cm" svg:y="6.0cm" svg:width="6.9cm" svg:height="3.6cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r" svg:x="9.9cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="3.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="10.35cm" svg:y="6.3cm" svg:width="6.0cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Unidad de competencia</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="10.35cm" svg:y="7.15cm" svg:width="5.95cm" svg:height="2.25cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">La unidad mínima acreditable; cada UC tiene un módulo asociado.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="16.8cm" svg:y="7.2cm" svg:width="1.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="ArrowSpan">→</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="17.8cm" svg:y="6.0cm" svg:width="6.9cm" svg:height="3.6cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r" svg:x="17.8cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="3.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="18.25cm" svg:y="6.3cm" svg:width="6.0cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Módulo formativo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="18.25cm" svg:y="7.15cm" svg:width="5.95cm" svg:height="2.25cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Bloque de formación con duración fija: 60 h en MF1442_3.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="24.700000000000003cm" svg:y="7.2cm" svg:width="1.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="ArrowSpan">→</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="25.7cm" svg:y="6.0cm" svg:width="6.9cm" svg:height="3.6cm"/>
+        <draw:rect draw:style-name="PillAmber" draw:name="r" svg:x="25.7cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="3.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="26.15cm" svg:y="6.3cm" svg:width="6.0cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Unidad formativa</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="26.15cm" svg:y="7.15cm" svg:width="5.95cm" svg:height="2.25cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">División interna del módulo, con capacidades, CE y contenidos.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r" svg:x="2.0cm" svg:y="10.0cm" svg:width="29.8cm" svg:height="1.5cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.4cm" svg:y="10.15cm" svg:width="29.0cm" svg:height="1.3cm">
+          <draw:text-box>
+            <text:p text:style-name="Small"><text:span text:style-name="AccentSpan">Regla (art. 6 RD 34/2008): </text:span>solo los módulos de más de 90 h pueden dividirse en UF; ninguna UF por debajo de 30 h; con carácter general, máximo tres UF por módulo.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="cad-c0-0" svg:x="2.0cm" svg:y="12.2cm" svg:width="8.4cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cad-t0-0" svg:x="2.16cm" svg:y="12.33cm" svg:width="8.08cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Módulo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="cad-c0-1" svg:x="10.4cm" svg:y="12.2cm" svg:width="4.4cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cad-t0-1" svg:x="10.56cm" svg:y="12.33cm" svg:width="4.08cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Horas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="cad-c0-2" svg:x="14.8cm" svg:y="12.2cm" svg:width="17.0cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cad-t0-2" svg:x="14.96cm" svg:y="12.33cm" svg:width="16.68cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">¿Tiene unidades formativas?</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="cad-c1-0" svg:x="2.0cm" svg:y="13.049999999999999cm" svg:width="8.4cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cad-t1-0" svg:x="2.16cm" svg:y="13.18cm" svg:width="8.08cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">MF1442_3</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="cad-c1-1" svg:x="10.4cm" svg:y="13.049999999999999cm" svg:width="4.4cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cad-t1-1" svg:x="10.56cm" svg:y="13.18cm" svg:width="4.08cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">60 h</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="cad-c1-2" svg:x="14.8cm" svg:y="13.049999999999999cm" svg:width="17.0cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cad-t1-2" svg:x="14.96cm" svg:y="13.18cm" svg:width="16.68cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">No: no supera las 90 h, así que no se divide.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="cad-c2-0" svg:x="2.0cm" svg:y="13.899999999999999cm" svg:width="8.4cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cad-t2-0" svg:x="2.16cm" svg:y="14.03cm" svg:width="8.08cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">MF1446_3</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="cad-c2-1" svg:x="10.4cm" svg:y="13.899999999999999cm" svg:width="4.4cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cad-t2-1" svg:x="10.56cm" svg:y="14.03cm" svg:width="4.08cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">30 h</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="cad-c2-2" svg:x="14.8cm" svg:y="13.899999999999999cm" svg:width="17.0cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cad-t2-2" svg:x="14.96cm" svg:y="14.03cm" svg:width="16.68cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">No: tampoco supera el umbral.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="cad-c3-0" svg:x="2.0cm" svg:y="14.749999999999998cm" svg:width="8.4cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cad-t3-0" svg:x="2.16cm" svg:y="14.879999999999999cm" svg:width="8.08cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">MF1444_3</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="cad-c3-1" svg:x="10.4cm" svg:y="14.749999999999998cm" svg:width="4.4cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cad-t3-1" svg:x="10.56cm" svg:y="14.879999999999999cm" svg:width="4.08cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">100 h</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="cad-c3-2" svg:x="14.8cm" svg:y="14.749999999999998cm" svg:width="17.0cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cad-t3-2" svg:x="14.96cm" svg:y="14.879999999999999cm" svg:width="16.68cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Sí: dos unidades formativas.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="cad-c4-0" svg:x="2.0cm" svg:y="15.599999999999998cm" svg:width="8.4cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cad-t4-0" svg:x="2.16cm" svg:y="15.729999999999999cm" svg:width="8.08cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">MP0353</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="cad-c4-1" svg:x="10.4cm" svg:y="15.599999999999998cm" svg:width="4.4cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cad-t4-1" svg:x="10.56cm" svg:y="15.729999999999999cm" svg:width="4.08cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">40 h</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="cad-c4-2" svg:x="14.8cm" svg:y="15.599999999999998cm" svg:width="17.0cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="cad-t4-2" svg:x="14.96cm" svg:y="15.729999999999999cm" svg:width="16.68cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">No es un módulo del catálogo: es formación práctica.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1442_3 · UA 2 · Diapositivas corregidas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">4</text:p>
+          </draw:text-box>
+        </draw:frame>
+      </draw:page>
+      <draw:page draw:name="UA2 Vias" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="r" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="1.7cm" svg:width="29.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">04 · VÍAS DE ADQUISICIÓN</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="2.3cm" svg:width="29.6cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Cómo se obtiene el certificado</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="4.9cm" svg:width="28.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Tres caminos y una regla de acumulación: no hay examen único nacional.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="2.0cm" svg:y="6.0cm" svg:width="9.6cm" svg:height="4.2cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r" svg:x="2.0cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="4.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.45cm" svg:y="6.3cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Formación</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.45cm" svg:y="7.15cm" svg:width="8.65cm" svg:height="2.85cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Cursar y superar la formación del certificado en un centro autorizado, presencial o en línea.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="12.1cm" svg:y="6.0cm" svg:width="9.6cm" svg:height="4.2cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r" svg:x="12.1cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="4.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="12.549999999999999cm" svg:y="6.3cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Experiencia y vías no formales</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="12.549999999999999cm" svg:y="7.15cm" svg:width="8.65cm" svg:height="2.85cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Acreditar las competencias adquiridas trabajando o por vías no formales, con el procedimiento de la administración.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="22.2cm" svg:y="6.0cm" svg:width="9.6cm" svg:height="4.2cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r" svg:x="22.2cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="4.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="22.65cm" svg:y="6.3cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Vía mixta</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="22.65cm" svg:y="7.15cm" svg:width="8.65cm" svg:height="2.85cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Combinar formación y acreditación parcial: lo ya acreditado no se repite.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r" svg:x="2.0cm" svg:y="10.7cm" svg:width="29.8cm" svg:height="2.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.4cm" svg:y="10.9cm" svg:width="29.0cm" svg:height="1.9cm">
+          <draw:text-box>
+            <text:p text:style-name="H2">Acreditación parcial acumulable</text:p>
+            <text:p text:style-name="Small">Cada UF se certifica por separado; superar todas las UF de un módulo da derecho a la certificación del módulo y a acreditar su UC. Con todas las UC se obtiene el certificado completo.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="2.0cm" svg:y="13.4cm" svg:width="14.3cm" svg:height="2.9cm"/>
+        <draw:rect draw:style-name="PillAmber" draw:name="r" svg:x="2.0cm" svg:y="13.4cm" svg:width="0.14cm" svg:height="2.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.45cm" svg:y="13.700000000000001cm" svg:width="13.4cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Validez</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.45cm" svg:y="14.55cm" svg:width="13.350000000000001cm" svg:height="1.5499999999999998cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Oficial y válida en todo el territorio nacional; la expide la administración laboral competente.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="17.5cm" svg:y="13.4cm" svg:width="14.3cm" svg:height="2.9cm"/>
+        <draw:rect draw:style-name="PillAmber" draw:name="r" svg:x="17.5cm" svg:y="13.4cm" svg:width="0.14cm" svg:height="2.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="17.95cm" svg:y="13.700000000000001cm" svg:width="13.4cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Cuidado</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="17.95cm" svg:y="14.55cm" svg:width="13.350000000000001cm" svg:height="1.5499999999999998cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Superar un módulo no da el certificado completo: acredita su unidad de competencia.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1442_3 · UA 2 · Diapositivas corregidas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">5</text:p>
+          </draw:text-box>
+        </draw:frame>
+      </draw:page>
+      <draw:page draw:name="UA2 Practicas" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="r" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="1.7cm" svg:width="29.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">05 · EL MÓDULO DE PRÁCTICAS</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="2.3cm" svg:width="29.6cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">MP0353: las 40 horas de prácticas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="4.9cm" svg:width="28.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">El módulo que no tiene UC: existe para completar las capacidades en un entorno real de trabajo.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="2.0cm" svg:y="6.0cm" svg:width="6.9cm" svg:height="2.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.4cm" svg:y="6.35cm" svg:width="6.1000000000000005cm" svg:height="1.4cm">
+          <draw:text-box>
+            <text:p text:style-name="BigNum">40 h</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.4cm" svg:y="7.85cm" svg:width="6.1000000000000005cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="KpiLabel">Prácticas no laborales</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="9.4cm" svg:y="6.0cm" svg:width="6.9cm" svg:height="2.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="9.8cm" svg:y="6.35cm" svg:width="6.1000000000000005cm" svg:height="1.4cm">
+          <draw:text-box>
+            <text:p text:style-name="BigNum">11</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="9.8cm" svg:y="7.85cm" svg:width="6.1000000000000005cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="KpiLabel">Sesiones del cronograma</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="16.8cm" svg:y="6.0cm" svg:width="6.9cm" svg:height="2.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="17.2cm" svg:y="6.35cm" svg:width="6.1000000000000005cm" svg:height="1.4cm">
+          <draw:text-box>
+            <text:p text:style-name="BigNum">0</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="17.2cm" svg:y="7.85cm" svg:width="6.1000000000000005cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="KpiLabel">UC propia</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="24.200000000000003cm" svg:y="6.0cm" svg:width="6.9cm" svg:height="2.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="24.6cm" svg:y="6.35cm" svg:width="6.1000000000000005cm" svg:height="1.4cm">
+          <draw:text-box>
+            <text:p text:style-name="BigNum">Nivel 3</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="24.6cm" svg:y="7.85cm" svg:width="6.1000000000000005cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="KpiLabel">Cualificación</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="2.0cm" svg:y="9.4cm" svg:width="9.6cm" svg:height="4.2cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r" svg:x="2.0cm" svg:y="9.4cm" svg:width="0.14cm" svg:height="4.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.45cm" svg:y="9.700000000000001cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Qué es</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.45cm" svg:y="10.55cm" svg:width="8.65cm" svg:height="2.85cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Formación práctica en centros de trabajo que integra las UC1442_3 a UC1446_3. No pertenece al catálogo de módulos formativos.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="12.1cm" svg:y="9.4cm" svg:width="9.6cm" svg:height="4.2cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r" svg:x="12.1cm" svg:y="9.4cm" svg:width="0.14cm" svg:height="4.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="12.549999999999999cm" svg:y="9.700000000000001cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Cómo se evalúa</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="12.549999999999999cm" svg:y="10.55cm" svg:width="8.65cm" svg:height="2.85cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Diario de prácticas, una sesión impartida y el informe final, con rúbrica y seguimiento del tutor de empresa.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="22.2cm" svg:y="9.4cm" svg:width="9.6cm" svg:height="4.2cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r" svg:x="22.2cm" svg:y="9.4cm" svg:width="0.14cm" svg:height="4.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="22.65cm" svg:y="9.700000000000001cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Exención</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="22.65cm" svg:y="10.55cm" svg:width="8.65cm" svg:height="2.85cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Por experiencia profesional acreditada. El manual fija 6 meses, pero la exención la resuelve la administración: comprueba la convocatoria.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r" svg:x="2.0cm" svg:y="13.9cm" svg:width="29.8cm" svg:height="1.5cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.4cm" svg:y="14.05cm" svg:width="29.0cm" svg:height="1.2cm">
+          <draw:text-box>
+            <text:p text:style-name="Small"><text:span text:style-name="AccentSpan">En el cronograma: </text:span>25/02/2027 → 12/03/2027, once sesiones de unas 3,6 h. No son horas de aula: son prácticas.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1442_3 · UA 2 · Diapositivas corregidas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">6</text:p>
+          </draw:text-box>
+        </draw:frame>
+      </draw:page>
+      <draw:page draw:name="UA2 Vigencia" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="r" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="1.7cm" svg:width="29.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">06 · VIGENCIA Y FUENTES</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="2.3cm" svg:width="29.6cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Qué cambia en el aula y qué se ha corregido</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="4.9cm" svg:width="28.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">El manual conserva la redacción de 2011; el SSCE0110 ya tiene certificado sustituto.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="2.0cm" svg:y="6.0cm" svg:width="14.3cm" svg:height="4.4cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r" svg:x="2.0cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="4.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.45cm" svg:y="6.3cm" svg:width="13.4cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Marco vigente</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.45cm" svg:y="7.15cm" svg:width="13.350000000000001cm" svg:height="3.0500000000000003cm">
+          <draw:text-box>
+            <text:list text:style-name="LB">
+              <text:list-item>
+                <text:p text:style-name="CardBody">LO 3/2022: cinco grados de oferta (A–E) y tres niveles de competencia.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">RD 659/2023: nuevo modelo de certificados profesionales (grado C).</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">SSC_C_017_5B (RD 86/2026) sustituye al SSCE0110.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">En el examen manda el manual del curso y su anexo IV.</text:p>
+              </text:list-item>
+            </text:list>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r" svg:x="17.5cm" svg:y="6.0cm" svg:width="14.3cm" svg:height="4.4cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r" svg:x="17.5cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="4.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="17.95cm" svg:y="6.3cm" svg:width="13.4cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Correcciones a las diapositivas del centro</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="17.95cm" svg:y="7.15cm" svg:width="13.350000000000001cm" svg:height="3.0500000000000003cm">
+          <draw:text-box>
+            <text:list text:style-name="LB">
+              <text:list-item>
+                <text:p text:style-name="CardBody">Definición de certificado: acreditación oficial, no «un documento».</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">La nota de entorno real de trabajo va con las capacidades.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Las 90 h son el umbral de división en UF, no la duración del módulo.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">La formación asociada pertenece a la estructura del certificado.</text:p>
+              </text:list-item>
+            </text:list>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r" svg:x="2.0cm" svg:y="10.9cm" svg:width="29.8cm" svg:height="3.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.4cm" svg:y="11.1cm" svg:width="29.0cm" svg:height="3.1cm">
+          <draw:text-box>
+            <text:p text:style-name="H2">Fuentes y material propio</text:p>
+            <text:p text:style-name="Small"><text:span text:style-name="AccentSpan">RD 1697/2011, anexo IV</text:span> (certificado SSCE0110: MF1442_3, 60 h).</text:p>
+            <text:p text:style-name="Small"><text:span text:style-name="AccentSpan">RD 34/2008, arts. 2, 4, 5, 5 bis y 6</text:span> (derogado por el RD 659/2023, salvo el anexo IV).</text:p>
+            <text:p text:style-name="Small"><text:span text:style-name="AccentSpan">Material propio: </text:span>modulo_MF1442_3.html (UD 2), modulo_MP0353.html y revision_diapositivas_UA2.md.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1442_3 · UA 2 · Diapositivas corregidas · Aj Fonts</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="tb" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">7</text:p>
+          </draw:text-box>
+        </draw:frame>
+      </draw:page>
+    </office:presentation>
+  </office:body>
+</office:document>

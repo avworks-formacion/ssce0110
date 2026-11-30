@@ -1,80 +1,13 @@
 import sys
 import os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from deck import Deck, Slide, INK, GREY, LINE, CARDBG
+from deck import Slide
+from theme import build, head, card, kpi  # noqa: F401
 
-INDIGO, TEAL, MAGENTA, AMBER = '#3B34C7', '#00958C', '#D6218C', '#F2A20C'
-PAPER = '#FBFAFF'
+d = build()
 
-d = Deck()
-d.ensure_frames()
+# Los estilos, colores y componentes (head, card, kpi) viven en theme.py.
 
-# --- párrafos ---
-d.para('Kicker', 9.5, TEAL, bold=True, after=0.2)
-d.para('Title', 26, INK, bold=True, after=0.15, line=105)
-d.para('TitleBig', 33, '#FFFFFF', bold=True, after=0.2, line=105)
-d.para('Subtitle', 12.5, GREY, after=0.1)
-d.para('SubLight', 12.5, '#C9C7DE', after=0.1)
-d.para('H2', 15, INK, bold=True, after=0.12)
-d.para('Body', 12, INK, after=0.14, line=125)
-d.para('BodyS', 11, INK, after=0.12, line=125)
-d.para('Small', 9.5, GREY, after=0.1, line=120)
-d.para('Tiny', 8.5, GREY, after=0.05)
-d.para('Footer', 8, GREY, after=0)
-d.para('CardTitle', 12, INK, bold=True, after=0.05)
-d.para('CardBody', 10.5, GREY, after=0.1, line=125)
-d.para('BigNum', 26, INDIGO, bold=True, after=0)
-d.para('BigNumS', 23, INDIGO, bold=True, after=0)
-d.para('KpiLabel', 9, GREY, bold=False, after=0)
-d.para('PillText', 9, '#FFFFFF', bold=True, after=0)
-d.para('CellText', 9.5, INK, after=0, line=110)
-d.para('CellTextB', 9.5, INK, bold=True, after=0, line=110)
-d.para('CellHeadText', 8.5, '#FFFFFF', bold=True, after=0)
-d.para('CellSm', 8.5, INK, after=0, line=105)
-d.para('CellSmHead', 8, '#FFFFFF', bold=True, after=0)
-
-# --- spans ---
-d.tstyle('AccentSpan', 11, INDIGO, bold=True)
-d.tstyle('TealSpan', 11, TEAL, bold=True)
-d.tstyle('WhiteSpan', 12, '#FFFFFF', bold=True)
-d.tstyle('BigWhite', 33, '#FFFFFF', bold=True)
-d.tstyle('ArrowSpan', 18, INDIGO, bold=True)
-
-# --- formas ---
-d.graphic('Accent', fill=INDIGO)
-d.graphic('Accent2', fill=TEAL)
-d.graphic('Dark', fill=INK)
-d.graphic('Paper', fill=PAPER)
-d.graphic('CardBg', fill=CARDBG, stroke=LINE)
-d.graphic('CardW', fill='#FFFFFF', stroke=LINE)
-d.graphic('CellBgW', fill='#FFFFFF', stroke=LINE)
-d.graphic('CellBgAlt', fill=CARDBG, stroke=LINE)
-d.graphic('CellBgHead', fill=INK, stroke=INK)
-d.graphic('PillIndigo', fill=INDIGO)
-d.graphic('PillTeal', fill=TEAL)
-d.graphic('PillMagenta', fill=MAGENTA)
-d.graphic('PillAmber', fill=AMBER)
-
-
-def head(s, kicker, title, subtitle=None):
-    s.rect('Accent', 0, 0, 0.45, 19.05)
-    s.text(2.0, 1.7, 29.0, 0.9, [{'s': 'Kicker', 'r': [(kicker, None)]}])
-    s.text(2.0, 2.3, 29.6, 2.9, [{'s': 'Title', 'r': [(title, None)]}])
-    if subtitle:
-        s.text(2.0, 4.9, 28.0, 1.0, [{'s': 'Subtitle', 'r': [(subtitle, None)]}])
-
-
-def card(s, x, y, w, h, title, body, pill='PillIndigo'):
-    s.rect('CardW', x, y, w, h)
-    s.rect(pill, x, y, 0.14, h)
-    s.text(x + 0.45, y + 0.3, w - 0.9, 0.8, [{'s': 'CardTitle', 'r': [(title, None)]}])
-    s.text(x + 0.45, y + 1.15, w - 0.95, h - 1.35, body)
-
-
-def kpi(s, x, y, w, num, label, color='BigNum'):
-    s.rect('CardW', x, y, w, 2.9)
-    s.text(x + 0.4, y + 0.35, w - 0.8, 1.4, [{'s': color, 'r': [(num, None)]}])
-    s.text(x + 0.4, y + 1.85, w - 0.8, 0.8, [{'s': 'KpiLabel', 'r': [(label, None)]}])
 
 # ---------- 1 · PORTADA ----------
 s = Slide(d, 'Portada')

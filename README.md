@@ -85,7 +85,7 @@ sin instalación ni servidor, que guarda tu progreso en el navegador y lo export
 | [`modulo_MF1445_3.html`](modulo_MF1445_3.html) | Ficha del MF1445_3 | Evaluación, pruebas, rúbricas, análisis y mejora |
 | [`modulo_MF1446_3.html`](modulo_MF1446_3.html) | Ficha del MF1446_3 | Orientación laboral, itinerarios, calidad e innovación |
 | [`modulo_MP0353.html`](modulo_MP0353.html) | Ficha del MP0353 | Prácticas, observación, diario, sesión e informe final |
-| [`MF1442_3/`](MF1442_3/) | Maquetación + presentación demo | Plantilla `.docx`/`.pdf` de la programación y deck `.pptx` de 15 diapositivas, para Google Slides, Canva o PowerPoint |
+| [`MF1442_3/`](MF1442_3/) | Maquetación, presentación demo y UA 2 | Plantilla `.docx`/`.pdf` de la programación, deck `.pptx` de 15 diapositivas, deck corregido de la UA 2 (7 diapositivas) y la revisión del material del centro |
 | [`formador_RD659_2023.html`](formador_RD659_2023.html) | Requisitos del formador | Las tres vías del art. 168 del RD 659/2023, exenciones, reglas de centro y el nuevo certificado SSC_C_017_5B (RD 86/2026), equivalente al SSCE0110 |
 | `cspell.config.yaml` · `.markdownlint.json` · `.vscode/settings.json` · `.cspell/` | Configuración del editor | Diccionario español, reglas de markdown ajustadas y exclusiones de Todo Tree: el panel de Problemas de VS Code queda a cero |
 | [`diario_curso_SSCE0110.html`](diario_curso_SSCE0110.html) | Diario del curso | Registro cronológico de sesiones y avances |

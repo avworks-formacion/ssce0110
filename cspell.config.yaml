@@ -160,6 +160,8 @@ words:
   - pbar
   - PCPI
   - PDCA
+  - pdftoppm
+  - pdftotext
   - pinflag
   - pptx
   - prefs
@@ -194,6 +196,7 @@ words:
   - soffice
   - Sorpréndeme
   - SSC
+  - SSC_C_017_5B
   - ssce
   - SSCE0110
   - subtitúlalo
@@ -215,12 +218,14 @@ words:
   - trie
   - tstyle
   - tunombre
+  - UA2
   - UC
   - UC1442
   - UC1443
   - UC1444
   - UC1445
   - UC1446
+  - UF
   - UF1645
   - UF1646
   - utf
@@ -229,4 +234,6 @@ words:
   - vclass
   - VEVENT
   - webgrafía
+  - WordArt
   - xlink
+  - XObject
