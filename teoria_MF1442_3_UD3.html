@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UD 3 · Elaboración de la programación didáctica · MF1442_3</title>
+<meta name="description" content="Teoría desarrollada de la Unidad Didáctica 3 del MF1442_3: función de la programación, formación por competencias, objetivos, contenidos, secuenciación, actividades, metodología, modalidades, recursos y evaluación.">
+<meta name="author" content="Aj Fonts">
+<meta name="theme-color" content="#2563eb">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M6 13l10-4.2L26 13l-10 4.2z' fill='%23fff'/%3E%3Cpath d='M10.6 16v4.4c0 1.8 2.4 3 5.4 3s5.4-1.2 5.4-3V16' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #fafbfc;
+    --surface: #ffffff;
+    --surface-2: #f4f6f8;
+    --border: #e4e8ec;
+    --text: #1a2332;
+    --text-soft: #5a6676;
+    --text-muted: #8a94a3;
+    --accent: #2563eb;
+    --accent-soft: #dbeafe;
+    --accent-hover: #1d4ed8;
+    --success: #059669;
+    --success-soft: #d1fae5;
+    --warning: #d97706;
+    --warning-soft: #fef3c7;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: "SF Mono", Monaco, Consolas, "Courier New", monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+
+  body {
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+  code {
+    font-family: var(--mono);
+    font-size: 0.88em;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1px 5px;
+  }
+
+  /* ---------- NAV LATERAL ---------- */
+  .nav {
+    position: fixed;
+    top: 0; left: 0;
+    width: 260px;
+    height: 100vh;
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    padding: 22px 16px;
+    overflow-y: auto;
+    z-index: 100;
+  }
+
+  .nav-brand {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .nav-title { font-size: 17px; font-weight: 700; line-height: 1.3; margin-bottom: 6px; }
+  .nav-hours { font-size: 12px; color: var(--text-muted); margin-bottom: 18px; }
+  .nav-list { list-style: none; }
+
+  .nav-list a {
+    display: flex;
+    gap: 9px;
+    padding: 7px 9px;
+    color: var(--text-soft);
+    text-decoration: none;
+    font-size: 13px;
+    line-height: 1.4;
+    border-radius: var(--radius-sm);
+    transition: background 0.15s, color 0.15s;
+    margin-bottom: 2px;
+  }
+
+  .nav-list a:hover { background: var(--surface-2); color: var(--text); }
+  .nav-list a .num { font-family: var(--mono); font-size: 11px; color: var(--text-muted); min-width: 26px; }
+  .nav-list a.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .nav-list a.active .num { color: var(--accent); }
+  .nav-sep { margin: 14px 0 10px; border-top: 1px solid var(--border); }
+
+  /* ---------- MAIN ---------- */
+  .main { margin-left: 260px; padding: 42px 48px 64px; max-width: 1080px; }
+
+  .mobile-bar { display: none; }
+
+  .hero {
+    background: linear-gradient(135deg, #eff6ff 0%, #fafbfc 100%);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 34px;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 99px;
+    margin-bottom: 12px;
+  }
+
+  .hero h1 { font-size: 28px; line-height: 1.2; margin-bottom: 10px; letter-spacing: -0.3px; }
+  .hero .lead { font-size: 16px; color: var(--text-soft); max-width: 72ch; }
+  .hero-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+
+  .hero-meta span {
+    font-size: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 4px 10px;
+    color: var(--text-soft);
+  }
+
+  section { margin-bottom: 44px; scroll-margin-top: 20px; }
+
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border);
+    margin-bottom: 16px;
+  }
+
+  .section-num { font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--accent); }
+  h2 { font-size: 21px; line-height: 1.3; }
+  h3 { font-size: 16px; font-weight: 700; margin: 22px 0 8px; }
+
+  p { margin-bottom: 12px; color: var(--text-soft); }
+  p strong, li strong { color: var(--text); }
+  ul, ol { margin: 8px 0 14px 22px; color: var(--text-soft); }
+  li { margin-bottom: 6px; }
+
+  /* ---------- TABLAS ---------- */
+  .tabla-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); margin: 14px 0 18px; background: var(--surface); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+
+  th, td { padding: 10px 13px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+  th { background: var(--surface-2); font-size: 11px; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; color: var(--text-muted); }
+  tbody tr:last-child td { border-bottom: none; }
+  td code { font-size: 12px; }
+
+  /* ---------- AVISOS ---------- */
+  .callout {
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    background: var(--surface);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    margin: 16px 0;
+  }
+
+  .callout strong { display: block; margin-bottom: 4px; }
+  .callout p { margin: 0; font-size: 14px; }
+  .callout p + p { margin-top: 8px; }
+  .callout.info { border-left-color: var(--accent); background: var(--accent-soft); }
+  .callout.ok { border-left-color: var(--success); background: var(--success-soft); }
+  .callout.warn { border-left-color: var(--warning); background: var(--warning-soft); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-soft); }
+
+  /* ---------- CAJAS DE EJEMPLO ---------- */
+  .ejemplo {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 16px 0;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .ejemplo-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--success);
+    background: var(--success-soft);
+    border-radius: 99px;
+    padding: 3px 9px;
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+
+  .ejemplo p { margin-bottom: 8px; font-size: 14px; }
+  .ejemplo p:last-child { margin-bottom: 0; }
+  .ejemplo .mal, .ejemplo .bien { display: block; font-size: 14px; margin: 6px 0; }
+  .ejemplo .mal { color: var(--danger); }
+  .ejemplo .bien { color: var(--success); }
+
+  /* ---------- DOS COLUMNAS ---------- */
+  .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 14px 0; }
+  .dos > div { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; }
+  .dos h4 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted); margin-bottom: 8px; }
+  .dos ul { margin: 0 0 0 18px; font-size: 14px; }
+
+  /* ---------- CHECKLIST ---------- */
+  .checklist { list-style: none; margin: 12px 0 0; }
+  .checklist li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 10px 14px;
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+
+  .checklist li::before {
+    content: "✓";
+    color: var(--success);
+    font-weight: 700;
+    flex: none;
+  }
+
+  /* ---------- PIE ---------- */
+  .module-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--border);
+    padding: 22px 0 8px;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+
+  .module-footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .module-footer a:hover { text-decoration: underline; }
+  .small { font-size: 13px; color: var(--text-muted); }
+
+  @media (max-width: 980px) {
+    .nav {
+      position: static;
+      width: auto;
+      height: auto;
+      border-right: none;
+      border-bottom: 1px solid var(--border);
+      padding: 16px 18px;
+    }
+    .nav-list { display: flex; flex-wrap: wrap; gap: 4px; }
+    .nav-list a { padding: 6px 10px; background: var(--surface-2); font-size: 12px; }
+    .nav-sep { display: none; }
+    .main { margin-left: 0; padding: 26px 18px 48px; }
+    .dos { grid-template-columns: 1fr; }
+    .hero { padding: 24px 22px; }
+    .hero h1 { font-size: 23px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Índice de la unidad">
+  <div class="nav-brand">MF1442_3 · Unidad 3</div>
+  <div class="nav-title">Elaboración de la programación didáctica</div>
+  <div class="nav-hours">20 h orientativas · capacidad C3</div>
+  <ul class="nav-list">
+    <li><a href="#objetivos"><span class="num">00</span>Qué vas a saber hacer</a></li>
+    <li><a href="#s31"><span class="num">3.1</span>Función y ventajas</a></li>
+    <li><a href="#s32"><span class="num">3.2</span>Formación por competencias</a></li>
+    <li><a href="#s33"><span class="num">3.3</span>Características generales</a></li>
+    <li><a href="#s34"><span class="num">3.4</span>Los objetivos</a></li>
+    <li><a href="#s35"><span class="num">3.5</span>Los contenidos</a></li>
+    <li><a href="#s36"><span class="num">3.6</span>Secuenciación</a></li>
+    <li><a href="#s37"><span class="num">3.7</span>Las actividades</a></li>
+    <li><a href="#s38"><span class="num">3.8</span>Metodología</a></li>
+    <li><a href="#s39"><span class="num">3.9</span>Modalidades</a></li>
+    <li><a href="#s310"><span class="num">3.10</span>Recursos pedagógicos</a></li>
+    <li><a href="#s311"><span class="num">3.11</span>Criterios de evaluación</a></li>
+    <li><a href="#s312"><span class="num">3.12</span>Revisión y mejora</a></li>
+    <li class="nav-sep" aria-hidden="true"></li>
+    <li><a href="#checklist"><span class="num">✓</span>Checklist del documento</a></li>
+    <li><a href="#errores"><span class="num">!</span>Errores que restan</a></li>
+    <li><a href="#seguir"><span class="num">→</span>Para seguir</a></li>
+    <li><a href="modulo_MF1442_3.html"><span class="num">↗</span>Ficha del módulo</a></li>
+  </ul>
+</nav>
+
+<main class="main">
+  <div class="hero">
+    <span class="hero-tag">UD 3 · Teoría desarrollada</span>
+    <h1>Elaboración de la programación didáctica de una acción formativa</h1>
+    <p class="lead">La unidad que convierte un certificado en un plan que otra persona podría ejecutar sin llamarte por teléfono. Aquí no verás el temario del manual: verás el oficio de programar explicado con criterio, ejemplos y las trampas que restan puntos.</p>
+    <div class="hero-meta">
+      <span>20 h orientativas</span>
+      <span>Epígrafes 3.1 → 3.12</span>
+      <span>Capacidad C3</span>
+      <span>Material de estudio propio</span>
+    </div>
+  </div>
+
+  <section id="objetivos">
+    <div class="section-header"><span class="section-num">00</span><h2>Qué vas a saber hacer al terminar</h2></div>
+    <p>La unidad se aprueba cuando puedes <strong>producir</strong> el documento, no cuando puedes recitar sus apartados. Estos son los resultados que deberías poder demostrar:</p>
+    <ul>
+      <li><strong>Justificar</strong> la programación ante el centro, el alumnado y una inspección: qué decides, con qué criterio y con qué norma.</li>
+      <li><strong>Traducir</strong> el perfil profesional de un certificado (unidades de competencia y criterios de evaluación) a objetivos, contenidos y actividades propias.</li>
+      <li><strong>Redactar objetivos observables</strong>, contenidos coherentes con ellos y actividades que generen evidencias evaluables.</li>
+      <li><strong>Secuenciar</strong> con tiempos realistas y elegir metodología según grupo, contenido y modalidad de impartición.</li>
+      <li><strong>Diseñar la evaluación</strong>: criterios, momentos, instrumentos y ponderaciones que sumen y que se sostengan.</li>
+      <li><strong>Dejar el documento preparado para revisarse</strong>: versión, fecha, observaciones e indicadores de mejora.</li>
+    </ul>
+    <div class="callout info">
+      <strong>La idea que ordena toda la unidad</strong>
+      <p>Una programación es una cadena de coherencia: <strong>objetivo → contenido → actividad → evidencia → criterio</strong>. Si rompes un eslabón, el documento se cae por ahí, y quien lo lee lo nota antes que tú.</p>
+    </div>
+  </section>
+
+  <section id="s31">
+    <div class="section-header"><span class="section-num">3.1</span><h2>Función, aspectos clave y ventajas de la programación didáctica</h2></div>
+    <p>La programación didáctica es el <strong>documento técnico y didáctico</strong> que planifica, ordena y justifica una acción formativa: qué se enseña, para qué, cómo, con qué medios, en qué orden y tiempos, y cómo se comprueba que se ha aprendido. No es un trámite: es la diferencia entre dar clase y tener un plan.</p>
+    <h3>Tres funciones que cumple a la vez</h3>
+    <ul>
+      <li><strong>Planificar.</strong> Obliga a decidir antes de entrar al aula: evita improvisar y repartir el tiempo a ojo.</li>
+      <li><strong>Comunicar.</strong> Es el contrato didáctico con el alumnado (qué se espera, cómo se evalúa) y con el centro (qué se va a impartir y con qué medios).</li>
+      <li><strong>Garantizar.</strong> Deja rastro verificable: si alguien pregunta por qué se evaluó así, la respuesta está escrita y fechada.</li>
+    </ul>
+    <h3>Aspectos clave que se miran al corregirla</h3>
+    <ul>
+      <li><strong>Coherencia interna</strong>: objetivos, contenidos, actividades y evaluación hablan de lo mismo.</li>
+      <li><strong>Adecuación al referente</strong>: cubre las unidades de competencia y los criterios de evaluación del certificado.</li>
+      <li><strong>Realismo</strong>: los tiempos, los recursos y el grupo permiten hacer lo que prometes.</li>
+      <li><strong>Evaluabilidad</strong>: cada objetivo tiene una evidencia y un instrumento que la recoge.</li>
+      <li><strong>Flexibilidad</strong>: prevé qué hacer si falta una sesión, un equipo o parte del grupo.</li>
+    </ul>
+    <h3>Ventajas, dichas sin adornos</h3>
+    <ol>
+      <li>Permite que <strong>otra persona te sustituya</strong> sin empezar de cero.</li>
+      <li>Da <strong>seguridad al alumnado</strong>: sabe qué se le pide y cómo se le va a valorar.</li>
+      <li>Hace posible la <strong>evaluación</strong>: sin criterios previos, la nota es una opinión.</li>
+      <li>Hace posible la <strong>mejora</strong>: solo se puede corregir lo que está escrito.</li>
+      <li>Cumple el <strong>requisito normativo</strong> cuando se imparte un certificado de profesionalidad.</li>
+    </ol>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Prueba de fuego</span>
+      <p>Si te pones enfermo una semana, ¿podría un compañero continuar tu curso solo con tu programación? Si la respuesta es «más o menos», el documento aún es un guion personal, no una programación.</p>
+    </div>
+    <div class="callout danger">
+      <strong>Error típico</strong>
+      <p>La programación de escaparate: objetivos ambiciosos, actividades vistosas y una evaluación que no comprueba ninguno de los dos. Se detecta en diez segundos: buscas la evidencia de un objetivo y no existe.</p>
+    </div>
+  </section>
+
+  <section id="s32">
+    <div class="section-header"><span class="section-num">3.2</span><h2>La formación por competencias</h2></div>
+    <p>Una <strong>competencia</strong> es la combinación de conocimientos, destrezas y actitudes que una persona moviliza para resolver una tarea en un contexto real de trabajo. La clave está en el verbo: <em>moviliza</em>. No basta con tener los conocimientos; hay que usarlos en una situación parecida a la del puesto.</p>
+    <p>De ahí que la formación para el empleo no se organice por temas que se memorizan, sino por <strong>resultados de desempeño</strong>: qué será capaz de hacer la persona al terminar y con qué nivel de autonomía y responsabilidad.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Dimensión</th><th>Qué es</th><th>Contenido asociado</th><th>Evidencia típica</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Saber</strong></td><td>Hechos, conceptos, principios, normativa</td><td>Conceptual</td><td>Prueba objetiva, explicación, mapa conceptual</td></tr>
+          <tr><td><strong>Saber hacer</strong></td><td>Procedimientos, destrezas, manejo de herramientas</td><td>Procedimental</td><td>Producto terminado, ejecución observada, simulación</td></tr>
+          <tr><td><strong>Saber estar / ser</strong></td><td>Actitudes, valores, hábitos profesionales</td><td>Actitudinal</td><td>Observación con escala, incidentes críticos, coevaluación</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Qué cambia en tu programación</h3>
+    <ul>
+      <li>Los objetivos se escriben como <strong>resultados observables</strong>, no como temas a cubrir.</li>
+      <li>Las actividades se parecen a <strong>tareas del puesto</strong>, no a ejercicios de libro.</li>
+      <li>La evaluación recoge <strong>evidencias de desempeño</strong> y, cuando toca, del conocimiento que lo sostiene.</li>
+      <li>Los criterios se refieren a <strong>lo que se hace</strong>, con qué calidad y en qué condiciones.</li>
+    </ul>
+    <div class="callout info">
+      <strong>El nivel de cualificación orienta el nivel de exigencia</strong>
+      <p>El SSCE0110 es de <strong>nivel 3</strong> del Catálogo Nacional de Cualificaciones Profesionales: actividades que requieren dominio de técnicas propias y responsabilidad de supervisión de otras personas. Eso se traduce en objetivos con autonomía, no solo de ejecución.</p>
+    </div>
+  </section>
+
+  <section id="s33">
+    <div class="section-header"><span class="section-num">3.3</span><h2>Características generales de la programación</h2></div>
+    <p>Más allá del formato, una programación se reconoce por cómo está construida. Estos ocho rasgos son la lista de verificación rápida:</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Rasgo</th><th>Qué significa en la práctica</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Coherente</strong></td><td>Cada apartado se apoya en el anterior; nada aparece por generación espontánea.</td></tr>
+          <tr><td><strong>Adecuada</strong></td><td>Responde al perfil del certificado y al nivel real del grupo.</td></tr>
+          <tr><td><strong>Realista</strong></td><td>Horas, recursos y número de alumnado permiten cumplirla.</td></tr>
+          <tr><td><strong>Flexible</strong></td><td>Incluye alternativas para festivos, ausencias o falta de medios.</td></tr>
+          <tr><td><strong>Clara</strong></td><td>La entiende alguien que no ha diseñado el curso.</td></tr>
+          <tr><td><strong>Ordenada</strong></td><td>Secuencia lógica, numeración estable, mismo criterio en todo el documento.</td></tr>
+          <tr><td><strong>Evaluable</strong></td><td>Todo objetivo tiene evidencia, instrumento y criterio.</td></tr>
+          <tr><td><strong>Actualizable</strong></td><td>Tiene versión, fecha y un apartado de observaciones para la siguiente edición.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Los apartados que suele tener el documento</h3>
+    <p>Con variantes según el centro y la norma, una programación completa se ordena así: <strong>datos identificativos</strong> (acción, módulo, horas, grupo, fechas, formador), <strong>justificación y contexto</strong>, <strong>objetivos</strong>, <strong>contenidos</strong>, <strong>metodología</strong>, <strong>temporalización</strong>, <strong>actividades</strong>, <strong>recursos</strong>, <strong>evaluación</strong>, <strong>atención a la diversidad</strong>, <strong>seguimiento y revisión</strong> y <strong>anexos</strong>.</p>
+    <div class="callout info">
+      <strong>En certificados, el modelo lo marca la norma</strong>
+      <p>Cuando programas un certificado de profesionalidad, la estructura y los contenidos mínimos vienen fijados por el modelo oficial (Orden ESS/1897/2013 y las prescripciones del real decreto del certificado). En este repositorio tienes una plantilla con los <strong>15 apartados (0–14)</strong> ya maquetada: <a href="MF1442_3/maquetacion_MF1442_3.pdf">maquetación de la programación</a>.</p>
+    </div>
+  </section>
+
+  <section id="s34">
+    <div class="section-header"><span class="section-num">3.4</span><h2>Los objetivos: definición, funciones, clasificación y normas de redacción</h2></div>
+    <p>Un <strong>objetivo</strong> es el enunciado del resultado que se espera que el alumnado alcance al terminar la acción formativa o una unidad. Es la pieza que gobierna todo lo demás: si el objetivo está mal, los contenidos se eligen mal, las actividades no encajan y la evaluación miente.</p>
+    <h3>Para qué sirven</h3>
+    <ul>
+      <li><strong>Seleccionar</strong> contenidos: solo entra lo que sirve para el resultado.</li>
+      <li><strong>Orientar</strong> las actividades y la metodología.</li>
+      <li><strong>Sostener</strong> la evaluación: sin objetivo no hay criterio, solo impresiones.</li>
+      <li><strong>Comunicar</strong> al alumnado qué se espera de él, en su propio idioma.</li>
+    </ul>
+    <h3>Clasificación</h3>
+    <div class="dos">
+      <div>
+        <h4>Por alcance</h4>
+        <ul>
+          <li><strong>Generales</strong>: los de la acción formativa completa.</li>
+          <li><strong>Específicos</strong>: los de cada módulo, unidad o sesión.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Por dominio</h4>
+        <ul>
+          <li><strong>Cognitivo</strong>: conocer, comprender, analizar, decidir.</li>
+          <li><strong>Psicomotor</strong>: ejecutar, manejar, elaborar.</li>
+          <li><strong>Afectivo</strong>: valorar, cooperar, responsabilizarse.</li>
+        </ul>
+      </div>
+    </div>
+    <h3>Cómo se formula: verbo + contenido + condición + criterio</h3>
+    <p>Un objetivo bien escrito responde a cuatro preguntas: <strong>qué hace</strong> (verbo observable), <strong>sobre qué</strong> (contenido), <strong>en qué condiciones</strong> (con qué medios, tiempo o situación) y <strong>con qué nivel de logro</strong>.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Comparación</span>
+      <span class="mal">✗ «Conocer la programación didáctica y las partes que tiene.»</span>
+      <span class="bien">✓ «Elaborar la programación didáctica de una unidad formativa, aplicando el modelo oficial y justificando la secuencia y la evaluación, en un plazo de 48 horas.»</span>
+      <p>El segundo se puede observar, corregir y calificar; el primero no se puede ni comprobar.</p>
+    </div>
+    <h3>Verbos según el nivel de exigencia</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Nivel</th><th>Verbos que sirven</th><th>Evidencia posible</th></tr></thead>
+        <tbody>
+          <tr><td>Conocimiento</td><td>identificar, enumerar, definir, localizar</td><td>Prueba objetiva, glosario</td></tr>
+          <tr><td>Comprensión</td><td>explicar, diferenciar, interpretar, resumir</td><td>Explicación oral, mapa conceptual</td></tr>
+          <tr><td>Aplicación</td><td>aplicar, elaborar, resolver, utilizar</td><td>Producto, ejercicio resuelto</td></tr>
+          <tr><td>Análisis</td><td>analizar, comparar, relacionar, detectar</td><td>Informe de análisis, matriz</td></tr>
+          <tr><td>Evaluación</td><td>valorar, justificar, decidir, seleccionar</td><td>Dictamen razonado, rúbrica</td></tr>
+          <tr><td>Creación</td><td>diseñar, programar, construir, proponer</td><td>Programación, material, proyecto</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Siete normas de redacción</h3>
+    <ol>
+      <li><strong>Infinitivo</strong> y un solo verbo por objetivo (si necesitas dos, son dos objetivos).</li>
+      <li>Verbo <strong>observable y medible</strong>: nunca «saber», «conocer» a secas, «concienciarse» o «estar motivado».</li>
+      <li>Centrado en el <strong>alumnado</strong>, no en el formador («elaborar», no «explicar»).</li>
+      <li><strong>Un contenido</strong> por objetivo: nada de encadenar cinco temas con «y».</li>
+      <li><strong>Condiciones y criterio</strong> cuando aporten: tiempo, medios, materiales, nivel de calidad.</li>
+      <li><strong>Lenguaje del desempeño</strong>: lo que se hace en el puesto, no jerga de manual.</li>
+      <li><strong>Coherencia con el criterio de evaluación</strong> del certificado que cubre.</li>
+    </ol>
+    <div class="callout warn">
+      <strong>Errores que más puntos restan</strong>
+      <p>Objetivos que empiezan por «Conocer…». Objetivos que describen una actividad («Ver un vídeo sobre…»). Objetivos sin contenido evaluable. Y el clásico: quince objetivos generales copiados del anexo del real decreto sin traducirlos al curso real.</p>
+    </div>
+  </section>
+
+  <section id="s35">
+    <div class="section-header"><span class="section-num">3.5</span><h2>Los contenidos formativos: conceptuales, procedimentales y actitudinales</h2></div>
+    <p>Los <strong>contenidos</strong> son el cuerpo de saberes que se trabaja para alcanzar los objetivos. No son «los temas del libro»: son la selección organizada de aquello que el alumnado necesita manejar para demostrar el resultado comprometido.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Tipo</th><th>Qué incluye</th><th>Se reconoce porque…</th><th>Ejemplo en este módulo</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Conceptual</strong></td><td>Hechos, conceptos, principios, normativa</td><td>Responde a «qué es» y «por qué»</td><td>Partes de la programación; características del certificado</td></tr>
+          <tr><td><strong>Procedimental</strong></td><td>Procedimientos, técnicas, destrezas</td><td>Responde a «cómo se hace»</td><td>Redactar objetivos; secuenciar contenidos; ponderar criterios</td></tr>
+          <tr><td><strong>Actitudinal</strong></td><td>Valores, hábitos, normas de actuación profesional</td><td>Responde a «cómo se actúa»</td><td>Rigor en los plazos; confidencialidad; trato al grupo</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Normas de redacción</h3>
+    <ul>
+      <li><strong>Sustantivos o sintagmas nominales</strong>, no verbos de acción (los verbos son de los objetivos y las actividades).</li>
+      <li><strong>Un nivel de concreción homogéneo</strong>: no mezclar «la formación para el empleo» con «el apartado 4.2 de la plantilla».</li>
+      <li><strong>Orden lógico</strong> dentro de cada bloque: de lo general a lo específico o siguiendo el proceso de trabajo.</li>
+      <li><strong>Sin duplicidades</strong>: si algo aparece en dos bloques, o sobra o está mal ubicado.</li>
+      <li><strong>Trazabilidad</strong>: cada bloque de contenidos se puede vincular a un objetivo y a un criterio de evaluación.</li>
+      <li><strong>Ajuste a la modalidad</strong>: en línea, los contenidos deben poder trabajarse con material autocontenido.</li>
+    </ul>
+    <h3>Funciones y relación con objetivos y modalidad</h3>
+    <p>Los contenidos <strong>organizan la enseñanza</strong> (dan estructura al curso), <strong>sirven de referencia al alumnado</strong> (sabe qué se va a trabajar) y <strong>sostienen la evaluación</strong> (de ellos salen las evidencias). La relación con los objetivos es de ida y vuelta: el objetivo decide qué contenido entra y el contenido disponible condiciona cómo se formula el objetivo.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Del objetivo al contenido</span>
+      <p><strong>Objetivo:</strong> «Elaborar la programación didáctica de una unidad formativa aplicando el modelo oficial».</p>
+      <p><strong>Conceptual:</strong> modelo y apartados de la programación; tipos de objetivos; criterios de evaluación del certificado.<br>
+      <strong>Procedimental:</strong> redacción de objetivos observables; secuenciación de contenidos; diseño de instrumentos y ponderaciones.<br>
+      <strong>Actitudinal:</strong> rigor normativo, coherencia interna y responsabilidad sobre los plazos de entrega.</p>
+    </div>
+    <div class="callout warn">
+      <strong>Error típico</strong>
+      <p>Contenidos que son un índice copiado: veinte epígrafes sin criterio y sin relación con los objetivos. Si no puedes señalar qué objetivo cubre cada bloque, ese bloque sobra o falta el objetivo.</p>
+    </div>
+  </section>
+
+  <section id="s36">
+    <div class="section-header"><span class="section-num">3.6</span><h2>Secuenciación, actualización y aplicabilidad</h2></div>
+    <p><strong>Secuenciar</strong> es decidir en qué orden se trabajan los contenidos y por qué ese orden. No es repartir temas en horas: es construir una progresión en la que cada paso se apoya en el anterior.</p>
+    <h3>Criterios para ordenar</h3>
+    <ul>
+      <li><strong>Lógica del desempeño</strong>: primero lo que el puesto exige antes (requisitos previos), luego lo que se construye encima.</li>
+      <li><strong>Progresión cognitiva</strong>: de lo simple a lo complejo, de lo concreto a lo abstracto.</li>
+      <li><strong>Bloques con sentido propio</strong>: agrupa en unidades didácticas que se puedan cerrar con una evidencia.</li>
+      <li><strong>Alternancia</strong>: teoría y práctica intercaladas; el alumnado no aguanta cuatro horas de conceptos.</li>
+      <li><strong>Margen de seguridad</strong>: deja holgura para festivos, repasos y evaluaciones.</li>
+    </ul>
+    <h3>Actualización y aplicabilidad</h3>
+    <p>Una programación envejece por tres vías: cambia la <strong>norma</strong>, cambia el <strong>entorno productivo</strong> (herramientas, procedimientos) o cambia el <strong>grupo</strong>. Por eso el documento debe indicar versión, fecha y qué se ha revisado. La <strong>aplicabilidad</strong> es la otra cara: que el plan se pueda ejecutar con el aula, los equipos y el calendario que hay de verdad, no con los ideales.</p>
+    <div class="callout info">
+      <strong>Regla práctica</strong>
+      <p>Si al cerrar la unidad didáctica no hay una evidencia concreta que puedas guardar en una carpeta, la unidad no estaba bien secuenciada: estaba bien intencionada.</p>
+    </div>
+  </section>
+
+  <section id="s37">
+    <div class="section-header"><span class="section-num">3.7</span><h2>Las actividades: tipología, estructura y dinámicas de grupo</h2></div>
+    <p>Una actividad es la <strong>unidad de trabajo del alumnado</strong>: lo que hace, con qué medios y para producir qué. Es el punto donde la programación deja de ser un documento y se convierte en aula. Si las actividades no están diseñadas, la metodología es un adjetivo decorativo.</p>
+    <h3>Tipología</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Por momento</th><th>Para qué sirve</th><th>Ejemplos</th></tr></thead>
+        <tbody>
+          <tr><td>Inicio / motivación</td><td>Activar conocimientos previos y detectar nivel</td><td>Diagnóstico rápido, caso real, lluvia de ideas</td></tr>
+          <tr><td>Desarrollo / adquisición</td><td>Trabajar contenidos nuevos</td><td>Explicación con preguntas, lectura guiada, demostración</td></tr>
+          <tr><td>Aplicación / transferencia</td><td>Usar lo aprendido en una tarea</td><td>Taller, simulación, estudio de caso, producto</td></tr>
+          <tr><td>Refuerzo</td><td>Resolver dificultades detectadas</td><td>Repaso focalizado, tutoría breve, ejercicio extra</td></tr>
+          <tr><td>Cierre / evaluación</td><td>Comprobar logro y consolidar</td><td>Prueba, exposición, rúbrica, autoevaluación</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>También se clasifican por <strong>agrupamiento</strong> (individual, parejas, pequeño grupo, gran grupo) y por <strong>entorno</strong> (aula, taller, entorno virtual, puesto de trabajo).</p>
+    <h3>Estructura de una actividad bien diseñada</h3>
+    <ul>
+      <li><strong>Objetivo</strong> al que contribuye (una sola línea, referenciado).</li>
+      <li><strong>Contenidos</strong> que moviliza.</li>
+      <li><strong>Consigna</strong> para el alumnado: qué tiene que hacer, con qué, en cuánto tiempo y con quién.</li>
+      <li><strong>Agrupamiento y tiempo</strong> estimado real.</li>
+      <li><strong>Recursos</strong> necesarios (y plan B si fallan).</li>
+      <li><strong>Producto o evidencia</strong> que se obtiene.</li>
+      <li><strong>Criterio de logro</strong> e instrumento con el que se valora.</li>
+    </ul>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Ficha compacta</span>
+      <p><strong>Consigna:</strong> «En parejas, elaborad el apartado de objetivos de una unidad formativa de 30 h y defended en 5 minutos por qué cada objetivo es observable».</p>
+      <p><strong>Producto:</strong> documento con 4–6 objetivos redactados y su justificación.<br>
+      <strong>Criterio de logro:</strong> todos los objetivos con verbo observable, un contenido y criterio de logro; sin ambigüedades.<br>
+      <strong>Instrumento:</strong> lista de comprobación (rúbrica analítica de 4 niveles).</p>
+    </div>
+    <h3>Criterios de redacción</h3>
+    <ol>
+      <li>Verbo de acción <strong>para el alumnado</strong>, no para el formador.</li>
+      <li>Consigna <strong>autosuficiente</strong>: se entiende sin preguntar.</li>
+      <li><strong>Producto tangible</strong>: algo que se pueda guardar y revisar.</li>
+      <li>Tiempo <strong>realista</strong> (mejor de menos que de más).</li>
+      <li>Relación <strong>explícita</strong> con contenido y evaluación.</li>
+    </ol>
+    <h3>Dinámicas de trabajo en grupo</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Dinámica</th><th>Cuándo usarla</th><th>Riesgo si se abusa</th></tr></thead>
+        <tbody>
+          <tr><td>Phillips 66</td><td>Decisiones rápidas con grupo grande</td><td>Quedarse en lo superficial</td></tr>
+          <tr><td>Lluvia de ideas / brainwriting</td><td>Generar alternativas al inicio</td><td>Mucho ruido, poco filtro</td></tr>
+          <tr><td>Estudio de caso</td><td>Aplicar criterios a una situación real</td><td>Casos irreales que no transfieren</td></tr>
+          <tr><td>Role-play</td><td>Entrenar comunicación y trato</td><td>Vergüenza si no hay clima de confianza</td></tr>
+          <tr><td>Puzzle (jigsaw)</td><td>Contenidos largos repartidos por grupos</td><td>Dependencia del que peor explica</td></tr>
+          <tr><td>Taller por parejas</td><td>Producción con supervisión cercana</td><td>Se convierte en copia si no hay control</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout danger">
+      <strong>Error típico</strong>
+      <p>Actividades que no producen nada: «debate sobre la programación», «puesta en común». Sin producto, sin consigna y sin criterio, no hay evidencia y, por tanto, no hay evaluación posible.</p>
+    </div>
+  </section>
+
+  <section id="s38">
+    <div class="section-header"><span class="section-num">3.8</span><h2>Metodología: métodos y técnicas didácticas</h2></div>
+    <p>Conviene no confundir dos cosas que en los documentos aparecen mezcladas. El <strong>método</strong> es la estrategia general con la que se conduce el aprendizaje; la <strong>técnica</strong> es el procedimiento concreto que se usa dentro de ese método. «Aprendizaje basado en casos» es un método; «estudio de caso en grupos de cuatro con puesta en común» es una técnica.</p>
+    <h3>3.8.1 Métodos y técnicas</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Método</th><th>Qué hace el formador</th><th>Qué hace el alumnado</th><th>Cuándo conviene</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Expositivo</strong></td><td>Organiza y presenta la información</td><td>Escucha, toma notas, pregunta</td><td>Contenidos nuevos y densos, grupo grande</td></tr>
+          <tr><td><strong>Demostrativo</strong></td><td>Modela el procedimiento paso a paso</td><td>Observa y replica</td><td>Destrezas manipulativas o de herramientas</td></tr>
+          <tr><td><strong>Interrogativo</strong></td><td>Pregunta y reconduce</td><td>Responde, razona, corrige</td><td>Activar conocimientos, comprobar comprensión</td></tr>
+          <tr><td><strong>Por descubrimiento</strong></td><td>Prepara el problema y acompaña</td><td>Explora y llega a la solución</td><td>Contenidos con lógica propia y tiempo suficiente</td></tr>
+          <tr><td><strong>Colaborativo</strong></td><td>Diseña la tarea y reparte roles</td><td>Construye con otros</td><td>Producciones complejas, competencias de equipo</td></tr>
+          <tr><td><strong>Estudio de caso / ABP</strong></td><td>Plantea el caso y tutela</td><td>Analiza, decide y justifica</td><td>Acercar la teoría al desempeño real</td></tr>
+          <tr><td><strong>Simulación</strong></td><td>Diseña el escenario y evalúa la ejecución</td><td>Actúa como en el puesto</td><td>Riesgo, atención al público, docencia</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Técnicas</strong> habituales: exposición con apoyo visual, demostración, lectura guiada, lluvia de ideas, Phillips 66, puzzle de Aronson, role-play, estudio de caso, taller, trabajo por proyectos, gamificación y aula invertida.</p>
+    <h3>3.8.2 Cómo se elige una metodología</h3>
+    <ul>
+      <li><strong>Objetivos</strong>: si el objetivo es «diseñar», la clase expositiva no basta.</li>
+      <li><strong>Naturaleza del contenido</strong>: lo procedimental exige práctica; lo conceptual, elaboración.</li>
+      <li><strong>Características del grupo</strong>: tamaño, experiencia previa, diversidad, clima.</li>
+      <li><strong>Tiempo y recursos</strong>: una simulación necesita más tiempo y más medios.</li>
+      <li><strong>Modalidad</strong>: en línea, la metodología se apoya en el material y en la tutorización.</li>
+      <li><strong>Tu propia competencia</strong>: no programes una técnica que no sabes conducir.</li>
+    </ul>
+    <p>Y cuatro principios que evitan el desastre: <strong>actividad</strong> del alumnado, <strong>variedad</strong> de estímulos, <strong>progresión</strong> de dificultad e <strong>inclusión</strong> (que todos puedan participar con los apoyos necesarios).</p>
+    <div class="callout warn">
+      <strong>Error típico</strong>
+      <p>Escribir «metodología activa y participativa» y no describir ni una sola acción del alumnado. Si la metodología no se lee en las actividades, no existe: es una etiqueta.</p>
+    </div>
+  </section>
+
+  <section id="s39">
+    <div class="section-header"><span class="section-num">3.9</span><h2>Características metodológicas de las modalidades de impartición</h2></div>
+    <p>La modalidad no es un detalle administrativo: cambia el papel del formador, el tipo de actividad, la naturaleza de los materiales y hasta los instrumentos de evaluación. En los certificados de profesionalidad se trabaja con <strong>presencial</strong>, <strong>teleformación</strong> y <strong>mixta</strong> o semipresencial, con requisitos propios de plataforma, tutorización y materiales.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Aspecto</th><th>Presencial</th><th>Teleformación</th></tr></thead>
+        <tbody>
+          <tr><td>Papel del formador</td><td>Conduce la sesión y da respuesta inmediata</td><td>Tutoriza, dinamiza foros y da feedback diferido</td></tr>
+          <tr><td>Actividades típicas</td><td>Taller, demostración, simulación en aula</td><td>Foros, tareas con entrega, autoevaluaciones, vídeos</td></tr>
+          <tr><td>Materiales</td><td>Apoyos de sesión, guiones, fichas</td><td>Materiales autocontenidos, guía didáctica, SCORM</td></tr>
+          <tr><td>Evaluación</td><td>Observación directa, pruebas en aula</td><td>Pruebas en plataforma, entregables, rúbricas</td></tr>
+          <tr><td>Riesgo principal</td><td>Que el alumnado solo escuche</td><td>Abandono y falta de seguimiento</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Qué implica programar en cada modalidad</h3>
+    <ul>
+      <li><strong>Presencial</strong>: aprovecha la interacción; el documento debe prever tiempos de práctica real, no solo exposición.</li>
+      <li><strong>Teleformación</strong>: planifica por semanas, con hitos claros, plazos y criterios explícitos, y materiales que se entiendan sin ti delante.</li>
+      <li><strong>Mixta</strong>: reparte con criterio qué se hace en cada entorno; lo que requiere práctica supervisada, mejor presencial.</li>
+    </ul>
+    <div class="callout info">
+      <strong>Enlace con el módulo siguiente</strong>
+      <p>La producción de materiales para teleformación (guía didáctica, SCORM, accesibilidad) es el eje del <strong>MF1443_3</strong>. Aquí basta con que la modalidad elegida aparezca en la programación y se note en actividades y evaluación.</p>
+    </div>
+    <div class="callout danger">
+      <strong>Error típico</strong>
+      <p>Trasladar la clase presencial a vídeos y llamarlo teleformación. Sin tareas, sin seguimiento y sin fechas, no es formación en línea: es un repositorio de grabaciones.</p>
+    </div>
+  </section>
+
+  <section id="s310">
+    <div class="section-header"><span class="section-num">3.10</span><h2>Recursos pedagógicos: relación, instalaciones, bibliografía y anexos</h2></div>
+    <p>Los recursos son los medios que hacen posible lo programado. El error habitual no es olvidarlos, sino <strong>nombrarlos en genérico</strong>: «medios audiovisuales», «aula equipada», «material didáctico». Eso no permite ni preparar la sesión ni detectar carencias.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Familia</th><th>Qué incluye</th><th>Cómo se describe</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Humanos</strong></td><td>Formador, tutor, personal de apoyo</td><td>Perfil y dedicación; quién hace qué</td></tr>
+          <tr><td><strong>Didácticos</strong></td><td>Fichas, guías, plantillas, casos</td><td>Título, formato y uso previsto</td></tr>
+          <tr><td><strong>Audiovisuales y digitales</strong></td><td>Proyector, ordenadores, vídeos, plataforma</td><td>Cantidad, características y software</td></tr>
+          <tr><td><strong>Instalaciones</strong></td><td>Aula, taller, espacio virtual</td><td>Superficie, puestos, conectividad</td></tr>
+          <tr><td><strong>Bibliografía y anexos</strong></td><td>Fuentes, plantillas, rúbricas</td><td>Referencia completa y ubicación del anexo</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Dos reglas que se comprueban siempre</h3>
+    <ul>
+      <li><strong>Coherencia con el certificado</strong>: los requisitos mínimos de espacio, instalaciones y equipamiento del real decreto son un suelo, no una sugerencia. Si el aula real no los cumple, hay que decirlo y justificar la alternativa.</li>
+      <li><strong>Coherencia con las actividades</strong>: si programas una simulación con software específico, ese software tiene que aparecer en la lista de recursos, con versión y número de licencias.</li>
+    </ul>
+    <p>Sobre la <strong>bibliografía</strong>: primero la fuente oficial (BOE, INCUAL, Junta de Andalucía), después el material técnico y, por último, el divulgativo. Formato homogéneo y, en webgrafía, fecha de consulta. Los <strong>anexos</strong> son el sitio de las plantillas y rúbricas: si están citados en el cuerpo, dejan de ser decoración.</p>
+  </section>
+
+  <section id="s311">
+    <div class="section-header"><span class="section-num">3.11</span><h2>Criterios de evaluación: tipos, momento, instrumentos y ponderaciones</h2></div>
+    <p>Evaluar es <strong>recoger evidencias y compararlas con un criterio</strong> para tomar decisiones. Todo lo demás (poner notas, ordenar la clase, motivar) son consecuencias, no la definición.</p>
+    <h3>Tipos según la función</h3>
+    <ul>
+      <li><strong>Diagnóstica (inicial)</strong>: sitúa el punto de partida y permite ajustar el ritmo.</li>
+      <li><strong>Formativa (continua)</strong>: acompaña el proceso y corrige a tiempo; es la que más mejora el aprendizaje.</li>
+      <li><strong>Sumativa (final)</strong>: certifica el logro al cierre de la unidad o de la acción.</li>
+    </ul>
+    <p>Según quién evalúa: <strong>heteroevaluación</strong> (el formador), <strong>autoevaluación</strong> (el propio alumnado) y <strong>coevaluación</strong> (entre iguales). Las tres caben en una programación bien hecha; la nota final, en cambio, debe descansar en evidencias del formador.</p>
+    <h3>Instrumentos y qué mide cada uno</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Instrumento</th><th>Qué recoge bien</th><th>Cuándo</th></tr></thead>
+        <tbody>
+          <tr><td>Prueba objetiva (test)</td><td>Conocimientos, discriminación de conceptos</td><td>Final o por bloque</td></tr>
+          <tr><td>Prueba de ejecución</td><td>Destrezas en una tarea real</td><td>Durante o al cierre</td></tr>
+          <tr><td>Lista de comprobación</td><td>Presencia de pasos o requisitos</td><td>Continuo</td></tr>
+          <tr><td>Escala de valoración</td><td>Grado de logro en conductas observables</td><td>Continuo</td></tr>
+          <tr><td>Rúbrica</td><td>Calidad de un producto complejo, con niveles</td><td>Cierre de tarea o unidad</td></tr>
+          <tr><td>Portfolio / carpeta</td><td>Proceso y progreso con evidencias</td><td>Todo el curso</td></tr>
+          <tr><td>Entrevista / exposición</td><td>Razonamiento y comunicación</td><td>Puntual</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Ponderaciones</h3>
+    <p>La ponderación reparte el peso de cada evidencia en la nota. Tres reglas: <strong>suma 100 %</strong>, <strong>es coherente con el objetivo</strong> (si el objetivo es elaborar, no puede pesar 90 % un test memorístico) y <strong>se comunica antes</strong>, no al final. Es habitual fijar una nota mínima por bloque para que nadie compense una carencia grave con otra materia.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Reparto coherente</span>
+      <p><strong>Objetivo:</strong> elaborar la programación didáctica de una unidad formativa.</p>
+      <p>• Programación entregada (rúbrica, 4 niveles): <strong>50 %</strong><br>
+      • Defensa oral del documento: <strong>20 %</strong><br>
+      • Prueba de conceptos clave (objetivos, evaluación): <strong>20 %</strong><br>
+      • Participación en talleres con entregas: <strong>10 %</strong></p>
+      <p>La evidencia principal pesa más que el examen, porque el objetivo es producir, no repetir.</p>
+    </div>
+    <div class="callout danger">
+      <strong>Error típico</strong>
+      <p>Criterios copiados del real decreto mezclados con instrumentos inventados y sin ponderación. Los criterios de evaluación del certificado se respetan; lo que tú decides —y debes justificar— son los instrumentos, los momentos y los pesos.</p>
+    </div>
+  </section>
+
+  <section id="s312">
+    <div class="section-header"><span class="section-num">3.12</span><h2>Observaciones para la revisión, actualización y mejora</h2></div>
+    <p>Una programación no se termina: se versiona. Lo que la hace viva es un apartado de <strong>observaciones</strong> donde se anota qué ha funcionado, qué no y qué se cambia en la siguiente edición.</p>
+    <h3>Cuándo toca revisarla</h3>
+    <ul>
+      <li>Cambia la <strong>norma</strong> o el certificado (nuevo real decreto, modificación del anexo).</li>
+      <li>Los <strong>resultados</strong> muestran un criterio con logro bajo de forma sistemática.</li>
+      <li>El <strong>grupo</strong> o el contexto cambian (perfil, tamaño, modalidad, recursos).</li>
+      <li>El <strong>entorno productivo</strong> incorpora herramientas o procedimientos nuevos.</li>
+    </ul>
+    <h3>Qué mirar: cuatro indicadores sencillos</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Indicador</th><th>Qué te dice</th><th>Qué harías</th></tr></thead>
+        <tbody>
+          <tr><td>Logro por criterio</td><td>Qué criterio se atasca de verdad</td><td>Reforzar contenido, actividad o instrumento</td></tr>
+          <tr><td>Tiempo previsto vs. real</td><td>Dónde se descompensa el calendario</td><td>Reajustar horas y holguras</td></tr>
+          <tr><td>Abandono / asistencia</td><td>Si el diseño sostiene el interés</td><td>Revisar metodología y seguimiento</td></tr>
+          <tr><td>Satisfacción del alumnado</td><td>Cómo se ha vivido el curso</td><td>Matizar actividades y ritmo</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Cómo registrarlo</h3>
+    <p>Con un ciclo simple: <strong>planificar → hacer → comprobar → actuar</strong>. Al cerrar, anota versión, fecha, hallazgo y decisión («v2 · 12/2026 · el criterio de ponderación se atasca · se añade taller de repaso antes de la prueba»). Eso convierte la queja en mejora y la mejora en documento.</p>
+    <div class="callout ok">
+      <strong>Buena práctica</strong>
+      <p>Deja siempre una línea de «pendiente de comprobar» al final. La siguiente persona que abra el documento —o tú en seis meses— necesita saber por dónde continuar sin reconstruir tu memoria.</p>
+    </div>
+  </section>
+
+  <section id="checklist">
+    <div class="section-header"><span class="section-num">✓</span><h2>Checklist del documento</h2></div>
+    <p>Antes de entregar la programación, repasa esta lista. Si algo falla, ya sabes qué epígrafe releer.</p>
+    <ul class="checklist">
+      <li><strong>Objetivos</strong> en infinitivo, con verbo observable, un contenido y criterio de logro.</li>
+      <li><strong>Contenidos</strong> clasificados en conceptuales, procedimentales y actitudinales.</li>
+      <li><strong>Coherencia</strong>: cada objetivo tiene contenidos, actividad y evidencia.</li>
+      <li><strong>Secuencia</strong> con tiempos realistas y margen para incidencias.</li>
+      <li><strong>Actividades</strong> con consigna, agrupamiento, tiempo y producto.</li>
+      <li><strong>Metodología</strong> descrita en acciones, no en adjetivos.</li>
+      <li><strong>Modalidad</strong> coherente con actividades, materiales y evaluación.</li>
+      <li><strong>Recursos</strong> concretos: cantidades, versiones, instalaciones.</li>
+      <li><strong>Evaluación</strong> con criterios, instrumentos, momentos y ponderaciones que suman 100 %.</li>
+      <li><strong>Criterios del certificado</strong> cubiertos y trazables.</li>
+      <li><strong>Bibliografía</strong> con fuentes oficiales primero.</li>
+      <li><strong>Versión y fecha</strong> con apartado de observaciones para la mejora.</li>
+    </ul>
+  </section>
+
+  <section id="errores">
+    <div class="section-header"><span class="section-num">!</span><h2>Errores que restan puntos</h2></div>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Error</th><th>Por qué resta</th></tr></thead>
+        <tbody>
+          <tr><td>Objetivos con «conocer» o «saber»</td><td>No son observables ni evaluables: la cadena se rompe en el primer eslabón.</td></tr>
+          <tr><td>Contenidos copiados del índice del manual</td><td>No responden a los objetivos del curso ni al perfil del certificado.</td></tr>
+          <tr><td>Actividades sin producto</td><td>Sin evidencia no hay evaluación; solo hay actividad.</td></tr>
+          <tr><td>«Metodología activa» sin describirla</td><td>Es una etiqueta; el corrector busca acciones del alumnado.</td></tr>
+          <tr><td>Ponderaciones que no suman 100 %</td><td>Invalida el sistema de calificación completo.</td></tr>
+          <tr><td>Recursos genéricos</td><td>No permiten comprobar viabilidad ni detectar carencias.</td></tr>
+          <tr><td>Sin versión ni fecha</td><td>Imposible saber qué se revisó ni cuándo.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="seguir">
+    <div class="section-header"><span class="section-num">→</span><h2>Para seguir</h2></div>
+    <p>Esta unidad se estudia mejor en bucle: leer, producir, comprobar. Estos son los recursos del repositorio que continúan donde termina esta página.</p>
+    <ul>
+      <li><a href="modulo_MF1442_3.html">Ficha del módulo</a>: autoevaluación de la UD 3 (10 preguntas), ideas clave y preguntas de examen.</li>
+      <li><a href="modulo_MF1442_3.html">Constructor de programación</a>: rellena los apartados y obtén el borrador del documento.</li>
+      <li><a href="MF1442_3/maquetacion_MF1442_3.pdf">Plantilla maquetada (15 apartados)</a>: el formato de entrega del módulo.</li>
+      <li><a href="MF1442_3/presentacion_demo_MF1442_3.pdf">Presentación demo</a> y <a href="modulos_SSCE0110.html">índice de fichas</a> para repasar el resto de módulos.</li>
+    </ul>
+    <div class="callout warn">
+      <strong>Material de estudio propio</strong>
+      <p>Esta página es un desarrollo original de la unidad: usa el índice del temario como mapa, pero no reproduce el manual comercial ni los documentos del centro. Para evaluar o certificar, prevalece siempre la fuente oficial y lo que indique CEFI Formación.</p>
+    </div>
+    <p class="small">Fuentes de contraste: Real Decreto 1697/2011 (BOE-A-2011-20102) y su modificación por el RD 625/2013; Orden ESS/1897/2013 (modelo de programación de certificados); LO 3/2022 y RD 659/2023 (marco vigente). Última revisión: 02/12/2026 · Aj Fonts · Andalucía.</p>
+  </section>
+
+  <footer class="module-footer">
+    <a href="modulo_MF1442_3.html">← Ficha del MF1442_3</a>
+    <a href="modulos_SSCE0110.html">Índice de módulos</a>
+    <a href="index.html">Inicio</a>
+    <a href="portfolio.html">Portfolio →</a>
+  </footer>
+</main>
+</body>
+</html>
+
