@@ -78,6 +78,7 @@ words:
   - distractores
   - dlist
   - docgen
+  - doclist
   - docx
   - doneflag
   - dpct
@@ -152,6 +153,7 @@ words:
   - navlinks
   - navprog
   - netiqueta
+  - nojekyll
   - nsmap
   - odf
   - opendocument

@@ -10,7 +10,7 @@
 ![HTML](https://img.shields.io/badge/portfolio-HTML%20sin%20dependencias-1D6BFF?style=flat-square)
 
 > **Autor:** Aj Fonts · Andalucía · Nov. 2026  
-> **Alumno:** Víctor · **Centro:** CEFI Formación S.L. (Polígono Los Taranjales II, 58, Almonte)  
+> **Alumno:** Aj Fonts · **Centro:** CEFI Formación S.L. (Polígono Los Taranjales II, 58, Almonte)  
 > **Repositorio:** [github.com/systemavworks/SSCE0110](https://github.com/systemavworks/SSCE0110)
 
 Este repositorio reúne el material de arranque del certificado de profesionalidad **SSCE0110
@@ -34,8 +34,9 @@ sin instalación ni servidor, que guarda tu progreso en el navegador y lo export
 6. [Cómo usar el portfolio](#cómo-usar-el-portfolio)
 7. [Método de trabajo semanal](#método-de-trabajo-semanal)
 8. [Estado actual y siguientes pasos](#estado-actual-y-siguientes-pasos)
-9. [Uso local](#uso-local)
-10. [Autoría y licencia](#autoría-y-licencia)
+9. [Publicación en GitHub Pages](#publicación-en-github-pages)
+10. [Uso local](#uso-local)
+11. [Autoría y licencia](#autoría-y-licencia)
 
 ---
 
@@ -74,9 +75,10 @@ sin instalación ni servidor, que guarda tu progreso en el navegador y lo export
 
 | Archivo | Qué es | Para qué sirve |
 |---|---|---|
-| [`index.html`](index.html) | Entrada local | Redirige a `portfolio.html` para abrir el portfolio desde la raíz de la carpeta |
+| [`index.html`](index.html) | Portada del sitio | Entrada a los seis módulos, al calendario, a los recursos y al portfolio; es la página que publica GitHub Pages como portada |
 | [`portfolio.html`](portfolio.html) | Portfolio y seguimiento (single-file) | Calendario, temario con estados, entregables, evidencias, notas y exportación MD/JSON/ICS |
 | [`guia_arranque_SSCE0110.html`](guia_arranque_SSCE0110.html) | Guía de arranque + bitácora | Checklist del día 1, planificador, microclase, glosario, test y bitácora |
+| [`autoguia_formador_SSCE0110.html`](autoguia_formador_SSCE0110.html) | Autoguía del formador | El índice de *El formador 5.0* convertido en plan propio: 5 etapas, 15 capítulos atados a módulos, fechas, entregables, plantillas y 15 preguntas de cierre |
 | [`modulo_MF1442_3.html`](modulo_MF1442_3.html) | Ficha del MF1442_3 | Capacidades, criterios, contenidos, ideas clave, autoevaluación oficial de cada unidad con guardado en el navegador, constructor de programación, examen final simulado con preguntas al azar, impresión e informe PDF con las 40 respuestas y la nota, y exportación de copia autónoma y respaldo de datos |
 | [`modulos_SSCE0110.html`](modulos_SSCE0110.html) | Índice de fichas | Acceso a los resúmenes de los seis módulos y a sus ventanas de estudio |
 | [`certificado_SSCE0110.html`](certificado_SSCE0110.html) | Resumen del certificado | BOE (RD 625/2013 y anexo del RD 1697/2011): competencia general, 5 unidades de competencia, módulos y 380 h, prescripciones de formadores y espacios, y vías de obtención |
@@ -85,7 +87,7 @@ sin instalación ni servidor, que guarda tu progreso en el navegador y lo export
 | [`modulo_MF1445_3.html`](modulo_MF1445_3.html) | Ficha del MF1445_3 | Evaluación, pruebas, rúbricas, análisis y mejora |
 | [`modulo_MF1446_3.html`](modulo_MF1446_3.html) | Ficha del MF1446_3 | Orientación laboral, itinerarios, calidad e innovación |
 | [`modulo_MP0353.html`](modulo_MP0353.html) | Ficha del MP0353 | Prácticas, observación, diario, sesión e informe final |
-| [`MF1442_3/`](MF1442_3/) | Maquetación, presentación demo y UA 2 | Plantilla `.docx`/`.pdf` de la programación, deck `.pptx` de 15 diapositivas, deck corregido de la UA 2 (7 diapositivas) y la revisión del material del centro |
+| [`MF1442_3/`](MF1442_3/) | Maquetación, presentación demo y UA 2 | Plantilla `.docx`/`.pdf` de la programación, deck `.pptx` de 15 diapositivas, deck corregido de la UA 2 (7 diapositivas), la revisión del material del centro y la entrega de los **dos certificados de profesionalidad** (IFCD0210 + IFCT0109) en `.pdf`/`.docx`, con sus fichas oficiales en `certificados/` |
 | [`formador_RD659_2023.html`](formador_RD659_2023.html) | Requisitos del formador | Las tres vías del art. 168 del RD 659/2023, exenciones, reglas de centro y el nuevo certificado SSC_C_017_5B (RD 86/2026), equivalente al SSCE0110 |
 | `cspell.config.yaml` · `.markdownlint.json` · `.vscode/settings.json` · `.cspell/` | Configuración del editor | Diccionario español, reglas de markdown ajustadas y exclusiones de Todo Tree: el panel de Problemas de VS Code queda a cero |
 | [`diario_curso_SSCE0110.html`](diario_curso_SSCE0110.html) | Diario del curso | Registro cronológico de sesiones y avances |
@@ -96,8 +98,10 @@ sin instalación ni servidor, que guarda tu progreso en el navegador y lo export
 | `SS-CE0110_BOE.pdf` | BOE · RD 625/2013 + RD 1697/2011 | Actualiza el Anexo IV (SSCE0110) y fija la tabla de «Prescripción de los formadores» |
 | `LEGISLACIÓN RELACIONADA CON LA FORMACIÓN.pdf` | Normativa de apoyo | LO 5/2002, RD 1128/2003, RD 34/2008, RD 189/2011, Orden ESS/1897/2013, LO 3/2022 y RD 659/2023 |
 
-Todos los HTML son estáticos, sin build ni dependencias locales: se abren directamente en el navegador.
-Solo las tipografías se cargan de Google Fonts (si no hay red, el navegador usa las de respaldo).
+Todos los HTML son estáticos, sin build ni dependencias locales: se abren directamente en el navegador y se
+publican tal cual con GitHub Pages (ver [Publicación en GitHub Pages](#publicación-en-github-pages)).
+Las tipografías de Google Fonts solo las usan `portfolio.html`, la guía de arranque y el diario; sin red, el
+navegador usa las de respaldo. La portada y las fichas usan las fuentes del sistema.
 
 ## Módulos, horas y ventanas oficiales
 
@@ -330,7 +334,9 @@ mp0353: añade diario de la primera observación
   SSC_C_017_5B del RD 86/2026, equivalente al SSCE0110.
 - [x] Importación JSON con confirmación e `index.html` de entrada local.
 - [x] Repositorio en GitHub como **control de versiones y copia**: `main` sincronizado con `origin/main`.
-  No se publica ninguna web, ni dominio, ni despliegue.
+- [x] **Sitio publicado con GitHub Pages** desde `main`: portada [`index.html`](index.html) con los seis
+  módulos, el calendario, los recursos y el acceso al portfolio (ver
+  [Publicación en GitHub Pages](#publicación-en-github-pages)).
 
 **En curso**
 
@@ -353,21 +359,48 @@ mp0353: añade diario de la primera observación
 - [ ] Preparar la carpeta de evidencias con la estructura de arriba.
 - [ ] Simulacro del test final y defensa del portfolio.
 
+## Publicación en GitHub Pages
+
+El repositorio **publica un sitio estático** con GitHub Pages. La portada es [`index.html`](index.html) y de
+ella cuelgan las fichas de los seis módulos, el calendario, los recursos y el portfolio. No hay build, ni
+tema de Jekyll, ni `CNAME` en el repositorio: se publica la rama `main` tal cual, y el archivo `.nojekyll`
+evita que Pages procese el contenido con Jekyll.
+
+| Ajuste | Valor |
+|---|---|
+| Origen | Rama `main`, carpeta raíz (`/`) |
+| Portada | `index.html` |
+| Tipo de build | Legacy (archivos estáticos, sin GitHub Actions) |
+| `.nojekyll` | Presente en la raíz |
+| Se publica | HTML, PDF y documentación del curso; ningún dato personal |
+
+**Cuatro cosas que conviene saber**
+
+1. **Nada que instalar.** Cualquier cambio que llegue a `main` se publica solo en uno o dos minutos. Si un
+   enlace aparece roto, comprueba que el archivo está versionado: lo que no está en `main` no existe en el sitio.
+2. **El progreso no viaja.** El portfolio guarda marcas, notas y evidencias en el navegador, asociadas al
+   origen desde el que se abre. Lo que guardes en el sitio publicado **no** aparece al abrir los archivos en
+   local (`file://`), y al revés. Exporta el JSON antes de cambiar de uno a otro.
+3. **El dominio lo decide la cuenta.** GitHub Pages aplica el dominio propio del *site de usuario* a todos los
+   repositorios de esa cuenta ([documentación oficial](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages)).
+   Como este repositorio no tiene `CNAME`, hereda el dominio de la cuenta. Para que el curso tenga una URL
+   independiente hay tres caminos: publicarlo desde una cuenta u organización sin dominio propio (queda
+   `usuario.github.io/ssce0110/`), darle un subdominio con su propio `CNAME`, o quitar el dominio del site de
+   usuario, lo que afectaría a cualquier otro proyecto de la misma cuenta.
+4. **Material de terceros fuera.** Lo que está en `.gitignore` (manual comercial, solucionario y diapositivas
+   del centro) no se versiona y, por tanto, no se publica.
+
 ## Uso local
 
-Este proyecto **se abre en local**: no hay servidor, ni build, ni dominio, ni despliegue. Se trabaja con los
-archivos del repositorio desde el propio equipo (`file://`).
+El proyecto funciona igual **en local y publicado**: son los mismos archivos, sin servidor ni build.
 
-1. Descarga o clona el repositorio en tu equipo.
-2. Abre `index.html` o, directamente, `portfolio.html` con doble clic (Chrome, Firefox, Edge o Safari).
-3. Guarda un marcador al archivo `portfolio.html` para no perderte.
+1. Clona el repositorio (o descarga el ZIP) en tu equipo.
+2. Abre `index.html` con doble clic (Chrome, Firefox, Edge o Safari) y navega desde la portada.
+3. Guarda un marcador a `portfolio.html` para el trabajo diario.
 
-- `index.html` **solo redirige** a `portfolio.html` de la misma carpeta: no tiene contenido propio ni se
-  sirve desde ningún sitio.
-- No hace falta conexión: las tipografías de Google Fonts son lo único externo y, sin red, el navegador
-  usa las de respaldo.
-- El repositorio de GitHub es **control de versiones y copia de seguridad**, no una web publicada. Si
-  algún día se publica en un dominio, habrá que decidirlo antes y documentarlo aquí.
+- El repositorio de GitHub es **control de versiones, copia de seguridad y origen del sitio publicado**.
+- En local el navegador ve el origen `file://`: el progreso que guardes ahí es independiente del que guardes
+  en el sitio publicado. Exporta el JSON antes de cambiar de uno a otro.
 - Los datos del portfolio viven en el navegador (apartado *Datos*): exporta el JSON antes de mover la
   carpeta o cambiar de equipo.
 
@@ -392,4 +425,4 @@ archivos del repositorio desde el propio equipo (`file://`).
 
 ---
 
-<sub>Última revisión: 25/11/2026 · v1.7 · Aj Fonts · Andalucía · Nov. 2026</sub>
+<sub>Última revisión: 02/12/2026 · v1.8 · Aj Fonts · Andalucía · Nov. 2026</sub>

@@ -1,33 +1,682 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SSCE0110 · Abriendo el portfolio…</title>
-<meta name="description" content="Entrada del portfolio SSCE0110: abre el calendario, el temario y el seguimiento del curso 2026–2027.">
-<meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=portfolio.html">
-<link rel="canonical" href="portfolio.html">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SSCE0110 · Docencia de la Formación Profesional para el Empleo</title>
+<meta name="description" content="Portada del portfolio SSCE0110 (nivel 3, 380 h): los módulos formativos MF1442_3, MF1443_3, MF1444_3, MF1445_3, MF1446_3 y el MP0353, el calendario de CEFI Formación y las fichas de estudio.">
+<meta name="author" content="Aj Fonts">
+<meta name="theme-color" content="#2563eb">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="SSCE0110 · Portfolio del curso">
+<meta property="og:title" content="SSCE0110 · Docencia de la Formación Profesional para el Empleo">
+<meta property="og:description" content="Portfolio del certificado SSCE0110: seis módulos formativos, 380 h, calendario del curso y fichas de estudio.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M6 13l10-4.2L26 13l-10 4.2z' fill='%23fff'/%3E%3Cpath d='M10.6 16v4.4c0 1.8 2.4 3 5.4 3s5.4-1.2 5.4-3V16' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
-  html,body{height:100%;margin:0}
-  body{display:grid;place-items:center;background:#FBF7F0;color:#151C2B;
-    font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:24px}
-  main{max-width:34rem;text-align:center}
-  h1{font-size:1.35rem;margin:0 0 8px}
-  p{margin:0 0 18px;color:#3F4A5E}
-  a{display:inline-block;background:#3B34C7;color:#fff;text-decoration:none;
-    padding:11px 18px;border-radius:10px;font-weight:600}
-  small{display:block;margin-top:18px;color:#6E7789}
+  :root {
+    color-scheme: light;
+    --bg: #fafbfc;
+    --surface: #ffffff;
+    --surface-2: #f4f6f8;
+    --border: #e4e8ec;
+    --text: #1a2332;
+    --text-soft: #5a6676;
+    --text-muted: #8a94a3;
+    --accent: #2563eb;
+    --accent-soft: #dbeafe;
+    --accent-hover: #1d4ed8;
+    --warning: #d97706;
+    --warning-soft: #fef3c7;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: "SF Mono", Monaco, Consolas, "Courier New", monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+  body {
+    margin: 0;
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); }
+
+  a:focus-visible,
+  .btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .skip {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--accent);
+    color: #fff;
+    padding: 10px 16px;
+    z-index: 200;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .skip:focus { left: 8px; top: 8px; }
+
+  .wrap {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ---------- BARRA SUPERIOR ---------- */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .topbar .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    min-height: 62px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--text);
+  }
+
+  .brand svg { width: 32px; height: 32px; flex: none; }
+  .brand b { display: block; font-size: 15px; letter-spacing: 0.3px; }
+  .brand small { display: block; font-size: 11px; color: var(--text-muted); }
+
+  .topnav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+
+  .topnav a {
+    padding: 7px 11px;
+    border-radius: 99px;
+    font-size: 14px;
+    color: var(--text-soft);
+    text-decoration: none;
+    transition: background 0.15s, color 0.15s;
+  }
+
+  .topnav a:hover { background: var(--surface-2); color: var(--text); }
+
+  .topnav a.cta { background: var(--accent); color: #fff; font-weight: 600; }
+
+  .topnav a.cta:hover { background: var(--accent-hover); color: #fff; }
+
+  /* ---------- PORTADA ---------- */
+  .hero {
+    background: linear-gradient(135deg, #eff6ff 0%, #fafbfc 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 56px 0 48px;
+  }
+
+  .tag {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 5px 11px;
+    border-radius: 99px;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.9rem, 4vw, 2.7rem);
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+    margin: 16px 0 14px;
+    max-width: 26ch;
+  }
+
+  .hero h1 em { font-style: normal; color: var(--accent); }
+
+  .hero .lead {
+    font-size: 1.06rem;
+    color: var(--text-soft);
+    max-width: 72ch;
+    margin: 0 0 22px;
+  }
+
+  .chips {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0 0 26px;
+    padding: 0;
+  }
+
+  .chips li {
+    font-size: 13px;
+    color: var(--text-soft);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 5px 11px;
+  }
+
+  .cta-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 34px; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 18px;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: var(--radius-sm);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.15s, transform 0.15s;
+  }
+
+  .btn:hover { background: var(--accent-hover); transform: translateY(-1px); }
+
+  .btn.ghost { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+
+  .btn.ghost:hover { background: var(--surface-2); }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .stat b { display: block; font-size: 22px; line-height: 1; color: var(--accent); }
+
+  .stat span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-top: 5px;
+  }
+
+  /* ---------- SECCIONES ---------- */
+  .section { padding: 52px 0; border-bottom: 1px solid var(--border); }
+  .section:last-of-type { border-bottom: none; }
+
+  .head {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+    border-bottom: 2px solid var(--border);
+  }
+
+  .head .num { font-family: var(--mono); font-size: 13px; font-weight: 600; color: var(--accent); }
+  .head h2 { font-size: 1.4rem; margin: 0; }
+
+  .section .intro { color: var(--text-soft); max-width: 78ch; margin: 0 0 26px; }
+
+  /* ---------- TARJETAS ---------- */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 16px;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px 24px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .card .code { font: 700 12px var(--mono); color: var(--accent); letter-spacing: 0.5px; }
+  .card h3 { font-size: 17px; line-height: 1.35; margin: 7px 0 8px; }
+  .card p { font-size: 14px; color: var(--text-soft); margin: 0 0 14px; }
+
+  .card .meta { display: flex; gap: 8px; flex-wrap: wrap; margin: auto 0 14px; }
+
+  .card .meta span {
+    font-size: 11px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 4px 8px;
+    color: var(--text-soft);
+  }
+
+  .card .btn { align-self: flex-start; }
+
+  .card a.link {
+    margin-top: auto;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .card a.link:hover { text-decoration: underline; }
+
+  .card.soft { background: var(--surface-2); box-shadow: none; }
+
+  /* ---------- TABLA ---------- */
+  .table-wrap {
+    overflow-x: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+  }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+
+  th, td {
+    padding: 11px 14px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--border);
+  }
+
+  th {
+    background: var(--surface-2);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+
+  tbody tr:last-child td { border-bottom: none; }
+  td code { font: 600 12px var(--mono); color: var(--accent); }
+
+  /* ---------- AVISOS ---------- */
+  .callout {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 18px 0 0;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .callout strong { display: block; margin-bottom: 4px; }
+  .callout p { margin: 0; font-size: 14px; color: var(--text-soft); }
+  .callout.warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+  /* ---------- PIE ---------- */
+  footer {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 34px 0 42px;
+  }
+
+  footer .wrap {
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    color: var(--text-soft);
+  }
+
+  .foot-links { display: flex; gap: 14px; flex-wrap: wrap; }
+
+  footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  footer a:hover { text-decoration: underline; }
+
+  .small { font-size: 12px; color: var(--text-muted); margin: 12px 0 0; }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 820px) {
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .hero { padding: 40px 0 36px; }
+    .topnav a { padding: 6px 9px; font-size: 13px; }
+  }
+
+  @media (max-width: 560px) {
+    .wrap { padding: 0 16px; }
+    .section { padding: 38px 0; }
+    .hero h1 { max-width: none; }
+    .head { flex-wrap: wrap; }
+    .topnav {
+      width: 100%;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .topnav::-webkit-scrollbar { display: none; }
+    .topnav a { flex: none; }
+  }
+
+  @media print {
+    .topbar, .cta-row { display: none; }
+    body { background: #fff; }
+    .section { padding: 16px 0; break-inside: avoid; }
+  }
+
+  /* ---------- LISTA DE DOCUMENTOS ---------- */
+  .doclist { list-style: none; margin: 4px 0 0; padding: 0; }
+
+  .doclist li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+  }
+
+  .doclist li:last-child { border-bottom: none; padding-bottom: 0; }
+  .doclist a { font-weight: 600; text-decoration: none; }
+  .doclist a:hover { text-decoration: underline; }
+  .doclist span { color: var(--text-muted); font-size: 12px; }
 </style>
-<script>location.replace('portfolio.html' + location.search + location.hash);</script>
 </head>
 <body>
-<main>
-  <h1>SSCE0110 · Portfolio del curso</h1>
-  <p>Abriendo el portfolio y el calendario del certificado…</p>
-  <a href="portfolio.html">Abrir portfolio</a>
-  <small>Si no se abre automáticamente, usa el botón.<br>
-  Tus marcas, notas y evidencias se guardan en este navegador y se conservan al volver.</small>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="SSCE0110 · Inicio">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#brandGrad)"/><path d="M6 12l10-4.4L26 12l-10 4.4L6 12z" fill="#fff"/><path d="M10.5 15.2v4.6c0 1.9 2.5 3.2 5.5 3.2s5.5-1.3 5.5-3.2v-4.6" stroke="#bfdbfe" stroke-width="2.1" fill="none" stroke-linecap="round"/><circle cx="26" cy="12" r="1.5" fill="#fbbf24"/></svg>
+      <span><b>SSCE0110</b><small>Docencia de la FPE · Nivel 3</small></span>
+    </a>
+    <nav class="topnav" aria-label="Secciones del sitio">
+      <a href="#modulos">Módulos</a>
+      <a href="#calendario">Calendario</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a class="cta" href="portfolio.html">Abrir portfolio</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <span class="tag">Certificado de profesionalidad · Nivel 3 · 380 h</span>
+      <h1>Docencia de la Formación <em>Profesional para el Empleo</em></h1>
+      <p class="lead">Portada del material del curso SSCE0110: el plano completo de una acción formativa, los materiales y recursos, la impartición, la evaluación y la orientación laboral, con el calendario real de CEFI Formación y una ficha de estudio por módulo. Todo es estático: se abre en cualquier navegador, sin instalar nada.</p>
+      <ul class="chips">
+        <li>24/11/2026 → 12/03/2027</li>
+        <li>CEFI Formación · Almonte (Huelva)</li>
+        <li>Lunes a viernes · 9:00–15:00 · 6 h/día</li>
+        <li>Aj Fonts · Andalucía · Nov. 2026</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn" href="portfolio.html">Abrir el portfolio</a>
+        <a class="btn ghost" href="#modulos">Ver los módulos</a>
+        <a class="btn ghost" href="certificado_SSCE0110.html">El certificado</a>
+      </div>
+      <ul class="stats">
+        <li class="stat"><b>380 h</b><span>Carga total</span></li>
+        <li class="stat"><b>6</b><span>Módulos</span></li>
+        <li class="stat"><b>24/11</b><span>Inicio · 2026</span></li>
+        <li class="stat"><b>12/03</b><span>Cierre · 2027</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="modulos">
+    <div class="wrap">
+      <div class="head"><span class="num">01</span><h2>Módulos formativos</h2></div>
+      <p class="intro">Los cinco módulos del certificado suman 340 h y el de prácticas otras 40 h. Cada ficha resume capacidades, criterios de evaluación, conceptos clave y un test de repaso. Son resúmenes originales de estudio: no sustituyen al manual del centro ni a la documentación oficial.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="code">MF1442_3</span>
+          <h3>Programación didáctica de acciones formativas para el empleo</h3>
+          <p>Diseñar el plano completo de una acción formativa: contexto, objetivos, contenidos, metodología, temporalización y evaluación. Incluye autoevaluación por unidad, constructor de programación y examen final simulado.</p>
+          <div class="meta"><span>60 h</span><span>Módulo 1</span><span>24/11 → 04/12</span></div>
+          <a class="btn" href="modulo_MF1442_3.html">Abrir ficha →</a>
+        </article>
+        <article class="card">
+          <span class="code">MF1443_3</span>
+          <h3>Selección, elaboración, adaptación y utilización de materiales, medios y recursos didácticos</h3>
+          <p>Del objetivo al material: guía didáctica, presentación, vídeo, Moodle, SCORM y accesibilidad. Producir recursos que el alumnado pueda usar sin tener al formador delante.</p>
+          <div class="meta"><span>90 h</span><span>Módulo 2</span><span>09/12 → 23/12</span></div>
+          <a class="btn" href="modulo_MF1443_3.html">Abrir ficha →</a>
+        </article>
+        <article class="card">
+          <span class="code">MF1444_3</span>
+          <h3>Impartición y tutorización de acciones formativas para el empleo</h3>
+          <p>La acción docente y el acompañamiento: comunicación, métodos activos, microclase, feedback y plan de acción tutorial, presencial y en línea. Agrupa las UF1645 y UF1646.</p>
+          <div class="meta"><span>100 h</span><span>Módulo 3</span><span>28/12 → 22/01</span></div>
+          <a class="btn" href="modulo_MF1444_3.html">Abrir ficha →</a>
+        </article>
+        <article class="card">
+          <span class="code">MF1445_3</span>
+          <h3>Evaluación del proceso de enseñanza-aprendizaje en formación profesional para el empleo</h3>
+          <p>Evaluar con evidencias: pruebas teóricas y prácticas, rúbricas, análisis de resultados, informe y plan de mejora. Evaluar no es poner nota: es decidir con datos.</p>
+          <div class="meta"><span>60 h</span><span>Módulo 4</span><span>25/01 → 04/02</span></div>
+          <a class="btn" href="modulo_MF1445_3.html">Abrir ficha →</a>
+        </article>
+        <article class="card">
+          <span class="code">MF1446_3</span>
+          <h3>Orientación laboral y promoción de la calidad en la formación profesional para el empleo</h3>
+          <p>Mercado laboral, itinerarios de inserción, CV y entrevista, calidad, indicadores y actualización docente. El módulo que conecta el aula con el empleo.</p>
+          <div class="meta"><span>30 h</span><span>Módulo 5</span><span>12/02 → 18/02</span></div>
+          <a class="btn" href="modulo_MF1446_3.html">Abrir ficha →</a>
+        </article>
+        <article class="card">
+          <span class="code">MP0353</span>
+          <h3>Módulo de prácticas profesionales no laborales</h3>
+          <p>Observación, co-docencia y sesión completa en el centro, con diario de prácticas, informe final y compromisos de mejora. Son 40 h de prácticas, no de aula.</p>
+          <div class="meta"><span>40 h</span><span>Prácticas</span><span>25/02 → 12/03</span></div>
+          <a class="btn" href="modulo_MP0353.html">Abrir ficha →</a>
+        </article>
+        <article class="card soft">
+          <span class="code">ÍNDICE</span>
+          <h3>Todas las fichas en una página</h3>
+          <p>Acceso rápido a las seis fichas, a sus ventanas de estudio y al resumen del certificado, con la tabla de horas y el reparto por unidades formativas.</p>
+          <div class="meta"><span>6 fichas</span><span>Horas y ventanas</span></div>
+          <a class="link" href="modulos_SSCE0110.html">Ver el índice de módulos →</a>
+        </article>
+      </div>
+      <div class="callout warn">
+        <strong>PRL y recuperación no son módulos del certificado</strong>
+        <p>La prevención de riesgos laborales (05/02 → 11/02) y la recuperación y evaluación (23 y 24 de febrero) son bloques que añade el centro: no forman parte de los módulos ni suman a las 380 h, así que no tienen ficha propia.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="calendario">
+    <div class="wrap">
+      <div class="head"><span class="num">02</span><h2>Calendario, horas y ventanas</h2></div>
+      <p class="intro">Las fechas salen del cronograma oficial de CEFI Formación: 70 días lectivos entre el 24/11/2026 y el 12/03/2027, con los 9 festivos ya descontados. Si el centro mueve una fecha, se ajusta en el portfolio y prevalece siempre el centro.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Módulo</th><th>Denominación</th><th>Horas</th><th>Ventana</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>MF1442_3</code></td><td>Programación didáctica de acciones formativas para el empleo</td><td>60 h</td><td>24/11 → 04/12</td></tr>
+            <tr><td><code>MF1443_3</code></td><td>Selección, elaboración, adaptación y utilización de materiales, medios y recursos didácticos</td><td>90 h</td><td>09/12 → 23/12</td></tr>
+            <tr><td><code>MF1444_3</code></td><td>Impartición y tutorización de acciones formativas para el empleo (UF1645 + UF1646)</td><td>100 h</td><td>28/12 → 22/01</td></tr>
+            <tr><td><code>MF1445_3</code></td><td>Evaluación del proceso de enseñanza-aprendizaje en formación profesional para el empleo</td><td>60 h</td><td>25/01 → 04/02</td></tr>
+            <tr><td><code>PRL</code></td><td>Prevención de riesgos laborales · bloque complementario del centro</td><td>—</td><td>05/02 → 11/02</td></tr>
+            <tr><td><code>MF1446_3</code></td><td>Orientación laboral y promoción de la calidad en la formación profesional para el empleo</td><td>30 h</td><td>12/02 → 18/02</td></tr>
+            <tr><td><code>REC</code></td><td>Recuperación y evaluación antes de las prácticas</td><td>—</td><td>23/02 → 24/02</td></tr>
+            <tr><td><code>MP0353</code></td><td>Módulo de prácticas profesionales no laborales</td><td>40 h</td><td>25/02 → 12/03</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <strong>340 h teórico-prácticas + 40 h de prácticas = 380 h</strong>
+        <p>Las 40 h del MP0353 no son aula: son prácticas profesionales no laborales, y pueden convalidarse si se acredita experiencia docente. El bloque PRL (30 h en 5 sesiones) y la recuperación quedan fuera del cómputo del certificado.</p>
+      </div>
+      <div class="callout warn">
+        <strong>40 horas que no caben en el aula</strong>
+        <p>Las 340 h de los cinco módulos se reparten en 50 sesiones de 6 h/día, lo que deja 300 h presenciales. Esas 40 h de diferencia se cubren con trabajo autónomo o tutorizado, o ampliando jornada; conviene confirmarlo con el centro, sobre todo en MF1443_3 (90 h en 11 sesiones).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="recursos">
+    <div class="wrap">
+      <div class="head"><span class="num">03</span><h2>Herramientas y documentos</h2></div>
+      <p class="intro">Todo lo que hay en el repositorio, agrupado: las herramientas para seguir el curso y la documentación con la que se trabaja en el aula.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="code">PORTFOLIO</span>
+          <h3>Portfolio y seguimiento del curso</h3>
+          <p>Calendario editable, temario con estados, entregables, notas y evidencias, con exportación a Markdown, JSON e ICS. Guarda tu progreso en el navegador.</p>
+          <div class="meta"><span>App de una página</span><span>Sin instalación</span></div>
+          <a class="link" href="portfolio.html">Abrir el portfolio →</a>
+        </article>
+        <article class="card">
+          <span class="code">ARRANQUE</span>
+          <h3>Guía de arranque y bitácora</h3>
+          <p>Checklist del primer día, planificador de sesiones, guion de microclase, glosario, test de repaso y bitácora del curso.</p>
+          <div class="meta"><span>Día 1</span><span>Bitácora</span></div>
+          <a class="link" href="guia_arranque_SSCE0110.html">Abrir la guía →</a>
+        </article>
+        <article class="card">
+          <span class="code">SSCE0110</span>
+          <h3>El certificado: resumen del BOE</h3>
+          <p>Qué regulan el RD 625/2013 y el anexo del RD 1697/2011: competencia general, cinco unidades de competencia, módulos, 380 h, prescripciones y vías de obtención.</p>
+          <div class="meta"><span>Nivel 3</span><span>5 UC + MP0353</span></div>
+          <a class="link" href="certificado_SSCE0110.html">Leer el resumen →</a>
+        </article>
+        <article class="card">
+          <span class="code">FORMADOR</span>
+          <h3>Requisitos para impartir docencia</h3>
+          <p>Las tres vías del art. 168 del RD 659/2023, las exenciones, las reglas del centro y el certificado de habilitación SSC_C_017_5B (RD 86/2026).</p>
+          <div class="meta"><span>RD 659/2023</span><span>Habilitación</span></div>
+          <a class="link" href="formador_RD659_2023.html">Ver requisitos →</a>
+        </article>
+        <article class="card">
+          <span class="code">DIARIO</span>
+          <h3>Diario del curso</h3>
+          <p>Registro cronológico de las sesiones y los avances: qué se trabajó cada día, qué quedó pendiente y qué hay que traer a la siguiente.</p>
+          <div class="meta"><span>Bitácora</span><span>70 días lectivos</span></div>
+          <a class="link" href="diario_curso_SSCE0110.html">Abrir el diario →</a>
+        </article>
+        <article class="card">
+          <span class="code">MF1442_3</span>
+          <h3>Plantillas y presentación del módulo 1</h3>
+          <p>Maquetación de la programación didáctica en 15 apartados (<code>.docx</code> y <code>.pdf</code>), presentación demo de 15 diapositivas y deck corregido de la UA 2.</p>
+          <div class="meta"><span>Docx · PDF · PPTX</span><span>UA 2</span></div>
+          <a class="link" href="https://github.com/systemavworks/ssce0110/tree/main/MF1442_3" target="_blank" rel="noopener">Ver la carpeta →</a>
+        </article>
+      </div>
+      <div class="grid" style="margin-top:16px">
+        <article class="card soft">
+          <h3>Documentación que se usa en el aula</h3>
+          <ul class="doclist">
+            <li><a href="CRONOGRAMA%20CEFI%20SSCE0110.pdf">Cronograma CEFI SSCE0110</a><span>Calendario real del curso</span></li>
+            <li><a href="SS-CE0110.pdf">Ficha del certificado</a><span>SS-CE0110.pdf</span></li>
+            <li><a href="SS-CE0110_BOE.pdf">BOE · RD 625/2013 + RD 1697/2011</a><span>SS-CE0110_BOE.pdf</span></li>
+            <li><a href="ssce0110_juntaAndalucia.pdf">Programa de la Junta de Andalucía</a><span>ssce0110_juntaAndalucia.pdf</span></li>
+            <li><a href="LEGISLACI%C3%93N%20RELACIONADA%20CON%20LA%20FORMACI%C3%93N.pdf">Legislación relacionada con la formación</a><span>Normativa de apoyo</span></li>
+          </ul>
+        </article>
+        <article class="card soft">
+          <h3>Qué es y qué no es este material</h3>
+          <p>Las fichas son resúmenes originales de estudio: no reproducen el manual comercial del curso ni los PDFs del centro, y no sustituyen la documentación oficial.</p>
+          <p>La estructura del certificado se apoya en el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2011-20102" target="_blank" rel="noopener">Real Decreto 1697/2011</a>, modificado por el RD 625/2013. Para ejercer, el marco vigente es el art. 168 del RD 659/2023: está resumido en <a href="formador_RD659_2023.html">Requisitos del formador</a>.</p>
+          <p class="small">Si una ficha y una fuente oficial no coinciden, prevalece la fuente oficial. Si el centro mueve una fecha, prevalece el centro.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="como-funciona">
+    <div class="wrap">
+      <div class="head"><span class="num">04</span><h2>Cómo funciona y qué tener en cuenta</h2></div>
+      <p class="intro">El sitio es un conjunto de páginas HTML estáticas publicadas con GitHub Pages desde la rama <code>main</code>: no hay servidor, ni base de datos, ni cookies de terceros.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="code">SIN SERVIDOR</span>
+          <h3>Estático de principio a fin</h3>
+          <p>Cada página es un único archivo HTML con su CSS y su JavaScript dentro. Se abre con doble clic en local y se sirve igual desde GitHub Pages, sin compilar ni instalar nada.</p>
+        </article>
+        <article class="card">
+          <span class="code">TU PROGRESO</span>
+          <h3>Se guarda en tu navegador</h3>
+          <p>Marcas, notas, evidencias y calendario viven en el almacenamiento local del navegador. No se envían a ningún servidor ni se comparten entre dispositivos.</p>
+          <div class="meta"><span>localStorage</span><span>Exporta el JSON</span></div>
+        </article>
+        <article class="card">
+          <span class="code">PUBLICACIÓN</span>
+          <h3>Un push y ya está</h3>
+          <p>GitHub Pages publica lo que hay en <code>main</code>. Al fusionar un cambio, el sitio se reconstruye solo en un par de minutos y no hay que subir nada a mano.</p>
+        </article>
+        <article class="card">
+          <span class="code">AVISO</span>
+          <h3>Local y publicado no comparten datos</h3>
+          <p>El navegador separa el progreso por origen: lo que guardes abriendo los archivos en local (<code>file://</code>) no aparece en el sitio publicado, y viceversa. Exporta el JSON antes de cambiar de uno a otro.</p>
+        </article>
+      </div>
+      <div class="callout">
+        <strong>Empieza por el portfolio</strong>
+        <p>Es la herramienta de trabajo diaria: calendario, temario, entregables y evidencias. El resto de páginas son material de consulta y repaso para cada módulo.</p>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong>SSCE0110 · Docencia de la Formación Profesional para el Empleo</strong>
+      <p class="small">Aj Fonts · Andalucía · Nov. 2026 · Curso en CEFI Formación (Almonte)<br>
+      Material de estudio propio: no reproduce el manual comercial del curso ni sustituye la documentación oficial.<br>
+      Última revisión: 02/12/2026 · v1.8</p>
+    </div>
+    <div class="foot-links">
+      <a href="portfolio.html">Portfolio</a>
+      <a href="modulos_SSCE0110.html">Fichas</a>
+      <a href="https://github.com/systemavworks/ssce0110/blob/main/README.md" target="_blank" rel="noopener">README</a>
+      <a href="https://github.com/systemavworks/ssce0110" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

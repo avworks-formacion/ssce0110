@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autoguía del formador · SSCE0110 · El índice de «El formador 5.0» aplicado a mi curso</title>
+<meta name="description" content="Autoguía personal del curso SSCE0110 (CEFI Formación, 24/11/2026 – 12/03/2027): los 15 capítulos de «El formador 5.0» convertidos en plan de trabajo por módulo, fechas, entregables y autoevaluación.">
+<meta name="author" content="A.j. Fuentes">
+<style>
+  :root{
+    --paper:#FBF7F0; --card:#FFFFFF; --card2:#FDFBF7;
+    --ink:#151C2B; --ink2:#3F4A5E; --ink3:#6E7789;
+    --line:#E6DCCB; --line2:#EFE7D9;
+    --indigo:#3B34C7; --teal:#00958C; --amber:#F2A20C; --magenta:#D6218C;
+    --t-indigo:#EDECFB; --t-teal:#E1F4F2; --t-amber:#FDF1DC; --t-magenta:#FCE9F4;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  body{margin:0;padding:26px 16px 70px;background:var(--paper);color:var(--ink);
+    font:15px/1.55 Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:920px;margin:0 auto}
+  h1,h2,h3,h4{margin:0;line-height:1.18;font-weight:700;letter-spacing:-.01em}
+  h1{font-size:30px}
+  h2{font-size:19px;margin:36px 0 12px;padding-bottom:7px;border-bottom:2px solid var(--line)}
+  h3{font-size:15px;margin:18px 0 6px}
+  p{margin:0 0 10px}
+  small{font-size:12px;color:var(--ink3)}
+  a{color:#2B2596}
+  .kicker{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+  .hero{background:linear-gradient(135deg,#EDECFB 0%,#FBF7F0 60%);border:1px solid #DCD9F7;
+    border-radius:16px;padding:24px 26px;margin-bottom:16px}
+  .hero h1{margin-bottom:8px}
+  .hero p{color:var(--ink2);max-width:64ch}
+  .meta{font-size:12.5px;color:var(--ink3);margin-top:12px}
+  .meta b{color:var(--ink)}
+  .chips{margin-top:14px}
+  .chip{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:4px 11px;font-size:12px;color:var(--ink2);margin:0 6px 6px 0}
+  .chip b{color:var(--indigo)}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0 14px;background:var(--card)}
+  caption{caption-side:top;text-align:left;font-size:12px;color:var(--ink3);padding-bottom:5px}
+  th{background:#16152B;color:#fff;text-align:left;padding:7px 9px;font-size:11.5px;
+    letter-spacing:.04em;text-transform:uppercase;font-weight:600;vertical-align:bottom}
+  td{border-bottom:1px solid var(--line2);padding:7px 9px;vertical-align:top}
+  tbody tr:nth-child(even) td{background:var(--card2)}
+  td b{color:var(--ink)}
+  .c{text-align:center}
+  .ok{background:#F1FAF2 !important}
+  .card{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--indigo);
+    border-radius:12px;padding:14px 17px;margin:12px 0}
+  .card.teal{border-left-color:var(--teal)}
+  .card.amber{border-left-color:var(--amber)}
+  .card.magenta{border-left-color:var(--magenta)}
+  .card h3{margin-top:0}
+  .card p:last-child{margin-bottom:0}
+  .grid{display:table;width:100%;border-spacing:10px 0;margin:0 -10px}
+  .grid > div{display:table-cell;width:50%;vertical-align:top}
+  ul,ol{margin:6px 0 12px;padding-left:22px}
+  li{margin-bottom:5px}
+  .note{background:#F6F5FB;border-left:4px solid var(--indigo);border-radius:0 10px 10px 0;
+    padding:12px 15px;font-size:13px;color:#4A4860;margin:14px 0}
+  .note.warn{background:var(--t-amber);border-left-color:var(--amber);color:#5B3D00}
+  .legend{font-size:12px;color:var(--ink3);margin:4px 0 14px}
+  .stage{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3)}
+  .num{display:inline-block;min-width:26px;height:26px;line-height:26px;text-align:center;
+    background:var(--indigo);color:#fff;border-radius:8px;font-size:13px;font-weight:700;margin-right:8px}
+  .num.teal{background:var(--teal)} .num.amber{background:#8A5A00} .num.magenta{background:var(--magenta)}
+  .tick{color:#2F8F4E;font-weight:700}
+  .blank{height:26px}
+  .foot{margin-top:44px;border-top:1px solid var(--line);padding-top:12px;font-size:11.5px;color:var(--ink3)}
+  table.long{page-break-inside:auto}
+  thead{display:table-header-group}
+  table.long tr{page-break-inside:avoid}
+  table.tight td{padding:3px 9px}
+  table.tight .blank{height:17px}
+  @media print{
+    @page{size:A4;margin:14mm}
+    body{background:#fff;padding:0;font-size:10.5pt}
+    .wrap{max-width:none}
+    .hero{background:#EDECFB}
+    h2{page-break-after:avoid}
+    table,.card,.note{page-break-inside:avoid}
+    table.long{page-break-inside:auto}
+    .no-print{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">SSCE0110 · Docencia de la formación profesional para el empleo</div>
+  <h1>Autoguía del formador</h1>
+  <p>El índice de <i>El formador 5.0</i> (David Barreda, LID, 2021) convertido en <b>mi plan de curso</b>:
+  cada capítulo atado a un módulo del certificado, a su ventana de fechas, al entregable que tengo que producir
+  y a una pregunta que debo saber responder al terminar.</p>
+  <div class="meta">
+    <b>A.j. Fuentes</b> · CEFI Formación S.L. (Almonte) · 380 h · 24/11/2026 → 12/03/2027 ·
+    referentes formativos: IFCD0210 + IFCT0109
+  </div>
+  <div class="chips">
+    <span class="chip"><b>5</b> etapas</span>
+    <span class="chip"><b>15</b> capítulos</span>
+    <span class="chip"><b>3</b> anexos</span>
+    <span class="chip"><b>6</b> módulos</span>
+    <span class="chip"><b>15</b> preguntas de cierre</span>
+  </div>
+</header>
+
+<div class="note no-print">
+  <b>Guardar en PDF:</b> Ctrl+P (o ⌘P) → destino «Guardar como PDF» → A4, márgenes predeterminados, activar
+  «Gráficos de fondo». Esta página no necesita servidor ni conexión.
+</div>
+
+<h2 id="como">0 · Cómo se usa esta guía</h2>
+<p>Tres reglas, y ninguna más:</p>
+<ol>
+  <li><b>Un capítulo, un módulo.</b> No leo el libro por orden de página, sino en el orden en que me lo pide el cronograma. Si el módulo no ha empezado, el capítulo espera.</li>
+  <li><b>Cada lectura deja una evidencia.</b> No cuenta como leída si no hay una línea en mi registro (apartado 7) o una pieza del entregable del módulo.</li>
+  <li><b>La norma manda.</b> El libro da el método; las UC, los criterios de evaluación, las horas y la prescripción de formadores salen del RD 1697/2011 y de las fichas oficiales. Si hay choque, gana la norma.</li>
+</ol>
+
+<h2 id="punto">1 · Mi punto de partida</h2>
+<div class="grid">
+  <div>
+    <div class="card teal">
+      <h3>Lo que ya sé hacer</h3>
+      <ul>
+        <li>Desarrollo fullstack: cliente, servidor y despliegue → <b>UC0491_3 · UC0492_3 · UC0493_3</b></li>
+        <li>Apps Android y Kotlin → objetos y consumo de servicios</li>
+        <li>Ciberseguridad acreditada: <b>IFCT0109</b> (nivel 3, cinco UC)</li>
+        <li>Sistemas y soporte: <b>IFCT0209</b> (nivel 2)</li>
+      </ul>
+    </div>
+  </div>
+  <div>
+    <div class="card amber">
+      <h3>Lo que quiero ser al terminar</h3>
+      <ul>
+        <li><b>Formador</b> con competencia docente acreditada (SSCE0110, grado C)</li>
+        <li>Capaz de impartir <b>IFCD0210</b> (desarrollo web) e <b>IFCT0109</b> (seguridad)</li>
+        <li>Capaz de programar, impartir y evaluar <b>en presencial y en línea</b></li>
+        <li>Con un método propio, no con ocurrencias: por eso esta guía</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<div class="note">
+  <b>La regla del libro que me llevo al terreno:</b> primero contexto y necesidades, después objetivos,
+  después contenidos y solo al final la estrategia. Es la misma secuencia que me exige el MF1442_3 para
+  programar: si empiezo por las diapositivas, he empezado por el final.
+</div>
+
+<h2 id="etapas">2 · El índice del libro, convertido en 5 etapas</h2>
+<p class="legend">Las cinco partes del libro no se leen: se <b>ejecutan</b>. Cada una cae en un tramo del cronograma.</p>
+
+<div class="card">
+  <div class="stage">Etapa 1 · Semanas 1 y última</div>
+  <h3><span class="num">I</span> Identidad: quién soy como formador</h3>
+  <p><b>Libro:</b> parte I, capítulos 1 (Facilitando el cambio) y 2 (Identidad docente).<br>
+  <b>Mi ventana:</b> 24–25/11/2026 (apertura del MF1442_3) y 12–18/02/2027 (MF1446_3).<br>
+  <b>Qué hago:</b> mapa de fortalezas, propuesta de valor docente y una frase que explique qué aporto yo
+  que no aporta un manual. <b>Evidencia:</b> ficha de perfil del portfolio y la nota de módulo.</p>
+</div>
+
+<div class="card teal">
+  <div class="stage">Etapa 2 · 24/11/2026 → 23/12/2026</div>
+  <h3><span class="num teal">II</span> Diseño: de la necesidad a la sesión</h3>
+  <p><b>Libro:</b> parte II, capítulos 3 a 9 (contexto y necesidades → objetivos → contenidos → secuencia →
+  método y recursos → tiempo → documento de desarrollo).<br>
+  <b>Mi ventana:</b> MF1442_3 (24/11 → 04/12) y MF1443_3 (09/12 → 23/12).<br>
+  <b>Qué hago:</b> la programación de una UF de IFCD0210, la guía didáctica y el curso de prueba.
+  <b>Evidencia:</b> programación + matriz de alineación + screencast.</p>
+</div>
+
+<div class="card amber">
+  <div class="stage">Etapa 3 · 28/12/2026 → 04/02/2027</div>
+  <h3><span class="num amber">III</span> Aula: empezar, desarrollar, cerrar</h3>
+  <p><b>Libro:</b> parte III, capítulos 10 a 13 (buen comienzo, buen desarrollo, grupo y actividades, buen final).<br>
+  <b>Mi ventana:</b> MF1444_3 (28/12 → 22/01) y MF1445_3 (25/01 → 04/02).<br>
+  <b>Qué hago:</b> microclase grabada, plan de acción tutorial, prueba práctica con rúbrica.
+  <b>Evidencia:</b> vídeo de la microclase + rúbrica aplicada + informe de mejora.</p>
+</div>
+
+<div class="card magenta">
+  <div class="stage">Etapa 4 · 12/02/2027 → 12/03/2027</div>
+  <h3><span class="num magenta">IV</span> Huella: lo que queda después</h3>
+  <p><b>Libro:</b> parte IV, capítulos 14 (La huella que queda) y 15 (¿Lo recuerdas?).<br>
+  <b>Mi ventana:</b> MF1446_3 (12/02 → 18/02), recuperación (23–24/02) y MP0353 (25/02 → 12/03).<br>
+  <b>Qué hago:</b> itinerario de inserción, cuadro de mando de calidad, diario de prácticas e informe final.
+  <b>Evidencia:</b> sesión impartida en el centro de prácticas + informe.</p>
+</div>
+
+<div class="card">
+  <div class="stage">Etapa 5 · Transversal, todo el curso</div>
+  <h3><span class="num">V</span> Anexos: las tres herramientas de bolsillo</h3>
+  <p><b>Libro:</b> parte V, anexos 1 (Guía rápida), 2 (Los momentos de la formación) y 3 (Principios).<br>
+  <b>Mi uso:</b> la guía rápida como checklist antes de cada sesión; los momentos de la formación como
+  esqueleto de la microclase; los principios como rúbrica personal de autoevaluación tras cada intervención.</p>
+</div>
+
+<h2 id="maestra">3 · Tabla maestra: capítulo → módulo → entregable</h2>
+<p class="legend">Esta es la guía propiamente dicha. La columna «Plantilla» remite a las 23 plantillas de
+<a href="https://procesosyaprendizaje.es/el-formador-5-0/plantillas/">procesosyaprendizaje.es</a>;
+la columna «P» remite a las preguntas de cierre del apartado 7.</p>
+
+<table class="long">
+  <caption>Módulos y ventanas: cronograma de CEFI Formación (24/11/2026 → 12/03/2027).</caption>
+  <thead>
+    <tr>
+      <th style="width:27%">Capítulo del libro</th>
+      <th style="width:19%">Módulo y ventana</th>
+      <th style="width:29%">Entregable y evidencia</th>
+      <th style="width:13%">Plantilla</th>
+      <th style="width:12%">P</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>1</b> · Facilitando el cambio</td>
+      <td>MF1442_3 · 24/11</td>
+      <td>Nota de apertura: por qué quiero enseñar esto y a quién le sirve</td>
+      <td>1</td><td class="c">P1</td>
+    </tr>
+    <tr>
+      <td><b>2</b> · Identidad docente</td>
+      <td>MF1446_3 · 12–18/02</td>
+      <td>Ficha de perfil + propuesta de valor docente en tres líneas</td>
+      <td>1, 2, 3</td><td class="c">P2</td>
+    </tr>
+    <tr>
+      <td><b>3</b> · ¿Por dónde empiezo?</td>
+      <td>MF1442_3 · 24–26/11</td>
+      <td>Análisis de contexto y necesidades del grupo (ficha del grupo)</td>
+      <td>4, 5, 6</td><td class="c">P3</td>
+    </tr>
+    <tr>
+      <td><b>4</b> · Los objetivos</td>
+      <td>MF1442_3 · 27/11</td>
+      <td>Objetivos y criterios de evaluación de la UF, con verbos observables</td>
+      <td>7, 8, 9</td><td class="c">P4</td>
+    </tr>
+    <tr>
+      <td><b>5</b> · Los contenidos</td>
+      <td>MF1442_3 · 30/11</td>
+      <td>Selección de contenidos y hoja de ruta de la UF</td>
+      <td>10, 11</td><td class="c">P5</td>
+    </tr>
+    <tr>
+      <td><b>6</b> · La secuencia</td>
+      <td>MF1442_3 · 01/12</td>
+      <td>Secuencia de actividades: taller de cliente + taller de servidor</td>
+      <td>12</td><td class="c">P6</td>
+    </tr>
+    <tr>
+      <td><b>7</b> · ¿Cómo lo hago?</td>
+      <td>MF1443_3 · 09–23/12</td>
+      <td>Guía didáctica, screencast y curso de prueba en Moodle</td>
+      <td>13, 14</td><td class="c">P7</td>
+    </tr>
+    <tr>
+      <td><b>8</b> · Una cuestión de tiempo</td>
+      <td>MF1442_3 · 02/12 · MF1443_3</td>
+      <td>Cronograma de la UF y guion minuteado de una sesión</td>
+      <td>15</td><td class="c">P8</td>
+    </tr>
+    <tr>
+      <td><b>9</b> · El documento de desarrollo</td>
+      <td>MF1443_3 · 16–23/12</td>
+      <td>Documento de desarrollo de una sesión completa</td>
+      <td>16</td><td class="c">P9</td>
+    </tr>
+    <tr>
+      <td><b>10</b> · Un buen comienzo</td>
+      <td>MF1444_3 · 28/12–08/01</td>
+      <td>Guion de apertura de mi microclase (5 primeros minutos)</td>
+      <td>17, 18</td><td class="c">P10</td>
+    </tr>
+    <tr>
+      <td><b>11</b> · Un buen desarrollo</td>
+      <td>MF1444_3 · UF1645</td>
+      <td>Microclase grabada (15–20 min) con su guion y su feedback</td>
+      <td>19</td><td class="c">P11</td>
+    </tr>
+    <tr>
+      <td><b>12</b> · El grupo y las actividades</td>
+      <td>MF1444_3 · UF1646</td>
+      <td>Plan de acción tutorial + una dinámica de grupo probada</td>
+      <td>19</td><td class="c">P12</td>
+    </tr>
+    <tr>
+      <td><b>13</b> · Un buen final</td>
+      <td>MF1445_3 · 25/01–04/02</td>
+      <td>Prueba práctica con rúbrica aplicada e informe de mejora</td>
+      <td>20, 21</td><td class="c">P13</td>
+    </tr>
+    <tr>
+      <td><b>14</b> · La huella que queda</td>
+      <td>MF1446_3 · 12–18/02 · MP0353</td>
+      <td>Itinerario de inserción, cuadro de mando e informe final</td>
+      <td>22</td><td class="c">P14</td>
+    </tr>
+    <tr class="ok">
+      <td><b>15</b> · ¿Lo recuerdas?</td>
+      <td>Recuperación · 23–24/02</td>
+      <td>Repaso de los 14 capítulos + simulacro de defensa</td>
+      <td>23</td><td class="c">P15</td>
+    </tr>
+    <tr>
+      <td><b>A1</b> · Guía rápida</td>
+      <td>Todas las sesiones</td>
+      <td>Checklist previa de sesión (apartado 5)</td>
+      <td>23</td><td class="c">—</td>
+    </tr>
+    <tr>
+      <td><b>A2</b> · Los momentos de la formación</td>
+      <td>MF1444_3 · MP0353</td>
+      <td>Esqueleto de la microclase y de la sesión del MP0353</td>
+      <td>—</td><td class="c">—</td>
+    </tr>
+    <tr>
+      <td><b>A3</b> · Principios</td>
+      <td>MP0353 · 25/02–12/03</td>
+      <td>Rúbrica personal de 5 principios tras cada sesión impartida</td>
+      <td>—</td><td class="c">—</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="calendario">4 · Calendario real: qué leo y cuándo</h2>
+<p class="legend">Ventanas del cronograma de CEFI. Los capítulos se leen <b>dentro</b> de la ventana, no antes:
+la lectura sirve para producir el entregable de esa semana.</p>
+
+<table class="long">
+  <thead>
+    <tr>
+      <th style="width:21%">Módulo</th>
+      <th class="c" style="width:8%">Horas</th>
+      <th style="width:20%">Ventana</th>
+      <th style="width:19%">Capítulos del libro</th>
+      <th style="width:32%">Mi foco</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>MF1442_3</b><br>Programación didáctica</td>
+      <td class="c">60</td>
+      <td>24/11 → 04/12/2026<br><small>9 sesiones</small></td>
+      <td>1, 3, 4, 5, 6, 8</td>
+      <td>Programar una UF de IFCD0210 con objetivos observables y matriz de alineación</td>
+    </tr>
+    <tr>
+      <td><b>MF1443_3</b><br>Materiales y recursos</td>
+      <td class="c">90</td>
+      <td>09/12 → 23/12/2026<br><small>11 sesiones</small></td>
+      <td>7, 8, 9</td>
+      <td>Guía didáctica, screencast y curso Moodle; documento de desarrollo de una sesión</td>
+    </tr>
+    <tr>
+      <td><b>MF1444_3</b><br>Impartición y tutorización</td>
+      <td class="c">100</td>
+      <td>28/12/2026 → 22/01/2027<br><small>16 sesiones · UF1645 + UF1646</small></td>
+      <td>10, 11, 12</td>
+      <td>Microclase grabada y plan de acción tutorial; practicar el «buen comienzo»</td>
+    </tr>
+    <tr>
+      <td><b>MF1445_3</b><br>Evaluación del aprendizaje</td>
+      <td class="c">60</td>
+      <td>25/01 → 04/02/2027<br><small>9 sesiones</small></td>
+      <td>13</td>
+      <td>Prueba práctica con rúbrica y informe de mejora</td>
+    </tr>
+    <tr>
+      <td><b>PRL</b><br>Bloque del centro</td>
+      <td class="c">—</td>
+      <td>05/02 → 11/02/2027<br><small>5 sesiones · fuera de las 380 h</small></td>
+      <td>—</td>
+      <td>No suma al certificado; aprovecho para observar cómo se abre y se cierra una sesión</td>
+    </tr>
+    <tr>
+      <td><b>MF1446_3</b><br>Orientación y calidad</td>
+      <td class="c">30</td>
+      <td>12/02 → 18/02/2027<br><small>5 sesiones</small></td>
+      <td>2, 14</td>
+      <td>Itinerario de inserción y cuadro de mando de calidad; cerrar mi propuesta de valor</td>
+    </tr>
+    <tr>
+      <td><b>Recuperación</b></td>
+      <td class="c">—</td>
+      <td>23 y 24/02/2027<br><small>2 sesiones</small></td>
+      <td>15</td>
+      <td>Repaso y simulacro de defensa con las 15 preguntas del apartado 7</td>
+    </tr>
+    <tr>
+      <td><b>MP0353</b><br>Prácticas no laborales</td>
+      <td class="c">40</td>
+      <td>25/02 → 12/03/2027<br><small>11 sesiones</small></td>
+      <td>A1, A2, A3</td>
+      <td>Diario, una sesión impartida de verdad e informe final</td>
+    </tr>
+  </tbody>
+</table>
+<div class="note warn">
+  <b>Días que no cuentan:</b> 7 y 8/12, 24 y 25/12, 31/12, 1, 5 y 6/01 y 1/03/2027.
+  El <b>19 y 22/02</b> no tienen módulo asignado: los uso para cerrar el itinerario y el cuadro de mando.
+</div>
+
+<h2 id="protocolos">5 · Los tres anexos, convertidos en protocolos</h2>
+
+<div class="card">
+  <h3><span class="num">A1</span> Checklist de sesión (antes de entrar)</h3>
+  <ol>
+    <li>¿Tengo escrito el objetivo de la sesión en una frase con verbo observable?</li>
+    <li>¿Sé qué hará el alumnado en los tres primeros minutos?</li>
+    <li>¿La actividad principal produce una evidencia que puedo recoger?</li>
+    <li>¿He previsto la versión presencial y la versión en línea de esa actividad?</li>
+    <li>¿Qué hago si no hay internet, si falta la mitad del grupo o si sobra tiempo?</li>
+    <li>¿Con qué cierro: pregunta, síntesis o entrega?</li>
+  </ol>
+</div>
+
+<div class="card teal">
+  <h3><span class="num teal">A2</span> Esqueleto de la microclase (momentos de la formación)</h3>
+  <p><b>0–5 min · apertura:</b> pregunta que conecta con lo que ya saben (mi especialidad: «¿qué pasa si esta
+  API no valida la entrada?»).<br>
+  <b>5–15 min · desarrollo:</b> una sola idea, un ejemplo real de IFCD0210 o IFCT0109 y una demostración.<br>
+  <b>15–25 min · práctica:</b> el grupo hace algo pequeño y observable.<br>
+  <b>25–30 min · cierre:</b> síntesis de tres líneas y una pregunta que abra la sesión siguiente.</p>
+</div>
+
+<div class="card magenta">
+  <h3><span class="num magenta">A3</span> Rúbrica personal de los principios</h3>
+  <p>Tras cada sesión impartida, me puntúo de 1 a 4 en cinco principios y anoto <b>una</b> acción de mejora:</p>
+  <ol>
+    <li>Parto de lo que el grupo ya sabe.</li>
+    <li>Una idea por bloque, no cinco.</li>
+    <li>El alumnado hace antes de que yo explique dos veces.</li>
+    <li>Lo que evalúo lo he enseñado con ese mismo formato.</li>
+    <li>Cierro con evidencia, no con «¿alguna duda?».</li>
+  </ol>
+</div>
+
+<h2 id="grados">6 · Grados A, B y C: qué cambia en mi guía</h2>
+<table>
+  <thead>
+    <tr>
+      <th style="width:12%">Grado</th>
+      <th style="width:26%">Qué acredita</th>
+      <th style="width:30%">Cómo se obtiene</th>
+      <th style="width:32%">Qué cambia aquí</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>A</b></td>
+      <td>Acreditación parcial de competencia: un módulo o una UF</td>
+      <td>Superar un módulo formativo del certificado</td>
+      <td>La guía me sirve para <b>impartir</b> ese módulo; las etapas 1 y 4 siguen pendientes</td>
+    </tr>
+    <tr>
+      <td><b>B</b></td>
+      <td>Certificado de competencia: varios módulos, no el certificado completo</td>
+      <td>Sumar módulos (o acreditar UC con experiencia)</td>
+      <td>Puedo cubrir etapas 2 y 3; el MP0353 y la orientación (etapa 4) quedan fuera</td>
+    </tr>
+    <tr class="ok">
+      <td><b>C</b></td>
+      <td>Certificado de profesionalidad completo (SSCE0110)</td>
+      <td>Los 5 módulos (340 h) + MP0353 (40 h) = 380 h</td>
+      <td><b>Mi objetivo al 12/03/2027</b>: las cinco etapas se recorren enteras y la guía se archiva como manual de consulta</td>
+    </tr>
+  </tbody>
+</table>
+<div class="note">
+  <b>Lo que no cambia con el grado:</b> para que un centro me proponga para impartir IFCD0210 o IFCT0109
+  sigue haciendo falta titulación y experiencia en la unidad de competencia. El grado C me da la
+  <b>competencia docente</b>; la puerta de cada certificado la abre mi dosier de evidencias.
+</div>
+
+<h2 id="preguntas">7 · Las 15 preguntas de cierre</h2>
+<p class="legend">Una por capítulo. Si el 12/03/2027 no puedo responderlas en voz alta y sin leer, el capítulo
+no estaba leído: estaba hojeado.</p>
+<ol>
+  <li><b>¿Por qué enseño esto y a quién le sirve?</b> En una frase, sin adjetivos.</li>
+  <li><b>¿Cuál es mi propuesta de valor docente en tres líneas</b> y con qué evidencia la demuestro?</li>
+  <li><b>¿Qué sé del grupo antes de la primera sesión</b> y qué necesidad concreta voy a cubrir?</li>
+  <li><b>¿Puedo escribir un objetivo que se vea</b> (verbo observable + condición + criterio)?</li>
+  <li><b>¿Qué contenidos entran, cuáles se quedan fuera y por qué?</b></li>
+  <li><b>¿Qué hace el alumnado en cada tramo de la sesión?</b></li>
+  <li><b>¿Cómo enseño lo mismo en presencial y en línea</b> sin que la versión online pierda?</li>
+  <li><b>¿Cuánto dura cada actividad y qué recorto</b> si me quedo sin tiempo?</li>
+  <li><b>¿Puede otra persona impartir con mi documento de desarrollo</b> sin preguntarme nada?</li>
+  <li><b>¿Cómo abro una sesión en 90 segundos?</b></li>
+  <li><b>¿Qué hago cuando el grupo se apaga o alguien monopoliza la conversación?</b></li>
+  <li><b>¿Cómo gestiono un grupo con niveles muy distintos</b> y qué dinámica uso?</li>
+  <li><b>¿Cómo evalúo con una rúbrica que se pueda aplicar sin discutir?</b></li>
+  <li><b>¿Qué se llevan y qué hacen distinto al día siguiente?</b> ¿Cómo lo compruebo?</li>
+  <li><b>¿Puedo contar todo el proceso en cinco minutos</b>, con evidencias y sin leer?</li>
+</ol>
+
+<h2 id="registro">8 · Registro de avance</h2>
+<p class="legend">Se rellena a mano o se imprime. Sin fecha y sin evidencia, no cuenta.</p>
+<table class="long tight">
+  <thead>
+    <tr>
+      <th class="c" style="width:7%">Cap.</th>
+      <th style="width:33%">Leído el</th>
+      <th style="width:45%">Evidencia producida</th>
+      <th class="c" style="width:15%">Hecho</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td class="c">1</td><td class="blank"></td><td></td><td class="c">☐</td></tr>
+    <tr><td class="c">2</td><td class="blank"></td><td></td><td class="c">☐</td></tr>
+    <tr><td class="c">3</td><td class="blank"></td><td></td><td class="c">☐</td></tr>
+    <tr><td class="c">4</td><td class="blank"></td><td></td><td class="c">☐</td></tr>
+    <tr><td class="c">5</td><td class="blank"></td><td></td><td class="c">☐</td></tr>
+    <tr><td class="c">6</td><td class="blank"></td><td></td><td class="c">☐</td></tr>
+    <tr><td class="c">7</td><td class="blank"></td><td></td><td class="c">☐</td></tr>
+    <tr><td class="c">8</td><td class="blank"></td><td></td><td class="c">☐</td></tr>
+    <tr><td class="c">9</td><td class="blank"></td><td></td><td class="c">☐</td></tr>
+    <tr><td class="c">10</td><td class="blank"></td><td></td><td class="c">☐</td></tr>
+    <tr><td class="c">11</td><td class="blank"></td><td></td><td class="c">☐</td></tr>
+    <tr><td class="c">12</td><td class="blank"></td><td></td><td class="c">☐</td></tr>
+    <tr><td class="c">13</td><td class="blank"></td><td></td><td class="c">☐</td></tr>
+    <tr><td class="c">14</td><td class="blank"></td><td></td><td class="c">☐</td></tr>
+    <tr><td class="c">15</td><td class="blank"></td><td></td><td class="c">☐</td></tr>
+  </tbody>
+</table>
+
+<div class="foot">
+  <p><b>Referencias de esta guía:</b> Barreda, D. (2021). <i>El formador 5.0: cómo diseñar e impartir
+  formaciones efectivas en entornos presenciales y virtuales</i>. LID Editorial · plantillas 1-23 en
+  procesosyaprendizaje.es · cronograma de CEFI Formación (24/11/2026 → 12/03/2027) ·
+  RD 1697/2011, anexo IV (actualizado por RD 625/2013) · fichas oficiales IFCD0210 e IFCT0109.</p>
+  <p>Autoguía personal de <b>A.j. Fuentes</b> · SSCE0110 · v1 · 01/12/2026.
+  Documento de trabajo propio: el índice del libro se usa como estructura, no se reproduce su contenido.</p>
+</div>
+
+</div>
+</body>
+</html>
