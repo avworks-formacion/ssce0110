@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UD 1 · Estructura de la Formación Profesional · MF1442_3</title>
+<meta name="description" content="Teoría desarrollada de la Unidad Didáctica 1 del MF1442_3: Sistema Nacional de las Cualificaciones, FP del sistema educativo, Formación Profesional para el Empleo, programas formativos y formación en alternancia, con avisos de vigencia.">
+<meta name="author" content="Aj Fonts">
+<meta name="theme-color" content="#2563eb">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M6 13l10-4.2L26 13l-10 4.2z' fill='%23fff'/%3E%3Cpath d='M10.6 16v4.4c0 1.8 2.4 3 5.4 3s5.4-1.2 5.4-3V16' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #fafbfc;
+    --surface: #ffffff;
+    --surface-2: #f4f6f8;
+    --border: #e4e8ec;
+    --text: #1a2332;
+    --text-soft: #5a6676;
+    --text-muted: #8a94a3;
+    --accent: #2563eb;
+    --accent-soft: #dbeafe;
+    --accent-hover: #1d4ed8;
+    --success: #059669;
+    --success-soft: #d1fae5;
+    --warning: #d97706;
+    --warning-soft: #fef3c7;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: "SF Mono", Monaco, Consolas, "Courier New", monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+
+  body {
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+  code {
+    font-family: var(--mono);
+    font-size: 0.88em;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1px 5px;
+  }
+
+  /* ---------- NAV LATERAL ---------- */
+  .nav {
+    position: fixed;
+    top: 0; left: 0;
+    width: 260px;
+    height: 100vh;
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    padding: 22px 16px;
+    overflow-y: auto;
+    z-index: 100;
+  }
+
+  .nav-brand {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .nav-title { font-size: 17px; font-weight: 700; line-height: 1.3; margin-bottom: 6px; }
+  .nav-hours { font-size: 12px; color: var(--text-muted); margin-bottom: 18px; }
+  .nav-list { list-style: none; }
+
+  .nav-list a {
+    display: flex;
+    gap: 9px;
+    padding: 7px 9px;
+    color: var(--text-soft);
+    text-decoration: none;
+    font-size: 13px;
+    line-height: 1.4;
+    border-radius: var(--radius-sm);
+    transition: background 0.15s, color 0.15s;
+    margin-bottom: 2px;
+  }
+
+  .nav-list a:hover { background: var(--surface-2); color: var(--text); }
+  .nav-list a .num { font-family: var(--mono); font-size: 11px; color: var(--text-muted); min-width: 26px; }
+  .nav-list a.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .nav-list a.active .num { color: var(--accent); }
+  .nav-sep { margin: 14px 0 10px; border-top: 1px solid var(--border); }
+
+  /* ---------- MAIN ---------- */
+  .main { margin-left: 260px; padding: 42px 48px 64px; max-width: 1080px; }
+
+  .mobile-bar { display: none; }
+
+  .hero {
+    background: linear-gradient(135deg, #eff6ff 0%, #fafbfc 100%);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 34px;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 99px;
+    margin-bottom: 12px;
+  }
+
+  .hero h1 { font-size: 28px; line-height: 1.2; margin-bottom: 10px; letter-spacing: -0.3px; }
+  .hero .lead { font-size: 16px; color: var(--text-soft); max-width: 72ch; }
+  .hero-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+
+  .hero-meta span {
+    font-size: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 4px 10px;
+    color: var(--text-soft);
+  }
+
+  section { margin-bottom: 44px; scroll-margin-top: 20px; }
+
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border);
+    margin-bottom: 16px;
+  }
+
+  .section-num { font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--accent); }
+  h2 { font-size: 21px; line-height: 1.3; }
+  h3 { font-size: 16px; font-weight: 700; margin: 22px 0 8px; }
+
+  p { margin-bottom: 12px; color: var(--text-soft); }
+  p strong, li strong { color: var(--text); }
+  ul, ol { margin: 8px 0 14px 22px; color: var(--text-soft); }
+  li { margin-bottom: 6px; }
+
+  /* ---------- TABLAS ---------- */
+  .tabla-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); margin: 14px 0 18px; background: var(--surface); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+
+  th, td { padding: 10px 13px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+  th { background: var(--surface-2); font-size: 11px; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; color: var(--text-muted); }
+  tbody tr:last-child td { border-bottom: none; }
+  td code { font-size: 12px; }
+
+  /* ---------- AVISOS ---------- */
+  .callout {
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    background: var(--surface);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    margin: 16px 0;
+  }
+
+  .callout strong { display: block; margin-bottom: 4px; }
+  .callout p { margin: 0; font-size: 14px; }
+  .callout p + p { margin-top: 8px; }
+  .callout.info { border-left-color: var(--accent); background: var(--accent-soft); }
+  .callout.ok { border-left-color: var(--success); background: var(--success-soft); }
+  .callout.warn { border-left-color: var(--warning); background: var(--warning-soft); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-soft); }
+
+  /* ---------- CAJAS DE EJEMPLO ---------- */
+  .ejemplo {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 16px 0;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .ejemplo-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--success);
+    background: var(--success-soft);
+    border-radius: 99px;
+    padding: 3px 9px;
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+
+  .ejemplo p { margin-bottom: 8px; font-size: 14px; }
+  .ejemplo p:last-child { margin-bottom: 0; }
+  .ejemplo .mal, .ejemplo .bien { display: block; font-size: 14px; margin: 6px 0; }
+  .ejemplo .mal { color: var(--danger); }
+  .ejemplo .bien { color: var(--success); }
+
+  /* ---------- DOS COLUMNAS ---------- */
+  .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 14px 0; }
+  .dos > div { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; }
+  .dos h4 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted); margin-bottom: 8px; }
+  .dos ul { margin: 0 0 0 18px; font-size: 14px; }
+
+  /* ---------- CHECKLIST ---------- */
+  .checklist { list-style: none; margin: 12px 0 0; }
+  .checklist li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 10px 14px;
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+
+  .checklist li::before {
+    content: "✓";
+    color: var(--success);
+    font-weight: 700;
+    flex: none;
+  }
+
+  /* ---------- PIE ---------- */
+  .module-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--border);
+    padding: 22px 0 8px;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+
+  .module-footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .module-footer a:hover { text-decoration: underline; }
+  .small { font-size: 13px; color: var(--text-muted); }
+
+  @media (max-width: 980px) {
+    .nav {
+      position: static;
+      width: auto;
+      height: auto;
+      border-right: none;
+      border-bottom: 1px solid var(--border);
+      padding: 16px 18px;
+    }
+    .nav-list { display: flex; flex-wrap: wrap; gap: 4px; }
+    .nav-list a { padding: 6px 10px; background: var(--surface-2); font-size: 12px; }
+    .nav-sep { display: none; }
+    .main { margin-left: 0; padding: 26px 18px 48px; }
+    .dos { grid-template-columns: 1fr; }
+    .hero { padding: 24px 22px; }
+    .hero h1 { font-size: 23px; }
+  }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Índice de la unidad">
+  <div class="nav-brand">MF1442_3 · Unidad 1</div>
+  <div class="nav-title">Estructura de la Formación Profesional</div>
+  <div class="nav-hours">12 h orientativas · capacidad C1</div>
+  <ul class="nav-list">
+    <li><a href="#objetivos"><span class="num">00</span>Qué vas a saber hacer</a></li>
+    <li><a href="#s11"><span class="num">1.1</span>Sistema de cualificaciones</a></li>
+    <li><a href="#s12"><span class="num">1.2</span>FP del sistema educativo</a></li>
+    <li><a href="#s13"><span class="num">1.3</span>FP para el Empleo</a></li>
+    <li><a href="#s14"><span class="num">1.4</span>Programas formativos</a></li>
+    <li><a href="#s15"><span class="num">1.5</span>Formación en alternancia</a></li>
+    <li class="nav-sep" aria-hidden="true"></li>
+    <li><a href="#vigencia"><span class="num">!</span>Qué ha cambiado</a></li>
+    <li><a href="#mapa"><span class="num">≡</span>Mapa de bolsillo</a></li>
+    <li><a href="#checklist"><span class="num">✓</span>Checklist</a></li>
+    <li><a href="#seguir"><span class="num">→</span>Para seguir</a></li>
+    <li><a href="modulo_MF1442_3.html"><span class="num">↗</span>Ficha del módulo</a></li>
+  </ul>
+</nav>
+
+<main class="main">
+  <div class="hero">
+    <span class="hero-tag">UD 1 · Teoría desarrollada</span>
+    <h1>Estructura de la Formación Profesional</h1>
+    <p class="lead">La unidad del mapa: qué es una cualificación, quién ordena el sistema, qué títulos existen y de dónde sale cada tipo de formación. Ojo, es también la unidad que más ha envejecido en los manuales: aquí verás el esquema clásico y lo que está vigente hoy, marcado sin ambigüedad.</p>
+    <div class="hero-meta">
+      <span>12 h orientativas</span>
+      <span>Epígrafes 1.1 → 1.5</span>
+      <span>Capacidad C1</span>
+      <span>Material de estudio propio</span>
+    </div>
+  </div>
+
+  <section id="objetivos">
+    <div class="section-header"><span class="section-num">00</span><h2>Qué vas a saber hacer al terminar</h2></div>
+    <ul>
+      <li><strong>Distinguir</strong> cualificación, unidad de competencia, módulo formativo y certificado: los cuatro términos que se confunden en los exámenes.</li>
+      <li><strong>Situar</strong> cualquier acción formativa en su subsistema y decir qué acredita el alumnado al terminarla.</li>
+      <li><strong>Explicar</strong> la diferencia entre formación de demanda y de oferta, y quién paga cada una.</li>
+      <li><strong>Reconocer</strong> la estructura de un programa formativo y de un proyecto de formación en alternancia.</li>
+      <li><strong>Detectar</strong> qué partes del temario clásico están superadas por la normativa vigente, para no repetir errores en una entrega.</li>
+    </ul>
+    <div class="callout info">
+      <strong>La idea que ordena la unidad</strong>
+      <p>Todo el sistema responde a una sola pregunta: <strong>¿qué debe saber hacer una persona para trabajar en esto?</strong> El Catálogo define el «qué», los títulos y certificados definen el «cómo se acredita» y la programación didáctica define el «cómo se enseña». Si pierdes esa cadena, la unidad se convierte en una lista de siglas.</p>
+    </div>
+  </section>
+
+  <section id="s11">
+    <div class="section-header"><span class="section-num">1.1</span><h2>Sistema Nacional de las Cualificaciones: catálogo, formación modular y niveles</h2></div>
+    <p>Una <strong>cualificación profesional</strong> es el conjunto de competencias con significación para el empleo que una persona puede adquirir por formación o por experiencia laboral. El sistema que las identifica, ordena y acredita se apoya en tres piezas que conviene no mezclar:</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Pieza</th><th>Qué contiene</th><th>Responde a…</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Catálogo Nacional de Cualificaciones</strong></td><td>Las cualificaciones y sus estándares de competencia (lo que exige el trabajo)</td><td>¿Qué hay que saber hacer?</td></tr>
+          <tr><td><strong>Catálogo Modular</strong></td><td>Los módulos formativos asociados a cada unidad de competencia</td><td>¿Con qué se forma eso?</td></tr>
+          <tr><td><strong>Catálogo de ofertas</strong></td><td>Lo que cada administración oferta y acredita</td><td>¿Qué puedo estudiar y qué me dan?</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>De la competencia al aula: cuatro términos</h3>
+    <ul>
+      <li><strong>Unidad de competencia (UC)</strong>: la unidad mínima acreditable. Se describe con realizaciones profesionales, criterios de realización, contexto y medios. Es lo que se certifica.</li>
+      <li><strong>Módulo formativo (MF)</strong>: la formación asociada a una UC. Es lo que se cursa.</li>
+      <li><strong>Unidad formativa (UF)</strong>: trozo del módulo con identidad propia; permite acreditar por partes y organizar cursos cortos.</li>
+      <li><strong>Certificado</strong>: el documento oficial que acredita una o varias UC tras superar la formación o el reconocimiento de la experiencia.</li>
+    </ul>
+    <div class="ejemplo">
+      <span class="ejemplo-label">En tu propio certificado</span>
+      <p>El SSCE0110 tiene <strong>cinco unidades de competencia</strong> (UC1442_3 a UC1446_3) y cinco módulos formativos asociados (MF1442_3 a MF1446_3, 340 h) más el módulo de prácticas MP0353 (40 h). El MF1444_3 se divide además en dos unidades formativas, UF1645 y UF1646.</p>
+    </div>
+    <h3>Los niveles: dos escalas que conviven</h3>
+    <p>La escala clásica del Catálogo tiene <strong>cinco niveles de cualificación</strong>, que se diferencian por el grado de conocimientos, iniciativa, autonomía y complejidad de las tareas. El SSCE0110 es de <strong>nivel 3</strong>.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Nivel</th><th>Qué caracteriza</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Tareas sencillas y repetitivas, con supervisión directa</td></tr>
+          <tr><td>2</td><td>Tareas con iniciativa dentro de un marco, con autonomía limitada</td></tr>
+          <tr><td>3</td><td>Dominio de técnicas propias y responsabilidad de supervisión de otras personas</td></tr>
+          <tr><td>4</td><td>Planificación, gestión y coordinación de proyectos o equipos</td></tr>
+          <tr><td>5</td><td>Alta complejidad técnica, investigación y diseño de soluciones nuevas</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>La ordenación vigente (<strong>LO 3/2022</strong>, desarrollada por el <strong>RD 659/2023</strong>) añade una segunda escala, la de la oferta, con <strong>cinco grados (A–E)</strong> y <strong>tres niveles de competencia</strong>. Las dos escalas no se sustituyen: describen cosas distintas (la cualificación frente a la oferta formativa).</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Grado</th><th>Qué oferta identifica</th></tr></thead>
+        <tbody>
+          <tr><td><strong>A</strong></td><td>Acreditación parcial de competencia (formación corta)</td></tr>
+          <tr><td><strong>B</strong></td><td>Certificado de competencia profesional</td></tr>
+          <tr><td><strong>C</strong></td><td>Certificado profesional (aquí se integran los antiguos certificados de profesionalidad)</td></tr>
+          <tr><td><strong>D</strong></td><td>Ciclos formativos: básico, medio y superior</td></tr>
+          <tr><td><strong>E</strong></td><td>Cursos de especialización</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout danger">
+      <strong>Error típico de examen</strong>
+      <p>Confundir UC con módulo formativo: la <strong>UC se acredita</strong> (es la unidad de competencia), el <strong>módulo se cursa</strong> (es la unidad de formación). Y otro clásico: decir que el certificado «es un título académico». No lo es: acredita competencia profesional para el empleo.</p>
+    </div>
+  </section>
+
+  <section id="s12">
+    <div class="section-header"><span class="section-num">1.2</span><h2>La formación profesional del sistema educativo</h2></div>
+    <div class="callout warn">
+      <strong>Aviso de vigencia, antes de estudiar</strong>
+      <p>El manual que usas como referencia habla de los <strong>Programas de Cualificación Profesional Inicial (PCPI)</strong>. Ese programa <strong>ya no existe</strong>: lo sustituyó la Formación Profesional Básica (2013) y hoy la ordenación vigente habla de <strong>ciclos formativos de grado básico</strong>. Si en una entrega escribes «PCPI» como oferta actual, entregas un error de vigencia.</p>
+    </div>
+    <p>Dentro del sistema educativo, la formación profesional se organiza en <strong>ciclos formativos</strong> de tres niveles. Cada ciclo se compone de módulos profesionales y se cierra con un título con validez académica y profesional en todo el Estado.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Nivel</th><th>Título</th><th>Acceso habitual</th><th>Duración y salida</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Grado básico</strong></td><td>Técnico Básico (antes, FP Básica)</td><td>Entre 15 y 17 años, tras 3.º de ESO o excepcionalmente 2.º</td><td>Dos cursos; da acceso a grado medio y a la titulación de ESO</td></tr>
+          <tr><td><strong>Grado medio</strong></td><td>Técnico</td><td>Título de ESO o prueba de acceso</td><td>Dos cursos (unas 2 000 h); acceso a grado superior y al empleo</td></tr>
+          <tr><td><strong>Grado superior</strong></td><td>Técnico Superior</td><td>Bachillerato, Técnico o prueba de acceso</td><td>Dos cursos (unas 2 000 h); acceso a la universidad y al empleo</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Lo que hay que tener claro para el examen</h3>
+    <ul>
+      <li><strong>Los ciclos son del sistema educativo</strong>; los certificados son de la administración laboral. No son lo mismo aunque compartan cualificaciones.</li>
+      <li>Los ciclos incluyen <strong>Formación en Centros de Trabajo (FCT)</strong> y un <strong>módulo de proyecto</strong>; el equivalente en el certificado es el módulo de prácticas (MP).</li>
+      <li>Los títulos tienen <strong>validez académica y profesional</strong>; los certificados acreditan competencia para el empleo.</li>
+      <li><strong>Correspondencia entre ambos</strong>: acreditar una unidad de competencia a través de módulos profesionales de un título exime de cursar el módulo formativo asociado del certificado.</li>
+    </ul>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Para situarte</span>
+      <p>Cuando alguien te dice «tengo el título de Técnico Superior en Educación Infantil», está en el sistema educativo. Cuando dice «tengo el certificado de Docencia de la Formación Profesional para el Empleo», está en el sistema laboral. Ambas cosas pueden convivir y complementarse, pero no se expiden en el mismo sitio.</p>
+    </div>
+  </section>
+
+  <section id="s13">
+    <div class="section-header"><span class="section-num">1.3</span><h2>La Formación Profesional para el Empleo: oferta y demanda</h2></div>
+    <p>La Formación Profesional para el Empleo (FPE) es la formación dirigida a trabajadores ocupados y desempleados, con el objetivo de mejorar su cualificación y su empleabilidad. Se organiza en dos grandes vías, y la diferencia no es terminológica: cambia quién decide, quién paga y para quién se programa.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th></th><th>Formación de oferta</th><th>Formación de demanda</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Quién la impulsa</strong></td><td>Las administraciones (SEPE, comunidades autónomas)</td><td>Las empresas</td></tr>
+          <tr><td><strong>Para quién</strong></td><td>Personas desempleadas y ocupadas en programas públicos</td><td>Trabajadores de la propia empresa</td></tr>
+          <tr><td><strong>Quién la financia</strong></td><td>Presupuesto público (política activa de empleo)</td><td>La empresa, con bonificaciones en la cuota de formación profesional</td></tr>
+          <tr><td><strong>Cómo se accede</strong></td><td>Convocatorias públicas y centros acreditados</td><td>Plan de formación de la empresa o permiso individual de formación</td></tr>
+          <tr><td><strong>Qué se obtiene</strong></td><td>Certificados, acreditaciones parciales y diplomas</td><td>Acreditaciones y, si procede, certificados</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Tres cosas que se preguntan siempre</h3>
+    <ul>
+      <li><strong>La formación de oferta</strong> es la puerta de entrada a los certificados para quien no tiene empresa que se la pague: se programa por convocatorias y suele incluir prácticas.</li>
+      <li><strong>La formación de demanda</strong> se gestiona a través de la Fundación Estatal para la Formación en el Empleo, con bonificaciones y con un permiso individual de formación para el trabajador.</li>
+      <li><strong>El centro que imparte</strong> debe estar acreditado/inscrito para la especialidad correspondiente; no cualquier entidad puede impartir un certificado.</li>
+    </ul>
+    <div class="callout info">
+      <strong>Dónde encaja tu curso</strong>
+      <p>El SSCE0110 que estás cursando es formación de oferta (programada por el centro dentro de la convocatoria) y te habilita para la competencia docente que exige el sistema. Cuando lo termines, podrás ser tú quien imparta formación de oferta y de demanda.</p>
+    </div>
+    <div class="callout danger">
+      <strong>Error típico</strong>
+      <p>Decir que la formación de demanda «la paga el trabajador». La paga la empresa y se bonifica con las cuotas de formación profesional; el trabajador solo aporta su tiempo (y puede solicitar el permiso individual de formación).</p>
+    </div>
+  </section>
+
+  <section id="s14">
+    <div class="section-header"><span class="section-num">1.4</span><h2>Los programas formativos y su estructura</h2></div>
+    <p>Un <strong>programa formativo</strong> es el documento que concreta una acción de formación: a quién va dirigida, qué se propone, qué se enseña, cómo, con qué medios, en cuánto tiempo y cómo se comprueba. Es el paso intermedio entre la norma (el certificado, la convocatoria) y el aula.</p>
+    <p>Conviene no confundir tres niveles que se solapan:</p>
+    <ul>
+      <li><strong>Programa</strong>: el diseño de la acción completa (qué curso es y para quién).</li>
+      <li><strong>Programación didáctica</strong>: la concreción por módulo o unidad didáctica (objetivos, contenidos, actividades y evaluación). Es el objeto de la UD 3.</li>
+      <li><strong>Guía didáctica</strong>: el documento que se entrega al alumnado (qué va a aprender, cómo se evalúa, calendario).</li>
+    </ul>
+    <h3>Apartados que suele tener un programa</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Apartado</th><th>Qué debe contener</th></tr></thead>
+        <tbody>
+          <tr><td>Identificación</td><td>Denominación, código (si es certificado), horas, modalidad, fechas, centro y responsable</td></tr>
+          <tr><td>Justificación</td><td>Necesidad formativa, colectivo destinatario y por qué este curso y ahora</td></tr>
+          <tr><td>Destinatarios y requisitos</td><td>Perfil, nivel previo, requisitos de acceso, criterios de selección</td></tr>
+          <tr><td>Objetivos</td><td>Generales y específicos, observables</td></tr>
+          <tr><td>Contenidos</td><td>Bloques conceptuales, procedimentales y actitudinales</td></tr>
+          <tr><td>Metodología y actividades</td><td>Cómo se aprende y qué hace el alumnado</td></tr>
+          <tr><td>Temporalización</td><td>Reparto de sesiones y horas, con incidencias previstas</td></tr>
+          <tr><td>Recursos</td><td>Humanos, materiales, instalaciones y equipamiento</td></tr>
+          <tr><td>Evaluación</td><td>Criterios, instrumentos, momentos y ponderaciones</td></tr>
+          <tr><td>Seguimiento y mejora</td><td>Indicadores, registro de incidencias y revisión</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout info">
+      <strong>Regla mental</strong>
+      <p>Si el documento no dice <strong>para quién</strong> es, la mitad de las decisiones posteriores (ritmo, ejemplos, nivel de exigencia) se toman a ciegas. El destinatario no es un apartado decorativo: condiciona el resto del programa.</p>
+    </div>
+    <div class="callout danger">
+      <strong>Error típico</strong>
+      <p>Convertir el programa en un folleto comercial: muchas promesas, ningún criterio de evaluación y ni una hora asignada. Eso no es un programa, es publicidad.</p>
+    </div>
+  </section>
+
+  <section id="s15">
+    <div class="section-header"><span class="section-num">1.5</span><h2>Proyectos formativos en la formación en alternancia</h2></div>
+    <p>La <strong>formación en alternancia</strong> combina el aprendizaje en el centro de formación con la actividad en una empresa, de manera coordinada y con corresponsabilidad en la evaluación. No es una visita a la empresa ni unas prácticas sueltas: es un itinerario diseñado entre las dos partes.</p>
+    <div class="callout warn">
+      <strong>Aviso de vigencia</strong>
+      <p>Si tu manual habla de <strong>escuelas taller, casas de oficios o talleres de empleo</strong> o del «contrato para la formación y el aprendizaje», está describiendo instrumentos anteriores. Hoy la alternancia se ordena con la <strong>LO 3/2022</strong> y el <strong>RD 659/2023</strong>, y el contrato formativo en alternancia es la figura laboral asociada, con doble tutorización.</p>
+    </div>
+    <h3>Qué lleva un proyecto formativo de alternancia</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Elemento</th><th>Qué define</th></tr></thead>
+        <tbody>
+          <tr><td>Acuerdo o convenio</td><td>Quién participa, con qué obligaciones y durante cuánto tiempo</td></tr>
+          <tr><td>Perfil del puesto y funciones</td><td>Qué tareas reales hará la persona en la empresa</td></tr>
+          <tr><td>Plan formativo</td><td>Objetivos, contenidos y secuencia, repartidos entre centro y empresa</td></tr>
+          <tr><td>Doble tutoría</td><td>Tutor del centro y tutor de empresa, con funciones y reuniones previstas</td></tr>
+          <tr><td>Seguimiento</td><td>Registro de actividades, evidencias y coordinación periódica</td></tr>
+          <tr><td>Evaluación</td><td>Criterios e instrumentos compartidos; quién califica y con qué evidencias</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>La clave de calidad está en la <strong>coordinación</strong>: si el centro y la empresa no comparten plan y criterios, la persona hace tareas sin progresión y la evaluación se convierte en una opinión del tutor.</p>
+    <div class="callout ok">
+      <strong>Lo que se pregunta en el examen</strong>
+      <p>Alternancia = formación + actividad laboral <strong>coordinadas</strong>, con <strong>doble tutoría</strong> y <strong>evaluación compartida</strong>. Si falta la coordinación, es un contrato de trabajo con formación, no un proyecto formativo.</p>
+    </div>
+  </section>
+
+  <section id="vigencia">
+    <div class="section-header"><span class="section-num">!</span><h2>Qué ha cambiado respecto al manual</h2></div>
+    <p>Esta es la parte que no viene en el temario y que te puede costar una entrega. El manual que estudias se apoya en normas de 2002–2013; desde entonces el sistema se ha reorganizado. Lo que sigue es el contraste honesto:</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>El manual dice…</th><th>Hoy</th></tr></thead>
+        <tbody>
+          <tr><td>Ley Orgánica 5/2002 de las Cualificaciones</td><td><strong>LO 3/2022</strong>, de ordenación e integración de la Formación Profesional</td></tr>
+          <tr><td>Programas de Cualificación Profesional Inicial (PCPI)</td><td>FP Básica (2013) y hoy <strong>ciclos de grado básico</strong></td></tr>
+          <tr><td>Certificados de profesionalidad (RD 34/2008)</td><td>Se integran como <strong>certificados profesionales de grado C</strong>; el RD 659/2023 sustituye el desarrollo, con el anexo IV de prescripciones de formadores como referencia que se sigue usando</td></tr>
+          <tr><td>Escuelas taller, casas de oficios, talleres de empleo</td><td><strong>Formación en alternancia</strong> (LO 3/2022 y RD 659/2023) con contrato formativo en alternancia</td></tr>
+          <tr><td>Certificado de Formador Ocupacional</td><td>Sustituido por el SSCE0110 y, en el marco actual, por el certificado de habilitación <strong>SSC_C_017_5B</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <strong>Cómo se estudia esto sin liarse</strong>
+      <p>Aprende el <strong>esquema</strong> (cualificación → módulo → certificado → programación) y marca las fechas solo donde cambian cosas. En el examen te preguntarán el esquema; en la vida real, la convocatoria concreta manda.</p>
+    </div>
+  </section>
+
+  <section id="mapa">
+    <div class="section-header"><span class="section-num">≡</span><h2>Mapa de bolsillo</h2></div>
+    <p>Si te pierdes, vuelve a esta tabla: responde a «quiero formarme en X, ¿por dónde entro y qué me dan?».</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Si quieres…</th><th>Entras por…</th><th>Obtienes…</th></tr></thead>
+        <tbody>
+          <tr><td>Un título académico con acceso a estudios</td><td>Ciclo formativo (básico, medio o superior)</td><td>Título de Técnico Básico, Técnico o Técnico Superior</td></tr>
+          <tr><td>Acreditar competencia para un puesto</td><td>Formación de un certificado o reconocimiento de tu experiencia</td><td>Certificado profesional (grado C) o acreditación parcial</td></tr>
+          <tr><td>Formación corta y aplicada</td><td>Acreditación parcial de competencia (grado A) o curso de especialización (grado E)</td><td>Acreditación parcial o certificado de competencia</td></tr>
+          <tr><td>Aprender trabajando, con contrato</td><td>Formación en alternancia</td><td>Aprendizaje + experiencia + acreditación, con doble tutoría</td></tr>
+          <tr><td>Formación para tu plantilla</td><td>Formación de demanda (plan de empresa)</td><td>Acreditaciones y bonificaciones</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="checklist">
+    <div class="section-header"><span class="section-num">✓</span><h2>Checklist de la unidad</h2></div>
+    <p>Deberías poder explicar cada punto en dos frases, sin leer:</p>
+    <ul class="checklist">
+      <li>Qué es una cualificación y en qué se diferencia de una unidad de competencia.</li>
+      <li>Qué es un módulo formativo y qué es una unidad formativa.</li>
+      <li>Los tres catálogos y para qué sirve cada uno.</li>
+      <li>Los cinco niveles de cualificación, con una frase por nivel.</li>
+      <li>Los cinco grados de oferta (A–E) y qué acredita cada uno.</li>
+      <li>Qué títulos expide el sistema educativo y cuáles la administración laboral.</li>
+      <li>Diferencia entre formación de oferta y de demanda, con quién paga cada una.</li>
+      <li>Qué elementos hacen que una alternancia sea «formativa» y no solo un contrato.</li>
+    </ul>
+  </section>
+
+  <section id="seguir">
+    <div class="section-header"><span class="section-num">→</span><h2>Para seguir</h2></div>
+    <ul>
+      <li><a href="modulo_MF1442_3.html">Ficha del módulo</a>: autoevaluación de la UD 1 (10 preguntas) e ideas clave.</li>
+      <li><a href="teoria_MF1442_3_UD2.html">Teoría de la UD 2</a>: certificados de profesionalidad, estructura y vías de adquisición.</li>
+      <li><a href="teoria_MF1442_3_UD3.html">Teoría de la UD 3</a>: cómo se convierte todo esto en una programación didáctica.</li>
+      <li><a href="certificado_SSCE0110.html">El certificado SSCE0110</a> y <a href="formador_RD659_2023.html">requisitos del formador</a>: el marco vigente aplicado a tu caso.</li>
+    </ul>
+    <div class="callout warn">
+      <strong>Material de estudio propio</strong>
+      <p>Esta página usa el índice del temario como mapa, pero no reproduce el manual ni los documentos del centro. Las normas citadas se contrastan con el BOE; si hay discrepancia con la convocatoria de tu centro, prevalece la convocatoria.</p>
+    </div>
+    <p class="small">Fuentes de contraste: LO 3/2022 (ordenación e integración de la FP); RD 659/2023 (desarrollo); RD 1128/2003 (Catálogo Nacional de Cualificaciones); RD 34/2008 (certificados, anexo IV vigente); Orden ESS/1897/2013; RD 1697/2011 y RD 625/2013 (SSCE0110); RD 86/2026 (SSC_C_017_5B). Última revisión: 02/12/2026 · Aj Fonts · Andalucía.</p>
+  </section>
+
+  <footer class="module-footer">
+    <a href="modulo_MF1442_3.html">← Ficha del MF1442_3</a>
+    <a href="teoria_MF1442_3_UD2.html">UD 2 →</a>
+    <a href="modulos_SSCE0110.html">Índice de módulos</a>
+    <a href="index.html">Inicio</a>
+  </footer>
+</main>
+</body>
+</html>
+

@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UD 2 · Certificados de profesionalidad · MF1442_3</title>
+<meta name="description" content="Teoría desarrollada de la Unidad Didáctica 2 del MF1442_3: qué acredita un certificado de profesionalidad, su estructura (perfil profesional, formación, prescripciones), vías de adquisición y programación didáctica vinculada.">
+<meta name="author" content="Aj Fonts">
+<meta name="theme-color" content="#2563eb">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M6 13l10-4.2L26 13l-10 4.2z' fill='%23fff'/%3E%3Cpath d='M10.6 16v4.4c0 1.8 2.4 3 5.4 3s5.4-1.2 5.4-3V16' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #fafbfc;
+    --surface: #ffffff;
+    --surface-2: #f4f6f8;
+    --border: #e4e8ec;
+    --text: #1a2332;
+    --text-soft: #5a6676;
+    --text-muted: #8a94a3;
+    --accent: #2563eb;
+    --accent-soft: #dbeafe;
+    --accent-hover: #1d4ed8;
+    --success: #059669;
+    --success-soft: #d1fae5;
+    --warning: #d97706;
+    --warning-soft: #fef3c7;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: "SF Mono", Monaco, Consolas, "Courier New", monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+
+  body {
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+  code {
+    font-family: var(--mono);
+    font-size: 0.88em;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1px 5px;
+  }
+
+  /* ---------- NAV LATERAL ---------- */
+  .nav {
+    position: fixed;
+    top: 0; left: 0;
+    width: 260px;
+    height: 100vh;
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    padding: 22px 16px;
+    overflow-y: auto;
+    z-index: 100;
+  }
+
+  .nav-brand {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .nav-title { font-size: 17px; font-weight: 700; line-height: 1.3; margin-bottom: 6px; }
+  .nav-hours { font-size: 12px; color: var(--text-muted); margin-bottom: 18px; }
+  .nav-list { list-style: none; }
+
+  .nav-list a {
+    display: flex;
+    gap: 9px;
+    padding: 7px 9px;
+    color: var(--text-soft);
+    text-decoration: none;
+    font-size: 13px;
+    line-height: 1.4;
+    border-radius: var(--radius-sm);
+    transition: background 0.15s, color 0.15s;
+    margin-bottom: 2px;
+  }
+
+  .nav-list a:hover { background: var(--surface-2); color: var(--text); }
+  .nav-list a .num { font-family: var(--mono); font-size: 11px; color: var(--text-muted); min-width: 26px; }
+  .nav-list a.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .nav-list a.active .num { color: var(--accent); }
+  .nav-sep { margin: 14px 0 10px; border-top: 1px solid var(--border); }
+
+  /* ---------- MAIN ---------- */
+  .main { margin-left: 260px; padding: 42px 48px 64px; max-width: 1080px; }
+
+  .mobile-bar { display: none; }
+
+  .hero {
+    background: linear-gradient(135deg, #eff6ff 0%, #fafbfc 100%);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 34px;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 99px;
+    margin-bottom: 12px;
+  }
+
+  .hero h1 { font-size: 28px; line-height: 1.2; margin-bottom: 10px; letter-spacing: -0.3px; }
+  .hero .lead { font-size: 16px; color: var(--text-soft); max-width: 72ch; }
+  .hero-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+
+  .hero-meta span {
+    font-size: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 4px 10px;
+    color: var(--text-soft);
+  }
+
+  section { margin-bottom: 44px; scroll-margin-top: 20px; }
+
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border);
+    margin-bottom: 16px;
+  }
+
+  .section-num { font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--accent); }
+  h2 { font-size: 21px; line-height: 1.3; }
+  h3 { font-size: 16px; font-weight: 700; margin: 22px 0 8px; }
+
+  p { margin-bottom: 12px; color: var(--text-soft); }
+  p strong, li strong { color: var(--text); }
+  ul, ol { margin: 8px 0 14px 22px; color: var(--text-soft); }
+  li { margin-bottom: 6px; }
+
+  /* ---------- TABLAS ---------- */
+  .tabla-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); margin: 14px 0 18px; background: var(--surface); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+
+  th, td { padding: 10px 13px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+  th { background: var(--surface-2); font-size: 11px; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; color: var(--text-muted); }
+  tbody tr:last-child td { border-bottom: none; }
+  td code { font-size: 12px; }
+
+  /* ---------- AVISOS ---------- */
+  .callout {
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    background: var(--surface);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    margin: 16px 0;
+  }
+
+  .callout strong { display: block; margin-bottom: 4px; }
+  .callout p { margin: 0; font-size: 14px; }
+  .callout p + p { margin-top: 8px; }
+  .callout.info { border-left-color: var(--accent); background: var(--accent-soft); }
+  .callout.ok { border-left-color: var(--success); background: var(--success-soft); }
+  .callout.warn { border-left-color: var(--warning); background: var(--warning-soft); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-soft); }
+
+  /* ---------- CAJAS DE EJEMPLO ---------- */
+  .ejemplo {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 16px 0;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .ejemplo-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--success);
+    background: var(--success-soft);
+    border-radius: 99px;
+    padding: 3px 9px;
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+
+  .ejemplo p { margin-bottom: 8px; font-size: 14px; }
+  .ejemplo p:last-child { margin-bottom: 0; }
+  .ejemplo .mal, .ejemplo .bien { display: block; font-size: 14px; margin: 6px 0; }
+  .ejemplo .mal { color: var(--danger); }
+  .ejemplo .bien { color: var(--success); }
+
+  /* ---------- DOS COLUMNAS ---------- */
+  .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 14px 0; }
+  .dos > div { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; }
+  .dos h4 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted); margin-bottom: 8px; }
+  .dos ul { margin: 0 0 0 18px; font-size: 14px; }
+
+  /* ---------- CHECKLIST ---------- */
+  .checklist { list-style: none; margin: 12px 0 0; }
+  .checklist li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 10px 14px;
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+
+  .checklist li::before {
+    content: "✓";
+    color: var(--success);
+    font-weight: 700;
+    flex: none;
+  }
+
+  /* ---------- PIE ---------- */
+  .module-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--border);
+    padding: 22px 0 8px;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+
+  .module-footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .module-footer a:hover { text-decoration: underline; }
+  .small { font-size: 13px; color: var(--text-muted); }
+
+  @media (max-width: 980px) {
+    .nav {
+      position: static;
+      width: auto;
+      height: auto;
+      border-right: none;
+      border-bottom: 1px solid var(--border);
+      padding: 16px 18px;
+    }
+    .nav-list { display: flex; flex-wrap: wrap; gap: 4px; }
+    .nav-list a { padding: 6px 10px; background: var(--surface-2); font-size: 12px; }
+    .nav-sep { display: none; }
+    .main { margin-left: 0; padding: 26px 18px 48px; }
+    .dos { grid-template-columns: 1fr; }
+    .hero { padding: 24px 22px; }
+    .hero h1 { font-size: 23px; }
+  }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Índice de la unidad">
+  <div class="nav-brand">MF1442_3 · Unidad 2</div>
+  <div class="nav-title">Certificados de Profesionalidad</div>
+  <div class="nav-hours">14 h orientativas · capacidades C1 y C2</div>
+  <ul class="nav-list">
+    <li><a href="#objetivos"><span class="num">00</span>Qué vas a saber hacer</a></li>
+    <li><a href="#s21"><span class="num">2.1</span>Qué es y cómo se estructura</a></li>
+    <li><a href="#perfil"><span class="num">↳</span>Perfil profesional</a></li>
+    <li><a href="#formacion"><span class="num">↳</span>Formación del certificado</a></li>
+    <li><a href="#prescripciones"><span class="num">↳</span>Prescripciones</a></li>
+    <li><a href="#vias"><span class="num">↳</span>Vías de adquisición</a></li>
+    <li><a href="#s22"><span class="num">2.2</span>Programación vinculada</a></li>
+    <li class="nav-sep" aria-hidden="true"></li>
+    <li><a href="#ejemplo"><span class="num">≡</span>El SSCE0110 en la práctica</a></li>
+    <li><a href="#checklist"><span class="num">✓</span>Checklist</a></li>
+    <li><a href="#seguir"><span class="num">→</span>Para seguir</a></li>
+    <li><a href="modulo_MF1442_3.html"><span class="num">↗</span>Ficha del módulo</a></li>
+  </ul>
+</nav>
+
+<main class="main">
+  <div class="hero">
+    <span class="hero-tag">UD 2 · Teoría desarrollada</span>
+    <h1>Certificados de profesionalidad</h1>
+    <p class="lead">La unidad que explica el documento con el que se acredita oficialmente lo que una persona sabe hacer. Aquí verás su anatomía por dentro —perfil, formación y prescripciones—, cómo se obtiene y qué cambia cuando programas una acción formativa que lleva a un certificado.</p>
+    <div class="hero-meta">
+      <span>14 h orientativas</span>
+      <span>Epígrafes 2.1 → 2.2</span>
+      <span>Capacidades C1 y C2</span>
+      <span>Material de estudio propio</span>
+    </div>
+  </div>
+
+  <section id="objetivos">
+    <div class="section-header"><span class="section-num">00</span><h2>Qué vas a saber hacer al terminar</h2></div>
+    <ul>
+      <li><strong>Explicar</strong> qué acredita un certificado y qué no, sin confundirlo con un título académico.</li>
+      <li><strong>Leer</strong> un certificado del BOE y localizar en un minuto su perfil profesional, sus módulos y sus prescripciones.</li>
+      <li><strong>Describir</strong> las tres vías de adquisición y cuándo se combina más de una.</li>
+      <li><strong>Distinguir</strong> programar «un curso» de programar «la formación de un certificado», y saber qué obliga cada caso.</li>
+      <li><strong>Detectar</strong> errores de vigencia: el manual es de 2011 y hoy el marco es la LO 3/2022 con el RD 659/2023.</li>
+    </ul>
+    <div class="callout info">
+      <strong>La idea que ordena la unidad</strong>
+      <p>Un certificado es la <strong>cadena UC → módulo → prescripción</strong>: lo que hay que saber hacer (unidad de competencia), con qué se forma (módulo formativo) y quién puede impartirlo, con qué medios (prescripciones). Si entiendes esa cadena, el resto del documento se lee solo.</p>
+    </div>
+  </section>
+
+  <section id="s21">
+    <div class="section-header"><span class="section-num">2.1</span><h2>Qué es un certificado de profesionalidad y cómo se estructura</h2></div>
+    <p>Un <strong>certificado de profesionalidad</strong> es el documento oficial que acredita que una persona ha adquirido las competencias de una o varias cualificaciones del Catálogo. Lo expide la administración laboral competente (estatal o autonómica) y tiene <strong>validez en todo el territorio nacional</strong>.</p>
+    <p>Es importante tener claro qué es y qué no es: <strong>no es un título académico</strong> (eso son los ciclos), no caduca por sí solo y no habilita para cualquier puesto: acredita las competencias que su perfil recoge, ni más ni menos.</p>
+    <h3>Tres bloques que se leen por separado</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Bloque</th><th>Qué contiene</th><th>Para qué te sirve al programar</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Perfil profesional</strong></td><td>Competencia general, unidades de competencia y entorno ocupacional</td><td>De aquí salen los objetivos y los criterios de evaluación</td></tr>
+          <tr><td><strong>Formación del certificado</strong></td><td>Módulos formativos y unidades formativas, con duración y contenidos</td><td>De aquí salen los contenidos y la secuencia</td></tr>
+          <tr><td><strong>Prescripciones</strong></td><td>Requisitos de los formadores, espacios, instalaciones y equipamiento</td><td>De aquí salen los recursos y quién puede impartirlo</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout info">
+      <strong>Cómo se lee en dos minutos</strong>
+      <p>Uno: busca el <strong>perfil profesional</strong> y lee la competencia general. Dos: localiza los <strong>módulos formativos</strong> y su duración (la suma debe cuadrar con el total). Tres: revisa las <strong>prescripciones</strong> de formadores y de espacios. Con eso ya puedes programar sin inventar nada.</p>
+    </div>
+  </section>
+
+  <section id="perfil">
+    <div class="section-header"><span class="section-num">2.1.1</span><h2>El perfil profesional: qué hay que saber hacer</h2></div>
+    <p>El perfil profesional describe el trabajo, no la formación. Se compone de la <strong>competencia general</strong>, las <strong>unidades de competencia</strong> y el <strong>entorno ocupacional</strong> (sectores, ocupaciones y medios de producción). Es la parte que responde a «qué se espera de esta persona en un puesto real».</p>
+    <h3>Anatomía de una unidad de competencia</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Elemento</th><th>Qué describe</th><th>Ejemplo de uso al programar</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Realizaciones profesionales</strong></td><td>Qué hace la persona y con qué resultado</td><td>Inspiran las actividades y los productos que pides</td></tr>
+          <tr><td><strong>Criterios de realización</strong></td><td>Cómo se sabe que está bien hecho</td><td>Son la materia prima de los indicadores de logro</td></tr>
+          <tr><td><strong>Contexto profesional</strong></td><td>Sector, ocupaciones, medios e información que se maneja</td><td>Ayuda a elegir casos y ejemplos realistas</td></tr>
+          <tr><td><strong>Nivel de cualificación</strong></td><td>Autonomía y complejidad esperables</td><td>Marca el techo de exigencia de los objetivos</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Cómo se conecta con tu entrega</span>
+      <p>Si una unidad de competencia exige «supervisar» o «coordinar», un objetivo que solo pida «identificar» se queda corto. El nivel y los criterios de realización son el <strong>listón</strong> que debe cumplir tu programación: ni por debajo (fácil) ni por encima (irreal).</p>
+    </div>
+    <div class="callout danger">
+      <strong>Error típico</strong>
+      <p>Copiar literalmente las realizaciones profesionales como objetivos del curso. Sirven de referencia, pero el objetivo se redacta para el alumnado de tu acción, con verbo observable, contenido y criterio de logro.</p>
+    </div>
+  </section>
+
+  <section id="formacion">
+    <div class="section-header"><span class="section-num">2.1.2</span><h2>La formación del certificado: del perfil a los módulos</h2></div>
+    <p>La parte formativa convierte el perfil en algo enseñable. La regla general es simple: <strong>a cada unidad de competencia le corresponde un módulo formativo</strong>, y el módulo puede dividirse en <strong>unidades formativas</strong> cuando interesa acreditar por partes o adaptar la duración.</p>
+    <h3>Qué especifica cada módulo</h3>
+    <ul>
+      <li><strong>Denominación y código</strong> (MF + número de cualificación, con nivel).</li>
+      <li><strong>Resultados de aprendizaje</strong>: qué debe saber hacer el alumnado al terminar.</li>
+      <li><strong>Criterios de evaluación</strong>: cómo se comprueba cada resultado.</li>
+      <li><strong>Contenidos</strong>: agrupados por capacidades y por temas.</li>
+      <li><strong>Duración</strong> y, cuando corresponde, reparto en unidades formativas.</li>
+      <li><strong>Requisitos de acceso</strong> y orientaciones para la evaluación o la teleformación.</li>
+    </ul>
+    <p>La cadena que se estudia de memoria es <strong>UC → RA → CE</strong>: cada unidad de competencia se desglosa en resultados de aprendizaje y cada resultado, en criterios de evaluación. Es la misma lógica de la UD 3, vista desde la norma en lugar de desde el aula.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Dos ejemplos de tu certificado</span>
+      <p><strong>Un módulo completo:</strong> el MF1442_3 tiene 60 h y cuatro unidades de contenido, sin subdivisión.</p>
+      <p><strong>Un módulo dividido:</strong> el MF1444_3 (100 h) se reparte en dos unidades formativas: UF1645 (70 h, impartición) y UF1646 (30 h, tutorización). Eso permite acreditar la parte que falte.</p>
+    </div>
+    <h3>El módulo de prácticas</h3>
+    <p>Los certificados incluyen un <strong>módulo de prácticas profesionales no laborales</strong> (MP). No es una relación laboral, tiene una duración fija en el propio certificado (en el SSCE0110, <strong>40 h</strong>) y puede eximirse si se acredita experiencia relacionada. En la programación aparece como bloque propio, con sus propios objetivos y evidencias.</p>
+    <div class="callout warn">
+      <strong>Ojo con las horas</strong>
+      <p>La suma de módulos más prácticas debe coincidir con la duración total del certificado (en el SSCE0110, 340 + 40 = <strong>380 h</strong>). Si tu programación no cuadra, el revisor lo verá en la primera página.</p>
+    </div>
+  </section>
+
+  <section id="prescripciones">
+    <div class="section-header"><span class="section-num">2.1.3</span><h2>Las prescripciones: quién puede impartirlo y con qué medios</h2></div>
+    <p>El tercer bloque son las <strong>prescripciones</strong>, y son la parte que más se ignora al programar. Fijan dos cosas: quién puede dar la formación y en qué condiciones materiales.</p>
+    <h3>Prescripciones de formadores</h3>
+    <p>Se exigen dos cosas a la vez, y no se puede compensar una con la otra:</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Requisito</th><th>Qué significa</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Titulación</strong></td><td>Titulación universitaria o equivalente del ámbito (o, según el módulo, titulación técnica específica)</td></tr>
+          <tr><td><strong>Experiencia profesional</strong></td><td>Al menos un año en el ámbito de la unidad de competencia que se imparte</td></tr>
+          <tr><td><strong>Competencia docente</strong></td><td>Certificado de docencia (SSCE0110 o el anterior de Formador Ocupacional), o una de las exenciones previstas</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <strong>Marco vigente</strong>
+      <p>La competencia docente se rige hoy por el <strong>art. 168 del RD 659/2023</strong> (modificado por el RD 658/2024), con el certificado de habilitación <strong>SSC_C_017_5B</strong> (RD 86/2026) al que equivale el SSCE0110. El detalle, con las tres vías y las exenciones, está en <a href="formador_RD659_2023.html">Requisitos del formador</a>.</p>
+    </div>
+    <h3>Prescripciones de espacios, instalaciones y equipamiento</h3>
+    <ul>
+      <li>Se enumeran los <strong>espacios mínimos</strong> (aula, taller, espacios complementarios) sin exigir cerramientos entre ellos.</li>
+      <li>Se detalla el <strong>equipamiento</strong> y se dimensiona para un mínimo de alumnado (habitualmente 15), ampliable si el grupo crece.</li>
+      <li>Deben cumplirse la normativa industrial e higiénico-sanitaria y las <strong>medidas de accesibilidad</strong>; si hay alumnado con discapacidad, se aplican ajustes razonables.</li>
+    </ul>
+    <div class="callout danger">
+      <strong>Error típico</strong>
+      <p>Creer que con el certificado de docencia ya se puede impartir cualquier módulo. Hace falta también la <strong>titulación y la experiencia del ámbito</strong> de esa unidad de competencia. Y en el otro sentido: copiar los espacios del anexo sin comprobar que el aula real los cumple.</p>
+    </div>
+  </section>
+
+  <section id="vias">
+    <div class="section-header"><span class="section-num">2.1.4</span><h2>Cómo se adquiere el certificado</h2></div>
+    <p>Hay tres caminos, y ninguno es automático: todos exigen demostrar las competencias con evidencias.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Vía</th><th>Cómo funciona</th><th>Qué obtienes</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Formativa</strong></td><td>Superar todos los módulos del certificado y el módulo de prácticas</td><td>El certificado completo</td></tr>
+          <tr><td><strong>Acreditación de competencias</strong></td><td>Demostrar por experiencia laboral o formación no formal, mediante el procedimiento de reconocimiento y acreditación</td><td>Acreditación de una o varias unidades de competencia</td></tr>
+          <tr><td><strong>Mixta</strong></td><td>Combinar unidades acreditadas por experiencia con la formación de los módulos que falten</td><td>El certificado completo cuando se cierran todas las UC</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>La acreditación parcial acumulable</h3>
+    <p>Cada módulo o unidad formativa superada se acredita y se acumula. Eso permite tres cosas muy prácticas: entrar y salir del itinerario, completar el certificado por partes y reutilizar lo acreditado si más adelante se cursa otro certificado con módulos comunes.</p>
+    <div class="callout ok">
+      <strong>Puente con el sistema educativo</strong>
+      <p>Acreditar una unidad de competencia a través de módulos profesionales de un título de FP <strong>exime</strong> de cursar el módulo formativo asociado del certificado. Es la correspondencia que hace que años de estudio no se pierdan al cambiar de vía.</p>
+    </div>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Caso real</span>
+      <p>Una persona con años de experiencia dando clase puede acudir al procedimiento de acreditación y demostrar la UC1442_3 con un portfolio de programaciones y una prueba. Si acredita todas las UC, obtiene el certificado sin cursarlo entero; si acredita tres, cursa los módulos que faltan por la vía formativa.</p>
+    </div>
+  </section>
+
+  <section id="s22">
+    <div class="section-header"><span class="section-num">2.2</span><h2>Programación didáctica vinculada a certificación profesional</h2></div>
+    <p>Programar la formación de un certificado no es programar «un curso». Cuando la acción formativa lleva a una acreditación oficial, la programación deja de ser una decisión personal y pasa a ser una <strong>obligación documentada</strong>: debe cubrir exactamente lo que la norma exige, y debe poder demostrarse.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th></th><th>Acción formativa no vinculada</th><th>Formación de un certificado</th></tr></thead>
+        <tbody>
+          <tr><td>Contenidos</td><td>Los elige el centro según la necesidad</td><td>Los fija el módulo formativo del certificado</td></tr>
+          <tr><td>Objetivos</td><td>Libres, dentro del encargo</td><td>Derivados de los resultados de aprendizaje y criterios de evaluación</td></tr>
+          <tr><td>Estructura</td><td>La que pida el cliente o el centro</td><td>La del modelo oficial de programación</td></tr>
+          <tr><td>Prácticas</td><td>Opcionales</td><td>Módulo de prácticas obligatorio (con posibilidad de exención)</td></tr>
+          <tr><td>Acreditación</td><td>Diploma o certificado de asistencia</td><td>Acreditación de unidades de competencia</td></tr>
+          <tr><td>Evaluación</td><td>Criterios propios</td><td>Criterios de evaluación del módulo, con evidencias registradas</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Qué decides tú y qué viene dado</h3>
+    <div class="dos">
+      <div>
+        <h4>Viene dado</h4>
+        <ul>
+          <li>Denominación, código y duración del módulo</li>
+          <li>Resultados de aprendizaje y criterios</li>
+          <li>Contenidos mínimos</li>
+          <li>Prescripciones de formadores y medios</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Decides tú</h4>
+        <ul>
+          <li>Metodología y actividades</li>
+          <li>Instrumentos y ponderaciones (dentro de los criterios)</li>
+          <li>Secuencia y reparto por sesiones</li>
+          <li>Recursos concretos y ejemplos</li>
+        </ul>
+      </div>
+    </div>
+    <p>La herramienta que hace esto verificable es una <strong>matriz de trazabilidad</strong>: una tabla donde cada criterio de evaluación aparece vinculado a la actividad que lo trabaja y al instrumento que lo recoge. Si una fila queda vacía, tienes un criterio sin evaluar.</p>
+    <div class="callout info">
+      <strong>Modelo y apartados</strong>
+      <p>Para certificados, el modelo de programación viene marcado por la norma (Orden ESS/1897/2013 y las prescripciones del real decreto del certificado). En el repositorio tienes la plantilla con los <strong>15 apartados</strong> ya maquetada: <a href="MF1442_3/maquetacion_MF1442_3.pdf">maquetación de la programación</a>.</p>
+    </div>
+    <div class="callout danger">
+      <strong>Error típico</strong>
+      <p>Entregar una programación «libre» —bonita, coherente y muy personal— que no cubre todos los criterios de evaluación del módulo. Es el fallo más grave posible: la acción formativa no podría acreditar el certificado.</p>
+    </div>
+  </section>
+
+  <section id="ejemplo">
+    <div class="section-header"><span class="section-num">≡</span><h2>El SSCE0110 en la práctica</h2></div>
+    <p>Todo lo anterior se ve mejor en tu propio certificado. Estos son los datos que deberías manejar de memoria:</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Módulo</th><th>Horas</th><th>Unidad de competencia</th></tr></thead>
+        <tbody>
+          <tr><td>MF1442_3 · Programación didáctica</td><td>60</td><td>UC1442_3</td></tr>
+          <tr><td>MF1443_3 · Materiales, medios y recursos</td><td>90</td><td>UC1443_3</td></tr>
+          <tr><td>MF1444_3 · Impartición y tutorización (UF1645 + UF1646)</td><td>100</td><td>UC1444_3</td></tr>
+          <tr><td>MF1445_3 · Evaluación del aprendizaje</td><td>60</td><td>UC1445_3</td></tr>
+          <tr><td>MF1446_3 · Orientación laboral y calidad</td><td>30</td><td>UC1446_3</td></tr>
+          <tr><td>MP0353 · Prácticas profesionales no laborales</td><td>40</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><strong>Nivel 3</strong> del Catálogo y, en el marco de la LO 3/2022, <strong>grado C</strong> (certificado profesional).</li>
+      <li><strong>380 h</strong> en total: 340 de formación + 40 de prácticas.</li>
+      <li><strong>Competencia docente</strong> acreditable con este certificado; las prescripciones de formadores y de espacios están en el anexo del real decreto del certificado.</li>
+    </ul>
+    <div class="callout warn">
+      <strong>Contrasta antes de entregar</strong>
+      <p>Las duraciones y requisitos de tu acción concreta los fija la convocatoria del centro. El certificado marca el suelo; la convocatoria, las condiciones reales.</p>
+    </div>
+    <p class="small">Detalle completo en <a href="certificado_SSCE0110.html">El certificado SSCE0110</a> y en <a href="formador_RD659_2023.html">Requisitos del formador</a>.</p>
+  </section>
+
+  <section id="checklist">
+    <div class="section-header"><span class="section-num">✓</span><h2>Checklist de la unidad</h2></div>
+    <p>Deberías poder explicarlo sin mirar apuntes:</p>
+    <ul class="checklist">
+      <li>Qué acredita un certificado y en qué se diferencia de un título académico.</li>
+      <li>Los tres bloques del certificado y qué se saca de cada uno.</li>
+      <li>Qué es una unidad de competencia y qué la compone.</li>
+      <li>Cómo se pasa de la UC al módulo y del módulo a la unidad formativa.</li>
+      <li>Las tres prescripciones del formador y por qué no se compensan entre sí.</li>
+      <li>Qué exigen las prescripciones de espacios y equipamiento (mínimo de alumnado, accesibilidad).</li>
+      <li>Las tres vías de adquisición y qué significa acreditación parcial acumulable.</li>
+      <li>Qué cambia al programar la formación de un certificado frente a un curso libre.</li>
+    </ul>
+  </section>
+
+  <section id="seguir">
+    <div class="section-header"><span class="section-num">→</span><h2>Para seguir</h2></div>
+    <ul>
+      <li><a href="modulo_MF1442_3.html">Ficha del módulo</a>: autoevaluación de la UD 2 (10 preguntas).</li>
+      <li><a href="teoria_MF1442_3_UD1.html">Teoría de la UD 1</a>: el sistema de cualificaciones y los subsistemas de FP.</li>
+      <li><a href="teoria_MF1442_3_UD3.html">Teoría de la UD 3</a>: la programación didáctica paso a paso.</li>
+      <li><a href="certificado_SSCE0110.html">El certificado SSCE0110</a>: perfil, módulos, espacios y vías de obtención.</li>
+    </ul>
+    <div class="callout warn">
+      <strong>Material de estudio propio</strong>
+      <p>Desarrollo original de la unidad: usa el índice del temario como mapa, pero no reproduce el manual ni los documentos del centro. Las remisiones normativas se contrastan con el BOE; ante cualquier discrepancia con la convocatoria, prevalece la convocatoria.</p>
+    </div>
+    <p class="small">Fuentes de contraste: RD 1697/2011 (BOE-A-2011-20102) y RD 625/2013 (SSCE0110); RD 34/2008, con el anexo IV de prescripciones de formadores vigente; Orden ESS/1897/2013; LO 3/2022 y RD 659/2023 (marco actual); RD 658/2024; RD 86/2026 (SSC_C_017_5B). Última revisión: 02/12/2026 · Aj Fonts · Andalucía.</p>
+  </section>
+
+  <footer class="module-footer">
+    <a href="modulo_MF1442_3.html">← Ficha del MF1442_3</a>
+    <a href="teoria_MF1442_3_UD1.html">← UD 1</a>
+    <a href="teoria_MF1442_3_UD3.html">UD 3 →</a>
+    <a href="index.html">Inicio</a>
+  </footer>
+</main>
+</body>
+</html>
+
