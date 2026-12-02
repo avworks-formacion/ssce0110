@@ -36,6 +36,9 @@ book-attachment-*.pdf
 *.epub
 
 # Material didáctico entregado por el centro (docencia ajena)
+# Ojo con el nombre, que se parecen: la del centro es «Diapositivas UA2 MF1442.pdf»
+# (con espacios y sin _3). Las mías —diapositivas_UA2_MF1442_3.pdf/.pptx y
+# presentacion_demo_MF1442_3.*— sí se versionan y sí se publican.
 /MF1442_3/Diapositivas UA2 MF1442.pdf
 
 # Datos privados: logística personal, del centro o del alumnado
