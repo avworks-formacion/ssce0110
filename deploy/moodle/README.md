@@ -94,17 +94,35 @@ git clone https://github.com/avworks-formacion/ssce0110.git /opt/moodle
 cd /opt/moodle/deploy/moodle
 
 make preflight                              # red, RAM, swap, puertos, disco
-make provision DOMAIN=aula.dominio-propio.example       # clona código, genera .env.prod, instala
+make provision                              # sin dominio: usa <IP>.sslip.io
 ```
 
-Sin dominio propio todavía: `make provision` usa **`<IP>.sslip.io`**, que resuelve a
-la IP y permite que Caddy emita un certificado real (mismo truco que Komanda).
+Sin dominio propio todavía: `make provision` usa **`<IP>.sslip.io`** (en este servidor,
+`2.31.142.141.sslip.io`), que resuelve a la IP y permite que Caddy emita un
+certificado real sin tocar el DNS. Es el mismo truco que ya usa Komanda.
+
+Cuando tengas el dominio definitivo para este tipo de material:
+
+```bash
+make provision DOMAIN=aula.tudominio.tld     # si aún no existe .env.prod
+# o, si ya está desplegado: editar MOODLE_DOMAIN y MOODLE_WWWROOT en infra/.env.prod
+make restart                                 # recrea web/cron con el nuevo wwwroot
+# y actualizar el bloque de Caddy (AULA.DOMINIO.TLD) + --force-recreate caddy
+```
+
+`wwwroot` se inyecta desde `.env.prod` en cada arranque (`infra/config-local.php`),
+así que **no hay que tocar la base de datos**. Lo único que puede quedar apuntando al
+dominio viejo son enlaces absolutos escritos a mano dentro de cursos o SCORM.
+
 
 `provision` imprime **una sola vez** la contraseña de `admin`. Queda en
 `infra/.env.prod` (permisos 600). Si se pierde: `rm infra/.env.prod` y repetir
 (regenera secretos, pero **no** reinstala Moodle: `config.php` manda).
 
 ### DNS
+
+Con dominio propio (cuando lo haya), un registro **A** — y **AAAA** si usas IPv6 —
+apuntando al servidor. Sin dominio, `sslip.io` ya resuelve y **no hay que crear nada**:
 
 ```
 A     aula   2.31.142.141
@@ -117,13 +135,14 @@ peticiones a 100 s, y eso rompe SCORM, vídeos y restauraciones.
 ## 4. El borde: Caddy de Komanda
 
 1. Añade el bloque de `Caddyfile.moodle` al Caddyfile de Komanda
-   (`/opt/komanda/infra/Caddyfile`) con el dominio real.
+   (`/opt/komanda/infra/Caddyfile`), sustituyendo `AULA.DOMINIO.TLD` por el dominio
+   real o por `2.31.142.141.sslip.io`.
 2. Caddy **no recarga solo** un Caddyfile montado: hay que recrearlo.
 
 ```bash
 cd /opt/komanda/infra
 docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --force-recreate caddy
-curl -sI https://aula.dominio-propio.example | head -1     # 200/302 esperado
+curl -sI https://2.31.142.141.sslip.io | head -1     # 200/302 esperado
 ```
 
 ## 5. Operación

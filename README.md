@@ -396,8 +396,8 @@ con Jekyll.
 3. **Por qué el repositorio vive en una organización.** GitHub Pages aplica el dominio propio del *site de
    usuario* a todos los project sites de esa cuenta
    ([documentación oficial](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages)).
-   Publicado desde la cuenta personal, este repositorio heredaba `dominio-propio.example` y quedaba redirigido a
-   `dominio-propio.example/ssce0110/`, una ruta que no existe: el curso se quedaba sin URL. Se trasladó a la organización
+   Publicado desde la cuenta personal, este repositorio heredaba ese dominio y quedaba redirigido a una ruta
+   `/ssce0110/` que no existe: el curso se quedaba sin URL. Se trasladó a la organización
    `avworks-formacion`, que no tiene dominio propio, y así la URL es la de GitHub. Si algún día se quiere un
    dominio propio, basta con añadir un `CNAME` en la raíz del repositorio y apuntar el DNS a Pages.
 4. **Material de terceros y datos privados, fuera.** El repositorio es público, así que nunca se versiona (ni,

@@ -1,13 +1,17 @@
 # Bloque para el Caddyfile de Komanda (/opt/komanda/infra/Caddyfile).
-# Sustituye el dominio y recarga con:
+# Sustituye AULA.DOMINIO.TLD por el dominio del aula y recarga:
 #   cd /opt/komanda/infra && docker compose -f docker-compose.prod.yml \
 #     --env-file .env.prod up -d --force-recreate caddy
+#
+# SIN DOMINIO TODAVÍA: usa el mismo truco que Komanda, <IP>.sslip.io
+#   (resuelve a la IP del servidor y Caddy emite certificado real, sin DNS):
+#       AULA.DOMINIO.TLD  ->  2.31.142.141.sslip.io
 #
 # `moodle-web` es el ALIAS del contenedor de Moodle en la red del proxy.
 # No lo cambies por `web`: ese nombre ya es de Komanda y el DNS de Docker
 # devolvería dos IPs (repartiría Moodle y Next.js al azar).
 
-aula.dominio-propio.example {
+AULA.DOMINIO.TLD {
 	encode zstd gzip
 
 	# Moodle sube SCORM, backups de curso y vídeos
