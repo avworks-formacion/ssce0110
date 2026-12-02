@@ -46,6 +46,12 @@ book-attachment-*.pdf
 /MF1442_3/*.jpeg
 /MF1442_3/*.png
 
+# Infraestructura Moodle (deploy/moodle): secretos, código clonado y backups
+# El compose, los snippets de proxy y el runbook SÍ se versionan (no tienen secretos).
+/deploy/moodle/.env
+/deploy/moodle/moodle/
+/deploy/moodle/backups/
+
 # Datos privados: logística personal, del centro o del alumnado
 /TXT.txt
 /TXT*.txt

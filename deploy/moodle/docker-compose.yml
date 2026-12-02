@@ -1,0 +1,116 @@
+# Moodle 5.3 LTS en Docker, conviviendo con otros proyectos en el mismo VPS.
+#
+# Principios:
+#   - Un subdominio propio (aula.dominio.tld) y un puerto local (127.0.0.1:8080).
+#   - El proxy inverso del host (Caddy/Nginx/Traefik) termina el TLS.
+#   - Nada de la base de datos ni de Redis expuesto a Internet.
+#   - Límites de memoria por contenedor para no ahogar a los vecinos.
+#
+# Uso:
+#   cp .env.example .env    # y rellenar
+#   ./install.sh            # clona el código, instala y arranca
+
+name: moodle
+
+x-moodle: &moodle
+  image: moodlehq/moodle-php-apache:8.4-bookworm
+  restart: unless-stopped
+  volumes:
+    - ./moodle:/var/www/html
+    - moodledata:/var/www/moodledata
+    - ./php/zz-moodle.ini:/usr/local/etc/php/conf.d/zz-moodle.ini:ro
+  environment:
+    TZ: ${TZ:-Europe/Madrid}
+    MOODLE_WWWROOT: ${MOODLE_WWWROOT}
+    SMTP_HOSTS: ${SMTP_HOSTS:-}
+    SMTP_USER: ${SMTP_USER:-}
+    SMTP_PASS: ${SMTP_PASS:-}
+    SMTP_SECURE: ${SMTP_SECURE:-tls}
+    MAIL_NOREPLY: ${MAIL_NOREPLY:-}
+  logging: &log
+    driver: json-file
+    options:
+      max-size: "10m"
+      max-file: "3"
+
+services:
+  db:
+    image: mariadb:11.4
+    restart: unless-stopped
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --innodb-buffer-pool-size=768M
+      - --innodb-log-file-size=256M
+      - --innodb-flush-log-at-trx-commit=2
+      - --max-connections=150
+      - --table-open-cache=2000
+      - --skip-name-resolve
+    environment:
+      MARIADB_DATABASE: ${DB_NAME}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      TZ: ${TZ:-Europe/Madrid}
+    volumes:
+      - dbdata:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    mem_limit: 1200m
+    logging: *log
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    # Sin persistencia: es caché y sesiones, se puede perder. Se recrea solo.
+    command:
+      - redis-server
+      - --save
+      - ""
+      - --appendonly
+      - "no"
+      - --maxmemory
+      - 256mb
+      - --maxmemory-policy
+      - allkeys-lru
+    mem_limit: 320m
+    logging: *log
+
+  moodle:
+    <<: *moodle
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    ports:
+      # Solo en loopback: el exterior entra por el proxy del host.
+      - "127.0.0.1:${MOODLE_HTTP_PORT:-8080}:80"
+    mem_limit: ${MOODLE_MEM_LIMIT:-1536m}
+    healthcheck:
+      test: ["CMD-SHELL", "php -r 'exit(@fsockopen(\"127.0.0.1\",80)?0:1);'"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 90s
+
+  cron:
+    <<: *moodle
+    depends_on:
+      moodle:
+        condition: service_started
+    # El cron es obligatorio en Moodle: correo, insignias, informes, backups internos.
+    command:
+      - sh
+      - -c
+      - 'while true; do php /var/www/html/admin/cli/cron.php || true; sleep 60; done'
+    mem_limit: 512m
+
+volumes:
+  moodledata:
+    name: moodle_moodledata
+  dbdata:
+    name: moodle_dbdata

@@ -1,0 +1,28 @@
+# Añadir este bloque AL FINAL del Caddyfile que ya usas para los otros proyectos.
+# Caddy pide el certificado solo (Let's Encrypt) en cuanto el DNS apunte al VPS.
+# Requiere Caddy >= 2.7 por la directiva `request_body`; con versiones anteriores,
+# elimina ese bloque (las subidas las limitará solo PHP).
+
+aula.ejemplo.tld {
+	encode zstd gzip
+
+	# Moodle sube ficheros grandes (SCORM, vídeos, backups de curso)
+	request_body {
+		max_size 2GB
+	}
+
+	reverse_proxy 127.0.0.1:8080 {
+		transport http {
+			read_timeout 300s
+			write_timeout 300s
+		}
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "SAMEORIGIN"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+}
