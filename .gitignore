@@ -13,11 +13,34 @@ node_modules/
 .venv/
 __pycache__/
 
-# Manual comercial del curso (material de terceros: no se versiona)
+# ---------------------------------------------------------------------------
+# MATERIAL DE TERCEROS Y DATOS PRIVADOS · NUNCA SE PUBLICA
+#
+# El repositorio es público y GitHub Pages sirve la rama `main` tal cual: aquí
+# solo entra material propio o documentación oficial publicada por el BOE o la
+# Junta de Andalucía. Nunca libros, manuales ni material de editorial, ni
+# muestras o solucionarios del centro, ni nada con datos personales, del
+# alumnado o del centro.
+#
+# Si algo de esto llega a versionarse: git rm --cached <archivo>, añade la regla
+# aquí y revisa el histórico (un archivo borrado de `main` sigue siendo público
+# en los commits anteriores).
+# ---------------------------------------------------------------------------
+
+# Editorial: manual comercial, solucionarios y muestras del curso
 /MF1442_3 muestra.pdf - sample-9002-ocr.pdf
+/MF1442_3 muestra.pdf - sample-9002.pdf
+*muestra*.pdf
+* sample-*.pdf
+book-attachment-*.pdf
+*.epub
 
-# Solucionario del manual (material de terceros: no se versiona)
-/book-attachment-9222_MF1442_3.pdf
-
-# Diapositivas de la UA 2 entregadas por el centro (material de terceros: no se versiona)
+# Material didáctico entregado por el centro (docencia ajena)
 /MF1442_3/Diapositivas UA2 MF1442.pdf
+
+# Datos privados: logística personal, del centro o del alumnado
+/TXT.txt
+/TXT*.txt
+ssce0110_portfolio*.json
+portfolio_*.json
+backup_*.json

@@ -93,7 +93,6 @@ sin instalación ni servidor, que guarda tu progreso en el navegador y lo export
 | `cspell.config.yaml` · `.markdownlint.json` · `.vscode/settings.json` · `.cspell/` | Configuración del editor | Diccionario español, reglas de markdown ajustadas y exclusiones de Todo Tree: el panel de Problemas de VS Code queda a cero |
 | [`diario_curso_SSCE0110.html`](diario_curso_SSCE0110.html) | Diario del curso | Registro cronológico de sesiones y avances |
 | `CRONOGRAMA CEFI SSCE0110.pdf` | Cronograma oficial del centro | Calendario real de los seis meses: ventanas de cada módulo, PRL, recuperación, prácticas y festivos |
-| [`TXT.txt`](TXT.txt) | Notas de logística | Ruta Sevilla → Almonte, horarios, calendario del centro y gasto de combustible |
 | `ssce0110_juntaAndalucia.pdf` | Documentación oficial | Programa y referencias del certificado (Junta de Andalucía) |
 | `SS-CE0110.pdf` | Ficha oficial | Real Decreto y estructura del certificado |
 | `SS-CE0110_BOE.pdf` | BOE · RD 625/2013 + RD 1697/2011 | Actualiza el Anexo IV (SSCE0110) y fija la tabla de «Prescripción de los formadores» |
@@ -392,8 +391,17 @@ con Jekyll.
    `dominio-propio.example/ssce0110/`, una ruta que no existe: el curso se quedaba sin URL. Se trasladó a la organización
    `avworks-formacion`, que no tiene dominio propio, y así la URL es la de GitHub. Si algún día se quiere un
    dominio propio, basta con añadir un `CNAME` en la raíz del repositorio y apuntar el DNS a Pages.
-4. **Material de terceros fuera.** Lo que está en `.gitignore` (manual comercial, solucionario y diapositivas
-   del centro) no se versiona y, por tanto, no se publica.
+4. **Material de terceros y datos privados, fuera.** El repositorio es público, así que nunca se versiona (ni,
+   por tanto, se publica):
+   - **Editorial**: manual comercial del curso, solucionarios, muestras (`*muestra*.pdf`, `book-attachment-*`,
+     `*.epub`) y cualquier libro o PDF de editorial.
+   - **Documentos del centro** que no sean míos: diapositivas, apuntes o manuales entregados en el aula.
+   - **Datos personales o del alumnado**: logística y rutas propias (`TXT.txt`), direcciones, teléfonos,
+     matrículas o evaluaciones nominales.
+   - **Copias del portfolio** (`ssce0110_portfolio*.json`, `backup_*.json`): llevan notas y evidencias.
+
+   Todo eso está reglado en `.gitignore`. Ojo: borrar un archivo de `main` **no** lo elimina del histórico; si
+   algo privado llega a subirse, hay que reescribir el historial, no basta con `git rm`.
 
 ## Uso local
 
