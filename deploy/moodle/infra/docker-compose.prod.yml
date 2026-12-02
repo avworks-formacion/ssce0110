@@ -1,26 +1,27 @@
-# Moodle 5.3 LTS en Docker, dimensionado para CAX11 (2 vCPU ARM / 4 GB / 40 GB).
+# Moodle 5.3 LTS · producción en el VPS compartido con Komanda.
 #
-# Principios:
-#   - Un subdominio propio (aula.dominio.tld) y un puerto local (127.0.0.1:8080).
-#   - El proxy inverso del host (Caddy/Nginx/Traefik) termina el TLS.
-#   - Nada de la base de datos expuesto a Internet.
-#   - Límites de memoria conservadores: 4 GB se comparten con otros proyectos.
-#   - Sin Redis: en 4 GB es un lujo y la imagen no trae la extensión phpredis.
+# Convenciones tomadas de deploy de Komanda:
+#   · compose en infra/docker-compose.prod.yml, secretos en .env.prod (600, fuera de git)
+#   · NINGÚN servicio publica puertos: el borde es Caddy, que ya escucha en 80/443
+#   · Moodle se une a la red externa del proxy con ALIAS PROPIO (moodle-web),
+#     porque Komanda ya tiene un servicio llamado `web` en esa misma red
+#   · servicio principal llamado `web`, como en Komanda
 #
-# Uso:
-#   ./host-setup.sh         # swap, firewall, IPv6 (una vez, como root)
-#   cp .env.example .env    # y rellenar
-#   ./install.sh            # clona el código, instala y arranca
+# Arranque:  make provision DOMAIN=aula.tudominio.tld   (o make up si ya existe .env.prod)
+# Actualización: make upgrade
 
 name: moodle
 
 x-moodle: &moodle
-  image: moodlehq/moodle-php-apache:8.4-bookworm
+  # Fijar digest para tener rollback real: ver README § Rollback
+  image: ${MOODLE_IMAGE:-moodlehq/moodle-php-apache:8.4-bookworm}
   restart: unless-stopped
   volumes:
-    - ./moodle:/var/www/html
+    - ../src/moodle:/var/www/html
     - moodledata:/var/www/moodledata
     - ./php/zz-moodle.ini:/usr/local/etc/php/conf.d/zz-moodle.ini:ro
+    # Se monta, no se copia: editar y `make up` es suficiente
+    - ./config-local.php:/var/www/html/config-local.php:ro
   environment:
     TZ: ${TZ:-Europe/Madrid}
     MOODLE_WWWROOT: ${MOODLE_WWWROOT}
@@ -29,11 +30,6 @@ x-moodle: &moodle
     SMTP_PASS: ${SMTP_PASS:-}
     SMTP_SECURE: ${SMTP_SECURE:-tls}
     MAIL_NOREPLY: ${MAIL_NOREPLY:-}
-  logging: &log
-    driver: json-file
-    options:
-      max-size: "10m"
-      max-file: "3"
 
 services:
   db:
@@ -42,12 +38,12 @@ services:
     command:
       - --character-set-server=utf8mb4
       - --collation-server=utf8mb4_unicode_ci
-      # 384M: cabe en 4 GB y sigue siendo suficiente para un aula de 30-40 alumnos
-      - --innodb-buffer-pool-size=384M
-      - --innodb-log-file-size=128M
+      # 256M: el VPS es de 4 GB y Komanda ya ocupa su parte
+      - --innodb-buffer-pool-size=256M
+      - --innodb-log-file-size=64M
       - --innodb-flush-log-at-trx-commit=2
-      - --max-connections=100
-      - --table-open-cache=1000
+      - --max-connections=80
+      - --table-open-cache=512
       - --skip-name-resolve
     environment:
       MARIADB_DATABASE: ${DB_NAME}
@@ -62,36 +58,43 @@ services:
       interval: 10s
       timeout: 5s
       retries: 12
-    mem_limit: 768m
-    logging: *log
+    mem_limit: 512m
 
-  moodle:
+  web:
     <<: *moodle
     depends_on:
       db:
         condition: service_healthy
-    ports:
-      # Solo en loopback: el exterior entra por el proxy del host.
-      - "127.0.0.1:${MOODLE_HTTP_PORT:-8080}:80"
-    mem_limit: ${MOODLE_MEM_LIMIT:-1280m}
+    mem_limit: ${MOODLE_MEM_LIMIT:-1024m}
     healthcheck:
       test: ["CMD-SHELL", "php -r 'exit(@fsockopen(\"127.0.0.1\",80)?0:1);'"]
       interval: 30s
       timeout: 5s
       retries: 5
-      start_period: 90s
+      start_period: 120s
+    networks:
+      default: {}
+      proxy:
+        # Alias único en la red de Caddy. NO usar `web`: chocaría con Komanda.
+        aliases:
+          - moodle-web
 
   cron:
     <<: *moodle
     depends_on:
-      moodle:
+      web:
         condition: service_started
-    # El cron es obligatorio en Moodle: correo, insignias, informes, backups internos.
+    # Obligatorio en Moodle: correo, insignias, informes, tareas programadas.
     command:
       - sh
       - -c
       - 'while true; do php /var/www/html/admin/cli/cron.php || true; sleep 60; done'
-    mem_limit: 320m
+    mem_limit: 256m
+
+networks:
+  proxy:
+    external: true
+    name: ${PROXY_NETWORK:-infra_default}
 
 volumes:
   moodledata:

@@ -2,12 +2,12 @@
 /**
  * Ajustes propios del entorno, separados de lo que escribe el instalador.
  *
- * install.sh añade al final de config.php una línea:
+ * Se monta en /var/www/html/config-local.php (ver docker-compose.prod.yml) y se
+ * carga desde el final de config.php, donde scripts/install-moodle.sh añade:
  *     require(__DIR__ . '/config-local.php');
  *
- * Así se puede actualizar Moodle (git checkout) sin que el instalador
- * vuelva a tocar estos valores, y se cambian por entorno (.env) en lugar
- * de editando el fichero a mano.
+ * Al ir montado, editar este fichero + `make restart` es suficiente: sobrevive a
+ * las actualizaciones de Moodle (git checkout) sin que nadie lo pise.
  */
 
 defined('MOODLE_INTERNAL') || die('Acceso directo no permitido');

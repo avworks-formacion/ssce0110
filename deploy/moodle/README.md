@@ -1,215 +1,236 @@
-# Moodle 5.3 LTS en un VPS de Hetzner compartido
+# Moodle 5.3 LTS en el VPS de Komanda
 
-Pila Docker para tener un aula Moodle **conviviendo con otros proyectos** en el
-mismo servidor: subdominio propio, TLS en el proxy del host, base de datos y
-caché sin exponer, límites de memoria por contenedor y copias de seguridad
-fuera del VPS.
+Aula Moodle conviviendo con Komanda en el mismo servidor
+(`CAX11` · 2 vCPU ARM · 4 GB · 40 GB · Falkenstein · `2.31.142.141`).
 
-```
-Internet ──443──> Caddy/Nginx del host ──8080──> contenedor moodle (Apache+PHP 8.4)
-                                                     │
-                                          ┌──────────┴──────────┐
-                                     MariaDB 11.4          Redis 7
-                                     (sin puerto)        (sin puerto)
-                                                     │
-                                               contenedor cron (cada 60 s)
-```
+Sigue las **convenciones del despliegue de Komanda** para no crear un segundo
+modelo mental en la misma máquina:
 
-## 1. Qué hace falta
-
-| Recurso | Mínimo | Recomendado | Nota |
-|---|---|---|---|
-| RAM libre para Moodle | 2 GB | 3–4 GB | Moodle + MariaDB + Redis, sin contar los vecinos |
-| vCPU | 2 | 2–4 | Picos al generar informes y al restaurar cursos |
-| Disco | 20 GB | 40–80 GB | `moodledata` crece con cada entrega del alumnado |
-| Software | Docker + plugin `docker compose` | idem | `sudo apt install docker-compose-plugin` |
-
-Orientación de planes (precios netos, dic-2026): `CX23` 2/4 GB 5,49 € ·
-`CX33` 4/8 GB 8,49 € · `CAX21` ARM 4/8 GB 10,49 € · `CX43` 8/16 GB 15,99 €.
-Si el VPS ya va cargado con otros proyectos, lo sensato es **un VPS pequeño
-aparte para Moodle** antes que apretar el que ya existe.
-
-## 2. Decisiones (y por qué)
-
-- **Docker y no paquetes del sistema**: Moodle 5.3 necesita PHP 8.3/8.4 y MariaDB 11.4.
-  La imagen `moodlehq/moodle-php-apache:8.4-bookworm` trae exactamente eso, y así
-  no se toca el PHP del host que usan los demás proyectos.
-- **Puerto 8080 en `127.0.0.1`**: el único punto de entrada es el proxy del host.
-  Además permite `$CFG->reverseproxy` sin riesgo de suplantar IPs.
-- **Código en `./moodle` (bind mount)**: actualizar es `git checkout` + comando CLI,
-  sin reconstruir imágenes.
-- **Volúmenes nombrados para datos**: `moodle_moodledata` y `moodle_dbdata`.
-  Se pueden respaldar y mover sin tocar el código.
-- **Contenedor `cron` separado**: si el cron muere, el web sigue sirviendo; y al revés.
-  Es la avería silenciosa más habitual de Moodle.
-- **`mem_limit` por servicio**: impide que una restauración de curso se coma la RAM
-  de los otros proyectos.
-
-## 3. Instalación
-
-```bash
-cp .env.example .env
-nano .env                 # URL, contraseñas, SMTP
-chmod +x install.sh backup.sh
-./install.sh
-```
-
-`install.sh` es idempotente: clona `MOODLE_503_STABLE` (shallow), ajusta permisos
-a `www-data` (uid 33), arranca MariaDB/Redis, instala por CLI, engancha
-`config-local.php` y levanta la pila.
-
-## 4. DNS
-
-Un registro **A** (y **AAAA** si usas IPv6) para `aula.ejemplo.tld` → IP del VPS.
-Sin esto, el proxy no puede emitir el certificado.
-
-## 5. Proxy inverso
-
-- **Caddy** (recomendado si ya lo usas): añade el bloque de `Caddyfile.snippet`
-  y `sudo systemctl reload caddy`.
-- **Nginx**: copia `nginx-moodle.conf` a `sites-available`, enlaza, `nginx -t` y reload.
-- **Traefik**: misma idea, servicio `moodle` en la red del proxy y regla `Host(...)`,
-  apuntando al puerto **80** del contenedor.
-
-## 6. Operación
-
-```bash
-docker compose ps                 # estado
-docker compose logs -f moodle     # errores de aplicación
-docker compose logs -f cron       # ¿está corriendo el cron?
-docker stats                      # memoria real por contenedor
-docker compose exec -u 33:33 moodle php admin/cli/cron.php    # cron a mano
-```
-
-**Actualizar** (siempre con backup previo):
-
-```bash
-./backup.sh
-cd moodle && git fetch --depth 1 origin MOODLE_503_STABLE && git checkout FETCH_HEAD && cd ..
-docker compose exec -u 33:33 moodle php admin/cli/maintenance.php --enable
-docker compose exec -u 33:33 moodle php admin/cli/upgrade.php --non-interactive
-docker compose exec -u 33:33 moodle php admin/cli/purge_caches.php
-docker compose exec -u 33:33 moodle php admin/cli/maintenance.php --disable
-```
-
-**Cambiar de dominio**: editar `MOODLE_WWWROOT` en `.env`, `docker compose up -d`
-(el `config-local.php` lo aplica solo) y ajustar el proxy.
-
-## 7. Backup y restauración
-
-`backup.sh` vuelca la base de datos (`mariadb-dump --single-transaction`), empaqueta
-`moodledata`, rota a 14 días y —si defines `STORAGEBOX_USER`/`STORAGEBOX_HOST`—
-lo envía por `rsync` sobre SSH (puerto 23) a un Storage Box de Hetzner.
-
-Cron del host: `15 3 * * * /opt/moodle/backup.sh >> /var/log/moodle-backup.log 2>&1`
-
-**Restaurar** en un VPS limpio: instalar igual, parar `moodle` y `cron`, importar el
-dump, extraer `moodledata` en el volumen y `chown -R 33:33`. Los comandos exactos
-están al final de `backup.sh`. Un backup que no se ha restaurado nunca no es un backup:
-probalo una vez al trimestre en un VPS de pruebas.
-
-## 8. Seguridad (lista corta)
-
-- [ ] Firewall de Hetzner + `ufw`: solo 22, 80, 443. Nada de 8080/3306/6379.
-- [ ] `unattended-upgrades` activo; parchear los *point releases* de Moodle.
-- [ ] Admin sin usar para dar clase: crear un usuario con rol **Manager** o **Teacher**.
-- [ ] MFA para administradores (Administración del sitio > Plugins > Autenticación > MFA).
-- [ ] HTTPS forzado y `$CFG->cookiesecure` (ya en `config-local.php`).
-- [ ] Política de privacidad del sitio aceptada por los usuarios (herramientas RGPD).
-- [ ] Solo plugins del Marketplace con mantenimiento reciente; cada plugin es superficie.
-- [ ] `fail2ban` para SSH; acceso por clave, sin contraseña.
-- [ ] Revisar `docker compose logs` y el informe de accesos una vez por semana.
-
-## 9. Problemas típicos
-
-| Síntoma | Causa habitual | Arreglo |
-|---|---|---|
-| No salen correos | Sin SMTP o cron parado | Rellenar `SMTP_*`, `docker compose logs cron` |
-| Deslogueos constantes | Cookies + HTTPS mal configurados | `cookiesecure`, `wwwroot` con `https`, proxy con `X-Forwarded-Proto` |
-| Subidas que fallan a partir de X MB | `client_max_body_size` o `upload_max_filesize` | Ajustar proxy **y** `php/zz-moodle.ini` |
-| 500 tras actualizar | Plugin incompatible o permisos | Logs del contenedor, `chown -R 33:33`, desactivar plugin por CLI |
-| Todo lento con 40 usuarios | Sin caché / poca RAM en MariaDB | Activar Redis, subir `innodb-buffer-pool-size` |
-| Página en blanco tras cambiar dominio | `wwwroot` desincronizado | `MOODLE_WWWROOT` en `.env` + `purge_caches` |
-
-## 10. Cuándo esto NO es la opción correcta
-
-- Si necesitas **SLA y soporte** (formación subvencionada con auditoría): MoodleCloud
-  o un *Certified Partner* te ahorra el riesgo, a cambio de canon.
-- Si el curso va a tener **cientos de usuarios concurrentes**: hace falta separar
-  base de datos, almacenamiento de ficheros (S3/`tool_objectfs`) y varios nodos web.
-- Si nadie va a **mantenerlo**: un Moodle sin parches es un problema de seguridad,
-  no una plataforma. En ese caso, gestionado.
-
-## 11. Coste real de esta pila
-
-| Concepto | €/mes (neto) |
+| Convención de Komanda | Aquí |
 |---|---|
-| VPS `CX33` (4/8 GB) o `CAX21` | 8,49 – 10,49 |
-| IPv4 | 0,60 |
-| Storage Box 1 TB (backups) | ~4–5 |
-| **Total** | **~14–16 €** + tu tiempo |
+| Compose en `infra/docker-compose.prod.yml` | `infra/docker-compose.prod.yml` |
+| Secretos en `.env.prod` (600, gitignored) y `--env-file` | `infra/.env.prod` |
+| Solo Caddy publica 80/443; el resto, red interna | **Moodle no publica ningún puerto** |
+| Servicios `postgres` / `core` / `web` / `caddy` | `db` / `web` / `cron` |
+| Backups en `/var/backups/<app>` + `cron.d` + log a syslog | `/var/backups/moodle` + `47 3 * * *` |
+| Endurecimiento en `harden-server.sh` | Ya aplicado; aquí solo `preflight.sh` (lectura) |
 
-Frente a MoodleCloud o partner: más barato en dinero, más caro en horas. La cuenta
-honesta es «¿cuántas horas al mes me cuesta administrar esto?» × lo que vale tu hora.
+```
+Internet ──443──> infra-caddy-1 (komanda) ──moodle-web:80──> moodle-web-1
+                     │                                            │
+                     └── komanda-web / komanda-core          moodle-db-1 (sin puertos)
+```
 
-## 12. Este VPS: `CAX11` · `ubuntu-4gb-fsn1-1`
+## 0. Aviso de capacidad (leer antes de instalar)
 
-| Dato | Valor |
+Este VPS ya sostiene Komanda. Sumar Moodle en 4 GB es posible pero **ajustado**:
+
+| Componente | RAM típica |
 |---|---|
-| Tipo | CAX11 — Ampere ARM64, 2 vCPU, **4 GB**, **40 GB** NVMe, 20 TB tráfico |
-| Localización | Falkenstein (FSN1), Alemania |
-| IPv4 | `2.31.142.141` |
-| IPv6 | `2a01:4f8:c01e:22d3::/64` |
-| Coste | 5,99 €/mes netos + 0,60 € IPv4 |
+| Komanda (postgres + JVM core + Next.js + Caddy) | 0,9 – 1,6 GB |
+| Moodle (MariaDB + Apache/PHP + cron) | 1,0 – 1,5 GB |
+| Sistema + page cache | 0,4 – 0,8 GB |
+| **Total** | **2,3 – 3,9 GB de 4 GB** |
 
-### Presupuesto de memoria aplicado (4 GB compartidos)
+Con swap de 2 GB (que Komanda ya creó) aguanta, pero un `upgrade.php`, una
+restauración de curso o un backup a media mañana se notan en el panel de Komanda.
 
-| Servicio | `mem_limit` | Consumo esperado |
-|---|---|---|
-| MariaDB (buffer pool 384 M) | 768 m | 500–700 MB |
-| Moodle (Apache + PHP 384 M) | 1280 m | 350–800 MB |
-| cron | 320 m | 40–150 MB |
-| **Total Moodle** | **~2,4 GB** | **~1–1,6 GB** |
-| Resto para los otros proyectos | ~1,6 GB + swap | — |
+Tres opciones, por orden de sensatez:
 
-Cambios respecto a la versión de 8 GB: **fuera Redis** (no aporta en 4 GB y la
-imagen no trae `phpredis`), buffer pool de MariaDB 768 → 384 M, PHP 512 → 384 M,
-backups a 7 días en lugar de 14 (disco de 40 GB).
+1. **Resize a `CAX21` (8 GB, 10,49 €/mes)**: +4,50 €/mes, se hace desde el panel de
+   Hetzner (requiere apagado; el disco pasa de 40 a 80 GB). Es lo que yo haría.
+2. **Segundo VPS `CAX11` solo para Moodle** (5,99 €/mes): aislamiento total; el
+   compose funciona igual, con un Caddy propio en lugar del de Komanda.
+3. **Seguir en 4 GB** con los límites de este repo (`db` 512 M, `web` 1024 M,
+   `cron` 256 M, buffer pool 256 M). Funciona para un aula de 20–30 alumnos y uso
+   de docente; no para una promoción entera a la vez.
 
-### Swap: no es opcional
+`make preflight` te dice cuánta RAM queda libre ahora mismo.
 
-`host-setup.sh` crea **3 GB de swap** y baja `vm.swappiness` a 10. En 4 GB, el
-OOM killer matando MariaDB es la forma más habitual de perder una tarde.
+## 1. Estructura
 
-### IPv6
+```
+deploy/moodle/
+├── Makefile                     atajos (provision, up, backup, upgrade…)
+├── Caddyfile.moodle             bloque a añadir al Caddyfile de Komanda
+├── preflight.sh                 diagnóstico de solo lectura
+├── infra/
+│   ├── docker-compose.prod.yml
+│   ├── .env.prod.example        plantilla (el .env.prod real NO se versiona)
+│   ├── config-local.php         proxy, SMTP, cookies, endurecimiento
+│   └── php/zz-moodle.ini        memoria, subidas, max_input_vars
+└── scripts/
+    ├── provision-server.sh      clona, genera secretos, instala y levanta
+    ├── install-moodle.sh        instalación por CLI (idempotente)
+    ├── backup-moodle.sh         dump + moodledata con verificación
+    ├── install-backup-cron.sh   deja el backup en /usr/local/sbin + cron.d
+    └── upgrade-moodle.sh        mantenimiento + upgrade + cachés en una pasada
+```
 
-El `/64` lo atiende **el proxy del host**; Docker sigue en IPv4 interno
-(`127.0.0.1:8080`). No hace falta habilitar IPv6 en `daemon.json`.
+El código de Moodle **no** se versiona aquí: `provision` lo clona en `src/moodle/`
+(`MOODLE_503_STABLE`, shallow) y se monta en el contenedor.
 
-Registros DNS para el aula:
+## 2. Red: por qué `moodle-web` y no `web`
+
+Komanda ya tiene un servicio llamado `web` en la red `infra_default`. Si Moodle se
+uniera con el mismo alias, el DNS interno de Docker devolvería **dos IPs** para
+`web` y Caddy repartiría peticiones entre Moodle y Next.js a ratos.
+
+Por eso el contenedor de Moodle declara un alias propio:
+
+```yaml
+networks:
+  proxy:
+    aliases: [moodle-web]
+```
+
+y Caddy apunta a `moodle-web:80`. No lo renombres.
+
+## 3. Despliegue
+
+```bash
+# en el VPS, como el usuario de despliegue de Komanda (sudo + docker)
+git clone https://github.com/avworks-formacion/ssce0110.git /opt/moodle
+cd /opt/moodle/deploy/moodle
+
+make preflight                              # red, RAM, swap, puertos, disco
+make provision DOMAIN=aula.dominio-propio.example       # clona código, genera .env.prod, instala
+```
+
+Sin dominio propio todavía: `make provision` usa **`<IP>.sslip.io`**, que resuelve a
+la IP y permite que Caddy emita un certificado real (mismo truco que Komanda).
+
+`provision` imprime **una sola vez** la contraseña de `admin`. Queda en
+`infra/.env.prod` (permisos 600). Si se pierde: `rm infra/.env.prod` y repetir
+(regenera secretos, pero **no** reinstala Moodle: `config.php` manda).
+
+### DNS
 
 ```
 A     aula   2.31.142.141
-AAAA  aula   2a01:4f8:c01e:22d3::1     # comprobar con: ip -6 addr show scope global
+AAAA  aula   2a01:4f8:c01e:22d3::1     # comprobar: ip -6 addr show scope global
 ```
 
-### Si el DNS está en Cloudflare
+En Cloudflare, **DNS only (nube gris)**: el proxy naranja corta subidas a 100 MB y
+peticiones a 100 s, y eso rompe SCORM, vídeos y restauraciones.
 
-Pon el subdominio del aula en **DNS only (nube gris)**. Con el proxy naranja:
-el límite de subida del plan gratuito (100 MB) rompe las entregas de SCORM y
-vídeos, y el *timeout* de 100 s corta restauraciones de cursos. Si lo necesitas
-con proxy, sube de plan y ajusta `client_max_body_size` en ambos extremos.
+## 4. El borde: Caddy de Komanda
 
-### Disco de 40 GB: cómo no llenarlo
-
-- `moodledata` crece con cada entrega, SCORM y vídeo. **Sin vídeo propio**: enlaza
-  (URL) o usa un servicio externo; 40 GB se llenan con un curso con vídeos.
-- Backups **fuera** del VPS (Storage Box) y solo 7 días en local.
-- `docker system df` una vez al mes: imágenes viejas de Moodle ocupan varios GB.
-- Aviso al 80 %: `df -h /` en el mismo cron del backup (ver más abajo).
+1. Añade el bloque de `Caddyfile.moodle` al Caddyfile de Komanda
+   (`/opt/komanda/infra/Caddyfile`) con el dominio real.
+2. Caddy **no recarga solo** un Caddyfile montado: hay que recrearlo.
 
 ```bash
-# añadir al cron del host, después del backup
-df -h / | awk 'NR==2 && $5+0 > 80 {print "DISCO AL " $5}' 
+cd /opt/komanda/infra
+docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --force-recreate caddy
+curl -sI https://aula.dominio-propio.example | head -1     # 200/302 esperado
 ```
+
+## 5. Operación
+
+```bash
+make ps                 # estado de db / web / cron
+make logs               # web + cron
+make restart            # recrea web y cron (tras tocar config-local.php o php.ini)
+make shell              # bash dentro del contenedor web
+
+docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod exec -T -u 33:33 web \
+  php admin/cli/cron.php          # cron a mano (debe salir sin errores)
+docker stats --no-stream          # quién se come la RAM: Komanda vs Moodle
+```
+
+`config-local.php` y `php/zz-moodle.ini` están **montados**, no copiados: se editan
+y basta `make restart`.
+
+## 6. Actualizar y volver atrás
+
+```bash
+make upgrade      # backup → mantenimiento → git checkout → upgrade.php → cachés → fin mantenimiento
+```
+
+Moodle se actualiza por *point release* cada dos meses; los parches de seguridad no
+esperan. `upgrade` aborta si el backup falla (o `FORCE=1` para saltarlo, no recomendado).
+
+**Rollback de código**: la imagen del contenedor no cambia al actualizar (solo el
+código montado), así que el rollback es de git:
+
+```bash
+cd src/moodle && git checkout <commit-bueno> && cd -
+make restart
+```
+
+Para fijar la imagen base y no depender de `:8.4-bookworm` (que se mueve):
+
+```bash
+make digest     # imprime repo@sha256:…
+# MOODLE_IMAGE=<repo>@sha256:… en infra/.env.prod
+```
+
+## 7. Backup y restauración
+
+```bash
+sudo make backup-instalar    # /usr/local/sbin/moodle-backup + /etc/cron.d/moodle-backup (47 3)
+sudo make backup             # primera copia, ya
+```
+
+- Destino `/var/backups/moodle` (700, ficheros 600): `moodle-db-*.sql.gz` y
+  `moodle-data-*.tar.gz`.
+- Se escribe en temporal, se verifica (`gzip -t`, marca `Dump completed`, tamaño,
+  `tar -tzf`) y **solo entonces** se renombra. Si falla: `FALLO: …` en
+  `backup.log` y en `journalctl -t moodle-backup`.
+- Retención `MOODLE_BACKUP_DIAS` (30).
+- **Offsite** (recomendado): define `MOODLE_OFFSITE_RSYNC` en `.env.prod`, p. ej.
+  `u123456@u123456.your-storagebox.de:moodle`, y opcional `MOODLE_OFFSITE_PORT=23`.
+  Si no se define, el log avisa de que la copia solo vive en el VPS.
+- Hora `47 3` y no `17 3`: Komanda respalda a las 17 3; en un disco de 40 GB no
+  conviene que los dos escriban a la vez.
+
+**Restaurar** (parar antes web y cron):
+
+```bash
+C="docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod"
+$C stop web cron
+gunzip < /var/backups/moodle/moodle-db-XXXX.sql.gz | \
+  $C exec -T db sh -c 'exec mariadb -uroot -p"$MARIADB_ROOT_PASSWORD" "$MARIADB_DATABASE"'
+docker run --rm -v moodle_moodledata:/data -v /var/backups/moodle:/backup alpine \
+  sh -c 'rm -rf /data/* && tar xzf /backup/moodle-data-XXXX.tar.gz -C /data && chown -R 33:33 /data'
+$C up -d && $C exec -T -u 33:33 web php admin/cli/purge_caches.php
+```
+
+## 8. Seguridad
+
+Lo estructural ya lo hizo `harden-server.sh` (usuario sin root, solo clave, ufw
+22/80/443, fail2ban, unattended-upgrades). Lo propio de Moodle:
+
+- [ ] **Ningún puerto publicado** en `db`/`web`/`cron` (verificado en el compose).
+- [ ] MFA para administradores (Administración del sitio → Plugins → Autenticación → MFA).
+- [ ] Un usuario `Manager`/`Teacher` para dar clase; `admin` solo para administrar.
+- [ ] Política de privacidad del sitio aceptada (herramientas RGPD de Moodle).
+- [ ] Solo plugins con mantenimiento reciente: cada uno es superficie y deuda de upgrade.
+- [ ] `docker compose ... exec -u 33:33 web php -m | grep -i redis` → si algún día
+      quieres caché Redis, primero hay que añadir la extensión a la imagen.
+
+## 9. Problemas típicos
+
+| Síntoma | Causa | Arreglo |
+|---|---|---|
+| 502 en el aula, Komanda bien | alias `web` en vez de `moodle-web`, o Caddy sin recargar | Revisar `Caddyfile.moodle`; `--force-recreate caddy` |
+| Caddy no saca certificado | DNS sin propagar o nube naranja de Cloudflare | Nube gris; `docker compose logs caddy` |
+| Todo lento y Komanda también | 4 GB sin margen | `docker stats`, resize a CAX21, bajar `MOODLE_MEM_LIMIT` |
+| No salen correos | `SMTP_*` vacío o cron parado | Rellenar SMTP; `make logs` |
+| Subidas > 2 GB fallan | `request_body` de Caddy o `post_max_size` | Ajustar ambos |
+| «Dump completed» ausente en backup | `mariadb-dump` interrumpido | Mirar `backup.log`; repetir `sudo make backup` |
+| Disco lleno | `moodledata` + backups + caché de build | `docker builder prune -f`, `docker system df` |
+
+## 10. Límites conocidos de esta instalación
+
+- **40 GB**: sin vídeo propio en `moodledata`; enlaza por URL. Con vídeos, el disco
+  se llena antes que la RAM.
+- **Una sola máquina**: si cae, caen Komanda y el aula. Aceptable en piloto, no en
+  formación subvencionada con auditoría.
+- **Sin caché distribuida**: Redis no aporta en este tamaño (y la imagen no trae
+  `phpredis`); Moodle usa caché en disco.
+- **Sin SLA**: frente a MoodleCloud o un *Certified Partner*, esto es más barato en
+  euros y más caro en horas. La pregunta que decide es quién aplica el parche el
+  día que sale.
 

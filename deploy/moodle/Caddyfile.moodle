@@ -1,0 +1,32 @@
+# Bloque para el Caddyfile de Komanda (/opt/komanda/infra/Caddyfile).
+# Sustituye el dominio y recarga con:
+#   cd /opt/komanda/infra && docker compose -f docker-compose.prod.yml \
+#     --env-file .env.prod up -d --force-recreate caddy
+#
+# `moodle-web` es el ALIAS del contenedor de Moodle en la red del proxy.
+# No lo cambies por `web`: ese nombre ya es de Komanda y el DNS de Docker
+# devolvería dos IPs (repartiría Moodle y Next.js al azar).
+
+aula.dominio-propio.example {
+	encode zstd gzip
+
+	# Moodle sube SCORM, backups de curso y vídeos
+	request_body {
+		max_size 2GB
+	}
+
+	reverse_proxy moodle-web:80 {
+		transport http {
+			read_timeout 300s
+			write_timeout 300s
+		}
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "SAMEORIGIN"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+}
