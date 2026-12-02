@@ -20,6 +20,8 @@ x-moodle: &moodle
     - ../src/moodle:/var/www/html
     - moodledata:/var/www/moodledata
     - ./php/zz-moodle.ini:/usr/local/etc/php/conf.d/zz-moodle.ini:ro
+    # Endurecimiento de Apache (oculta versión del servidor)
+    - ./apache/zz-moodle.conf:/etc/apache2/conf-enabled/zz-moodle.conf:ro
     # Se monta, no se copia: editar y `make up` es suficiente
     - ./config-local.php:/var/www/html/config-local.php:ro
   environment:

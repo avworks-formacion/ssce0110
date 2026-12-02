@@ -185,6 +185,54 @@ make digest     # imprime repo@sha256:…
 # MOODLE_IMAGE=<repo>@sha256:… en infra/.env.prod
 ```
 
+### Antes de actualizar: qué leer
+
+`upgrade.php` aplica los cambios, pero **no te avisa de lo que deja de funcionar**. Antes:
+
+1. `moodledev.io/general/releases/<versión>` → requisitos de la versión destino (PHP, base de datos).
+2. `moodledev.io/general/development/upgradenotes` → **cambios que rompen**.
+3. `src/moodle/UPGRADING.md` y los `UPGRADING.md` por subsistema (están en el clon: sin conexión).
+4. **Plugins de terceros**: Administración del sitio → Plugins → *Vista general*. Cada plugin
+   declara hasta qué versión de Moodle está probado. Si Asistencia o Certificados no listan la
+   nueva release, el aula se rompe en el momento menos pensado.
+5. `moodle.org/security`: avisos de seguridad de Moodle, con la versión que los corrige.
+
+### Actualizar PHP (la imagen base)
+
+Aquí **no se actualiza PHP a mano**. `MOODLE_IMAGE` apunta a una etiqueta móvil
+(`8.4-bookworm`) que Moodle HQ **reconstruye cada vez que PHP publica un parche**.
+Actualizar es traer la imagen y recrear:
+
+```bash
+make pull     # docker compose pull + recreate web/cron, y muestra la versión resultante
+make php      # PHP_VERSION real dentro del contenedor
+```
+
+Reglas para no liarla:
+
+- **No saltes de rama de PHP por tu cuenta.** Moodle 5.3 declara soporte para **PHP 8.3–8.4**;
+  pasar a `8.6-bookworm` «porque acaba de salir» es más arriesgado que la vulnerabilidad que
+  intentas tapar. Cambia de rama cuando lo declare la release de Moodle que uses.
+- **Si fijaste el digest** (`MOODLE_IMAGE=...@sha256:…`) para tener rollback, `pull` **no**
+  actualiza nada: es el precio de la reproducibilidad. Pon una fecha fija al mes para subir el pin.
+- **Comprueba que la versión resultante es la última de su rama** en `php.net/releases`.
+- Contexto de soporte (dic-2026): PHP 8.4 pasa a *solo seguridad* el **31 dic 2026** y sigue
+  recibiendo parches hasta **31 dic 2028**; PHP 8.5 está en soporte activo. Ir con un poco de
+  retraso respecto a la última rama es lo correcto para Moodle, no una dejadez.
+
+### Calendario de parches
+
+| Qué | Cuándo | Comando |
+|---|---|---|
+| Seguridad de Moodle | en cuanto sale el aviso | `make upgrade` |
+| *Point release* de Moodle | cada 2 meses (feb, abr, jun, ago, oct, dic) | `make upgrade` |
+| Parche de PHP/Apache | cuando PHP publica en la rama 8.4 | `make pull` |
+| Revisión rutinaria | primer lunes de mes | `make pull && make php` |
+| Imagen y backups fuera | una vez al trimestre | `sudo make backup` y restore de prueba |
+
+`make upgrade` ya hace `pull` de la imagen base (paso 4/7); `PULL=0 make upgrade` lo omite si
+quieres separar «código» de «PHP».
+
 ## 7. Backup y restauración
 
 ```bash
@@ -222,6 +270,8 @@ Lo estructural ya lo hizo `harden-server.sh` (usuario sin root, solo clave, ufw
 22/80/443, fail2ban, unattended-upgrades). Lo propio de Moodle:
 
 - [ ] **Ningún puerto publicado** en `db`/`web`/`cron` (verificado en el compose).
+- [ ] **Sin revelar versiones**: `infra/apache/zz-moodle.conf` monta `ServerTokens Prod`,
+      `ServerSignature Off` y `TraceEnable Off`; y `expose_php = Off` en el php.ini.
 - [ ] MFA para administradores (Administración del sitio → Plugins → Autenticación → MFA).
 - [ ] Un usuario `Manager`/`Teacher` para dar clase; `admin` solo para administrar.
 - [ ] Política de privacidad del sitio aceptada (herramientas RGPD de Moodle).
