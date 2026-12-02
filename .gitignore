@@ -41,6 +41,11 @@ book-attachment-*.pdf
 # presentacion_demo_MF1442_3.*— sí se versionan y sí se publican.
 /MF1442_3/Diapositivas UA2 MF1442.pdf
 
+# Fotos, escaneos y capturas de clase (apuntes del centro): no se publican
+/MF1442_3/*.jpg
+/MF1442_3/*.jpeg
+/MF1442_3/*.png
+
 # Datos privados: logística personal, del centro o del alumnado
 /TXT.txt
 /TXT*.txt

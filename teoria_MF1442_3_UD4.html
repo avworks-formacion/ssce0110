@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UD 4 · Elaboración de la programación temporalizada · MF1442_3</title>
+<meta name="description" content="Teoría desarrollada de la Unidad Didáctica 4 del MF1442_3: temporalización diaria de la sesión formativa con el método de importancia y reparto del tiempo, estructura de la sesión, secuenciación de contenidos, concreción de actividades y guía para la formación en línea.">
+<meta name="author" content="Aj Fonts">
+<meta name="theme-color" content="#2563eb">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M6 13l10-4.2L26 13l-10 4.2z' fill='%23fff'/%3E%3Cpath d='M10.6 16v4.4c0 1.8 2.4 3 5.4 3s5.4-1.2 5.4-3V16' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #fafbfc;
+    --surface: #ffffff;
+    --surface-2: #f4f6f8;
+    --border: #e4e8ec;
+    --text: #1a2332;
+    --text-soft: #5a6676;
+    --text-muted: #8a94a3;
+    --accent: #2563eb;
+    --accent-soft: #dbeafe;
+    --accent-hover: #1d4ed8;
+    --success: #059669;
+    --success-soft: #d1fae5;
+    --warning: #d97706;
+    --warning-soft: #fef3c7;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: "SF Mono", Monaco, Consolas, "Courier New", monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+
+  body {
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+  code {
+    font-family: var(--mono);
+    font-size: 0.88em;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1px 5px;
+  }
+
+  /* ---------- NAV LATERAL ---------- */
+  .nav {
+    position: fixed;
+    top: 0; left: 0;
+    width: 260px;
+    height: 100vh;
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    padding: 22px 16px;
+    overflow-y: auto;
+    z-index: 100;
+  }
+
+  .nav-brand {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .nav-title { font-size: 17px; font-weight: 700; line-height: 1.3; margin-bottom: 6px; }
+  .nav-hours { font-size: 12px; color: var(--text-muted); margin-bottom: 18px; }
+  .nav-list { list-style: none; }
+
+  .nav-list a {
+    display: flex;
+    gap: 9px;
+    padding: 7px 9px;
+    color: var(--text-soft);
+    text-decoration: none;
+    font-size: 13px;
+    line-height: 1.4;
+    border-radius: var(--radius-sm);
+    transition: background 0.15s, color 0.15s;
+    margin-bottom: 2px;
+  }
+
+  .nav-list a:hover { background: var(--surface-2); color: var(--text); }
+  .nav-list a .num { font-family: var(--mono); font-size: 11px; color: var(--text-muted); min-width: 26px; }
+  .nav-list a.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .nav-list a.active .num { color: var(--accent); }
+  .nav-sep { margin: 14px 0 10px; border-top: 1px solid var(--border); }
+
+  /* ---------- MAIN ---------- */
+  .main { margin-left: 260px; padding: 42px 48px 64px; max-width: 1080px; }
+
+  .mobile-bar { display: none; }
+
+  .hero {
+    background: linear-gradient(135deg, #eff6ff 0%, #fafbfc 100%);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 34px;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 99px;
+    margin-bottom: 12px;
+  }
+
+  .hero h1 { font-size: 28px; line-height: 1.2; margin-bottom: 10px; letter-spacing: -0.3px; }
+  .hero .lead { font-size: 16px; color: var(--text-soft); max-width: 72ch; }
+  .hero-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+
+  .hero-meta span {
+    font-size: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 4px 10px;
+    color: var(--text-soft);
+  }
+
+  section { margin-bottom: 44px; scroll-margin-top: 20px; }
+
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border);
+    margin-bottom: 16px;
+  }
+
+  .section-num { font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--accent); }
+  h2 { font-size: 21px; line-height: 1.3; }
+  h3 { font-size: 16px; font-weight: 700; margin: 22px 0 8px; }
+
+  p { margin-bottom: 12px; color: var(--text-soft); }
+  p strong, li strong { color: var(--text); }
+  ul, ol { margin: 8px 0 14px 22px; color: var(--text-soft); }
+  li { margin-bottom: 6px; }
+
+  /* ---------- TABLAS ---------- */
+  .tabla-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); margin: 14px 0 18px; background: var(--surface); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+
+  th, td { padding: 10px 13px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+  th { background: var(--surface-2); font-size: 11px; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; color: var(--text-muted); }
+  tbody tr:last-child td { border-bottom: none; }
+  td code { font-size: 12px; }
+
+  /* ---------- AVISOS ---------- */
+  .callout {
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    background: var(--surface);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    margin: 16px 0;
+  }
+
+  .callout strong { display: block; margin-bottom: 4px; }
+  .callout p { margin: 0; font-size: 14px; }
+  .callout p + p { margin-top: 8px; }
+  .callout.info { border-left-color: var(--accent); background: var(--accent-soft); }
+  .callout.ok { border-left-color: var(--success); background: var(--success-soft); }
+  .callout.warn { border-left-color: var(--warning); background: var(--warning-soft); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-soft); }
+
+  /* ---------- CAJAS DE EJEMPLO ---------- */
+  .ejemplo {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 16px 0;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .ejemplo-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--success);
+    background: var(--success-soft);
+    border-radius: 99px;
+    padding: 3px 9px;
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+
+  .ejemplo p { margin-bottom: 8px; font-size: 14px; }
+  .ejemplo p:last-child { margin-bottom: 0; }
+  .ejemplo .mal, .ejemplo .bien { display: block; font-size: 14px; margin: 6px 0; }
+  .ejemplo .mal { color: var(--danger); }
+  .ejemplo .bien { color: var(--success); }
+
+  /* ---------- DOS COLUMNAS ---------- */
+  .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 14px 0; }
+  .dos > div { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; }
+  .dos h4 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted); margin-bottom: 8px; }
+  .dos ul { margin: 0 0 0 18px; font-size: 14px; }
+
+  /* ---------- CHECKLIST ---------- */
+  .checklist { list-style: none; margin: 12px 0 0; }
+  .checklist li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 10px 14px;
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+
+  .checklist li::before {
+    content: "✓";
+    color: var(--success);
+    font-weight: 700;
+    flex: none;
+  }
+
+  /* ---------- PIE ---------- */
+  .module-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--border);
+    padding: 22px 0 8px;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+
+  .module-footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .module-footer a:hover { text-decoration: underline; }
+  .small { font-size: 13px; color: var(--text-muted); }
+
+  @media (max-width: 980px) {
+    .nav {
+      position: static;
+      width: auto;
+      height: auto;
+      border-right: none;
+      border-bottom: 1px solid var(--border);
+      padding: 16px 18px;
+    }
+    .nav-list { display: flex; flex-wrap: wrap; gap: 4px; }
+    .nav-list a { padding: 6px 10px; background: var(--surface-2); font-size: 12px; }
+    .nav-sep { display: none; }
+    .main { margin-left: 0; padding: 26px 18px 48px; }
+    .dos { grid-template-columns: 1fr; }
+    .hero { padding: 24px 22px; }
+    .hero h1 { font-size: 23px; }
+  }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Índice de la unidad">
+  <div class="nav-brand">MF1442_3 · Unidad 4</div>
+  <div class="nav-title">Elaboración de la programación temporalizada</div>
+  <div class="nav-hours">14 h orientativas · capacidad C4</div>
+  <ul class="nav-list">
+    <li><a href="#objetivos"><span class="num">00</span>Qué vas a saber hacer</a></li>
+    <li><a href="#s41"><span class="num">4.1</span>La temporalización diaria</a></li>
+    <li><a href="#metodo"><span class="num">↳</span>El método de clase</a></li>
+    <li><a href="#s411"><span class="num">4.1.1</span>Estructura de la sesión</a></li>
+    <li><a href="#s42"><span class="num">4.2</span>Secuenciación y actividades</a></li>
+    <li><a href="#guion"><span class="num">≡</span>El guion de sesión</a></li>
+    <li><a href="#s43"><span class="num">4.3</span>Guía para la formación en línea</a></li>
+    <li class="nav-sep" aria-hidden="true"></li>
+    <li><a href="#checklist"><span class="num">✓</span>Checklist</a></li>
+    <li><a href="#errores"><span class="num">!</span>Errores que restan</a></li>
+    <li><a href="#seguir"><span class="num">→</span>Para seguir</a></li>
+    <li><a href="modulo_MF1442_3.html"><span class="num">↗</span>Ficha del módulo</a></li>
+  </ul>
+</nav>
+
+<main class="main">
+  <div class="hero">
+    <span class="hero-tag">UD 4 · Teoría desarrollada</span>
+    <h1>Elaboración de la programación temporalizada de la acción formativa</h1>
+    <p class="lead">La unidad del reloj: cómo pasar de «tengo 90 minutos y cinco bloques» a un reparto de tiempo defendible, sesión a sesión. Aquí está el método de clase —importancia, 10 % de imprevistos y reparto proporcional— aplicado paso a paso, la estructura de la sesión y la guía que necesita la formación en línea.</p>
+    <div class="hero-meta">
+      <span>14 h orientativas</span>
+      <span>Epígrafes 4.1 → 4.3</span>
+      <span>Capacidad C4</span>
+      <span>Material de estudio propio</span>
+    </div>
+  </div>
+
+  <section id="objetivos">
+    <div class="section-header"><span class="section-num">00</span><h2>Qué vas a saber hacer al terminar</h2></div>
+    <ul>
+      <li><strong>Temporalizar</strong> una sesión repartiendo el tiempo entre sus fases con un criterio explícito, no a ojo.</li>
+      <li><strong>Aplicar el método</strong> de importancia relativa y reparto proporcional, incluido el 10 % de imprevistos.</li>
+      <li><strong>Estructurar</strong> la sesión en inicio, desarrollo y cierre, con el peso que corresponde a cada fase.</li>
+      <li><strong>Secuenciar</strong> contenidos y concretar actividades hasta un guion que otra persona pueda ejecutar.</li>
+      <li><strong>Elaborar la guía</strong> de una acción formativa en línea: qué añade y qué no puede faltar.</li>
+    </ul>
+    <div class="callout info">
+      <strong>La idea que ordena la unidad</strong>
+      <p>Una programación dice <em>qué</em> se enseña; la temporalización dice <strong>cuándo y cuánto</strong>. Y el tiempo no se reparte por partes iguales: se reparte por <strong>importancia</strong>, con una reserva para lo imprevisto. Lo demás son cuentas.</p>
+    </div>
+  </section>
+
+  <section id="s41">
+    <div class="section-header"><span class="section-num">4.1</span><h2>La temporalización diaria</h2></div>
+    <p>Temporalizar es decidir cuánto dura cada cosa dentro del tiempo real de la sesión. No es un adorno del documento: es lo que separa un curso que se termina de uno que se queda a medias en el bloque 3.</p>
+    <h3>Qué se temporaliza</h3>
+    <ul>
+      <li>La <strong>sesión</strong>: la unidad mínima (90 minutos, media jornada, jornada completa).</li>
+      <li>El <strong>módulo o la unidad formativa</strong>: reparto por días o semanas.</li>
+      <li>El <strong>curso completo</strong>: calendario con festivos, prácticas y evaluaciones.</li>
+    </ul>
+    <p>El método es el mismo en los tres niveles: cambia la unidad de tiempo, no la lógica.</p>
+    <h3>Los tres principios</h3>
+    <ol>
+      <li><strong>Importancia</strong>: los bloques no valen lo mismo; el tiempo se asigna en proporción a su peso.</li>
+      <li><strong>Reserva</strong>: siempre se aparta un margen para imprevistos (descansos, dudas, debates). Sin reserva, el final de la sesión se come el cierre.</li>
+      <li><strong>Realismo</strong>: los minutos se calculan sobre el tiempo disponible, no sobre el tiempo ideal.</li>
+    </ol>
+  </section>
+
+  <section id="metodo">
+    <div class="section-header"><span class="section-num">↳</span><h2>El método de clase, paso a paso</h2></div>
+    <p>Caso trabajado en clase: distribuir el tiempo de una <strong>sesión de 1 h 30 min</strong> (90 minutos) entre sus bloques de contenido.</p>
+    <ol>
+      <li><strong>Agrupa los bloques de contenido</strong> de la sesión (o del módulo, o del curso): presentación de objetivos, contenidos y cierre.</li>
+      <li><strong>Puntúa la importancia</strong> de cada bloque del <strong>1 al 6</strong> (1 = menor importancia, 6 = mayor importancia). Es una jerarquía relativa entre los bloques de esa sesión.</li>
+      <li><strong>Reserva el 10 %</strong> del total para imprevistos: 90 × 10/100 = <strong>9 minutos</strong> → quedan <strong>81 minutos</strong>.</li>
+      <li><strong>Reparte proporcionalmente</strong>: suma las importancias (1+2+3+4+5+6 = <strong>21</strong>) y aplica a cada bloque <code>81 × importancia / 21</code>.</li>
+    </ol>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Bloque de la sesión</th><th>Importancia</th><th>Cálculo</th><th>Minutos</th></tr></thead>
+        <tbody>
+          <tr><td>Presentación de objetivos y contenidos de la sesión</td><td>2</td><td>81 × 2 / 21</td><td><strong>7,7</strong></td></tr>
+          <tr><td>Contenido 1: documentos de cada nivel de planificación</td><td>5</td><td>81 × 5 / 21</td><td><strong>19,3</strong></td></tr>
+          <tr><td>Contenido 2: elementos de la planificación (concepto, diseño y ejemplo)</td><td>6</td><td>81 × 6 / 21</td><td><strong>23,1</strong></td></tr>
+          <tr><td>Contenido 3: actividad de grupo</td><td>4</td><td>81 × 4 / 21</td><td><strong>15,4</strong></td></tr>
+          <tr><td>Contenido 4: exposición de la actividad y conclusiones</td><td>3</td><td>81 × 3 / 21</td><td><strong>11,6</strong></td></tr>
+          <tr><td>Cierre de la sesión</td><td>1</td><td>81 × 1 / 21</td><td><strong>3,9</strong></td></tr>
+          <tr><td><em>Reserva para imprevistos</em></td><td>—</td><td>10 % de 90</td><td><strong>9,0</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout info">
+      <strong>Comprobación</strong>
+      <p>7,7 + 19,3 + 23,1 + 15,4 + 11,6 + 3,9 ≈ <strong>81 minutos</strong>; más los 9 de reserva, <strong>90</strong>. Si la suma no cuadra, casi siempre es redondeo: reparte los decimales sobrantes entre los bloques de mayor peso.</p>
+    </div>
+  </section>
+
+  <section id="s411">
+    <div class="section-header"><span class="section-num">4.1.1</span><h2>Estructura de la sesión formativa</h2></div>
+    <p>Toda sesión se organiza en tres fases. El reparto del ejemplo anterior las refleja sin nombrarlas: inicio (presentación), desarrollo (los cuatro contenidos) y cierre.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Fase</th><th>Qué incluye</th><th>En el ejemplo</th><th>% de la sesión</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Inicio</strong></td><td>Acogida, presentación de objetivos y contenidos, motivación y evaluación inicial</td><td>7,7 min</td><td>8,6 %</td></tr>
+          <tr><td><strong>Desarrollo</strong></td><td>Contenidos y actividades, con alternancia teoría-práctica y práctica guiada</td><td>69,4 min</td><td>77,1 %</td></tr>
+          <tr><td><strong>Cierre</strong></td><td>Síntesis, comprobación de lo aprendido, tarea para la siguiente sesión y despedida</td><td>3,9 min</td><td>4,3 %</td></tr>
+          <tr><td><em>Reserva</em></td><td>Imprevistos, dudas, descansos y debates que se alargan</td><td>9,0 min</td><td>10 %</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Qué no puede faltar en cada fase</h3>
+    <ul>
+      <li><strong>Inicio</strong>: los objetivos dichos en el lenguaje del alumnado y una actividad de motivación breve que conecte con lo que ya saben (3.7).</li>
+      <li><strong>Desarrollo</strong>: al menos una actividad del tipo que corresponda al contenido (práctica para lo procedimental, comprensión o reflexión para lo conceptual) y un momento de comprobación intermedia.</li>
+      <li><strong>Cierre</strong>: qué se ha aprendido, cómo se ha comprobado y qué se espera para la próxima sesión. Tres minutos bien usados valen más que veinte de contenido extra.</li>
+    </ul>
+    <div class="callout warn">
+      <strong>Los dos finales más frecuentes</strong>
+      <p><strong>Sin objetivos</strong>: el alumnado no sabe qué se espera de él ni cómo se le va a evaluar. Y <strong>sin cierre</strong>: el tiempo se agota en el último contenido y la sesión termina con el formador hablando solo mientras guardan las cosas. Los dos se evitan con la reserva del 10 %.</p>
+    </div>
+    <div class="callout info">
+      <strong>Cómo puntuar la importancia sin arbitrar</strong>
+      <p>Se puntúa respecto al <strong>objetivo de la sesión</strong>: el bloque que lo sostiene directamente recibe 5 o 6; los instrumentales o de contexto, 2 o 3; la presentación y el cierre, 1 o 2. En el ejemplo, el bloque más importante fue «elementos de la planificación» (6) y el cierre se quedó en 1: no es un desprecio al cierre, es que su función es breve.</p>
+    </div>
+  </section>
+
+  <section id="s42">
+    <div class="section-header"><span class="section-num">4.2</span><h2>Secuenciación de contenidos y concreción de actividades</h2></div>
+    <p>La unidad didáctica dice qué se trabaja; la programación temporalizada dice <strong>en qué orden y en qué sesión</strong>. Secuenciar es repartir los contenidos en sesiones con sentido propio; concretar es bajar cada bloque a actividades con tiempo asignado.</p>
+    <h3>Cómo se secuencian los contenidos</h3>
+    <ul>
+      <li><strong>Requisitos previos primero</strong>: nada se explica antes de lo que lo sostiene.</li>
+      <li><strong>Progresión</strong>: de lo simple a lo complejo y de lo concreto a lo abstracto.</li>
+      <li><strong>Bloques cerrables</strong>: cada sesión debería terminar con algo demostrable, no en mitad de un tema.</li>
+      <li><strong>Alternancia</strong>: teoría y práctica intercaladas; nadie aguanta dos horas de conceptos seguidos.</li>
+      <li><strong>Margen</strong>: lo que no cabe hoy se planifica mañana, no se improvisa.</li>
+    </ul>
+    <h3>Cómo se concretan las actividades</h3>
+    <p>Una actividad definida en la programación («actividad de grupo sobre los documentos de planificación») todavía no es ejecutable. Para que lo sea necesita los cinco datos de la UD 3: quiénes, qué, para qué, cómo y con qué recursos, más el <strong>tiempo</strong> que le asigna la temporalización. El resultado es el <strong>guion de sesión</strong>.</p>
+  </section>
+
+  <section id="guion">
+    <div class="section-header"><span class="section-num">≡</span><h2>El guion de sesión</h2></div>
+    <p>Aplicando el reparto del método a la sesión de 90 minutos, el guion queda así. Es el documento que se lleva al aula: cabe en una tabla y evita improvisar.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Fase / bloque</th><th>Min.</th><th>Qué se hace</th><th>Agrupamiento</th><th>Evidencia</th></tr></thead>
+        <tbody>
+          <tr><td>Inicio · objetivos y contenidos</td><td>7,7</td><td>Presentación, encuadre y motivación breve</td><td>Gran grupo</td><td>Diagnóstico oral</td></tr>
+          <tr><td>Contenido 1 · documentos de cada nivel</td><td>19,3</td><td>Exposición con preguntas y ejemplos reales</td><td>Gran grupo</td><td>Notas del alumnado</td></tr>
+          <tr><td>Contenido 2 · elementos de la planificación</td><td>23,1</td><td>Explicación + ejemplo guiado paso a paso</td><td>Gran grupo y parejas</td><td>Esquema del ejemplo</td></tr>
+          <tr><td>Contenido 3 · actividad de grupo</td><td>15,4</td><td>Taller cooperativo con roles sobre un caso</td><td>Grupos de 4</td><td>Producto del grupo</td></tr>
+          <tr><td>Contenido 4 · exposición y conclusiones</td><td>11,6</td><td>Puesta en común y cierre de ideas</td><td>Gran grupo</td><td>Conclusiones por escrito</td></tr>
+          <tr><td>Cierre de la sesión</td><td>3,9</td><td>Síntesis, comprobación y tarea para la próxima</td><td>Gran grupo</td><td>Registro de la sesión</td></tr>
+          <tr><td><em>Reserva (10 %)</em></td><td>9,0</td><td>Descanso, dudas o debate que se alarga</td><td>—</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout info">
+      <strong>Dónde se coloca la reserva</strong>
+      <p>No se «gasta» al principio ni se deja entera para el final: se sitúa donde el grupo la va a necesitar (por ejemplo, un descanso a mitad de la sesión). Si no se usa, se convierte en tiempo para el cierre o para repasar dudas.</p>
+    </div>
+    <div class="callout warn">
+      <strong>El guion no es burocracia</strong>
+      <p>Si una actividad no aparece en el guion con su tiempo, en el aula no existe: o se come el tiempo de otra o se queda sin hacer. Y si el guion no cabe en una tabla de siete líneas, es que está describiendo el curso entero.</p>
+    </div>
+  </section>
+
+  <section id="s43">
+    <div class="section-header"><span class="section-num">4.3</span><h2>La guía para las acciones formativas en línea</h2></div>
+    <p>En teleformación, la guía didáctica sustituye a la voz que explica las reglas del juego en un aula. Es el documento que permite al alumnado saber <strong>qué tiene que hacer, cuándo, cómo y con qué criterios</strong> sin tener que preguntar. Sin ella, la formación en línea se convierte en un repositorio de materiales con un foro vacío.</p>
+    <h3>Qué debe contener</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Apartado</th><th>Qué resuelve</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Datos de la acción</strong></td><td>Denominación, módulo, horas, fechas, modalidad, tutor y forma de contacto</td></tr>
+          <tr><td><strong>Objetivos y resultados</strong></td><td>Qué será capaz de hacer al terminar, en lenguaje del alumnado</td></tr>
+          <tr><td><strong>Contenidos y estructura</strong></td><td>Bloques, orden y qué se espera en cada uno</td></tr>
+          <tr><td><strong>Metodología y ritmo</strong></td><td>Cómo se trabaja (tareas, foros, vídeos) y cuánto tiempo exige a la semana</td></tr>
+          <tr><td><strong>Temporalización</strong></td><td>Cronograma con hitos y fechas de entrega cerradas</td></tr>
+          <tr><td><strong>Actividades</strong></td><td>Qué hay que entregar, con qué formato y con qué criterios</td></tr>
+          <tr><td><strong>Evaluación</strong></td><td>Instrumentos, pesos, plazos y condiciones de recuperación</td></tr>
+          <tr><td><strong>Recursos y requisitos técnicos</strong></td><td>Materiales, plataforma, navegador, conexión y software necesario</td></tr>
+          <tr><td><strong>Tutoría y comunicación</strong></td><td>Canales, horarios de respuesta, calendario de sesiones síncronas</td></tr>
+          <tr><td><strong>Normas de participación</strong></td><td>Netiqueta, plazos y criterios de comunicación en foros</td></tr>
+          <tr><td><strong>Accesibilidad</strong></td><td>Formatos alternativos, subtítulos y adaptaciones disponibles</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Qué cambia respecto a la guía presencial</h3>
+    <ul>
+      <li>La <strong>temporalización</strong> deja de ser un horario y pasa a ser un <strong>cronograma con hitos</strong>: cada semana tiene su tarea y su fecha.</li>
+      <li>La <strong>comunicación</strong> se planifica: no hay pasillo, así que se explicitan canales, tiempos de respuesta y sesiones síncronas.</li>
+      <li>Los <strong>requisitos técnicos</strong> aparecen como apartado propio: sin ellos, la primera semana se pierde en incidencias.</li>
+      <li>La <strong>evaluación</strong> necesita más detalle: el alumnado no puede preguntar al terminar la clase.</li>
+    </ul>
+    <div class="callout warn">
+      <strong>La guía no es el manual</strong>
+      <p>El manual contiene los contenidos; la guía contiene <strong>las reglas del juego</strong>. Si la guía se limita a repetir el índice del curso, no sirve: lo que falta es justo lo que el alumnado necesita saber (fechas, entregas, criterios, cómo pedir ayuda).</p>
+    </div>
+    <div class="callout info">
+      <strong>Conexión con el módulo siguiente</strong>
+      <p>Producir los materiales y los recursos de esa guía (presentaciones, vídeos, actividades interactivas, SCORM) es el objeto del <strong>MF1443_3</strong>. Aquí basta con especificar qué necesita el alumnado y cómo se le va a acompañar.</p>
+    </div>
+  </section>
+
+  <section id="checklist">
+    <div class="section-header"><span class="section-num">✓</span><h2>Checklist de la temporalización</h2></div>
+    <p>Antes de dar por cerrada la programación temporalizada:</p>
+    <ul class="checklist">
+      <li>Los bloques de cada sesión están enumerados y puntuados por importancia.</li>
+      <li>Está reservado el <strong>10 %</strong> del tiempo para imprevistos.</li>
+      <li>El reparto es proporcional a la importancia y la suma cuadra con el tiempo disponible.</li>
+      <li>Inicio, desarrollo y cierre están diferenciados, y ninguno se queda a cero.</li>
+      <li>Cada sesión cierra con una evidencia o una comprobación.</li>
+      <li>La secuencia respeta los requisitos previos y alterna teoría y práctica.</li>
+      <li>Cada actividad del guion tiene su tiempo y los cinco datos de la UD 3.</li>
+      <li>En línea, la guía incluye cronograma con hitos, criterios de entrega y canales de tutoría.</li>
+    </ul>
+  </section>
+
+  <section id="errores">
+    <div class="section-header"><span class="section-num">!</span><h2>Errores que restan puntos</h2></div>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Error</th><th>Por qué resta</th></tr></thead>
+        <tbody>
+          <tr><td>Repartir el tiempo a partes iguales</td><td>Da el mismo peso a lo instrumental que a lo que sostiene el objetivo</td></tr>
+          <tr><td>No reservar el 10 % para imprevistos</td><td>La sesión se desborda y el cierre desaparece</td></tr>
+          <tr><td>Temporalizar sobre el tiempo ideal (sin descansos ni festivos)</td><td>El calendario real incumple desde la primera semana</td></tr>
+          <tr><td>Sesiones sin cierre ni comprobación</td><td>No hay evidencia de lo aprendido ni tarea para la siguiente</td></tr>
+          <tr><td>Actividades sin minutos asignados</td><td>No se ejecutan: se comen el tiempo de otras o se quedan fuera</td></tr>
+          <tr><td>Guía en línea sin fechas ni hitos</td><td>Sin cronograma no hay seguimiento posible: el alumnado abandona</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="seguir">
+    <div class="section-header"><span class="section-num">→</span><h2>Para seguir</h2></div>
+    <ul>
+      <li><a href="modulo_MF1442_3.html">Ficha del módulo</a>: autoevaluación de la UD 4 (10 preguntas) e ideas clave.</li>
+      <li><a href="teoria_MF1442_3_UD3.html">Teoría de la UD 3</a>: objetivos, contenidos, actividades y evaluación que aquí se temporalizan.</li>
+      <li><a href="teoria_MF1442_3_UD2.html">Teoría de la UD 2</a>: el modelo de programación al que se incorpora esta temporalización.</li>
+      <li><a href="MF1442_3/maquetacion_MF1442_3.pdf">Plantilla maquetada (15 apartados)</a> y <a href="teoria_MF1442_3_UD1.html">UD 1</a> para el contexto del sistema.</li>
+    </ul>
+    <div class="callout warn">
+      <strong>Material de estudio propio</strong>
+      <p>Esta página desarrolla la unidad a partir del índice del temario y del método trabajado en clase. No reproduce el manual comercial ni los documentos del centro (las fotos y apuntes de clase no se publican). Ante cualquier discrepancia con la convocatoria, prevalece la convocatoria.</p>
+    </div>
+    <p class="small">Fuentes de contraste: RD 1697/2011 (BOE-A-2011-20102) y RD 625/2013 (SSCE0110); Orden ESS/1897/2013 (modelo de programación); LO 3/2022 y RD 659/2023 (marco vigente). Última revisión: 02/12/2026 · Aj Fonts · Andalucía.</p>
+  </section>
+
+  <footer class="module-footer">
+    <a href="modulo_MF1442_3.html">← Ficha del MF1442_3</a>
+    <a href="teoria_MF1442_3_UD3.html">← UD 3</a>
+    <a href="modulos_SSCE0110.html">Índice de módulos</a>
+    <a href="index.html">Inicio</a>
+  </footer>
+</main>
+</body>
+</html>
+
