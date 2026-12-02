@@ -11,7 +11,8 @@
 
 > **Autor:** Aj Fonts · Andalucía · Nov. 2026  
 > **Alumno:** Aj Fonts · **Centro:** CEFI Formación S.L. (Polígono Los Taranjales II, 58, Almonte)  
-> **Repositorio:** [github.com/systemavworks/SSCE0110](https://github.com/systemavworks/SSCE0110)
+> **Repositorio:** [github.com/avworks-formacion/ssce0110](https://github.com/avworks-formacion/ssce0110)  
+> **Sitio publicado:** [avworks-formacion.github.io/ssce0110](https://avworks-formacion.github.io/ssce0110/)
 
 Este repositorio reúne el material de arranque del certificado de profesionalidad **SSCE0110
 · Docencia de la Formación Profesional para el Empleo (nivel 3)** y un **portfolio operativo** para
@@ -361,17 +362,20 @@ mp0353: añade diario de la primera observación
 
 ## Publicación en GitHub Pages
 
-El repositorio **publica un sitio estático** con GitHub Pages. La portada es [`index.html`](index.html) y de
-ella cuelgan las fichas de los seis módulos, el calendario, los recursos y el portfolio. No hay build, ni
-tema de Jekyll, ni `CNAME` en el repositorio: se publica la rama `main` tal cual, y el archivo `.nojekyll`
-evita que Pages procese el contenido con Jekyll.
+El repositorio **publica un sitio estático** con GitHub Pages en
+**<https://avworks-formacion.github.io/ssce0110/>**. La portada es [`index.html`](index.html) y de ella cuelgan
+las fichas de los seis módulos, el calendario, los recursos y el portfolio. No hay build, ni tema de Jekyll,
+ni `CNAME`: se publica la rama `main` tal cual y el archivo `.nojekyll` evita que Pages procese el contenido
+con Jekyll.
 
 | Ajuste | Valor |
 |---|---|
+| URL | <https://avworks-formacion.github.io/ssce0110/> |
 | Origen | Rama `main`, carpeta raíz (`/`) |
 | Portada | `index.html` |
 | Tipo de build | Legacy (archivos estáticos, sin GitHub Actions) |
 | `.nojekyll` | Presente en la raíz |
+| Dominio propio | Ninguno, y es intencionado |
 | Se publica | HTML, PDF y documentación del curso; ningún dato personal |
 
 **Cuatro cosas que conviene saber**
@@ -381,12 +385,13 @@ evita que Pages procese el contenido con Jekyll.
 2. **El progreso no viaja.** El portfolio guarda marcas, notas y evidencias en el navegador, asociadas al
    origen desde el que se abre. Lo que guardes en el sitio publicado **no** aparece al abrir los archivos en
    local (`file://`), y al revés. Exporta el JSON antes de cambiar de uno a otro.
-3. **El dominio lo decide la cuenta.** GitHub Pages aplica el dominio propio del *site de usuario* a todos los
-   repositorios de esa cuenta ([documentación oficial](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages)).
-   Como este repositorio no tiene `CNAME`, hereda el dominio de la cuenta. Para que el curso tenga una URL
-   independiente hay tres caminos: publicarlo desde una cuenta u organización sin dominio propio (queda
-   `usuario.github.io/ssce0110/`), darle un subdominio con su propio `CNAME`, o quitar el dominio del site de
-   usuario, lo que afectaría a cualquier otro proyecto de la misma cuenta.
+3. **Por qué el repositorio vive en una organización.** GitHub Pages aplica el dominio propio del *site de
+   usuario* a todos los project sites de esa cuenta
+   ([documentación oficial](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages)).
+   Publicado desde la cuenta personal, este repositorio heredaba `dominio-propio.example` y quedaba redirigido a
+   `dominio-propio.example/ssce0110/`, una ruta que no existe: el curso se quedaba sin URL. Se trasladó a la organización
+   `avworks-formacion`, que no tiene dominio propio, y así la URL es la de GitHub. Si algún día se quiere un
+   dominio propio, basta con añadir un `CNAME` en la raíz del repositorio y apuntar el DNS a Pages.
 4. **Material de terceros fuera.** Lo que está en `.gitignore` (manual comercial, solucionario y diapositivas
    del centro) no se versiona y, por tanto, no se publica.
 
