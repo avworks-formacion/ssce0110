@@ -16,6 +16,9 @@ presentación demo** (15 diapositivas). Todo está en formato editable y tambié
 | `presentacion_demo_MF1442_3.pdf` | Vista previa de la presentación | Ensayar y proyectar sin depender de fuentes |
 | `diapositivas_UA2_MF1442_3.pptx` | UA 2 corregida y ampliada (7 diapositivas) | Exponer la unidad 2 con el material del centro ya corregido |
 | `diapositivas_UA2_MF1442_3.pdf` | Vista previa de la UA 2 | Estudiar o proyectar sin editar |
+| `certificados_profesionalidad_elegidos.pdf` | Entrega «dos certificados de profesionalidad» (9 páginas) | Justificación de IFCD0210 e IFCT0109 según perfil formativo y laboral; es el archivo que se sube al aula |
+| `certificados_profesionalidad_elegidos.docx` | Versión editable de esa entrega | Cambiar fechas, evidencias o el nombre del alumnado |
+| `certificados/` | Fichas oficiales de los dos certificados elegidos | Los dos PDF que pide la tarea, con nombre legible |
 | `fuentes/` | Archivos origen (`.fodt`, `.fodp`) y generadores | Regenerar o personalizar la plantilla |
 | `Diapositivas UA2 MF1442.pdf` | Material entregado por el centro (UA 2) | Tres diapositivas: estructura del certificado y del módulo formativo y elementos de la programación |
 | `revision_diapositivas_UA2.md` | Revisión de ese material | Transcripción, verificación normativa y encaje con la ficha del módulo |
@@ -90,6 +93,8 @@ cd MF1442_3/fuentes
 soffice --headless --convert-to docx:"MS Word 2007 XML" --outdir .. maquetacion_MF1442_3.fodt
 soffice --headless --convert-to pptx --outdir .. presentacion_demo_MF1442_3.fodp diapositivas_UA2_MF1442_3.fodp
 soffice --headless --convert-to pdf --outdir .. maquetacion_MF1442_3.fodt presentacion_demo_MF1442_3.fodp diapositivas_UA2_MF1442_3.fodp
+soffice --headless --convert-to pdf --outdir .. certificados_profesionalidad_elegidos.fodt
+soffice --headless --convert-to docx:"MS Word 2007 XML" --outdir .. certificados_profesionalidad_elegidos.fodt
 ```
 
 Y si quieres cambiar textos y volver a construir todo desde cero:
@@ -99,6 +104,7 @@ cd MF1442_3/fuentes
 python3 generar_maquetacion.py   # escribe el .fodt
 python3 generar_presentacion.py  # escribe el .fodp
 python3 generar_diapositivas_ua2.py  # escribe el .fodp de la UA 2 corregida
+python3 generar_certificados_elegidos.py  # escribe el .fodt de la entrega de certificados
 ```
 
 Los generadores parten de `docgen.py` (documento) y de `deck.py` + `theme.py` (diapositivas), y necesitan

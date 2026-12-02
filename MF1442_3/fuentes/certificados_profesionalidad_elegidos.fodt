@@ -1,0 +1,2195 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<office:document xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" office:version="1.2" office:mimetype="application/vnd.oasis.opendocument.text">
+  <office:font-face-decls>
+    <style:font-face style:name="Liberation Sans" svg:font-family="'Liberation Sans'" style:font-family-generic="swiss" style:font-pitch="variable"/>
+  </office:font-face-decls>
+  <office:styles>
+    <style:style style:name="Table1" style:family="table">
+      <style:table-properties style:width="17cm" table:align="margins"/>
+    </style:style>
+    <text:list-style style:name="LB">
+      <text:list-level-style-bullet text:level="1" text:bullet-char="•">
+        <style:list-level-properties text:space-before="0.5cm" text:min-label-width="0.5cm"/>
+        <style:text-properties fo:font-size="10.5pt" fo:color="#3B34C7"/>
+      </text:list-level-style-bullet>
+    </text:list-style>
+    <style:style style:name="Kicker" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.2cm" fo:line-height="116%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="7.7pt" fo:color="#00958C" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Kicker2" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0.8cm" fo:margin-bottom="0.2cm" fo:line-height="116%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="7.7pt" fo:color="#00958C" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="H1" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.18cm" fo:line-height="108%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="17.5pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CoverTitle" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.2cm" fo:line-height="105%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="20.5pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CoverSub" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.2cm" fo:line-height="130%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="10.0pt" fo:color="#3F4A5E" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="H2" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0.44cm" fo:margin-bottom="0.18cm" fo:line-height="145%" fo:border-bottom="0.05cm solid #3B34C7" fo:padding-bottom="0.1cm"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="11.4pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="H3" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0.2cm" fo:margin-bottom="0.08cm" fo:line-height="145%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9.9pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Sub" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.2cm" fo:line-height="126%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9.2pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Body" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.12cm" fo:line-height="134%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9.7pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BodyTight" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.06cm" fo:line-height="122%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9.7pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Small" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="122%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="8.1pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="SmallTight" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.06cm" fo:line-height="118%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="7.7pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="MiniHead" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0.2cm" fo:margin-bottom="0.06cm" fo:line-height="145%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9.1pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardTitle" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.08cm" fo:line-height="114%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9.9pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardBody" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.06cm" fo:line-height="122%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="8.6pt" fo:color="#3F4A5E" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardCode" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.06cm" fo:line-height="112%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="7.5pt" fo:color="#6E7789" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardBig" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.03cm" fo:line-height="108%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="13.8pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="KpiNum" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="106%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="15.2pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="KpiLbl" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="114%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="7.0pt" fo:color="#6E7789" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Note" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.28cm" fo:line-height="126%" fo:background-color="#F6F5FB" fo:border-left="0.12cm solid #3B34C7" fo:padding-left="0.35cm" fo:padding-top="0.15cm" fo:padding-bottom="0.15cm" fo:padding-right="0.3cm"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="8.35pt" fo:color="#4A4860" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="NoteAmber" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.26cm" fo:line-height="126%" fo:background-color="#FDF1DC" fo:border-left="0.12cm solid #F2A20C" fo:padding-left="0.35cm" fo:padding-top="0.15cm" fo:padding-bottom="0.15cm" fo:padding-right="0.3cm"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="8.35pt" fo:color="#5B3D00" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Quote" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.14cm" fo:line-height="124%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9.1pt" fo:color="#3B34C7" fo:font-weight="normal" fo:font-style="italic"/>
+    </style:style>
+    <style:style style:name="TableHeadP" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="110%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="7.9pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="TableCellP" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="112%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="8.1pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="TableBodyP" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="112%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="8.1pt" fo:color="#3F4A5E" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="PB" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="145%" fo:break-before="page"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="PhSpan" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:color="#7C7A96" fo:font-weight="normal"/>
+    </style:style>
+    <style:style style:name="RowKeep" style:family="table-row">
+      <style:table-row-properties fo:keep-together="always"/>
+    </style:style>
+    <style:style style:name="Footer" style:family="paragraph">
+      <style:paragraph-properties fo:border-top="0.5pt solid #E6DCCB" fo:padding-top="0.12cm" fo:margin-top="0.35cm">
+        <style:tab-stops>
+          <style:tab-stop style:position="17cm" style:type="right"/>
+        </style:tab-stops>
+      </style:paragraph-properties>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="7.6pt" fo:color="#6E7789"/>
+    </style:style>
+  </office:styles>
+  <office:automatic-styles>
+    <style:page-layout style:name="pm1">
+      <style:page-layout-properties fo:page-width="21cm" fo:page-height="29.7cm" fo:margin-top="1.65cm" fo:margin-bottom="1.6cm" fo:margin-left="1.9cm" fo:margin-right="1.9cm"/>
+    </style:page-layout>
+    <style:style style:name="Cell" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0.09cm 0.14cm" fo:background-color="#FFFFFF" fo:vertical-align="top" fo:border="0.5pt solid #D9D7E8"/>
+    </style:style>
+    <style:style style:name="CellHead" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0.09cm 0.14cm" fo:background-color="#16152B" fo:vertical-align="top" fo:border="0.02cm solid #16152B"/>
+    </style:style>
+    <style:style style:name="CellSoft" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0.13cm" fo:background-color="#F4F1EA" fo:vertical-align="top" fo:border="0.5pt solid #D9D7E8"/>
+    </style:style>
+    <style:style style:name="StripIndigo" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0cm" fo:vertical-align="top" fo:background-color="#3B34C7"/>
+    </style:style>
+    <style:style style:name="StripTeal" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0cm" fo:vertical-align="top" fo:background-color="#00958C"/>
+    </style:style>
+    <style:style style:name="CardIndigo" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0.34cm" fo:vertical-align="top" fo:background-color="#EDECFB" fo:border="0.6pt solid #C9C6F2"/>
+    </style:style>
+    <style:style style:name="CardTeal" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0.34cm" fo:vertical-align="top" fo:background-color="#E1F4F2" fo:border="0.6pt solid #A9DCD7"/>
+    </style:style>
+    <style:style style:name="CardAmber" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0.34cm" fo:vertical-align="top" fo:background-color="#FDF1DC" fo:border="0.6pt solid #EBD3A3"/>
+    </style:style>
+    <style:style style:name="CardMagenta" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0.34cm" fo:vertical-align="top" fo:background-color="#FCE9F4" fo:border="0.6pt solid #F2C0DC"/>
+    </style:style>
+    <style:style style:name="CardGrey" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0.34cm" fo:vertical-align="top" fo:background-color="#F4F1EA" fo:border="0.6pt solid #E3DCCB"/>
+    </style:style>
+    <style:style style:name="CardFlush" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0.34cm" fo:vertical-align="top" fo:background-color="#FBF7F0"/>
+    </style:style>
+    <style:style style:name="Gap" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0cm" fo:vertical-align="top" fo:background-color="#FFFFFF"/>
+    </style:style>
+    <style:style style:name="Kpi" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0.24cm" fo:vertical-align="top" fo:background-color="#EDECFB" fo:border="0.6pt solid #DCD9F7"/>
+    </style:style>
+    <style:style style:name="KpiTeal" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0.24cm" fo:vertical-align="top" fo:background-color="#E1F4F2" fo:border="0.6pt solid #C3E6E2"/>
+    </style:style>
+    <style:style style:name="OkCell" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0.18cm" fo:vertical-align="top" fo:background-color="#E7F5E9" fo:border="0.6pt solid #BFE3C6"/>
+    </style:style>
+    <style:style style:name="NoCell" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0.18cm" fo:vertical-align="top" fo:background-color="#FCE9EA" fo:border="0.6pt solid #F3C7CB"/>
+    </style:style>
+    <style:style style:name="OkRow" style:family="table-cell">
+      <style:table-cell-properties fo:padding="0.09cm 0.14cm" fo:vertical-align="top" fo:background-color="#F1FAF2" fo:border="0.5pt solid #E6DCCB"/>
+    </style:style>
+    <style:style style:name="co1_0" style:family="table-column">
+      <style:table-column-properties style:column-width="17.0cm"/>
+    </style:style>
+    <style:style style:name="co2_0" style:family="table-column">
+      <style:table-column-properties style:column-width="5.2cm"/>
+    </style:style>
+    <style:style style:name="co2_1" style:family="table-column">
+      <style:table-column-properties style:column-width="0.5cm"/>
+    </style:style>
+    <style:style style:name="co2_2" style:family="table-column">
+      <style:table-column-properties style:column-width="5.2cm"/>
+    </style:style>
+    <style:style style:name="co2_3" style:family="table-column">
+      <style:table-column-properties style:column-width="0.5cm"/>
+    </style:style>
+    <style:style style:name="co2_4" style:family="table-column">
+      <style:table-column-properties style:column-width="5.2cm"/>
+    </style:style>
+    <style:style style:name="co3_0" style:family="table-column">
+      <style:table-column-properties style:column-width="8.25cm"/>
+    </style:style>
+    <style:style style:name="co3_1" style:family="table-column">
+      <style:table-column-properties style:column-width="0.5cm"/>
+    </style:style>
+    <style:style style:name="co3_2" style:family="table-column">
+      <style:table-column-properties style:column-width="8.25cm"/>
+    </style:style>
+    <style:style style:name="co4_0" style:family="table-column">
+      <style:table-column-properties style:column-width="3.6cm"/>
+    </style:style>
+    <style:style style:name="co4_1" style:family="table-column">
+      <style:table-column-properties style:column-width="13.4cm"/>
+    </style:style>
+    <style:style style:name="co5_0" style:family="table-column">
+      <style:table-column-properties style:column-width="4.2cm"/>
+    </style:style>
+    <style:style style:name="co5_1" style:family="table-column">
+      <style:table-column-properties style:column-width="1.0cm"/>
+    </style:style>
+    <style:style style:name="co5_2" style:family="table-column">
+      <style:table-column-properties style:column-width="3.9cm"/>
+    </style:style>
+    <style:style style:name="co5_3" style:family="table-column">
+      <style:table-column-properties style:column-width="5.6cm"/>
+    </style:style>
+    <style:style style:name="co5_4" style:family="table-column">
+      <style:table-column-properties style:column-width="2.3cm"/>
+    </style:style>
+    <style:style style:name="co6_0" style:family="table-column">
+      <style:table-column-properties style:column-width="3.2cm"/>
+    </style:style>
+    <style:style style:name="co6_1" style:family="table-column">
+      <style:table-column-properties style:column-width="5.8cm"/>
+    </style:style>
+    <style:style style:name="co6_2" style:family="table-column">
+      <style:table-column-properties style:column-width="4.4cm"/>
+    </style:style>
+    <style:style style:name="co6_3" style:family="table-column">
+      <style:table-column-properties style:column-width="3.6cm"/>
+    </style:style>
+    <style:style style:name="co7_0" style:family="table-column">
+      <style:table-column-properties style:column-width="0.8cm"/>
+    </style:style>
+    <style:style style:name="co7_1" style:family="table-column">
+      <style:table-column-properties style:column-width="5.0cm"/>
+    </style:style>
+    <style:style style:name="co7_2" style:family="table-column">
+      <style:table-column-properties style:column-width="9.4cm"/>
+    </style:style>
+    <style:style style:name="co7_3" style:family="table-column">
+      <style:table-column-properties style:column-width="1.8cm"/>
+    </style:style>
+    <style:style style:name="co8_0" style:family="table-column">
+      <style:table-column-properties style:column-width="3.2cm"/>
+    </style:style>
+    <style:style style:name="co8_1" style:family="table-column">
+      <style:table-column-properties style:column-width="7.0cm"/>
+    </style:style>
+    <style:style style:name="co8_2" style:family="table-column">
+      <style:table-column-properties style:column-width="6.8cm"/>
+    </style:style>
+    <style:style style:name="co9_0" style:family="table-column">
+      <style:table-column-properties style:column-width="17.0cm"/>
+    </style:style>
+    <style:style style:name="co10_0" style:family="table-column">
+      <style:table-column-properties style:column-width="4.2cm"/>
+    </style:style>
+    <style:style style:name="co10_1" style:family="table-column">
+      <style:table-column-properties style:column-width="12.8cm"/>
+    </style:style>
+    <style:style style:name="co11_0" style:family="table-column">
+      <style:table-column-properties style:column-width="1.8cm"/>
+    </style:style>
+    <style:style style:name="co11_1" style:family="table-column">
+      <style:table-column-properties style:column-width="8.0cm"/>
+    </style:style>
+    <style:style style:name="co11_2" style:family="table-column">
+      <style:table-column-properties style:column-width="7.2cm"/>
+    </style:style>
+    <style:style style:name="co12_0" style:family="table-column">
+      <style:table-column-properties style:column-width="6.0cm"/>
+    </style:style>
+    <style:style style:name="co12_1" style:family="table-column">
+      <style:table-column-properties style:column-width="1.2cm"/>
+    </style:style>
+    <style:style style:name="co12_2" style:family="table-column">
+      <style:table-column-properties style:column-width="9.8cm"/>
+    </style:style>
+    <style:style style:name="co13_0" style:family="table-column">
+      <style:table-column-properties style:column-width="17.0cm"/>
+    </style:style>
+    <style:style style:name="co14_0" style:family="table-column">
+      <style:table-column-properties style:column-width="4.2cm"/>
+    </style:style>
+    <style:style style:name="co14_1" style:family="table-column">
+      <style:table-column-properties style:column-width="12.8cm"/>
+    </style:style>
+    <style:style style:name="co15_0" style:family="table-column">
+      <style:table-column-properties style:column-width="1.7cm"/>
+    </style:style>
+    <style:style style:name="co15_1" style:family="table-column">
+      <style:table-column-properties style:column-width="8.3cm"/>
+    </style:style>
+    <style:style style:name="co15_2" style:family="table-column">
+      <style:table-column-properties style:column-width="7.0cm"/>
+    </style:style>
+    <style:style style:name="co16_0" style:family="table-column">
+      <style:table-column-properties style:column-width="9.2cm"/>
+    </style:style>
+    <style:style style:name="co16_1" style:family="table-column">
+      <style:table-column-properties style:column-width="1.2cm"/>
+    </style:style>
+    <style:style style:name="co16_2" style:family="table-column">
+      <style:table-column-properties style:column-width="6.6cm"/>
+    </style:style>
+    <style:style style:name="co17_0" style:family="table-column">
+      <style:table-column-properties style:column-width="3.0cm"/>
+    </style:style>
+    <style:style style:name="co17_1" style:family="table-column">
+      <style:table-column-properties style:column-width="8.2cm"/>
+    </style:style>
+    <style:style style:name="co17_2" style:family="table-column">
+      <style:table-column-properties style:column-width="1.4cm"/>
+    </style:style>
+    <style:style style:name="co17_3" style:family="table-column">
+      <style:table-column-properties style:column-width="4.4cm"/>
+    </style:style>
+    <style:style style:name="co18_0" style:family="table-column">
+      <style:table-column-properties style:column-width="8.25cm"/>
+    </style:style>
+    <style:style style:name="co18_1" style:family="table-column">
+      <style:table-column-properties style:column-width="0.5cm"/>
+    </style:style>
+    <style:style style:name="co18_2" style:family="table-column">
+      <style:table-column-properties style:column-width="8.25cm"/>
+    </style:style>
+    <style:style style:name="co19_0" style:family="table-column">
+      <style:table-column-properties style:column-width="1.8cm"/>
+    </style:style>
+    <style:style style:name="co19_1" style:family="table-column">
+      <style:table-column-properties style:column-width="5.2cm"/>
+    </style:style>
+    <style:style style:name="co19_2" style:family="table-column">
+      <style:table-column-properties style:column-width="5.4cm"/>
+    </style:style>
+    <style:style style:name="co19_3" style:family="table-column">
+      <style:table-column-properties style:column-width="4.6cm"/>
+    </style:style>
+    <style:style style:name="co20_0" style:family="table-column">
+      <style:table-column-properties style:column-width="6.4cm"/>
+    </style:style>
+    <style:style style:name="co20_1" style:family="table-column">
+      <style:table-column-properties style:column-width="1.8cm"/>
+    </style:style>
+    <style:style style:name="co20_2" style:family="table-column">
+      <style:table-column-properties style:column-width="8.8cm"/>
+    </style:style>
+    <style:style style:name="co21_0" style:family="table-column">
+      <style:table-column-properties style:column-width="5.0cm"/>
+    </style:style>
+    <style:style style:name="co21_1" style:family="table-column">
+      <style:table-column-properties style:column-width="3.8cm"/>
+    </style:style>
+    <style:style style:name="co21_2" style:family="table-column">
+      <style:table-column-properties style:column-width="6.2cm"/>
+    </style:style>
+    <style:style style:name="co21_3" style:family="table-column">
+      <style:table-column-properties style:column-width="2.0cm"/>
+    </style:style>
+    <style:style style:name="co22_0" style:family="table-column">
+      <style:table-column-properties style:column-width="1.3cm"/>
+    </style:style>
+    <style:style style:name="co22_1" style:family="table-column">
+      <style:table-column-properties style:column-width="6.9cm"/>
+    </style:style>
+    <style:style style:name="co22_2" style:family="table-column">
+      <style:table-column-properties style:column-width="8.8cm"/>
+    </style:style>
+    <style:style style:name="co23_0" style:family="table-column">
+      <style:table-column-properties style:column-width="1.7cm"/>
+    </style:style>
+    <style:style style:name="co23_1" style:family="table-column">
+      <style:table-column-properties style:column-width="10.9cm"/>
+    </style:style>
+    <style:style style:name="co23_2" style:family="table-column">
+      <style:table-column-properties style:column-width="1.1cm"/>
+    </style:style>
+    <style:style style:name="co23_3" style:family="table-column">
+      <style:table-column-properties style:column-width="1.5cm"/>
+    </style:style>
+    <style:style style:name="co23_4" style:family="table-column">
+      <style:table-column-properties style:column-width="1.8cm"/>
+    </style:style>
+  </office:automatic-styles>
+  <office:master-styles>
+    <style:master-page style:name="Standard" style:page-layout-name="pm1">
+      <style:footer>
+        <text:p text:style-name="Footer">SSCE0110 · MF1442_3 · Dos certificados de profesionalidad · A.j. Fuentes · 01/12/2026<text:tab/>Página <text:page-number text:select-page="current">1</text:page-number> de <text:page-count>9</text:page-count></text:p>
+      </style:footer>
+    </style:master-page>
+  </office:master-styles>
+  <office:body>
+    <office:text>
+      <text:p text:style-name="Kicker">SSCE0110 · MF1442_3 · UC1442_3 · ENTREGA DE CERTIFICADOS</text:p>
+      <table:table table:name="T1" table:style-name="Table1">
+        <table:table-column table:style-name="co1_0"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CardIndigo" office:value-type="string">
+            <text:p text:style-name="CardCode">ELECCIÓN JUSTIFICADA · 01/12/2026</text:p>
+            <text:p text:style-name="CoverTitle">Dos certificados de profesionalidad<text:line-break/>para mi perfil</text:p>
+            <text:p text:style-name="CoverSub">Cuáles elijo como referente formativo, por qué estos dos y no otros, qué unidad de competencia respalda cada uno y con qué evidencias pienso defenderlo ante el centro.</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">La elección, en tres cifras</text:p>
+      <table:table table:name="T2" table:style-name="Table1">
+        <table:table-column table:style-name="co2_0"/>
+        <table:table-column table:style-name="co2_1"/>
+        <table:table-column table:style-name="co2_2"/>
+        <table:table-column table:style-name="co2_3"/>
+        <table:table-column table:style-name="co2_4"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Kpi" office:value-type="string">
+            <text:p text:style-name="KpiNum">2</text:p>
+            <text:p text:style-name="KpiLbl">CERTIFICADOS · LOS DOS DE NIVEL 3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Gap" office:value-type="string">
+            <text:p text:style-name="KpiLbl"/>
+          </table:table-cell>
+          <table:table-cell table:style-name="KpiTeal" office:value-type="string">
+            <text:p text:style-name="KpiNum">1.090</text:p>
+            <text:p text:style-name="KpiLbl">HORAS EN CONJUNTO</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Gap" office:value-type="string">
+            <text:p text:style-name="KpiLbl"/>
+          </table:table-cell>
+          <table:table-cell table:style-name="Kpi" office:value-type="string">
+            <text:p text:style-name="KpiNum">8</text:p>
+            <text:p text:style-name="KpiLbl">UC DE NIVEL 3 IMPLICADAS</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <table:table table:name="T3" table:style-name="Table1">
+        <table:table-column table:style-name="co3_0"/>
+        <table:table-column table:style-name="co3_1"/>
+        <table:table-column table:style-name="co3_2"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CardTeal" office:value-type="string">
+            <text:p text:style-name="CardCode">CERTIFICADO 1 · PERFIL LABORAL · 590 H</text:p>
+            <text:p text:style-name="CardBig">IFCD0210</text:p>
+            <text:p text:style-name="CardTitle">Desarrollo de aplicaciones con<text:line-break/>tecnologías web</text:p>
+            <text:p text:style-name="CardBody">Nivel 3 · Real Decreto 1531/2011 · Familia Informática y Comunicaciones (área IFCD). Es lo que hago cada día: cliente, servidor e implantación.</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Gap" office:value-type="string">
+            <text:p text:style-name="CardBody"/>
+          </table:table-cell>
+          <table:table-cell table:style-name="CardAmber" office:value-type="string">
+            <text:p text:style-name="CardCode">CERTIFICADO 2 · PERFIL FORMATIVO · 500 H</text:p>
+            <text:p text:style-name="CardBig">IFCT0109</text:p>
+            <text:p text:style-name="CardTitle">Seguridad informática</text:p>
+            <text:p text:style-name="CardBody">Nivel 3 · Real Decreto 686/2011 · Familia Informática y Comunicaciones (área IFCT). Lo tengo acreditado completo: cinco unidades de competencia.</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <table:table table:name="T4" table:style-name="Table1">
+        <table:table-column table:style-name="co4_0"/>
+        <table:table-column table:style-name="co4_1"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Dato</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Contenido</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Autor</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">A.j. Fuentes</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Centro</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">CEFI Formación S.L. · Pol. Ind. Los Taranjales II, 58 · Almonte (Huelva)</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Módulo y fechas</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">MF1442_3 · Programación didáctica de acciones formativas para el empleo · 60 h · 24/11/2026 → 04/12/2026</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Entrega</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Este documento + las dos fichas oficiales en PDF (carpeta MF1442_3/certificados/)</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Formato</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">A4 · PDF con texto seleccionable · original editable en .fodt y .docx</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">Cómo leer este documento</text:p>
+      <text:list text:style-name="LB">
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Los apartados 1 y 2 describen el punto de partida y el baremo con el que decido; los apartados 4 y 5 son las dos fichas.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Los apartados 6 y 7 explican por qué los dos funcionan juntos y por qué descarto los demás candidatos.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Las horas, códigos y reales decretos están copiados de las fichas oficiales de la carpeta Certificados_profesionalidad_informatica; la página 9 trae la tabla con los 23 certificados.</text:p>
+        </text:list-item>
+      </text:list>
+      <text:p text:style-name="PB"/>
+      <text:p text:style-name="Kicker">01 · PUNTO DE PARTIDA</text:p>
+      <text:h text:style-name="H2" text:outline-level="2">Mi perfil, en las dos mitades que pide la tarea</text:h>
+      <text:p text:style-name="Body">La tarea pide dos certificados «según el perfil formativo y el perfil laboral». No son lo mismo: el perfil formativo es lo que puedo demostrar con un título o un certificado; el perfil laboral es lo que puedo demostrar con trabajo real. El cruce de los dos decide qué puedo impartir mañana sin depender de nadie.</text:p>
+      <text:p text:style-name="H3">1.1 · Perfil formativo: lo que ya puedo acreditar</text:p>
+      <table:table table:name="T5" table:style-name="Table1">
+        <table:table-column table:style-name="co5_0"/>
+        <table:table-column table:style-name="co5_1"/>
+        <table:table-column table:style-name="co5_2"/>
+        <table:table-column table:style-name="co5_3"/>
+        <table:table-column table:style-name="co5_4"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Acreditación</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Nivel</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Cualificación de referencia</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Qué acredita</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Estado</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">SSCE0110 · Docencia de la formación profesional para el empleo</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">SSCE0110 (RD 1697/2011, anexo IV actualizado por RD 625/2013)</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Competencia docente para impartir formación para el empleo</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">En curso · hasta 12/03/2027</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0109 · Seguridad informática</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFC153_3 Seguridad informática</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Asegurar equipos, auditar redes y sistemas, responder a incidentes y proteger las comunicaciones</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Acreditado · completo</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0209 · Sistemas microinformáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">2</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFC078_2 Sistemas microinformáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Instalar el software base, la red local y las aplicaciones, y dar soporte al usuario</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Acreditado · completo</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">1.2 · Perfil laboral: lo que sé hacer y con qué lo demuestro</text:p>
+      <table:table table:name="T6" table:style-name="Table1">
+        <table:table-column table:style-name="co6_0"/>
+        <table:table-column table:style-name="co6_1"/>
+        <table:table-column table:style-name="co6_2"/>
+        <table:table-column table:style-name="co6_3"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Ámbito</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Qué hago</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Con qué se demuestra</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">UC que respalda</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Desarrollo fullstack</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Front con HTML, CSS y JavaScript; back con APIs y bases de datos; despliegue y puesta en producción</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Repositorios, proyectos entregados, contratos y facturas</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UC0491_3 · UC0492_3 · UC0493_3</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Apps Android y Kotlin</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Apps nativas, consumo de APIs, publicación y mantenimiento</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Apps publicadas, código y encargos de cliente</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UC0227_3 (POO) y UC0491_3 (cliente)</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Ciberseguridad</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Endurecimiento de equipos, auditoría, respuesta a incidentes y cifrado de comunicaciones</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0109 completo + informes y proyectos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UC0486_3 · UC0487_3 · UC0488_3 · UC0489_3</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Sistemas y soporte</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Instalación, redes locales y atención a usuarios</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0209 completo + trabajo diario</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UC0219_2 · UC0220_2 · UC0221_2 · UC0222_2</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">1.3 · La lectura que hago de mi propio perfil</text:p>
+      <text:p text:style-name="Body">Mi perfil tiene dos mitades que casi nunca vienen juntas: construyo software —web y móvil— y sé asegurarlo. La unidad de competencia que mejor defiendo no es una teoría: es el ciclo completo, desde el código del cliente hasta la respuesta a un incidente. La elección sale de ahí, no de una lista de títulos.</text:p>
+      <text:p text:style-name="NoteAmber">Lo que no tengo: no hay en mi carpeta ningún certificado específico de desarrollo móvil, porque la familia Informática y Comunicaciones no lo oferta; lo más cercano es IFCD0112 (objetos y bases de datos relacionales). Condiciona la elección del apartado 7.</text:p>
+      <text:p text:style-name="PB"/>
+      <text:p text:style-name="Kicker">02 · CRITERIOS DE SELECCIÓN</text:p>
+      <text:h text:style-name="H2" text:outline-level="2">Con qué baremo elijo, antes de mirar los candidatos</text:h>
+      <text:p text:style-name="Body">Seis criterios y un peso. El baremo está escrito antes de mirar la lista para que la elección no se adapte a la respuesta que me gusta: si un certificado no cumple el criterio, se cae, aunque el título suene bien.</text:p>
+      <table:table table:name="T7" table:style-name="Table1">
+        <table:table-column table:style-name="co7_0"/>
+        <table:table-column table:style-name="co7_1"/>
+        <table:table-column table:style-name="co7_2"/>
+        <table:table-column table:style-name="co7_3"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">#</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Criterio</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Qué mide</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Peso</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">1</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Nivel y coherencia con el SSCE0110</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Que el certificado sea de nivel 3, igual que la docencia que estoy certificando</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">20 %</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">2</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Experiencia demostrable en cada módulo</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Que pueda acreditar al menos un año en el ámbito de cada UC, no solo en una</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">25 %</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Documentación disponible</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Que las evidencias existan hoy: certificado, contratos, nóminas o proyectos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">15 %</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">4</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Demanda y empleabilidad</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Que el sector pida ese perfil y el centro pueda llenar el grupo</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">15 %</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">5</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Duración programable</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Que quepa en una acción formativa real de FPE, no en un curso de dos años</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">15 %</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">6</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Sinergia entre los dos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Que juntos formen un itinerario y no dos cajones sueltos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">10 %</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="Kicker2">03 · LA ELECCIÓN</text:p>
+      <text:h text:style-name="H2" text:outline-level="2">IFCD0210 + IFCT0109: construir y asegurar</text:h>
+      <table:table table:name="T8" table:style-name="Table1">
+        <table:table-column table:style-name="co8_0"/>
+        <table:table-column table:style-name="co8_1"/>
+        <table:table-column table:style-name="co8_2"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP"/>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">IFCD0210 · Desarrollo de aplicaciones con tecnologías web</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">IFCT0109 · Seguridad informática</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Nivel</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Norma</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">RD 1531/2011, de 31 de octubre (modificado por RD 628/2013)</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">RD 686/2011, de 13 de mayo (modificado por RD 628/2013)</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Cualificación</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFC154_3 Desarrollo de aplicaciones con tecnologías web</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFC153_3 Seguridad informática</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Horas</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">510 h de módulos + 80 h de prácticas = 590 h</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">420 h de módulos + 80 h de prácticas = 500 h</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Unidades de competencia</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">5</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Papel en mi itinerario</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">El oficio: lo que enseño a hacer</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">La garantía: lo que enseño a proteger</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">Por qué estos dos y no otros, en tres frases</text:p>
+      <text:list text:style-name="LB">
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Porque son los dos de nivel 3 en los que puedo cubrir todas sus UC con experiencia demostrable, no solo una parte.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Porque uno cubre mi perfil laboral (fullstack) y el otro mi perfil formativo (seguridad ya certificada): la tarea pide las dos cosas y estos dos las cubren sin solaparse.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Porque juntos suman 1.090 h y 8 UC en la misma familia, lo que permite un itinerario coherente en lugar de dos cursos inconexos.</text:p>
+        </text:list-item>
+      </text:list>
+      <text:p text:style-name="Note">¿Por qué elijo un certificado que ya tengo? Porque la prescripción de formadores no premia tener títulos, premia demostrar experiencia en la unidad de competencia. Con IFCT0109 el riesgo documental es cero: tengo las cinco UC.</text:p>
+      <text:p text:style-name="PB"/>
+      <text:p text:style-name="Kicker">04 · FICHA DEL CERTIFICADO 1</text:p>
+      <text:h text:style-name="H2" text:outline-level="2">IFCD0210 · Desarrollo de aplicaciones con tecnologías web</text:h>
+      <table:table table:name="T9" table:style-name="Table1">
+        <table:table-column table:style-name="co9_0"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CardTeal" office:value-type="string">
+            <text:p text:style-name="CardCode">COMPETENCIA GENERAL · TEXTO DE LA FICHA OFICIAL</text:p>
+            <text:p text:style-name="CardBody">Desarrollar documentos y componentes software que constituyan aplicaciones informáticas en entornos distribuidos utilizando tecnologías web, partiendo de un diseño técnico ya elaborado, realizando, además, la verificación, documentación e implantación de los mismos.</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">Datos del certificado</text:p>
+      <table:table table:name="T10" table:style-name="Table1">
+        <table:table-column table:style-name="co10_0"/>
+        <table:table-column table:style-name="co10_1"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Dato</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Contenido</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Nivel</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3 · Familia profesional Informática y Comunicaciones · Área IFCD</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Norma</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">RD 1531/2011, de 31 de octubre, modificado por el RD 628/2013, de 2 de agosto</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Cualificación de referencia</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFC154_3 Desarrollo de aplicaciones con tecnologías web (RD 1087/2005, de 16 de septiembre)</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Duración</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">510 h de módulos formativos + 80 h de prácticas profesionales no laborales = 590 h</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">Unidades de competencia y evidencia que puedo presentar</text:p>
+      <table:table table:name="T11" table:style-name="Table1">
+        <table:table-column table:style-name="co11_0"/>
+        <table:table-column table:style-name="co11_1"/>
+        <table:table-column table:style-name="co11_2"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">UC</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Denominación</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Qué evidencia tengo hoy</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UC0491_3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Desarrollar elementos software en el entorno cliente</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Interfaces y aplicaciones web en producción; apps Android que consumen APIs</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UC0492_3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Desarrollar elementos software en el entorno servidor</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">APIs, lógica de negocio y acceso a datos en proyectos entregados</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UC0493_3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Implementar, verificar y documentar aplicaciones web en entornos Internet, intranet y extranet</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Despliegues, entornos de prueba, documentación técnica y manuales de entrega</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">Módulos formativos y unidades formativas</text:p>
+      <table:table table:name="T12" table:style-name="Table1">
+        <table:table-column table:style-name="co12_0"/>
+        <table:table-column table:style-name="co12_1"/>
+        <table:table-column table:style-name="co12_2"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Módulo</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Horas</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Unidades formativas</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">MF0491_3 · Programación web en el entorno cliente</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">180</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UF1841 lenguajes de marcas (60) · UF1842 componentes y multimedia con lenguajes de guión (90) · UF1843 usabilidad y accesibilidad (30)</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">MF0492_3 · Programación web en el entorno servidor</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">240</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UF1844 aplicaciones web en servidor (90) · UF1845 acceso a datos (90) · UF1846 aplicaciones distribuidas (60)</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">MF0493_3 · Implantación de aplicaciones web</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">90</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Módulo completo, sin unidades formativas</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">MP0391 · Prácticas profesionales no laborales</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">80</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Módulo de prácticas</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">Por qué lo elijo</text:p>
+      <text:list text:style-name="LB">
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Es mi trabajo diario: la competencia general —cliente, servidor, verificación e implantación— describe mi jornada.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Cubre las tres UC con proyectos que ya he entregado: no elijo una parte del certificado, lo cubro entero.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Absorbe mi experiencia en móvil: Kotlin y Android son objetos y consumo de servicios, que encajan en UC0491_3 (y se refuerzan con la UF2404 de IFCD0112).</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Duración programable: 590 h frente a las 710 h de IFCD0112, cabe en un curso de FPE sin partirla.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Es el certificado con más salida de la familia y el que más grupos puede llenar en un centro.</text:p>
+        </text:list-item>
+      </text:list>
+      <text:p text:style-name="H3">Lo que debo reforzar antes de impartirlo</text:p>
+      <text:list text:style-name="LB">
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Documentar la experiencia: contratos, nóminas o vida laboral que sitúen los proyectos en el ámbito de cada UC.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Preparar un dosier de evidencias por UC y repasar UF1843 (usabilidad y accesibilidad): es la parte que menos practico.</text:p>
+        </text:list-item>
+      </text:list>
+      <text:p text:style-name="PB"/>
+      <text:p text:style-name="Kicker">05 · FICHA DEL CERTIFICADO 2</text:p>
+      <text:h text:style-name="H2" text:outline-level="2">IFCT0109 · Seguridad informática</text:h>
+      <table:table table:name="T13" table:style-name="Table1">
+        <table:table-column table:style-name="co13_0"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CardAmber" office:value-type="string">
+            <text:p text:style-name="CardCode">COMPETENCIA GENERAL · TEXTO DE LA FICHA OFICIAL</text:p>
+            <text:p text:style-name="CardBody">Garantizar la seguridad de los accesos y usos de la información registrada en equipos informáticos, así como del propio sistema, protegiéndose de los posibles ataques, identificando vulnerabilidades y aplicando sistemas de cifrado a las comunicaciones que se realicen hacia el exterior y en el interior de la organización.</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">Datos del certificado</text:p>
+      <table:table table:name="T14" table:style-name="Table1">
+        <table:table-column table:style-name="co14_0"/>
+        <table:table-column table:style-name="co14_1"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Dato</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Contenido</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Nivel</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3 · Familia profesional Informática y Comunicaciones · Área IFCT</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Norma</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">RD 686/2011, de 13 de mayo, modificado por el RD 628/2013, de 2 de agosto</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Cualificación de referencia</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFC153_3 Seguridad informática (RD 1087/2005, de 16 de septiembre)</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Duración</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">420 h de módulos formativos + 80 h de prácticas profesionales no laborales = 500 h</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">Unidades de competencia y evidencia que puedo presentar</text:p>
+      <table:table table:name="T15" table:style-name="Table1">
+        <table:table-column table:style-name="co15_0"/>
+        <table:table-column table:style-name="co15_1"/>
+        <table:table-column table:style-name="co15_2"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">UC</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Denominación</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Qué evidencia tengo hoy</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UC0486_3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Asegurar equipos informáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Endurecimiento, contraseñas, copias y antivirus en producción</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UC0487_3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Auditar redes de comunicación y sistemas informáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Análisis de vulnerabilidades e informes de auditoría</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UC0488_3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Detectar y responder ante incidentes de seguridad</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Análisis de eventos, contención y registro de incidentes</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UC0489_3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Diseñar e implementar sistemas seguros de acceso y transmisión de datos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">TLS, VPN y control de accesos en web y móvil</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UC0490_3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Gestionar servicios en el sistema informático</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Servicios, monitorización y altas de usuarios</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">Módulos formativos</text:p>
+      <table:table table:name="T16" table:style-name="Table1">
+        <table:table-column table:style-name="co16_0"/>
+        <table:table-column table:style-name="co16_1"/>
+        <table:table-column table:style-name="co16_2"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Módulo</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Horas</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Qué se trabaja</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">MF0486_3 · Seguridad en equipos informáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">90</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Protección del equipo y del software base</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">MF0487_3 · Auditoría de seguridad informática</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">90</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Riesgos, auditoría técnica y normativa</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">MF0488_3 · Gestión de incidentes de seguridad informática</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">90</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Detección, respuesta y registro</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">MF0489_3 · Sistemas seguros de acceso y transmisión de datos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">60</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Cifrado, autenticación y comunicaciones seguras</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">MF0490_3 · Gestión de servicios en el sistema informático</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">90</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Servicios, monitorización y administración</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">MP0175 · Prácticas profesionales no laborales</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">80</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Módulo de prácticas</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">Por qué lo elijo</text:p>
+      <text:list text:style-name="LB">
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Lo tengo certificado completo: las cinco UC están acreditadas, sin depender de cómo se interprete mi experiencia.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Es el perfil que más se demanda y aporta UC compartidas (UC0490_3 y UC0486_3 también en IFCT0409, IFCT0509, IFCT0510 y IFCT0609).</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Se puede dividir en cursos cortos: sus cinco módulos son independientes, lo que permite acciones de 60 a 90 h con grado A.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Conecta con el desarrollo: es el complemento natural de IFCD0210 (mismo grupo, misma familia, mismo lenguaje técnico).</text:p>
+        </text:list-item>
+      </text:list>
+      <text:p text:style-name="H3">Lo que debo reforzar antes de impartirlo</text:p>
+      <text:list text:style-name="LB">
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Actualizar el marco normativo (ENS y RGPD) y montar laboratorio de incidentes.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Coordinar con IFCT0510, que comparte UC0486_3, si el centro oferta los dos certificados.</text:p>
+        </text:list-item>
+      </text:list>
+      <text:p text:style-name="PB"/>
+      <text:p text:style-name="Kicker">06 · LOS DOS JUNTOS</text:p>
+      <text:h text:style-name="H2" text:outline-level="2">Un itinerario, no dos cursos en cajones separados</text:h>
+      <text:p text:style-name="Body">Elegir dos certificados de la misma familia permite algo que la tarea valora sin decirlo: que el alumnado pueda acumular acreditaciones. Los dos comparten el lenguaje técnico —aplicaciones, servicios, datos— y la misma puerta de entrada al empleo digital, así que se pueden encadenar por bloques sin matricularse dos veces de lo mismo.</text:p>
+      <table:table table:name="T17" table:style-name="Table1">
+        <table:table-column table:style-name="co17_0"/>
+        <table:table-column table:style-name="co17_1"/>
+        <table:table-column table:style-name="co17_2"/>
+        <table:table-column table:style-name="co17_3"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Fase</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Qué se imparte</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Horas</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Producto del alumnado</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">A · Base segura</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">MF0486_3 Seguridad en equipos informáticos + MF0489_3 Sistemas seguros de acceso y transmisión de datos (IFCT0109)</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">150</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Un puesto de trabajo endurecido y una aplicación con acceso y tráfico cifrados</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">B · Oficio</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Los tres módulos de IFCD0210: MF0491_3, MF0492_3 y MF0493_3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">510</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Una aplicación web completa, verificada, documentada y desplegada</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">C · Auditoría y respuesta</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">MF0487_3 Auditoría de seguridad informática + MF0488_3 Gestión de incidentes + MP0175 prácticas</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">260</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Un informe de auditoría y un protocolo de respuesta aplicado a la aplicación del bloque B</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">Dos formas de usarlo en el centro</text:p>
+      <table:table table:name="T18" table:style-name="Table1">
+        <table:table-column table:style-name="co18_0"/>
+        <table:table-column table:style-name="co18_1"/>
+        <table:table-column table:style-name="co18_2"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CardGrey" office:value-type="string">
+            <text:p text:style-name="CardTitle">Itinerario completo</text:p>
+            <text:p text:style-name="CardBody">1.090 h · los dos certificados enteros. Permite obtener el grado C en cada uno y una especialización real: desarrollo web seguro. Es el itinerario que defendería ante una empresa que busca perfil mixto.</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Gap" office:value-type="string">
+            <text:p text:style-name="CardBody"/>
+          </table:table-cell>
+          <table:table-cell table:style-name="CardIndigo" office:value-type="string">
+            <text:p text:style-name="CardTitle">Acción corta de 150 h</text:p>
+            <text:p text:style-name="CardBody">Solo el bloque A · grado A (acreditación parcial) en dos módulos de IFCT0109. Sirve para formación continua de quien ya desarrolla y solo necesita la parte de seguridad, sin hacer 500 h más.</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">Unidades de competencia compartidas (lo que abre puertas)</text:p>
+      <table:table table:name="T19" table:style-name="Table1">
+        <table:table-column table:style-name="co19_0"/>
+        <table:table-column table:style-name="co19_1"/>
+        <table:table-column table:style-name="co19_2"/>
+        <table:table-column table:style-name="co19_3"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">UC</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Denominación</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Aparece en</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Para qué me sirve</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UC0490_3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Gestionar servicios en el sistema informático</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0109 · IFCT0409 · IFCT0509 · IFCT0510 · IFCT0609</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Una sola evidencia vale para varios certificados</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UC0486_3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Asegurar equipos informáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0109 · IFCT0510</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Permite coordinar dos programaciones sin repetir contenidos</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">UC0223_3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Configurar y explotar sistemas informáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCD0111 · IFCD0112 · IFCT0310</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Puente natural si algún día amplío hacia bases de datos u objetos</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="Note">Esto es lo que la normativa llama acreditación parcial acumulable: cada módulo superado se acredita con un grado A y se suma después hasta el certificado completo (grado C). Un itinerario bien elegido no es el que más horas suma, sino el que menos evidencia desperdicia.</text:p>
+      <text:p text:style-name="PB"/>
+      <text:p text:style-name="Kicker">07 · LO QUE DESCARTO</text:p>
+      <text:h text:style-name="H2" text:outline-level="2">Los otros candidatos y el motivo de cada descarte</text:h>
+      <text:p text:style-name="Body">Una elección se justifica tanto por lo que se elige como por lo que se deja fuera. Estos son los certificados de la familia Informática y Comunicaciones que he considerado uno a uno, con la razón concreta del descarte. Ninguno se descarta por ser malo: se descarta por no encajar con mi perfil o con el nivel exigido.</text:p>
+      <table:table table:name="T20" table:style-name="Table1">
+        <table:table-column table:style-name="co20_0"/>
+        <table:table-column table:style-name="co20_1"/>
+        <table:table-column table:style-name="co20_2"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Certificado</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Nivel · horas</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Motivo del descarte</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCD0112 · Programación con lenguajes orientados a objetos y bases de datos relacionales</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3 · 710</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Es el más largo (630 h + 80 de prácticas) y de sus tres módulos solo uno —programación orientada a objetos— es mi terreno fuerte. Además repite sistemas (UC0223_3) y bases de datos (UC0226_3), que ya cubro con IFCT0209 e IFCT0109. Queda como segundo paso, no como referente inicial.</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCD0111 · Programación en lenguajes estructurados de aplicaciones de gestión</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3 · 700</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Su competencia se apoya en lenguajes estructurados y aplicaciones de gestión: ni representa el desarrollo web actual ni Kotlin, y pide 700 h para un contenido que no es el que practico.</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCD0110 · Confección y publicación de páginas web</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">2 · 560</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Es nivel 2 y su competencia —maquetar y publicar páginas— es un subconjunto de IFCD0210. Elegirlo sería quedarme un escalón por debajo de mi perfil y del nivel 3 del SSCE0110.</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0609 · Programación de sistemas informáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3 · 590</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Programa componentes para el sistema operativo, no aplicaciones web o móviles. Su UC0490_3 ya la aporta IFCT0109, así que no añade cobertura nueva.</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0510 · Gestión de sistemas informáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3 · 500</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Es administración de sistemas (hardware y software base) y sus UC0484_3 y UC0485_3 no las puedo demostrar con la fuerza con que demuestro desarrollo y seguridad. Comparte UC0486_3 con IFCT0109, que ya cubro.</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0610 · Administración y programación en sistemas ERP-CRM</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3 · 650</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Muy específico de sistemas de planificación de recursos empresariales: no tengo experiencia real en ese tipo de implantaciones, y sin experiencia no hay prescripción que valga.</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0209 · Sistemas microinformáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">2 · 600</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Lo tengo certificado, pero es nivel 2: sirve como complemento y como evidencia de soporte, no como referente de una acción de nivel 3.</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="H3">Los tres errores que he evitado</text:p>
+      <text:list text:style-name="LB">
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Elegir por lo que suena bien y no por lo que puedo demostrar: un certificado de 700 h sin experiencia acreditada no se puede impartir.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Elegir dos certificados que se pisan: si comparten módulos, el alumnado paga dos veces el mismo contenido y el centro duplica trabajo.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="BodyTight">Elegir solo formación nueva: el perfil formativo también cuenta, y lo que ya está certificado es la parte más sólida de la candidatura.</text:p>
+        </text:list-item>
+      </text:list>
+      <text:p text:style-name="PB"/>
+      <text:p text:style-name="Kicker">08 · RIESGOS Y EVIDENCIAS</text:p>
+      <text:h text:style-name="H2" text:outline-level="2">Lo que puede fallar y cómo lo cubro</text:h>
+      <text:p text:style-name="Body">Una elección sin plan de evidencias es una opinión. Estos son los riesgos reales de defender estos dos certificados y la medida concreta que aplico a cada uno.</text:p>
+      <table:table table:name="T21" table:style-name="Table1">
+        <table:table-column table:style-name="co21_0"/>
+        <table:table-column table:style-name="co21_1"/>
+        <table:table-column table:style-name="co21_2"/>
+        <table:table-column table:style-name="co21_3"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Riesgo</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Consecuencia</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Medida prevista</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Cuándo</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">No poder documentar un año en alguna UC de IFCD0210</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">El centro no puede proponerme para ese módulo</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Dosier por UC: contratos, nóminas, repositorios y despliegues fechados</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Antes de la entrevista</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Cambio normativo o nuevo certificado equivalente</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">La programación nace obsoleta</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Revisar el BOE y la ficha del centro al inicio de cada acción formativa</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Cada curso</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Grupo sin base de programación</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Abandono en las primeras sesiones</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Prueba inicial y UF1841 como nivelación; itinerario B para quien ya programa</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Sesión 1</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Sin laboratorio para las prácticas de seguridad</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">El bloque A se queda en teoría</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Máquinas virtuales, guion de incidentes y herramientas libres de auditoría</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Antes del bloque A</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Solapamiento con IFCT0510 al ofertar los dos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Contenidos repetidos y horas infladas</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Tabla de UC compartidas y coordinación con el centro antes de programar</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Al programar</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="Kicker2">09 · CONCLUSIÓN</text:p>
+      <text:h text:style-name="H2" text:outline-level="2">Dos certificados, una candidatura coherente</text:h>
+      <text:p text:style-name="Body">Elijo IFCD0210 porque es exactamente lo que hago: desarrollo aplicaciones web completas y las pongo en producción. Elijo IFCT0109 porque es exactamente lo que soy: tengo las cinco unidades de competencia certificadas en seguridad informática. Los dos son de nivel 3, de la misma familia profesional y suman 1.090 h y 8 UC que puedo defender con papeles, no con adjetivos.</text:p>
+      <text:p text:style-name="Quote">Si tuviera que quedarme con una frase para la defensa oral: no he elegido los certificados que más me gustan, he elegido los dos en los que puedo señalar la unidad de competencia, la evidencia y el módulo que impartiría la semana que viene.</text:p>
+      <text:p text:style-name="Body">Lo que entrego: este documento, las dos fichas oficiales en PDF y un plan de evidencias que puedo ejecutar antes de que el centro me proponga para el primer grupo.</text:p>
+      <text:p text:style-name="Note">Nota sobre el alcance: la comprobación final de titulación, experiencia y prescripción de formadores la hace el centro con el anexo del real decreto de cada certificado. Aquí se justifica el encaje del perfil; no se sustituye ese trámite.</text:p>
+      <text:p text:style-name="H3">Checklist de la entrega</text:p>
+      <table:table table:name="T22" table:style-name="Table1">
+        <table:table-column table:style-name="co22_0"/>
+        <table:table-column table:style-name="co22_1"/>
+        <table:table-column table:style-name="co22_2"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Hecho</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Entregable</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Dónde está</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">✓</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Justificación de los dos certificados</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Este documento (páginas 1 a 8)</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">✓</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Ficha oficial de IFCD0210</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">MF1442_3/certificados/IFCD0210_desarrollo_aplicaciones_web.pdf</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">✓</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Ficha oficial de IFCT0109</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">MF1442_3/certificados/IFCT0109_seguridad_informatica.pdf</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Dosier de evidencias por unidad de competencia</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Pendiente · contratos, nóminas y repositorios</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="PB"/>
+      <text:p text:style-name="Kicker">10 · FUENTES Y ANEXO</text:p>
+      <text:h text:style-name="H2" text:outline-level="2">De dónde sale cada dato</text:h>
+      <text:list text:style-name="LB">
+        <text:list-item>
+          <text:p text:style-name="Small">Fichas oficiales de los certificados (Subdirección General de Ordenación de la Formación Profesional): IFCD0210.pdf, IFCT0109.pdf, IFCT0209.pdf y el resto de la familia IFC en la carpeta Certificados_profesionalidad_informatica. De ahí salen códigos, cualificaciones, UC, MF, UF, horas y la competencia general citada.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="Small">Real Decreto 1531/2011, de 31 de octubre (modificado por el RD 628/2013, de 2 de agosto): norma de IFCD0210 e IFCD0110.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="Small">Real Decreto 686/2011, de 13 de mayo (modificado por el RD 628/2013, de 2 de agosto): norma de IFCT0109, IFCT0209, IFCT0309, IFCT0509 y IFCT0609.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="Small">Real Decreto 1697/2011, de 18 de noviembre, anexo IV actualizado por el RD 625/2013, de 2 de agosto: certificado SSCE0110 y prescripción de sus formadores.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="Small">Orden ESS/1897/2013, de 10 de octubre: modelo de programación didáctica de los certificados de profesionalidad.</text:p>
+        </text:list-item>
+        <text:list-item>
+          <text:p text:style-name="Small">Ley Orgánica 3/2022 y Real Decreto 659/2023: ordenación vigente del Sistema de Formación Profesional.</text:p>
+        </text:list-item>
+      </text:list>
+      <text:p text:style-name="H3">Anexo · Los 23 certificados considerados</text:p>
+      <table:table table:name="T23" table:style-name="Table1">
+        <table:table-column table:style-name="co23_0"/>
+        <table:table-column table:style-name="co23_1"/>
+        <table:table-column table:style-name="co23_2"/>
+        <table:table-column table:style-name="co23_3"/>
+        <table:table-column table:style-name="co23_4"/>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Código</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Denominación</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Niv.</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Horas</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="CellHead" office:value-type="string">
+            <text:p text:style-name="TableHeadP">Elegido</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCD0110</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Confección y publicación de páginas web</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">2</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">560</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCD0111</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Programación en lenguajes estructurados de aplicaciones de gestión</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">700</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCD0112</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Programación con lenguajes orientados a objetos y bases de datos relacionales</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">710</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="OkRow" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCD0210</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="OkRow" office:value-type="string">
+            <text:p text:style-name="TableCellP">Desarrollo de aplicaciones con tecnologías web</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="OkRow" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="OkRow" office:value-type="string">
+            <text:p text:style-name="TableCellP">590</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="OkRow" office:value-type="string">
+            <text:p text:style-name="TableCellP">Sí</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCD0211</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Sistemas de gestión de información</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">590</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCM0110</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Operación en sistemas de comunicaciones de voz y datos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">2</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">550</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCM0111</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Mantenimiento de segundo nivel en sistemas de radiocomunicaciones</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">680</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCM0210</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Mantenimiento de primer nivel en sistemas de radiocomunicaciones</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">2</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">580</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCM0310</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Gestión de redes de voz y datos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">610</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCM0410</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Gestión y supervisión de alarmas en redes de comunicaciones</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">680</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0108</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Operaciones auxiliares de montaje y mantenimiento de sistemas microinformáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">1</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">370</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="OkRow" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0109</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="OkRow" office:value-type="string">
+            <text:p text:style-name="TableCellP">Seguridad informática</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="OkRow" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="OkRow" office:value-type="string">
+            <text:p text:style-name="TableCellP">500</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="OkRow" office:value-type="string">
+            <text:p text:style-name="TableCellP">Sí</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0110</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Operación de redes departamentales</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">2</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">530</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="OkRow" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0209</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="OkRow" office:value-type="string">
+            <text:p text:style-name="TableCellP">Sistemas microinformáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="OkRow" office:value-type="string">
+            <text:p text:style-name="TableCellP">2</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="OkRow" office:value-type="string">
+            <text:p text:style-name="TableCellP">600</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="OkRow" office:value-type="string">
+            <text:p text:style-name="TableCellP">Ya (n2)</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0210</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Operación de sistemas informáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">2</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">600</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0309</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Montaje y reparación de sistemas microinformáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">2</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">510</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0310</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Administración de bases de datos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">650</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0409</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Elementos informáticos en sistemas domóticos, de control de accesos y videovigilancia</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">540</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0410</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Administración y diseño de redes departamentales</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">610</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0509</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Administración de servicios de internet</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">590</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0510</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Gestión de sistemas informáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">500</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0609</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Programación de sistemas informáticos</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">590</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+        <table:table-row table:style-name="RowKeep">
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">IFCT0610</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">Administración y programación en sistemas ERP-CRM</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">3</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">650</text:p>
+          </table:table-cell>
+          <table:table-cell table:style-name="Cell" office:value-type="string">
+            <text:p text:style-name="TableCellP">—</text:p>
+          </table:table-cell>
+        </table:table-row>
+      </table:table>
+      <text:p text:style-name="SmallTight">Horas totales del certificado (módulos formativos + prácticas profesionales no laborales), tal y como figuran en cada ficha oficial. Los dos elegidos suman 1.090 h; el certificado más largo de la familia es IFCD0112, con 710 h.</text:p>
+    </office:text>
+  </office:body>
+</office:document>
