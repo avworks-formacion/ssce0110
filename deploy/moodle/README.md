@@ -151,3 +151,65 @@ probalo una vez al trimestre en un VPS de pruebas.
 
 Frente a MoodleCloud o partner: más barato en dinero, más caro en horas. La cuenta
 honesta es «¿cuántas horas al mes me cuesta administrar esto?» × lo que vale tu hora.
+
+## 12. Este VPS: `CAX11` · `ubuntu-4gb-fsn1-1`
+
+| Dato | Valor |
+|---|---|
+| Tipo | CAX11 — Ampere ARM64, 2 vCPU, **4 GB**, **40 GB** NVMe, 20 TB tráfico |
+| Localización | Falkenstein (FSN1), Alemania |
+| IPv4 | `2.31.142.141` |
+| IPv6 | `2a01:4f8:c01e:22d3::/64` |
+| Coste | 5,99 €/mes netos + 0,60 € IPv4 |
+
+### Presupuesto de memoria aplicado (4 GB compartidos)
+
+| Servicio | `mem_limit` | Consumo esperado |
+|---|---|---|
+| MariaDB (buffer pool 384 M) | 768 m | 500–700 MB |
+| Moodle (Apache + PHP 384 M) | 1280 m | 350–800 MB |
+| cron | 320 m | 40–150 MB |
+| **Total Moodle** | **~2,4 GB** | **~1–1,6 GB** |
+| Resto para los otros proyectos | ~1,6 GB + swap | — |
+
+Cambios respecto a la versión de 8 GB: **fuera Redis** (no aporta en 4 GB y la
+imagen no trae `phpredis`), buffer pool de MariaDB 768 → 384 M, PHP 512 → 384 M,
+backups a 7 días en lugar de 14 (disco de 40 GB).
+
+### Swap: no es opcional
+
+`host-setup.sh` crea **3 GB de swap** y baja `vm.swappiness` a 10. En 4 GB, el
+OOM killer matando MariaDB es la forma más habitual de perder una tarde.
+
+### IPv6
+
+El `/64` lo atiende **el proxy del host**; Docker sigue en IPv4 interno
+(`127.0.0.1:8080`). No hace falta habilitar IPv6 en `daemon.json`.
+
+Registros DNS para el aula:
+
+```
+A     aula   2.31.142.141
+AAAA  aula   2a01:4f8:c01e:22d3::1     # comprobar con: ip -6 addr show scope global
+```
+
+### Si el DNS está en Cloudflare
+
+Pon el subdominio del aula en **DNS only (nube gris)**. Con el proxy naranja:
+el límite de subida del plan gratuito (100 MB) rompe las entregas de SCORM y
+vídeos, y el *timeout* de 100 s corta restauraciones de cursos. Si lo necesitas
+con proxy, sube de plan y ajusta `client_max_body_size` en ambos extremos.
+
+### Disco de 40 GB: cómo no llenarlo
+
+- `moodledata` crece con cada entrega, SCORM y vídeo. **Sin vídeo propio**: enlaza
+  (URL) o usa un servicio externo; 40 GB se llenan con un curso con vídeos.
+- Backups **fuera** del VPS (Storage Box) y solo 7 días en local.
+- `docker system df` una vez al mes: imágenes viejas de Moodle ocupan varios GB.
+- Aviso al 80 %: `df -h /` en el mismo cron del backup (ver más abajo).
+
+```bash
+# añadir al cron del host, después del backup
+df -h / | awk 'NR==2 && $5+0 > 80 {print "DISCO AL " $5}' 
+```
+

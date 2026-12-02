@@ -46,8 +46,8 @@ sudo chown -R "$UID_WWW:$UID_WWW" moodle
 # ---------------------------------------------------------------------------
 # 2. Base de datos y caché
 # ---------------------------------------------------------------------------
-echo "==> Arrancando db y redis"
-compose up -d db redis
+echo "==> Arrancando db"
+compose up -d db
 
 echo "==> Esperando a que MariaDB esté lista"
 for i in $(seq 1 60); do
