@@ -251,8 +251,9 @@ Abre [`portfolio.html`](portfolio.html) en el navegador. No hay instalación, cu
 - Todo se guarda en **localStorage** con la clave `ssce0110_portfolio_v1`. Cada cambio (tema, entregable,
   nota, evidencia, fecha real o calendario) se guarda al instante; los campos de texto se vuelcan también
   al ocultar o cerrar la pestaña, para no perder el último carácter.
-- `index.html` **no tiene un almacén propio**: redirige a `portfolio.html` en el mismo origen, así que
-  comparte exactamente el mismo `localStorage`. Abrir la raíz o `portfolio.html` no crea datos distintos.
+- `index.html` es la portada del sitio y **no tiene almacén propio**: el portfolio guarda todo en
+  `portfolio.html`, en el mismo origen. Entrar por la portada o abrir `portfolio.html` directamente
+  es equivalente.
 - Si el navegador **bloquea `localStorage`** (modo privado estricto, políticas del equipo o cuota llena),
   el portfolio lo detecta, muestra el aviso en *Datos* y recomienda exportar el JSON: en ese caso no puede
   garantizar que el progreso se conserve al cerrar.
@@ -263,6 +264,10 @@ Abre [`portfolio.html`](portfolio.html) en el navegador. No hay instalación, cu
   Ideal para adjuntar al portfolio del MP0353 o subir al repositorio.
 - **Exportar JSON**: copia íntegra para restaurar con *Importar JSON*. Al importar se pide confirmación
   porque la copia sustituye el progreso, las notas y las evidencias actuales.
+- **Cambiar de origen** (de `file://` al sitio publicado, o al revés): exporta el JSON en el origen antiguo
+  (*Datos → Exportar JSON*) e impórtalo en el nuevo (*Datos → Importar JSON*). El archivo es un objeto con
+  `exportedAt` y `data`; el portfolio exige que exista `data.cfg.start` y, si no cuadra, lo rechaza sin
+  tocar nada. No guardes esa copia en el repositorio: lleva tus notas y está en `.gitignore`.
 - **Calendario .ics**: descarga las ventanas de los módulos, el bloque PRL, la recuperación, los días sin
   módulo y los festivos como eventos de día completo, listos para Google Calendar, Outlook o el móvil.
 - **Imprimir / PDF**: versión limpia para entregar o archivar.
