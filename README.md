@@ -410,7 +410,9 @@ con Jekyll.
    - **Copias del portfolio** (`ssce0110_portfolio*.json`, `backup_*.json`): llevan notas y evidencias.
 
    Todo eso está reglado en `.gitignore`. Ojo: borrar un archivo de `main` **no** lo elimina del histórico; si
-   algo privado llega a subirse, hay que reescribir el historial, no basta con `git rm`.
+   algo privado llega a subirse, hay que reescribir el historial, no basta con `git rm`. El procedimiento
+   completo —incluidas las tres capas (árbol, contenido y **mensajes de commit**) y lo que GitHub conserva
+   después— está en [`docs/purga-historial-github.md`](docs/purga-historial-github.md).
 
 ## Uso local
 

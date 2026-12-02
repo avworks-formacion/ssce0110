@@ -52,9 +52,14 @@ book-attachment-*.pdf
 /deploy/moodle/src/
 /deploy/moodle/backups/
 
-# Referencia local: deploy de Komanda (otro producto, con IP y topología del VPS).
-# No se publica; si algún día quieres versionarlo, borra esta línea.
+# Referencia local del deploy de Komanda (otro producto, con IP y topología del VPS).
+# El archivo ya no está en el proyecto; la regla se queda como red de seguridad
+# por si vuelve a aparecer. Si algún día quieres versionarlo, borra esta línea.
 /DEPLOY.md
+
+# SHA del commit antiguo purgado del histórico: no se publica, porque señalaría
+# dónde sigue siendo recuperable el residuo en GitHub (ver docs/purga-historial-github.md)
+/docs/.sha-purgado
 
 # Datos privados: logística personal, del centro o del alumnado
 /TXT.txt
