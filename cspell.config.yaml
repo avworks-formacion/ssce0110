@@ -28,12 +28,14 @@ words:
   - acreditable
   - acreditables
   - actualízala
+  - adminer
   - ajfonts
   - ajústala
   - ajústalo
   - Alamillo
   - alin
   - Almonte
+  - AMOS
   - andragogía
   - anonimiza
   - Anonimizarlos
@@ -57,6 +59,7 @@ words:
   - Chucena
   - ciberseguridad
   - CNCP
+  - CodeSniffer
   - coevaluar
   - colstyle
   - constructivamente
@@ -129,15 +132,18 @@ words:
   - interoperabilidad
   - ishead
   - iso
-  - Krathwohl
   - kinestésico
+  - Krathwohl
+  - leexonline
   - listhead
   - lms
   - localstorage
   - logcat
   - lxml
   - macrocontroles
+  - Mager
   - markdownlint
+  - MDK
   - metacognitivo
   - metacognitivos
   - MF
@@ -153,6 +159,8 @@ words:
   - mleft
   - modtag
   - moodle
+  - MoodleCloud
+  - moodlehq
   - moodpick
   - MP0353
   - mpanel
@@ -170,8 +178,13 @@ words:
   - pbar
   - PCPI
   - PDCA
+  - pdffonts
   - pdftoppm
   - pdftotext
+  - phpcbf
+  - phpcs
+  - phpdoc
+  - PHPDoc
   - pinflag
   - pptx
   - prefs
@@ -225,10 +238,12 @@ words:
   - Torreblanca
   - Torrelaguna
   - totop
+  - ToUnicode
   - trie
   - tstyle
   - tunombre
   - UA2
+  - UA3
   - UC
   - UC1442
   - UC1443
@@ -244,6 +259,7 @@ words:
   - vclass
   - VEVENT
   - webgrafía
+  - wkhtmltopdf
   - WordArt
   - xlink
   - XObject
