@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<!--
+  Cuadro-diapositiva de programación · MF1442_3 · práctica de clase
+  Regenerar el PDF (A4 horizontal, sin cortes):
+    sed 's|<body>|<body class="pdf">|' cuadro_programacion_ejemplo.html > /tmp/cuadro_pdf.html
+    wkhtmltopdf --enable-local-file-access -q -O Landscape -s A4 \
+      -T 8mm -B 8mm -L 8mm -R 8mm /tmp/cuadro_pdf.html cuadro_programacion_ejemplo.pdf
+  Abrir en navegador: muestra el mismo contenido como tarjeta centrada.
+-->
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cuadro de programación · MF1442_3 · SSCE0110</title>
+<meta name="description" content="Cuadro-diapositiva de una programación didáctica (MF1442_3): objetivo general y siete columnas —objetivos, contenidos, metodología, actividades, temporalización, recursos y evaluación— con las tres filas de saberes. A4 horizontal.">
+<meta name="author" content="Aj Fonts">
+<meta name="theme-color" content="#2563eb">
+<meta name="color-scheme" content="light">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 12.5px; line-height: 1.45; color: #1a2332; background: #eef1f5;
+    -webkit-font-smoothing: antialiased; padding: 18px 12px 36px;
+  }
+  .hoja {
+    max-width: 1122px; margin: 0 auto; background: #fff;
+    border: 1px solid #e4e8ec; border-radius: 10px;
+    padding: 26px 28px 22px; box-shadow: 0 1px 2px rgba(15,23,42,.05);
+  }
+  /* variante PDF: hoja a sangre, A4 horizontal */
+  body.pdf { background: #fff; padding: 0; }
+  body.pdf .hoja { max-width: none; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
+
+  /* cabecera */
+  .cab { border-left: 6px solid #2563eb; padding-left: 14px; margin-bottom: 12px; }
+  .cab .et { font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: #2563eb; font-weight: 700; margin-bottom: 4px; }
+  .cab h1 { font-size: 24px; line-height: 1.2; font-weight: 700; margin-bottom: 5px; }
+  .cab .sub { font-size: 12px; color: #5a6676; }
+
+  /* objetivo general */
+  .obj { border: 1px solid #bfdbfe; background: #eff6ff; border-radius: 8px; padding: 10px 14px; margin-bottom: 12px; }
+  .obj h2 { font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: #1d4ed8; margin-bottom: 6px; }
+  .obj p { font-size: 13.5px; }
+  .obj b { color: #1a2332; }
+
+  /* tabla principal */
+  table.cuadro { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 11.5px; line-height: 1.34; }
+  table.cuadro th {
+    background: #1a2332; color: #fff; text-align: left; vertical-align: bottom;
+    padding: 8px 6px; font-size: 9.5px; letter-spacing: .04em; text-transform: uppercase;
+  }
+  table.cuadro th small { display: block; font-size: 8px; font-weight: 400; letter-spacing: 0; text-transform: none; color: #c8d2e0; }
+  table.cuadro td { border: 1px solid #e4e8ec; padding: 8px 7px; vertical-align: top; }
+  table.cuadro td.tipo { font-weight: 700; font-size: 12px; background: #f4f6f8; border-left: 5px solid #2563eb; }
+  table.cuadro td.tipo span { display: block; font-weight: 400; font-size: 9px; color: #5a6676; }
+  tr.hacer td.tipo { border-left-color: #0f766e; }
+  tr.ser td.tipo { border-left-color: #b91c74; }
+  table.cuadro ul { list-style: none; }
+  table.cuadro li { padding-left: 8px; position: relative; margin-bottom: 2px; }
+  table.cuadro li::before { content: "·"; position: absolute; left: 1px; color: #8a97a8; }
+  table.cuadro b { color: #1a2332; }
+  .v { font-weight: 700; color: #2563eb; }
+  tr.hacer .v { color: #0f766e; }
+  tr.ser .v { color: #b91c74; }
+
+  /* pie */
+  .notas { margin-top: 12px; border-top: 1px solid #e4e8ec; padding-top: 9px; font-size: 9.5px; color: #5a6676; }
+  .notas b { color: #1a2332; }
+  .notas .fila { display: table; width: 100%; }
+  .notas .c { display: table-cell; width: 25%; padding-right: 10px; vertical-align: top; }
+
+  @page { size: A4 landscape; margin: 8mm; }
+  @media print { body { background: #fff; padding: 0; } .hoja { border: 0; box-shadow: none; padding: 0; } }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+  <div class="cab">
+    <div class="et">Práctica · Cuadro-diapositiva de programación · MF1442_3</div>
+    <h1>Programación didáctica del módulo MF1442_3</h1>
+    <div class="sub">SSCE0110 · Programación didáctica de acciones formativas para el empleo · <b>60 h</b> · nivel 3 ·
+      9 sesiones (24/11 → 04/12/2026) · presencial · CEFI Formación (Almonte)</div>
+  </div>
+
+  <div class="obj">
+    <h2>Objetivo general</h2>
+    <p><b>Elaborar la programación didáctica</b> de una acción formativa vinculada a un certificado de
+    profesionalidad, concretando objetivos observables, contenidos, metodología, actividades, temporalización,
+    recursos y evaluación, <b>en función de la modalidad de impartición y del perfil de los destinatarios</b>.</p>
+  </div>
+
+  <table class="cuadro">
+    <colgroup>
+      <col style="width:7.5%"><col style="width:15%"><col style="width:14%"><col style="width:12.5%">
+      <col style="width:15%"><col style="width:12%"><col style="width:12%"><col style="width:12%">
+    </colgroup>
+    <thead>
+      <tr>
+        <th scope="col">Tipo<small>de saber</small></th>
+        <th scope="col">Objetivos<small>¿para qué? Verbo + nivel Bloom</small></th>
+        <th scope="col">Contenidos<small>¿qué? Sustantivos</small></th>
+        <th scope="col">Metodología<small>¿cómo? Método y técnica</small></th>
+        <th scope="col">Actividades<small>¿qué hace el alumnado?</small></th>
+        <th scope="col">Temporalización<small>¿cuándo? Sesión y horas</small></th>
+        <th scope="col">Recursos<small>¿con qué?</small></th>
+        <th scope="col">Evaluación<small>¿con qué se comprueba?</small></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="saber">
+        <td class="tipo">Conceptual<span>saber</span></td>
+        <td>
+          <span class="v">Identificar (1) · explicar (2) · analizar (4)</span>
+          <ul>
+            <li>Identificar los elementos de la programación.</li>
+            <li>Explicar la estructura del certificado y del módulo.</li>
+            <li>Analizar la coherencia entre apartados.</li>
+          </ul>
+        </td>
+        <td>
+          <ul>
+            <li>Elementos de la programación didáctica.</li>
+            <li>Certificado, módulo y unidad formativa.</li>
+            <li>Normativa: RD 1697/2011 (anexo IV), LO 3/2022, RD 659/2023.</li>
+            <li>Taxonomía de Bloom y tipos de contenido.</li>
+            <li>Modalidades de impartición.</li>
+          </ul>
+        </td>
+        <td>
+          <b>Expositivo</b> (clase magistral participativa) + <b>indagación</b> dirigida sobre programaciones reales.
+          <ul>
+            <li>Exposición dialogada con preguntas guía.</li>
+            <li>Lectura guiada de la ficha del módulo.</li>
+          </ul>
+        </td>
+        <td>
+          <ul>
+            <li>Exposición dialogada del mapa del sistema de FP.</li>
+            <li>Lectura y subrayado de la ficha del módulo.</li>
+            <li>Mapa conceptual del certificado en parejas.</li>
+            <li>Preguntas de comprobación y test formativo de 10 ítems.</li>
+          </ul>
+        </td>
+        <td>
+          <b>UD 1–2 · sesiones 1–4</b> (24–27/11)<br>
+          <b>26 h</b> (12 + 14)
+          <ul>
+            <li>Apertura de cada sesión: 20 min.</li>
+            <li>Teoría y práctica alternadas en bloques de 45 min.</li>
+          </ul>
+        </td>
+        <td>
+          <ul>
+            <li>Ficha del módulo y manual.</li>
+            <li>Anexo IV del RD 1697/2011.</li>
+            <li>Presentación de 15 diapositivas.</li>
+            <li>Aula virtual y pizarra.</li>
+          </ul>
+        </td>
+        <td>
+          <b>Prueba objetiva</b> de 20 ítems (30 %).
+          <ul>
+            <li>Mapa conceptual del certificado con lista de control.</li>
+            <li>Corrección en clase con feedback inmediato.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr class="hacer">
+        <td class="tipo">Procedimental<span>saber hacer</span></td>
+        <td>
+          <span class="v">Aplicar (3) · secuenciar (3) · diseñar (6)</span>
+          <ul>
+            <li>Aplicar el modelo oficial para redactar objetivos.</li>
+            <li>Secuenciar contenidos en unidades y sesiones.</li>
+            <li>Diseñar la programación completa de una UD.</li>
+          </ul>
+        </td>
+        <td>
+          <ul>
+            <li>Redacción de objetivos operativos.</li>
+            <li>Secuenciación y carga horaria.</li>
+            <li>Diseño de actividades e instrumentos.</li>
+            <li>Ponderaciones y rúbrica.</li>
+            <li>Guion minuteado de la sesión.</li>
+          </ul>
+        </td>
+        <td>
+          <b>Demostrativo</b> (modelado del formador) + <b>taller</b> con práctica guiada y luego autónoma; <b>proyecto</b> final.
+          <ul><li>Demostración: un objetivo mal y bien escrito.</li></ul>
+        </td>
+        <td>
+          <ul>
+            <li>Taller en parejas: tres objetivos observables.</li>
+            <li>Diseño de la UD con la plantilla oficial.</li>
+            <li>Microsesión de 10 min por pareja.</li>
+            <li>Entrega del borrador y feedback en 48 h.</li>
+          </ul>
+        </td>
+        <td>
+          <b>UD 3–4 · sesiones 5–9</b> (30/11–04/12)<br>
+          <b>34 h</b> (20 + 14)
+          <ul>
+            <li>Práctica al final de cada bloque.</li>
+            <li>10 % de margen para imprevistos.</li>
+          </ul>
+        </td>
+        <td>
+          <ul>
+            <li>Plantilla .docx de la programación.</li>
+            <li>Ordenadores con LibreOffice/Word.</li>
+            <li>Proyector y pizarra.</li>
+            <li>Rúbrica y cronograma impresos.</li>
+          </ul>
+        </td>
+        <td>
+          <b>Programación completa</b> con rúbrica (40 %) + <b>microsesión</b> de 10 min con lista de control (10 %).
+          <ul><li>Portafolio con las tres entregas.</li></ul>
+        </td>
+      </tr>
+      <tr class="ser">
+        <td class="tipo">Actitudinal<span>saber ser y estar</span></td>
+        <td>
+          <span class="v">Colaborar · asumir · respetar</span>
+          <ul>
+            <li>Colaborar en el diseño en equipo, con roles.</li>
+            <li>Asumir los plazos de entrega acordados.</li>
+            <li>Respetar la confidencialidad de los datos del grupo.</li>
+          </ul>
+        </td>
+        <td>
+          <ul>
+            <li>Rigor normativo y coherencia interna.</li>
+            <li>Responsabilidad sobre plazos y versiones.</li>
+            <li>Confidencialidad y trato al grupo.</li>
+            <li>Escucha activa en la coevaluación.</li>
+          </ul>
+        </td>
+        <td>
+          <b>Cooperativo</b> con roles + <b>estudio de caso</b> con dilema + <b>coevaluación</b> con rúbrica.
+          <ul><li>El ejemplo lo pone el formador: puntualidad y feedback en plazo.</li></ul>
+        </td>
+        <td>
+          <ul>
+            <li>Contrato de equipo: roles y plazos.</li>
+            <li>Debate sobre atención a la diversidad.</li>
+            <li>Phillips 66: riesgos del grupo.</li>
+            <li>Coevaluación del borrador entre parejas.</li>
+          </ul>
+        </td>
+        <td>
+          <b>Transversal a las 9 sesiones</b> (24/11–04/12), sin bloque propio.<br>
+          <b>Hitos:</b> sesión 1 (contrato) · 7 (coevaluación) · 9 (cierre).
+        </td>
+        <td>
+          <ul>
+            <li>Contrato de equipo.</li>
+            <li>Diario de sesiones.</li>
+            <li>Escala de observación.</li>
+            <li>Rúbrica de coevaluación.</li>
+          </ul>
+        </td>
+        <td>
+          <b>Escala de observación</b> (10 %) + <b>diario y coevaluación</b> con rúbrica (10 %).
+          <ul><li>Se observan conductas con indicador escrito, no «actitud» genérica.</li></ul>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="notas">
+    <div class="fila">
+      <div class="c"><b>Verbos y niveles.</b> El número entre paréntesis es el nivel de Bloom del verbo (1 recordar
+        … 6 crear), del apartado 3.4 de la ficha.</div>
+      <div class="c"><b>Horas.</b> Reparto de estudio 12/14/20/14 sobre las 60 h del certificado y las 9 sesiones del
+        cronograma de CEFI (24/11 → 04/12/2026).</div>
+      <div class="c"><b>Ponderación.</b> 30 + 40 + 10 + 10 + 10 = 100 %. Es criterio propio: se declara en el
+        apartado 8 de la plantilla.</div>
+      <div class="c"><b>Cómo se lee.</b> Cada fila es un saber; cada columna, una de las siete preguntas. La
+        evaluación cierra el bucle: si el instrumento no recoge el verbo, se cambia el instrumento.</div>
+    </div>
+    <div style="margin-top:5px;font-size:7.2px;color:#8a97a8">
+      MF1442_3 · SSCE0110 · Cuadro de programación (ejemplo de clase) · Fuentes: ficha del módulo, cronograma de
+      CEFI y revision_diapositivas_UA3.md (apartado 10)
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
+

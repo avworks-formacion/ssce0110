@@ -22,6 +22,13 @@ presentación demo** (15 diapositivas). Todo está en formato editable y tambié
 | `fuentes/` | Archivos origen (`.fodt`, `.fodp`) y generadores | Regenerar o personalizar la plantilla |
 | `Diapositivas UA2 MF1442.pdf` | Material entregado por el centro (UA 2) | Tres diapositivas: estructura del certificado y del módulo formativo y elementos de la programación |
 | `revision_diapositivas_UA2.md` | Revisión de ese material | Transcripción, verificación normativa y encaje con la ficha del módulo |
+| `Dipositivas de Objetivos.pdf` | Material entregado por el centro (UA 3) | Tres láminas: qué es un objetivo y sus claves, clasificación y «desmontando un objetivo» |
+| `Diapositivas de Contenidos . Programación.pdf` | Material entregado por el centro (UA 3) | Una lámina: redacción de contenidos conceptuales, procedimentales y actitudinales |
+| `Diapositivas T. de Bloom.pdf` | Material entregado por el centro (UA 3) | Dos láminas: la taxonomía de Bloom con sus seis niveles (la segunda está en blanco) |
+| `revision_diapositivas_UA3.md` | Revisión de ese material | Transcripción, 47 afirmaciones verificadas, erratas y encaje con los apartados 3.4 y 3.5 de la ficha |
+| `alineacion_constructiva.html` | Lámina propia (UA 3) | Dos páginas con la paleta del módulo: lámina 16:9 para proyectar (objetivo → contenido → metodología → evidencia) y matriz de ocho columnas en A4 horizontal para imprimir |
+| `cuadro_programacion_ejemplo.html` | Cuadro-diapositiva de programación (práctica de clase) | A4 horizontal y una página: objetivo general + siete columnas × tres saberes, con la temporalización real de las 9 sesiones |
+| `cuadro_programacion_ejemplo.pdf` | Vista previa del cuadro | Mismo contenido impreso en A4 horizontal, 1 página y 30 KB, con texto seleccionable |
 
 ## Cómo abrir cada formato
 
@@ -83,6 +90,66 @@ literal, 16 afirmaciones verificadas una a una y encaje con esta carpeta. Resume
 **Nuestra versión.** Todo lo anterior está resuelto en `diapositivas_UA2_MF1442_3.pptx`: siete láminas
 (portada, estructura del certificado, estructura del módulo, cadena UC/MF/UF, vías de adquisición, MP0353 y
 vigencia) con texto real, seleccionable y buscable. Se regenera con `python3 fuentes/generar_diapositivas_ua2.py`.
+
+## Material del centro: UA 3
+
+La UA 3 llega en **tres PDF sueltos** que cubren los apartados 3.4 (objetivos) y 3.5 (contenidos) de la ficha:
+`Dipositivas de Objetivos.pdf` (3 páginas), `Diapositivas de Contenidos . Programación.pdf` (1 página) y
+`Diapositivas T. de Bloom.pdf` (2 páginas, la segunda en blanco).
+
+La revisión completa está en [`revision_diapositivas_UA3.md`](revision_diapositivas_UA3.md): transcripción literal
+de las seis páginas, 25 afirmaciones verificadas una a una y el encaje con la ficha (CE3.5, CE3.7 y CE3.8).
+Resumen:
+
+- **Qué aporta:** el vocabulario completo de la unidad —objetivos generales, específicos y operativos; dominios
+  cognitivo, psicomotor y afectivo; contenidos conceptuales, procedimentales y actitudinales— y la técnica de
+  «desmontar un objetivo» en conocimientos, habilidades y actitudes.
+- **Qué corregir:** se llama «nivel» a lo que son **dominios**; se igualan dominio y tipo de contenido (dos ejes
+  distintos); la taxonomía de Bloom no es «una lista de objetivos» sino una clasificación de procesos cognitivos;
+  y el objetivo de ejemplo mezcla **tres verbos**, usa «con eficacia» como si fuera un criterio y no fija
+  condición ni nivel de logro.
+- **Qué falta:** el objetivo general del módulo (CE3.5), el criterio de logro, la secuenciación (3.6), los dominios
+  psicomotor (Simpson) y afectivo (Krathwohl) y la segunda dimensión de Bloom (tipos de conocimiento).
+- **Formato:** mismo problema que la UA 2. Objetivos y Contenidos tienen texto vectorial con el mapa Unicode roto
+  (`pdftotext` devuelve caracteres U+E0xx) y Bloom no tiene ni una fuente: son dos capturas de imagen. Además, una
+  captura de otra presentación está pegada dentro de la página 2 de Objetivos.
+
+**Objetivo de ejemplo, corregido:** «Montar las piezas del motor de un coche, con las herramientas del taller y sin
+ayuda, en 45 minutos, cumpliendo las normas de seguridad» — un verbo, una condición y un criterio verificable.
+
+**Anexo de alineación constructiva.** El apartado 10 de la revisión recoge y corrige las dos propuestas de
+lámina que llegaron después (la tabla de tres dimensiones y la matriz de ocho columnas) y deja la versión
+publicada en [`alineacion_constructiva.html`](alineacion_constructiva.html): una página 16:9 para proyectar
+—objetivo, contenido, metodología y evidencia— y una segunda página en A4 horizontal con la matriz completa
+(actividades, recursos, momento y evaluación) para imprimir.
+
+## Cuadro de programación (práctica de clase)
+
+[`cuadro_programacion_ejemplo.html`](cuadro_programacion_ejemplo.html) es el cuadro que se pide en la práctica
+del 4/12: **A4 horizontal**, encabezado con el **objetivo general** y **siete columnas** —objetivos, contenidos,
+metodología, actividades, temporalización, recursos y evaluación— cruzadas con las **tres filas de saberes**
+(conceptual, procedimental y actitudinal). Está relleno con el propio módulo MF1442_3 para que sirva de modelo:
+
+- **Objetivo general** redactado en una frase, con las siete piezas que después se despliegan en las columnas.
+- **Objetivos** con el verbo y su **nivel de Bloom** entre paréntesis (1 recordar … 6 crear).
+- **Contenidos** en sustantivos; **metodología** con método y técnica (expositivo, demostrativo, cooperativo…).
+- **Actividades** siempre en tercera persona de lo que hace el alumnado, no de lo que hace el formador.
+- **Temporalización** con las 9 sesiones y las fechas reales (24/11 → 04/12/2026) y el reparto 12/14/20/14 hasta
+  las 60 h; el saber actitudinal va transversal, con hitos en las sesiones 1, 7 y 9.
+- **Evaluación** con evidencia, instrumento y peso: 30 + 40 + 10 + 10 + 10 = 100 %.
+
+Para regenerar el PDF (una página, sin cortes):
+
+```bash
+cd MF1442_3
+sed 's|<body>|<body class="pdf">|' cuadro_programacion_ejemplo.html > /tmp/cuadro_pdf.html
+wkhtmltopdf --enable-local-file-access -q -O Landscape -s A4 \
+  -T 8mm -B 8mm -L 8mm -R 8mm /tmp/cuadro_pdf.html cuadro_programacion_ejemplo.pdf
+```
+
+El PDF sale con texto seleccionable (30 KB), al contrario que los PDF del centro. Si se proyecta en lugar de
+imprimirse, conviene llevarlo a 16:9 y quitar la columna de recursos: a tamaño folio las siete columnas se leen,
+en una pantalla pequeña no.
 
 ## Regenerar los archivos
 
