@@ -394,4 +394,3 @@ el apartado 4 de la plantilla.
 - [ ] Pedir el `.pptx` original al centro.
 - [x] `grafica.html` eliminada el 03/12/2026 por el usuario; ya no aparece en el listado de `MF1442_3/`.
 - [ ] Decidir si se rehace el mazo de la UA 3 en la plantilla propia (7 láminas, como la UA 2).
-

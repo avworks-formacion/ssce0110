@@ -6,5 +6,6 @@
     "**/*.fodt",
     "**/*.fodp",
     "**/.git/**"
-  ]
+  ],
+  "python.terminal.useEnvFile": true
 }

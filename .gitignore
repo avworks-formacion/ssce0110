@@ -59,6 +59,10 @@ book-attachment-*.pdf
 /SECRETOS.md
 /DOMINIO-CLOUDFLARE.md
 
+# Guía local del aula (documento de trabajo): lleva IPs, rutas internas y el correo
+# del admin. Es consulta propia; no se publica.
+/guia_moodle.html
+
 # SHA del commit antiguo purgado del histórico: no se publica, porque señalaría
 # dónde sigue siendo recuperable el residuo en GitHub (ver docs/purga-historial-github.md)
 /docs/.sha-purgado

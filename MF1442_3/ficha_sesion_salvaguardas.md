@@ -153,5 +153,3 @@ permite) · *impacto* (lo que cuesta) · *salvaguarda* (la medida que reduce el 
 - El error más frecuente es confundir *detectiva* con *correctiva*: la alarma avisa, no arregla. Insistir con el ejemplo del SAI: protege (preventiva) y, si hay corte, mantiene el servicio (correctiva en parte).
 - Mantener el ritmo de los tiempos: si un bloque se alarga, recortar la puesta en común, nunca el cierre.
 - Cierre: cada persona se lleva **una medida** aplicable mañana en su puesto y la dice en voz alta.
-
-
