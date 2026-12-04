@@ -20,6 +20,9 @@ AULA.DOMINIO.TLD {
 	}
 
 	reverse_proxy moodle-web:80 {
+		# Moodle con $CFG->reverseproxy = true EXIGE que el Host sea el interno
+		# (moodle-web). Si le llega el público, lanza "reverseproxyabused".
+		header_up Host moodle-web
 		transport http {
 			read_timeout 300s
 			write_timeout 300s

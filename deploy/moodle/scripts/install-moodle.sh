@@ -42,8 +42,10 @@ if [ -f "$SRC/config.php" ]; then
   echo "  -> config.php ya existe: se omite la instalación"
 else
   echo "  -> Instalando en $MOODLE_WWWROOT"
-  "${COMPOSE[@]}" run --rm -u "$UID_WWW:$UID_WWW" web \
-    php admin/cli/install.php \
+  # --entrypoint php: el entrypoint de la imagen escribe en /usr/local/etc/php/conf.d
+  # y, al correr como uid 33, falla con "Permission denied". Para CLI no hace falta.
+  "${COMPOSE[@]}" run --rm -u "$UID_WWW:$UID_WWW" --entrypoint php web \
+    admin/cli/install.php \
       --wwwroot="$MOODLE_WWWROOT" \
       --dataroot=/var/www/moodledata \
       --dbtype=mariadb \
@@ -61,13 +63,15 @@ else
       --agree-license
 fi
 
-if ! grep -q "config-local.php" "$SRC/config.php"; then
-  echo "  -> Enganchando config-local.php"
-  printf "\n// Ajustes del entorno (proxy, SMTP). Ver infra/config-local.php\nrequire(__DIR__ . '/config-local.php');\n" \
-    >> "$SRC/config.php"
+if ! sudo grep -q "config-local.php" "$SRC/config.php"; then
+  echo "  -> Enganchando config-local.php ANTES de lib/setup.php"
+  # Tiene que ir ANTES de setup.php: sslproxy y reverseproxy se usan durante el
+  # arranque (initialise_fullme). Al final del archivo llegan tarde y no valen.
+  # config.php lo crea el instalador como www-data (640): hace falta sudo.
+  sudo sed -i "s|^require_once(__DIR__ . '/lib/setup.php');|// Ajustes del entorno (proxy, SMTP). Ver infra/config-local.php\nrequire(__DIR__ . '/config-local.php');\nrequire_once(__DIR__ . '/lib/setup.php');|" "$SRC/config.php"
 fi
 # config-local.php se monta en el compose (no se copia): solo se ajusta el dueño.
 sudo chown "$UID_WWW:$UID_WWW" "$SRC/config.php"
 
 echo "  -> Permisos y cachés"
-"${COMPOSE[@]}" run --rm -u "$UID_WWW:$UID_WWW" web php admin/cli/purge_caches.php
+"${COMPOSE[@]}" run --rm -u "$UID_WWW:$UID_WWW" --entrypoint php web admin/cli/purge_caches.php

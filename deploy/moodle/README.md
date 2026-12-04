@@ -3,6 +3,10 @@
 Aula Moodle conviviendo con Komanda en el mismo servidor
 (`CAX11` · 2 vCPU ARM · 4 GB · 40 GB · Falkenstein · `2.31.142.141`).
 
+> **Estado comprobado el 03/12/2026:** el aula está instalada y accesible en
+> `https://2.31.142.141.sslip.io`. Moodle responde 303 por HTTPS; Caddy negocia el
+> certificado de Let’s Encrypt para ese subdominio de `sslip.io`.
+
 Sigue las **convenciones del despliegue de Komanda** para no crear un segundo
 modelo mental en la misma máquina:
 
@@ -35,30 +39,50 @@ Este VPS ya sostiene Komanda. Sumar Moodle en 4 GB es posible pero **ajustado**:
 Con swap de 2 GB (que Komanda ya creó) aguanta, pero un `upgrade.php`, una
 restauración de curso o un backup a media mañana se notan en el panel de Komanda.
 
-Tres opciones, por orden de sensatez:
+La decisión depende de una pregunta que no es técnica: **¿Komanda sigue en esta
+máquina?** Komanda es un proyecto aparte y puede desaparecer en cualquier momento;
+el aula no debería estar dimensionada para sostenerlo.
 
-1. **Resize a `CAX21` (8 GB, 10,49 €/mes)**: +4,50 €/mes, se hace desde el panel de
-   Hetzner (requiere apagado; el disco pasa de 40 a 80 GB). Es lo que yo haría.
-2. **Segundo VPS `CAX11` solo para Moodle** (5,99 €/mes): aislamiento total; el
-   compose funciona igual, con un Caddy propio en lugar del de Komanda.
-3. **Seguir en 4 GB** con los límites de este repo (`db` 512 M, `web` 1024 M,
-   `cron` 256 M, buffer pool 256 M). Funciona para un aula de 20–30 alumnos y uso
-   de docente; no para una promoción entera a la vez.
+1. **Si Komanda se va (o se apaga): no hay nada que ampliar.** El aula sola ocupa
+   1,0–1,5 GB y el sistema 0,4–0,8: **1,4–2,3 GB de 4**. Lo que se toca son los
+   límites de este repo, que están puestos para convivir: `MOODLE_MEM_LIMIT=1536m`
+   o `2048m` en `.env.prod` y `--innodb-buffer-pool-size=512M`. Suma 0,5 + 2,0 +
+   0,25 GB = 2,8 GB, con ~1 GB de margen. Eso es lo que de verdad acelera un
+   `upgrade.php` o una restauración; el resize no.
+2. **Si Komanda se queda a medio plazo**, entonces sí: resize a `CAX21` (8 GB,
+   10,49 €/mes), desde el panel y con el servidor apagado.
 
-`make preflight` te dice cuánta RAM queda libre ahora mismo.
+Dos cosas que el precio no dice, y que van contra el reflejo de ampliar:
+
+- **El disco no se reduce.** Hetzner: *«Rescaling to a plan with a smaller disk is
+  not possible, regardless of how much storage you are actually using»*. Solo se
+  puede volver a 40 GB si al subir se elige *keep your current disk size*.
+- **De arquitectura no se cambia con rescale:** *«you can only change to a server plan
+  with the same architecture type»*. Bajar a un plan x86 más barato sería servidor
+  nuevo y restaurar backup, no un botón.
+- Después del rescale hay que **reparticionar por Rescue** (*Resize EXT Partition*).
+
+Disparadores para ampliar, medidos y no por intuición: RAM sostenida por encima del
+85 %, `OOM` en `dmesg`, `upgrade.php` o restauración que se cortan por tiempo, o una
+segunda clase simultánea. `bash preflight.sh` dice cuánta RAM queda libre ahora mismo.
+
+> Nunca subir el límite de `web`/`db` sin mirar `free` y `docker stats`: el compose
+> `mem_limit` evita que Moodle devore la máquina, pero llegar al tope tampoco libera
+> memoria — en el host, el que manda es MariaDB y el PHP de Apache.
 
 ## 1. Estructura
 
-```
+```text
 deploy/moodle/
-├── Makefile                     atajos (provision, up, backup, upgrade…)
+├── Makefile                     atajos opcionales (si el VPS trae `make`)
 ├── Caddyfile.moodle             bloque a añadir al Caddyfile de Komanda
 ├── preflight.sh                 diagnóstico de solo lectura
 ├── infra/
-│   ├── docker-compose.prod.yml
+│   ├── docker-compose.prod.yml  servicios db / web / cron, sin puertos publicados
 │   ├── .env.prod.example        plantilla (el .env.prod real NO se versiona)
 │   ├── config-local.php         proxy, SMTP, cookies, endurecimiento
-│   └── php/zz-moodle.ini        memoria, subidas, max_input_vars
+│   ├── php/zz-moodle.ini        memoria, subidas, max_input_vars
+│   └── apache/zz-moodle.conf    cabeceras de Apache (ServerTokens, TraceEnable)
 └── scripts/
     ├── provision-server.sh      clona, genera secretos, instala y levanta
     ├── install-moodle.sh        instalación por CLI (idempotente)
@@ -86,34 +110,40 @@ networks:
 
 y Caddy apunta a `moodle-web:80`. No lo renombres.
 
+> **Aviso sobre memoria en el VPS:** Komanda puede desaparecer; Moodle no debería estar
+> dimensionado para sostenerlo. Los límites por defecto están pensados para convivir
+> (`db` 512 MB, `web` 1024 MB, `cron` 256 MB y buffer pool 256 MB). Si Komanda se va,
+> sí puede subir tensión `MOODLE_MEM_LIMIT` y el buffer pool de MariaDB. El dominio
+> `2.31.142.141.sslip.io` queda cubierto por el bloque de Caddy mientras se mantenga
+> ese alias y la red externa `infra_default`.
+
 ## 3. Despliegue
 
 ```bash
-# en el VPS, como el usuario de despliegue de Komanda (sudo + docker)
-git clone https://github.com/avworks-formacion/ssce0110.git /opt/moodle
+# En el VPS, como el usuario de despliegue de Komanda (sudo + docker)
 cd /opt/moodle/deploy/moodle
 
-make preflight                              # red, RAM, swap, puertos, disco
-make provision                              # sin dominio: usa <IP>.sslip.io
+# Si el VPS trae `make`, usa los atajos del Makefile; si no, tira de scripts/compose:
+bash preflight.sh                              # red, RAM, swap, puertos, disco
+bash scripts/provision-server.sh               # sin dominio: usa <IP>.sslip.io
 ```
 
-Sin dominio propio todavía: `make provision` usa **`<IP>.sslip.io`** (en este servidor,
+Sin dominio propio todavía: `provision-server.sh` usa **`<IP>.sslip.io`** (en este servidor,
 `2.31.142.141.sslip.io`), que resuelve a la IP y permite que Caddy emita un
 certificado real sin tocar el DNS. Es el mismo truco que ya usa Komanda.
 
 Cuando tengas el dominio definitivo para este tipo de material:
 
 ```bash
-make provision DOMAIN=aula.tudominio.tld     # si aún no existe .env.prod
+DOMAIN=aula.tudominio.tld bash scripts/provision-server.sh  # si aún no existe .env.prod
 # o, si ya está desplegado: editar MOODLE_DOMAIN y MOODLE_WWWROOT en infra/.env.prod
-make restart                                 # recrea web/cron con el nuevo wwwroot
+docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod up -d --force-recreate web cron
 # y actualizar el bloque de Caddy (AULA.DOMINIO.TLD) + --force-recreate caddy
 ```
 
 `wwwroot` se inyecta desde `.env.prod` en cada arranque (`infra/config-local.php`),
 así que **no hay que tocar la base de datos**. Lo único que puede quedar apuntando al
 dominio viejo son enlaces absolutos escritos a mano dentro de cursos o SCORM.
-
 
 `provision` imprime **una sola vez** la contraseña de `admin`. Queda en
 `infra/.env.prod` (permisos 600). Si se pierde: `rm infra/.env.prod` y repetir
@@ -148,10 +178,10 @@ curl -sI https://2.31.142.141.sslip.io | head -1     # 200/302 esperado
 ## 5. Operación
 
 ```bash
-make ps                 # estado de db / web / cron
-make logs               # web + cron
-make restart            # recrea web y cron (tras tocar config-local.php o php.ini)
-make shell              # bash dentro del contenedor web
+docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod ps     # estado de db / web / cron
+docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod logs -f --tail=100 web cron
+docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod up -d --force-recreate web cron
+docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod exec web bash
 
 docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod exec -T -u 33:33 web \
   php admin/cli/cron.php          # cron a mano (debe salir sin errores)
@@ -159,12 +189,40 @@ docker stats --no-stream          # quién se come la RAM: Komanda vs Moodle
 ```
 
 `config-local.php` y `php/zz-moodle.ini` están **montados**, no copiados: se editan
-y basta `make restart`.
+y basta recrear `web` y `cron`.
+
+### Estilo del código PHP
+
+Este directorio toca Moodle con un único archivo PHP (`infra/config-local.php`), y Moodle impone su propia
+política de estilo: **etiqueta larga `<?php`, sin `?>` al final**, LF, sin espacios finales, 132 columnas y
+cabecera GPL con `@package`, `@copyright` y `@license`. Está explicada, con la auditoría del archivo, en
+[`docs/estilo_moodle_php.md`](../../docs/estilo_moodle_php.md).
+
+Comprobación rápida (no necesita PHP ni Composer):
+
+```bash
+bash scripts/check-php-style.sh                     # todos los .php del repositorio
+bash scripts/check-php-style.sh infra/config-local.php
+```
+
+Para el análisis completo hace falta el estándar oficial: `composer global require moodlehq/moodle-cs` y
+después `phpcs -n --standard=moodle infra/config-local.php`.
+
+**La guarda de `config-local.php` usa `isset($CFG)`**, no `defined('MOODLE_INTERNAL')`:
+el archivo se carga antes de `lib/setup.php`, donde `MOODLE_INTERNAL` todavía no
+existe.
+
+Los **textos** que lee una persona —mensajes de error, confirmaciones, nombres de producto— siguen otra guía:
+[`docs/moodle_redaccion_ui.md`](../../docs/moodle_redaccion_ui.md).
 
 ## 6. Actualizar y volver atrás
 
+El atajo `make upgrade` no se usa como vía principal porque el VPS no tiene `make`.
+Las claves son:
+
 ```bash
-make upgrade      # backup → mantenimiento → git checkout → upgrade.php → cachés → fin mantenimiento
+sudo bash scripts/backup-moodle.sh      # copia inmediata a /var/backups/moodle
+bash scripts/upgrade-moodle.sh           # backup + mantenimiento + upgrade + cachés
 ```
 
 Moodle se actualiza por *point release* cada dos meses; los parches de seguridad no
@@ -175,14 +233,15 @@ código montado), así que el rollback es de git:
 
 ```bash
 cd src/moodle && git checkout <commit-bueno> && cd -
-make restart
+docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod up -d --force-recreate web cron
 ```
 
 Para fijar la imagen base y no depender de `:8.4-bookworm` (que se mueve):
 
 ```bash
-make digest     # imprime repo@sha256:…
-# MOODLE_IMAGE=<repo>@sha256:… en infra/.env.prod
+docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod images \
+  --format '{{.Repository}}:{{.Tag}} {{.ID}}' | head -5
+# Fijar en infra/.env.prod: MOODLE_IMAGE=<repo>@sha256:…
 ```
 
 ### Antes de actualizar: qué leer
@@ -204,8 +263,9 @@ Aquí **no se actualiza PHP a mano**. `MOODLE_IMAGE` apunta a una etiqueta móvi
 Actualizar es traer la imagen y recrear:
 
 ```bash
-make pull     # docker compose pull + recreate web/cron, y muestra la versión resultante
-make php      # PHP_VERSION real dentro del contenedor
+docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod pull web cron
+docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod up -d --force-recreate web cron
+docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod exec -T web php -v | head -1
 ```
 
 Reglas para no liarla:
@@ -224,20 +284,20 @@ Reglas para no liarla:
 
 | Qué | Cuándo | Comando |
 |---|---|---|
-| Seguridad de Moodle | en cuanto sale el aviso | `make upgrade` |
-| *Point release* de Moodle | cada 2 meses (feb, abr, jun, ago, oct, dic) | `make upgrade` |
-| Parche de PHP/Apache | cuando PHP publica en la rama 8.4 | `make pull` |
-| Revisión rutinaria | primer lunes de mes | `make pull && make php` |
-| Imagen y backups fuera | una vez al trimestre | `sudo make backup` y restore de prueba |
+| Seguridad de Moodle | en cuanto sale el aviso | `bash scripts/upgrade-moodle.sh` |
+| *Point release* de Moodle | cada 2 meses (feb, abr, jun, ago, oct, dic) | `bash scripts/upgrade-moodle.sh` |
+| Parche de PHP/Apache | cuando PHP publica en la rama 8.4 | `docker compose … pull web cron && docker compose … up -d --force-recreate web cron` |
+| Revisión rutinaria | primer lunes de mes | `docker compose … pull web cron && docker compose … up -d --force-recreate web cron && docker compose … exec -T web php -v` |
+| Imagen y backups fuera | una vez al trimestre | `sudo bash scripts/backup-moodle.sh` y restore de prueba |
 
-`make upgrade` ya hace `pull` de la imagen base (paso 4/7); `PULL=0 make upgrade` lo omite si
-quieres separar «código» de «PHP».
+`bash scripts/upgrade-moodle.sh` ya hace `pull` de la imagen base (paso 4/7); `PULL=0 bash scripts/upgrade-moodle.sh`
+lo omite si quieres separar «código» de «PHP».
 
 ## 7. Backup y restauración
 
 ```bash
-sudo make backup-instalar    # /usr/local/sbin/moodle-backup + /etc/cron.d/moodle-backup (47 3)
-sudo make backup             # primera copia, ya
+sudo bash scripts/install-backup-cron.sh    # /usr/local/sbin/moodle-backup + /etc/cron.d/moodle-backup (47 3)
+sudo bash scripts/backup-moodle.sh          # primera copia, ya
 ```
 
 - Destino `/var/backups/moodle` (700, ficheros 600): `moodle-db-*.sql.gz` y
@@ -281,14 +341,30 @@ Lo estructural ya lo hizo `harden-server.sh` (usuario sin root, solo clave, ufw
 
 ## 9. Problemas típicos
 
+### Trampas comprobadas el 03/12/2026 (despliegue real)
+
+| Síntoma | Causa | Arreglo |
+|---|---|---|
+| `Permission denied` en `/usr/local/etc/php/conf.d/20-local.ini` | Los `run` de CLI usan `-u 33:33` y el entrypoint de la imagen escribe como root | `--entrypoint php` en los `run` de instalación y purga (ya en el script) |
+| `Permission denied` al enganchar `config-local.php` | `config.php` es de `www-data` y `640` | `sudo sed` (ya en el script) |
+| Bucle de 303 a `wwwroot` | `config-local.php` cargado después de `lib/setup.php`: `sslproxy` llega tarde | Cargarlo **antes** de `setup.php` (ya en el script) |
+| `Acceso directo no permitido` en todas las páginas | Guarda `defined('MOODLE_INTERNAL')` con el archivo cargado antes de `setup.php` | `isset($CFG)` (ya en `config-local.php`) |
+| `reverseproxyabused` (500) | Caddy reenvía el `Host` público; con `reverseproxy` Moodle lo rechaza si coincide con `wwwroot` | `header_up Host moodle-web` en `Caddyfile.moodle` |
+| `make: command not found` | El VPS no tiene `make` | `docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod …` |
+| «Usuario o contraseña no válidos» con la clave del `.env.prod` | La clave se guarda **entre comillas** (`MOODLE_ADMIN_PASS="…"`): al copiarla se copian también | Copiarla sin comillas; desde el 03/12/2026 la plantilla ya no las pone |
+
+> La contraseña del panel es `MOODLE_ADMIN_PASS` **sin las comillas**. Las de `DB_*` también llevan comillas y
+> no sirven para entrar en Moodle: son de MariaDB. Para verla limpia:
+> `sudo sed -n 's/^MOODLE_ADMIN_PASS=//p' infra/.env.prod | tr -d '"'`
+
 | Síntoma | Causa | Arreglo |
 |---|---|---|
 | 502 en el aula, Komanda bien | alias `web` en vez de `moodle-web`, o Caddy sin recargar | Revisar `Caddyfile.moodle`; `--force-recreate caddy` |
 | Caddy no saca certificado | DNS sin propagar o nube naranja de Cloudflare | Nube gris; `docker compose logs caddy` |
-| Todo lento y Komanda también | 4 GB sin margen | `docker stats`, resize a CAX21, bajar `MOODLE_MEM_LIMIT` |
-| No salen correos | `SMTP_*` vacío o cron parado | Rellenar SMTP; `make logs` |
+| Todo lento y Komanda también | 4 GB sin margen (solo si ambos conviven) | `docker stats`; si Komanda se queda, resize a CAX21; si no, subir `MOODLE_MEM_LIMIT` y el buffer pool |
+| No salen correos | `SMTP_*` vacío o cron parado | Rellenar SMTP; mirar `logs` |
 | Subidas > 2 GB fallan | `request_body` de Caddy o `post_max_size` | Ajustar ambos |
-| «Dump completed» ausente en backup | `mariadb-dump` interrumpido | Mirar `backup.log`; repetir `sudo make backup` |
+| «Dump completed» ausente en backup | `mariadb-dump` interrumpido | Mirar `backup.log`; repetir `sudo bash scripts/backup-moodle.sh` |
 | Disco lleno | `moodledata` + backups + caché de build | `docker builder prune -f`, `docker system df` |
 
 ## 10. Límites conocidos de esta instalación
@@ -297,9 +373,8 @@ Lo estructural ya lo hizo `harden-server.sh` (usuario sin root, solo clave, ufw
   se llena antes que la RAM.
 - **Una sola máquina**: si cae, caen Komanda y el aula. Aceptable en piloto, no en
   formación subvencionada con auditoría.
-- **Sin caché distribuida**: Redis no aporta en este tamaño (y la imagen no trae
-  `phpredis`); Moodle usa caché en disco.
+- **Sin caché distribuida**: puede activarse Redis cuando se añada la extensión a la
+  imagen (la imagen actual sí trae `phpredis`); Moodle usa caché en disco.
 - **Sin SLA**: frente a MoodleCloud o un *Certified Partner*, esto es más barato en
   euros y más caro en horas. La pregunta que decide es quién aplica el parche el
   día que sale.
-

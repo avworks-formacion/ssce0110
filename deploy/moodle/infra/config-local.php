@@ -1,16 +1,45 @@
 <?php
+// This file is part of Moodle - https://moodle.org/
+//
+// Moodle is free software: you can redistribute it and/or modify
+// it under the terms of the GNU General Public License as published by
+// the Free Software Foundation, either version 3 of the License, or
+// (at your option) any later version.
+//
+// Moodle is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+// GNU General Public License for more details.
+//
+// You should have received a copy of the GNU General Public License
+// along with Moodle. If not, see <https://www.gnu.org/licenses/>.
+
 /**
  * Ajustes propios del entorno, separados de lo que escribe el instalador.
  *
- * Se monta en /var/www/html/config-local.php (ver docker-compose.prod.yml) y se
- * carga desde el final de config.php, donde scripts/install-moodle.sh añade:
+ * Se monta en /var/www/html/config-local.php (ver docker-compose.prod.yml) y
+ * scripts/install-moodle.sh lo carga ANTES de lib/setup.php:
  *     require(__DIR__ . '/config-local.php');
  *
- * Al ir montado, editar este fichero + `make restart` es suficiente: sobrevive a
- * las actualizaciones de Moodle (git checkout) sin que nadie lo pise.
+ * Al ir montado, editar este fichero + docker compose up -d --force-recreate web es
+ * suficiente: sobrevive a las actualizaciones de Moodle (git checkout) sin que nadie
+ * lo pise.
+ *
+ * Se carga desde config.php ANTES de lib/setup.php (para que sslproxy y
+ * reverseproxy lleguen a tiempo). En este punto MOODLE_INTERNAL todavía no existe;
+ * la guarda usa $CFG, que config.php ya ha creado.
+ *
+ * @package    moodle
+ * @copyright  2026 Aj Fonts
+ * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-defined('MOODLE_INTERNAL') || die('Acceso directo no permitido');
+// Se carga desde config.php ANTES de lib/setup.php (para que sslproxy y
+// reverseproxy lleguen a tiempo), así que aquí MOODLE_INTERNAL todavía no existe:
+// la guarda comprueba $CFG, que config.php ya ha creado.
+if (!isset($CFG)) {
+    die('Este archivo se carga desde config.php y no se ejecuta directamente. Revisa el require de config.php.');
+}
 
 // ---------------------------------------------------------------------------
 // URL y proxy inverso
