@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resumen MF1442_3 · Programación Didáctica · SSCE0110</title>
+<meta name="description" content="Resumen corregido del MF1442_3: diccionario de siglas, esquema espejo y UD1–UD4 alineados con la ficha oficial y la LO 3/2022.">
+<style>
+:root{
+--bg:#fafbfc;--surface:#fff;--surface-2:#f4f6f8;--border:#e4e8ec;
+--text:#1a2332;--text-soft:#5a6676;--text-muted:#8a94a3;
+--accent:#2563eb;--accent-soft:#dbeafe;--accent-hover:#1d4ed8;
+--success:#059669;--success-soft:#d1fae5;--warning:#d97706;--warning-soft:#fef3c7;
+--danger:#dc2626;--danger-soft:#fee2e2;--radius:10px;--radius-sm:6px;
+--shadow-sm:0 1px 2px rgba(15,23,42,.04);--shadow:0 2px 8px rgba(15,23,42,.06);
+--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+--mono:"SF Mono",Monaco,Consolas,"Courier New",monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.nav{position:fixed;top:0;left:0;width:240px;height:100vh;background:var(--surface);border-right:1px solid var(--border);padding:24px 16px;overflow-y:auto;z-index:100}
+.nav-brand{font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.5px;text-transform:uppercase;margin-bottom:4px}
+.nav-title{font-size:18px;font-weight:700;margin-bottom:24px;line-height:1.3}
+.nav-list{list-style:none}
+.nav-list a{display:flex;align-items:center;gap:10px;padding:8px 10px;color:var(--text-soft);text-decoration:none;font-size:14px;border-radius:var(--radius-sm);margin-bottom:2px}
+.nav-list a:hover{background:var(--surface-2);color:var(--text)}
+.nav-list a .num{font-family:var(--mono);font-size:11px;color:var(--text-muted);min-width:20px}
+.nav-list a.active{background:var(--accent-soft);color:var(--accent);font-weight:500}
+.main{margin-left:240px;padding:48px 56px;max-width:1100px}
+.hero{background:linear-gradient(135deg,#eff6ff 0%,#fafbfc 100%);border:1px solid var(--border);border-radius:var(--radius);padding:40px;margin-bottom:48px}
+.hero-tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;letter-spacing:.5px;text-transform:uppercase;margin-bottom:16px}
+.hero h1{font-size:32px;font-weight:700;line-height:1.2;margin-bottom:12px}
+.hero-sub{font-size:17px;color:var(--text-soft);margin-bottom:24px;max-width:680px}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px 16px}
+.stat-num{font-size:22px;font-weight:700;color:var(--accent);line-height:1}
+.stat-label{font-size:12px;color:var(--text-muted);margin-top:4px;text-transform:uppercase;letter-spacing:.5px}
+section{margin-bottom:56px;scroll-margin-top:24px}
+.section-header{display:flex;align-items:baseline;gap:12px;margin-bottom:20px;padding-bottom:12px;border-bottom:2px solid var(--border)}
+.section-num{font-family:var(--mono);font-size:13px;color:var(--accent);font-weight:600}
+.section-title{font-size:22px;font-weight:700}
+h3{font-size:17px;font-weight:600;margin:24px 0 12px}
+p{margin-bottom:12px;color:var(--text-soft)}p.lead{font-size:17px;color:var(--text)}
+ul,ol{margin:8px 0 16px 24px;color:var(--text-soft)}li{margin-bottom:6px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 24px;margin-bottom:16px;box-shadow:var(--shadow-sm)}
+.unidad{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:var(--radius-sm);padding:18px 22px;margin-bottom:14px}
+.temario{list-style:none;margin:0;padding:0;font-size:14px}
+.temario>li{padding:6px 0;border-top:1px solid var(--border);color:var(--text);font-weight:500}
+.temario>li:first-child{border-top:none}
+.temario .ep{font-family:var(--mono);font-size:11px;color:var(--text-muted);margin-right:8px}
+.ideas{margin-top:14px;padding-top:12px;border-top:1px dashed var(--border)}
+.ideas li{position:relative;padding:4px 0 4px 18px;font-size:13.5px;color:var(--text-soft)}
+.ideas li::before{content:"→";position:absolute;left:0;color:var(--accent);font-weight:700}
+.flujo{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;gap:8px;margin:18px 0}
+.flujo-paso{background:var(--surface);border:1px solid var(--border);border-top:3px solid var(--accent);border-radius:var(--radius-sm);padding:12px 14px;font-size:13.5px}
+.btn{background:var(--accent);color:#fff;border:none;border-radius:var(--radius-sm);padding:10px 18px;font-size:14px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{background:var(--accent-hover)}
+.callout{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:var(--radius-sm);padding:14px 18px;margin:16px 0}
+.callout.warning{background:var(--warning-soft);border-left-color:var(--warning)}
+.callout strong{display:block;margin-bottom:4px}
+.callout p{margin:0;font-size:14px}
+.tabla-scroll{overflow-x:auto;margin:16px 0}
+table{width:100%;border-collapse:collapse;margin:16px 0;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm)}
+th,td{padding:10px 14px;text-align:left;font-size:14px;border-bottom:1px solid var(--border)}
+th{background:var(--surface-2);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+tr:last-child td{border-bottom:none}
+.panel-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow-sm)}
+@media(max-width:900px){.nav{display:none}.main{margin-left:0;padding:24px}.hero-stats{grid-template-columns:repeat(2,1fr)}.flujo{grid-template-columns:1fr}}
+@media(max-width:600px){.main{padding:20px 16px}th,td{padding:8px 10px;font-size:13px}.hero-stats{grid-template-columns:1fr}}
+@media print{.nav,.no-print,.btn-group{display:none!important}.main{margin:0;padding:0;max-width:none}body{background:#fff;font-size:11pt}}
+.module-footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--border);padding:22px 0 8px;margin-top:12px;font-size:14px}
+.module-footer a{color:var(--accent);text-decoration:none;font-weight:600}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-brand">SSCE0110 · MF1442_3</div>
+  <div class="nav-title">Resumen Corregido</div>
+  <ul class="nav-list">
+    <li><a href="#inicio" class="active"><span class="num">00</span>Inicio</a></li>
+    <li><a href="#diccionario"><span class="num">01</span>Diccionario</a></li>
+    <li><a href="#espejo"><span class="num">02</span>Esquema espejo</a></li>
+    <li><a href="#ud1"><span class="num">03</span>UD 1 · Sistema</a></li>
+    <li><a href="#ud2"><span class="num">04</span>UD 2 · Certificados</a></li>
+    <li><a href="#ud3"><span class="num">05</span>UD 3 · Programación</a></li>
+    <li><a href="#ud4"><span class="num">06</span>UD 4 · Temporalización</a></li>
+    <li><a href="#cierre"><span class="num">07</span>Cierre y trazabilidad</a></li>
+    <li><a href="modulo_MF1442_3.html"><span class="num">↗</span>Ficha oficial</a></li>
+    <li><a href="index.html"><span class="num">↗</span>Inicio</a></li>
+  </ul>
+</nav>
+<main class="main">
+  <section id="inicio" class="hero">
+    <span class="hero-tag">Resumen corregido · Dic 2026</span>
+    <h1>MF1442_3 · Resumen del módulo: Programación didáctica (SSCE0110)</h1>
+    <p class="hero-sub">Diccionario de siglas, esquema espejo y las cuatro unidades en orden, corregido contra la ficha oficial (<strong>RD 1697/2011, Anexo IV</strong>), las teorías UD1–UD4 y las revisiones UA2/UA3. Para el examen manda el manual; para el aula, la <strong>LO 3/2022 + RD 659/2023</strong>.</p>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">464</div><div class="stat-label">Líneas corregidas</div></div>
+      <div class="stat"><div class="stat-num">4</div><div class="stat-label">Críticos corregidos</div></div>
+      <div class="stat"><div class="stat-num">22</div><div class="stat-label">Apartados cubiertos</div></div>
+      <div class="stat"><div class="stat-num">C1–C4</div><div class="stat-label">Capacidades</div></div>
+    </div>
+  </section>
+  <div class="callout warning">
+    <strong>⚠️ Lee esto antes de estudiar</strong>
+    <p>El manual conserva la redacción de 2011 («certificado de profesionalidad», PCPI). El marco vigente (LO 3/2022) los integra como <strong>certificados profesionales de grado C</strong> y la práctica es el <strong>módulo de formación práctica (MP)</strong>. Cuando un apartado dice «manual», manda el manual para el examen; cuando dice «vigencia», manda la LO 3/2022 y la convocatoria de CEFI.</p>
+  </div>
+  <!-- DICCIONARIO -->
+  <section id="diccionario">
+    <div class="section-header"><span class="section-num">01</span><h2 class="section-title">Diccionario de siglas</h2></div>
+    <p class="lead">Tres bloques: el mundo del trabajo, el mundo del aula y el sistema. No confundas los términos: es el error clásico de examen.</p>
+    <h3>Bloque 1 · El mundo del trabajo</h3>
+    <div class="tabla-scroll"><table>
+      <thead><tr><th>Sigla</th><th>Qué es</th><th>Qué no es</th></tr></thead>
+      <tbody>
+        <tr><td><strong>CNCP / Catálogo Nacional de Estándares</strong></td><td>Inventario oficial por RD (BOE) con cualificaciones, UC y MF. Es el «libro».</td><td>No es el organismo autor.</td></tr>
+        <tr><td><strong>INCUAL</strong></td><td>Organismo técnico del Ministerio que redacta y actualiza el Catálogo. Es el «autor».</td><td>No es el catálogo.</td></tr>
+        <tr><td><strong>Familia Profesional</strong></td><td>Uno de los 28 sectores. 3 primeras letras: <code>SSC</code> (Socioculturales), <code>IFC</code> (Informática), <code>FME</code> (Mecánica).</td><td>No es «el sector de tu curso».</td></tr>
+        <tr><td><strong>Área Profesional</strong></td><td>Subdivisión en una familia. 4.ª letra: en <code>SSCE0110</code>, la <code>E</code> = Formación y Educación.</td><td>No confundir con la familia.</td></tr>
+        <tr><td><strong>Cualificación Profesional</strong></td><td>Ficha de una profesión: conjunto de UC con significación para el empleo.</td><td>No es el certificado.</td></tr>
+        <tr><td><strong>Competencia General</strong></td><td>Resumen del perfil profesional: a qué se dedica el profesional. Insumo para <em>derivar</em> el objetivo general.</td><td><strong>No es el objetivo general.</strong></td></tr>
+        <tr><td><strong>Unidad de Competencia (UC)</strong></td><td>Unidad mínima acreditable. Se desglosa en RP y CR.</td><td>La UC se acredita; el MF se cursa.</td></tr>
+        <tr><td><strong>Realizaciones Profesionales (RP)</strong></td><td>Tareas concretas del trabajador dentro de una UC.</td><td>No son objetivos de tu programación.</td></tr>
+        <tr><td><strong>Criterios de Realización (CR)</strong></td><td>Condiciones de calidad de cada tarea.</td><td>No son los CE del aula.</td></tr>
+      </tbody>
+    </table></div>
+    <p><strong>Interior:</strong> Familia (28) → Área → Cualificación → UC → MF asociados.</p>
+
+    <h3>Bloque 2 · El mundo del aula</h3>
+    <div class="callout warning"><strong>⚠️ Aviso crítico</strong><p>En el certificado <strong>no hay objetivos</strong>: hay <strong>capacidades</strong> (resultados de aprendizaje del módulo) y <strong>criterios de evaluación</strong>. Los objetivos son de <strong>tu programación</strong> (CE3.5, CE3.7).</p></div>
+    <div class="tabla-scroll"><table>
+      <thead><tr><th>Sigla</th><th>Qué es</th><th>Regla práctica</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Certificado Profesional</strong></td><td>Acreditación oficial de cualificaciones, validez en todo el territorio nacional. LO 3/2022: <strong>grado C</strong>. Ej.: <code>SSCE0110</code>.</td><td><strong>No es un título académico.</strong></td></tr>
+        <tr><td><strong>Módulo Formativo (MF)</strong></td><td>Formación asociada a una UC. Ej.: <code>MF1442_3</code> = 60 h, sin UF.</td><td>UC y MF van 1:1.</td></tr>
+        <tr><td><strong>Unidad Formativa (UF)</strong></td><td>División interna del MF. <strong>RD 34/2008, art. 6:</strong> MF &gt; 90 h <em>pueden</em> dividirse; UF ≥ 30 h; máx. 3.</td><td><strong>No es obligatorio dividir.</strong> Ej.: MF1444_3 (100 h = UF1645 70 h + UF1646 30 h).</td></tr>
+        <tr><td><strong>Capacidades (C)</strong></td><td>Resultados de aprendizaje del módulo.</td><td>De ellas se derivan tus objetivos específicos (CE3.7).</td></tr>
+        <tr><td><strong>Criterios de Evaluación (CE)</strong></td><td>Indicadores observables de cada capacidad.</td><td>De ellos cuelgan las capacidades que exigen entorno real → MP0353.</td></tr>
+        <tr><td><strong>Módulo de prácticas (MP)</strong></td><td>Prácticas no laborales con duración fija. SSCE0110: <strong>MP0353, 40 h</strong> (340+40=380 h).</td><td>En el laboral no es un % dual.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Bloque 3 · Otras siglas</h3>
+    <div class="tabla-scroll"><table>
+      <thead><tr><th>Sigla</th><th>Qué es</th></tr></thead>
+      <tbody>
+        <tr><td><strong>PEAC</strong> (manual)</td><td>Evaluación y acreditación por experiencia. Vigencia: reconocimiento y acreditación de competencias (LO 3/2022).</td></tr>
+        <tr><td><strong>PCPI</strong> (manual)</td><td>Programas de Cualificación Profesional Inicial. <strong>Ya no existen</strong>: FP Básica → ciclos de grado básico.</td></tr>
+        <tr><td><strong>SEPE</strong></td><td>Servicio Público de Empleo Estatal: certificados y programas laborales (oferta).</td></tr>
+        <tr><td><strong>FUNDAE</strong></td><td>Fundación Estatal para la Formación en el Empleo: formación bonificada (demanda).</td></tr>
+        <tr><td><strong>PIF</strong></td><td>Permisos Individuales de Formación: horas reconocidas para cursar una titulación.</td></tr>
+        <tr><td><strong>Anexo IV</strong></td><td>Anexo del <strong>RD 1697/2011</strong> con la <strong>ficha oficial del SSCE0110 / MF1442_3</strong>. <strong>No es</strong> tu programación: se redacta <strong>a partir</strong> del Anexo IV y de la Orden ESS/1897/2013.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <!-- ESQUEMA ESPEJO -->
+  <section id="espejo">
+    <div class="section-header"><span class="section-num">02</span><h2 class="section-title">Esquema espejo: trabajo → aula</h2></div>
+    <p class="lead">Traducción <strong>didáctica</strong>, no equivalencia literal. La competencia general <strong>se deriva</strong> al objetivo general; las RP <strong>informan</strong> las capacidades.</p>
+    <div class="tabla-scroll"><table>
+      <thead><tr><th>Trabajo (ocupacional)</th><th>Aula (formativo)</th><th>Matiz</th></tr></thead>
+      <tbody>
+        <tr><td>Cualificación Profesional</td><td><strong>Certificado Profesional</strong> (grado C)</td><td>La cualificación se acredita con el certificado</td></tr>
+        <tr><td>Competencia General</td><td><strong>Objetivo General</strong> *(derivado)*</td><td>Se adapta a destinatarios, modalidad y horas. No se copia</td></tr>
+        <tr><td>UC</td><td>MF</td><td>1:1. Si MF &gt; 90 h, <strong>puede</strong> dividirse en UF ≥ 30 h</td></tr>
+        <tr><td>RP</td><td>Capacidades (C) *(informadas)*</td><td>Capacidades = resultados del módulo, no RP</td></tr>
+        <tr><td>CR</td><td>CE</td><td>Los CR informan los CE</td></tr>
+        <tr><td>—</td><td>Objetivos específicos / operativos</td><td>De <strong>tu programación</strong> (CE3.7)</td></tr>
+      </tbody>
+    </table></div>
+    <p><strong>Cadena:</strong> <code>UC → RA/capacidades → CE</code> · <code>Competencia general → Objetivo general → Objetivos específicos → Actividades → Evidencia → Criterio</code>.</p>
+    <div class="flujo">
+      <div class="flujo-paso"><strong>Catálogo de Estándares</strong><span>Competencias que exige el trabajo</span></div><div class="flujo-flecha">→</div>
+      <div class="flujo-paso"><strong>Catálogo Modular</strong><span>Módulos asociados a cada estándar</span></div><div class="flujo-flecha">→</div>
+      <div class="flujo-paso"><strong>Certificado</strong><span>Perfil, formación y prescripciones</span></div><div class="flujo-flecha">→</div>
+      <div class="flujo-paso"><strong>Tu programación</strong><span>UC → RA → CE, con actividades y evaluación</span></div>
+    </div>
+  </section>
+
+  <!-- UD1 -->
+  <section id="ud1">
+    <div class="section-header"><span class="section-num">03</span><h2 class="section-title">UD 1 · Estructura de la FP (C1)</h2></div>
+    <p class="lead">Manual pp. 19–39 · 12 h orientativas. Tres escalas que no hay que confundir.</p>
+    <div class="tabla-scroll"><table>
+      <thead><tr><th>Escala</th><th>Cuántos</th><th>Qué mide</th><th>SSCE0110</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Niveles del CNCP</strong></td><td>5 (1–5)</td><td>Complejidad de la cualificación</td><td><strong>Nivel 3</strong></td></tr>
+        <tr><td><strong>Niveles de competencia</strong> (LO 3/2022)</td><td>3 (1–3)</td><td>Conocimientos, iniciativa, autonomía, complejidad</td><td>Nivel 3 de competencia</td></tr>
+        <tr><td><strong>Grados de oferta</strong> (LO 3/2022)</td><td>5 (A–E)</td><td>Tipo de oferta y qué se obtiene</td><td><strong>Grado C</strong></td></tr>
+      </tbody>
+    </table></div>
+    <div class="tabla-scroll"><table>
+      <thead><tr><th>Grado</th><th>Qué es</th><th>Grado</th><th>Qué es</th></tr></thead>
+      <tbody>
+        <tr><td><strong>A</strong></td><td>Acreditación parcial: 1 MF</td><td><strong>D</strong></td><td>Ciclos formativos (básico/medio/superior)</td></tr>
+        <tr><td><strong>B</strong></td><td>Certificado de competencia: varios MF</td><td><strong>E</strong></td><td>Cursos de especialización para titulados</td></tr>
+        <tr><td><strong>C</strong></td><td><strong>Certificado profesional</strong>: 100 % MF + MP0353</td><td>Dual</td><td>C y D (LO 3/2022); en el laboral, MP0353 = 40 h fijas</td></tr>
+      </tbody>
+    </table></div>
+    <div class="tabla-scroll"><table>
+      <thead><tr><th></th><th>FP Reglada (Educación)</th><th>FPE (Trabajo)</th></tr></thead>
+      <tbody>
+        <tr><td>Depende de</td><td>Educación, institutos</td><td>Trabajo, SEPE, FUNDAE</td></tr>
+        <tr><td>Grados</td><td>D y E</td><td>A, B y C</td></tr>
+        <tr><td>Modalidades</td><td>Ciclos + FCT</td><td>Oferta (administraciones) · Demanda (empresa + PIF) · Programas · Alternancia (35 %/15 % de examen)</td></tr>
+      </tbody>
+    </table></div>
+    <div class="unidad">
+      <div class="temario" style="list-style:none">
+        <li><span class="ep">1.1</span>Sistema Nacional de las Cualificaciones: catálogos y niveles (CNCP 1–5 / competencia 1–3 / grados A–E)</li>
+        <li><span class="ep">1.2</span>Subsistema educativo: PCPI → FP Básica → ciclos de grado básico / medio / superior</li>
+        <li><span class="ep">1.3</span>FPE: oferta vs. demanda (quién decide, quién paga, para quién se programa)</li>
+        <li><span class="ep">1.4</span>Programas formativos: estructura del programa</li>
+        <li><span class="ep">1.5</span>Alternancia: proyecto formativo coordinado, doble tutoría y evaluación compartida</li>
+      </div>
+      <div class="ideas"><div class="ideas-title">Ideas clave</div>
+        <ul>
+          <li><b>Formación ≠ Educación.</b> Práctica y corto plazo frente a valores y largo plazo.</li>
+          <li><b>LO 3/2022:</b> sistema único, itinerarios a lo largo de la vida, acreditación parcial acumulable.</li>
+          <li><b>Tres catálogos:</b> Estándares (qué exige el trabajo) → Modular (qué módulos lo forman) → Ofertas (qué es acreditable).</li>
+          <li><b>Dual:</b> C y D obligatoria; % empresa orientativo 25 % general / 20 % nivel 1 (en el laboral manda el MP fijo).</li>
+          <li><b>Modalidades:</b> presencial 100 % · teleformación ≥ 80 % online · mixta.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <!-- UD2 -->
+  <section id="ud2">
+    <div class="section-header"><span class="section-num">04</span><h2 class="section-title">UD 2 · Certificados de Profesionalidad (C1–C2)</h2></div>
+    <p class="lead">Manual pp. 43–59 · 14 h orientativas. Estructura del RD en 4 apartados y programación vinculada.</p>
+    <div class="tabla-scroll"><table>
+      <thead><tr><th>Vía</th><th>Cómo funciona</th><th>Qué obtienes</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Formativa</strong></td><td>Superar todos los MF + MP en centros acreditados</td><td>Certificado completo</td></tr>
+        <tr><td><strong>Experiencia / PEAC</strong></td><td>Reconocimiento por experiencia o formación no formal</td><td>Acreditación de UC</td></tr>
+        <tr><td><strong>Mixta</strong></td><td>UC acreditadas + módulos que faltan</td><td>Certificado al completar todas las UC</td></tr>
+      </tbody>
+    </table></div>
+    <div class="tabla-scroll"><table>
+      <thead><tr><th>Apartado del RD</th><th>Contiene</th></tr></thead>
+      <tbody>
+        <tr><td><strong>I. Identificación</strong></td><td>Denominación, código, familia, área, nivel y duración total</td></tr>
+        <tr><td><strong>II. Perfil profesional</strong></td><td>Competencia general + UC (RP + CR) + entorno profesional</td></tr>
+        <tr><td><strong>III. Formación</strong></td><td>MF (+ UF si aplica) + capacidades (C) + CE + contenidos + <strong>MP0353</strong></td></tr>
+        <tr><td><strong>IV. Prescripciones</strong></td><td>Formadores + espacios, instalaciones y equipamiento</td></tr>
+      </tbody>
+    </table></div>
+    <div class="callout"><strong>Reglas clave ya corregidas</strong><p>MF &gt; 90 h <strong>puede</strong> dividirse en UF de <strong>≥ 30 h</strong> (no es obligatorio) · Exención de prácticas por experiencia relacionada <strong>≥ 6 meses / 600 h</strong> · Prescripciones del formador: 3 requisitos a la vez (titulación + 1 año en la UC + competencia docente).</p></div>
+    <div class="unidad">
+      <div class="temario" style="list-style:none">
+        <li><span class="ep">2.1</span>Características, vías de adquisición y estructura (perfil / formación / prescripciones)</li>
+        <li><span class="ep">2.2</span>Programación didáctica vinculada a certificación profesional (Anexo IV como ficha normativa)</li>
+      </div>
+      <div class="ideas"><div class="ideas-title">Ideas clave</div>
+        <ul>
+          <li><b>Qué acredita:</b> una cualificación profesional con validez en todo el territorio nacional (grado C).</li>
+          <li><b>Tres bloques:</b> profesional (competencia general, UC, entorno) · formación (MF + prácticas) · prescripciones.</li>
+          <li><b>Cadena:</b> UC → RA → CE.</li>
+          <li><b>Vinculada:</b> los mínimos del RD no se eliminan; tú decides metodología, instrumentos, secuencia y recursos.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <!-- UD3 -->
+  <section id="ud3">
+    <div class="section-header"><span class="section-num">05</span><h2 class="section-title">UD 3 · Elaboración de la programación didáctica (C3)</h2></div>
+    <p class="lead">Manual pp. 63–126 · 20 h orientativas. El grueso del módulo: de los objetivos a la evaluación.</p>
+    <div class="tabla-scroll"><table>
+      <thead><tr><th>Epicentro</th><th>Regla</th><th>Evidencia</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Objetivos (3.4)</strong></td><td>Verbo + contenido + condición + criterio. Lista negra: saber, conocer, comprender</td><td>¿Se puede corregir y calificar?</td></tr>
+        <tr><td><strong>Bloom — Cognitivo</strong></td><td>2001: recordar → comprender → aplicar → analizar → <strong>evaluar → crear</strong></td><td>Enumerar, explicar, aplicar, analizar, valorar, diseñar</td></tr>
+        <tr><td><strong>Psicomotor</strong></td><td>Simpson (5): imitación → manipulación → precisión → coordinación → automatización</td><td>Ejecutar, medir, soldar, montar</td></tr>
+        <tr><td><strong>Afectivo</strong></td><td>Krathwohl (5): receptividad → respuesta → valoración → organización → caracterización</td><td>Cumplir, respetar, valorar, comprometerse</td></tr>
+        <tr><td><strong>Contenidos (3.5)</strong></td><td><strong>Sustantivos</strong>: conceptuales, procedimentales, actitudinales</td><td>Trazabilidad: bloque → objetivo → CE</td></tr>
+        <tr><td><strong>Secuenciación (3.6)</strong></td><td>Simple → complejo, general → particular, conocido → desconocido</td><td>Sin evidencia al cerrar la UD, mal secuenciada</td></tr>
+      </tbody>
+    </table></div>
+    <div class="callout"><strong>Dominio ≠ tipo de contenido</strong><p>Son dos ejes distintos. Si solo escribes objetivos cognitivos, falta el desempeño y faltan las actitudes.</p></div>
+    <div class="unidad">
+      <div class="temario" style="list-style:none">
+        <li><span class="ep">3.1–3.3</span>Función y ventajas · competencias (saber/saber hacer/saber ser) · 8 características</li>
+        <li><span class="ep">3.4–3.6</span>Objetivos (general/específico/operativo + Bloom 2001) · contenidos C/P/A · secuenciación</li>
+        <li><span class="ep">3.7–3.12</span>Actividades (5 tipos, 5 preguntas) · metodología (Hopkins + 4 métodos) · modalidades · recursos · evaluación · revisión</li>
+      </div>
+      <div class="ideas"><div class="ideas-title">Ideas clave</div>
+        <ul>
+          <li><b>Objetivos:</b> verbo observable + contenido + condición + criterio, en un nivel de Bloom.</li>
+          <li><b>Hopkins (2007):</b> directa, cooperativo e indagación; se combinan según objetivo, grupo y tiempo.</li>
+          <li><b>Evaluación:</b> inicial / formativa / sumativa + instrumento + ponderación.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <!-- UD4 -->
+  <section id="ud4">
+    <div class="section-header"><span class="section-num">06</span><h2 class="section-title">UD 4 · Programación temporalizada y guía en línea (C4)</h2></div>
+    <p class="lead">Manual pp. 131–147 · 14 h orientativas. Del documento al calendario real y a la guía del alumno.</p>
+    <div class="tabla-scroll"><table>
+      <thead><tr><th>Fase (4.1.1)</th><th>Qué incluye</th><th>Tiempo orientativo</th></tr></thead>
+      <tbody>
+        <tr><td><strong>1 Inicio</strong></td><td>Saludo, objetivos del día, repaso de la sesión anterior, activación</td><td>15–20 min</td></tr>
+        <tr><td><strong>2 Desarrollo</strong></td><td>Explicación breve + demostración + práctica supervisada</td><td>Grueso de la jornada</td></tr>
+        <tr><td><strong>3 Cierre</strong></td><td>Recogida, síntesis, dudas, control y registro</td><td>20–30 min</td></tr>
+      </tbody>
+    </table></div>
+    <p><strong>Datos obligatorios (4.1.1):</strong> nombre y código del módulo · UF · número de sesión · fecha y duración (horas/minutos) · objetivos y contenidos C/P/A de la jornada.</p>
+    <h3>Guía en línea (teleformación / mixta) — 5 apartados obligatorios</h3>
+    <div class="tabla-scroll"><table>
+      <thead><tr><th>Apartado</th><th>Qué contiene</th></tr></thead>
+      <tbody>
+        <tr><td><strong>1. Presentación e identificación</strong></td><td>Denominación, código, horas, objetivos generales, estructura modular</td></tr>
+        <tr><td><strong>2. Cronograma</strong></td><td>Fechas de cada unidad, plazos de entregas evaluables y pruebas finales presenciales</td></tr>
+        <tr><td><strong>3. Plataforma y requisitos</strong></td><td>Equipo, conexión, claves, manual de herramientas (foros, chats, biblioteca)</td></tr>
+        <tr><td><strong>4. Tutorías</strong></td><td>Tutores, horarios, vías de contacto y respuesta en <strong>24–48 h laborables</strong></td></tr>
+        <tr><td><strong>5. Actividades y evaluación</strong></td><td>Actividades obligatorias para poder presentarse al examen presencial, criterios y ponderaciones</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <!-- CIERRE -->
+  <section id="cierre">
+    <div class="section-header"><span class="section-num">07</span><h2 class="section-title">Cierre y trazabilidad C/CE</h2></div>
+    <p class="lead">Lo que el resumen original dejaba fuera (y entra en el módulo): alineación, temporalización por importancia y MP0353.</p>
+    <h3>A. Alineación constructiva (Biggs)</h3>
+    <p><code>Objetivo → Contenido → Actividad → Evidencia → Criterio/Instrumento</code> — si un eslabón no habla de lo mismo que los anteriores, el documento se cae ahí. Es lo que más pesa en el supuesto práctico (CE3.13). Herramienta: <strong>matriz de trazabilidad</strong> (cada CE → actividad → instrumento).</p>
+    <h3>B. Temporalización por importancia (ejemplo 90 min)</h3>
+    <div class="tabla-scroll"><table>
+      <thead><tr><th>Bloque</th><th>Importancia</th><th>Cálculo</th><th>Minutos</th></tr></thead>
+      <tbody>
+        <tr><td>Presentación de objetivos</td><td>2</td><td>81 × 2 / 21</td><td>7,7</td></tr>
+        <tr><td>Contenido 1</td><td>5</td><td>81 × 5 / 21</td><td>19,3</td></tr>
+        <tr><td>Contenido 2</td><td>6</td><td>81 × 6 / 21</td><td>23,1</td></tr>
+        <tr><td>Contenido 3 (actividad grupo)</td><td>4</td><td>81 × 4 / 21</td><td>15,4</td></tr>
+        <tr><td>Contenido 4</td><td>3</td><td>81 × 3 / 21</td><td>11,6</td></tr>
+        <tr><td>Cierre</td><td>1</td><td>81 × 1 / 21</td><td>3,9</td></tr>
+        <tr><td><strong>Reserva 10 %</strong></td><td>—</td><td>10 % de 90</td><td><strong>9,0</strong></td></tr>
+      </tbody>
+    </table></div>
+    <p>Σ importancias = 21 · 81 + 9 = 90. <strong>Error típico:</strong> repartir a partes iguales o copiar el reparto de otro curso sin reajustar pesos.</p>
+    <h3>C. MP0353, el módulo de prácticas del SSCE0110</h3>
+    <p>40 h (380 = 340 + 40), sin UC asociada, con exención por experiencia relacionada (mínimo 6 meses / 600 h). En la programación aparece como bloque propio, con objetivos y evidencias, y su puerta son las capacidades que exigen entorno real.</p>
+    <h3>D. Trazabilidad C/CE</h3>
+    <div class="tabla-scroll"><table>
+      <thead><tr><th>Capacidad</th><th>Cubre</th></tr></thead>
+      <tbody>
+        <tr><td><strong>C1 · Analizar la normativa y modalidades de la FPE</strong></td><td>UD 1–UD 2 (6 CE: CE1.1–CE1.6)</td></tr>
+        <tr><td><strong>C2 · Pautas de coordinación metodológica</strong></td><td>UD 2 (5 CE: CE2.1–CE2.5)</td></tr>
+        <tr><td><strong>C3 · Elaborar la programación didáctica</strong></td><td>UD 3 (12 CE en el BOE, sin CE3.9; CE3.4 repetido en el texto oficial)</td></tr>
+        <tr><td><strong>C4 · Programación temporalizada</strong></td><td>UD 4 (2 CE: CE4.1–CE4.2, con supuesto práctico)</td></tr>
+      </tbody>
+    </table></div>
+    <p><strong>Cómo usar este resumen en la entrega:</strong> cada bloque cita su capacidad y CE; cada objetivo lleva verbo observable + contenido + condición + criterio; cada actividad lleva 5 preguntas, agrupamiento, minutos y evidencia; cada sesión cierra con registro.</p>
+  </section>
+
+  <footer class="module-footer">
+    <a href="modulo_MF1442_3.html">← Ficha oficial</a>
+    <a href="modulos_SSCE0110.html">Índice de módulos</a>
+    <a href="index.html">Inicio</a>
+    <a href="modulo_MF1443_3.html">MF1443_3 →</a>
+  </footer>
+
+</main>
+</body>
+
+</html>
