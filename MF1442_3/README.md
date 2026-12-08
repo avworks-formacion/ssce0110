@@ -29,6 +29,12 @@ presentación demo** (15 diapositivas). Todo está en formato editable y tambié
 | `alineacion_constructiva.html` | Lámina propia (UA 3) | Dos páginas con la paleta del módulo: lámina 16:9 para proyectar (objetivo → contenido → metodología → evidencia) y matriz de ocho columnas en A4 horizontal para imprimir |
 | `cuadro_programacion_ejemplo.html` | Cuadro-diapositiva de programación (práctica de clase) | A4 horizontal y una página: objetivo general + siete columnas × tres saberes, con la temporalización real de las 9 sesiones |
 | `cuadro_programacion_ejemplo.pdf` | Vista previa del cuadro | Mismo contenido impreso en A4 horizontal, 1 página y 30 KB, con texto seleccionable |
+| `RESUMEN_MODULO_MF1442_3_corregido.md` | Resumen del módulo completo, versión corregida | Repaso en texto, con aviso de vigencia (LO 3/2022 + RD 659/2023 frente al manual de 2011) y contraste con la ficha y las teorías UD 1–4 |
+| `ficha_sesion_salvaguardas.md` | Ficha de sesión formativa (texto fuente) | Contenido completo de la sesión: cabecera, objetivos, seis bloques de actividad con técnicas metodológicas, requisitos, tiempos, espacio, recursos y evaluación |
+| `ficha_sesion_salvaguardas.html` | La misma ficha, maquetada | Versión imprimible con la paleta del módulo; es la que se proyecta y se entrega |
+| `ficha_sesion_salvaguardas.pdf` | Vista previa de la ficha | Mismo contenido en PDF, sin depender de fuentes ni del navegador |
+| `ficha_sesion_formativa_2h.html` | Ficha de sesión de 2 h (UA 4 del MF0486_3) | Versión escueta en una página: salvaguardas y tecnologías de seguridad en los sistemas informáticos de la empresa por tipo de saber, más la evaluación de la sesión |
+| `plan_de_accion_objetivosMF1442_3.html` | Dinámica de grupo «Misión: volver a casa» | Ejercicio de la UA 3 para practicar la redacción y clasificación de objetivos (saber, saber hacer, saber estar) con un plan de acción de 90 días |
 
 ## Cómo abrir cada formato
 
