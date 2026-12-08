@@ -41,6 +41,18 @@ book-attachment-*.pdf
 # presentacion_demo_MF1442_3.*— sí se versionan y sí se publican.
 /MF1442_3/Diapositivas UA2 MF1442.pdf
 
+# UA 3: los tres PDF sueltos que entrega el centro (ver MF1442_3/README.md,
+# apartado «Material del centro: UA 3»). Mismo criterio que la UA 2: no son
+# míos, no se versionan y no se publican. Ojo con la errata del original
+# («Dipositivas»), que es como llega el archivo del centro.
+/MF1442_3/Dipositivas de Objetivos.pdf
+/MF1442_3/Diapositivas de Contenidos . Programación.pdf
+/MF1442_3/Diapositivas T. de Bloom.pdf
+
+# Fichas de sesión ajenas usadas solo como modelo de formato: las cita
+# MF1442_3/ficha_sesion_salvaguardas.md («formato tomado de…»).
+/MF1442_3/ficha_ejemplo_*.pdf
+
 # Fotos, escaneos y capturas de clase (apuntes del centro): no se publican
 /MF1442_3/*.jpg
 /MF1442_3/*.jpeg
