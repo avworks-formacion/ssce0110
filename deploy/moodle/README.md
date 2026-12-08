@@ -19,7 +19,7 @@ modelo mental en la misma máquina:
 | Backups en `/var/backups/<app>` + `cron.d` + log a syslog | `/var/backups/moodle` + `47 3 * * *` |
 | Endurecimiento en `harden-server.sh` | Ya aplicado; aquí solo `preflight.sh` (lectura) |
 
-```
+```text
 Internet ──443──> infra-caddy-1 (komanda) ──moodle-web:80──> moodle-web-1
                      │                                            │
                      └── komanda-web / komanda-core          moodle-db-1 (sin puertos)
@@ -154,7 +154,7 @@ dominio viejo son enlaces absolutos escritos a mano dentro de cursos o SCORM.
 Con dominio propio (cuando lo haya), un registro **A** — y **AAAA** si usas IPv6 —
 apuntando al servidor. Sin dominio, `sslip.io` ya resuelve y **no hay que crear nada**:
 
-```
+```text
 A     aula   2.31.142.141
 AAAA  aula   2a01:4f8:c01e:22d3::1     # comprobar: ip -6 addr show scope global
 ```
