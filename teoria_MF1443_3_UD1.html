@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UD 1 · Diseño y elaboración de material didáctico impreso · MF1443_3</title>
+<meta name="description" content="Teoría desarrollada de la Unidad Didáctica 1 del MF1443_3: finalidad y criterios de selección del material impreso, tipografía, párrafo, página, color, guion didáctico, propiedad intelectual y prevención de riesgos.">
+<meta name="author" content="Aj Fonts">
+<meta name="theme-color" content="#2563eb">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M6 13l10-4.2L26 13l-10 4.2z' fill='%23fff'/%3E%3Cpath d='M10.6 16v4.4c0 1.8 2.4 3 5.4 3s5.4-1.2 5.4-3V16' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #fafbfc;
+    --surface: #ffffff;
+    --surface-2: #f4f6f8;
+    --border: #e4e8ec;
+    --text: #1a2332;
+    --text-soft: #5a6676;
+    --text-muted: #8a94a3;
+    --accent: #2563eb;
+    --accent-soft: #dbeafe;
+    --accent-hover: #1d4ed8;
+    --success: #059669;
+    --success-soft: #d1fae5;
+    --warning: #d97706;
+    --warning-soft: #fef3c7;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: "SF Mono", Monaco, Consolas, "Courier New", monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+
+  body {
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+  code {
+    font-family: var(--mono);
+    font-size: 0.88em;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1px 5px;
+  }
+
+  /* ---------- NAV LATERAL ---------- */
+  .nav {
+    position: fixed;
+    top: 0; left: 0;
+    width: 260px;
+    height: 100vh;
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    padding: 22px 16px;
+    overflow-y: auto;
+    z-index: 100;
+  }
+
+  .nav-brand {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .nav-title { font-size: 17px; font-weight: 700; line-height: 1.3; margin-bottom: 6px; }
+  .nav-hours { font-size: 12px; color: var(--text-muted); margin-bottom: 18px; }
+  .nav-list { list-style: none; }
+
+  .nav-list a {
+    display: flex;
+    gap: 9px;
+    padding: 7px 9px;
+    color: var(--text-soft);
+    text-decoration: none;
+    font-size: 13px;
+    line-height: 1.4;
+    border-radius: var(--radius-sm);
+    transition: background 0.15s, color 0.15s;
+    margin-bottom: 2px;
+  }
+
+  .nav-list a:hover { background: var(--surface-2); color: var(--text); }
+  .nav-list a .num { font-family: var(--mono); font-size: 11px; color: var(--text-muted); min-width: 26px; }
+  .nav-list a.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .nav-list a.active .num { color: var(--accent); }
+  .nav-sep { margin: 14px 0 10px; border-top: 1px solid var(--border); }
+
+  /* ---------- MAIN ---------- */
+  .main { margin-left: 260px; padding: 42px 48px 64px; max-width: 1080px; }
+
+  .mobile-bar { display: none; }
+
+  .hero {
+    background: linear-gradient(135deg, #eff6ff 0%, #fafbfc 100%);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 34px;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 99px;
+    margin-bottom: 12px;
+  }
+
+  .hero h1 { font-size: 28px; line-height: 1.2; margin-bottom: 10px; letter-spacing: -0.3px; }
+  .hero .lead { font-size: 16px; color: var(--text-soft); max-width: 72ch; }
+  .hero-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+
+  .hero-meta span {
+    font-size: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 4px 10px;
+    color: var(--text-soft);
+  }
+
+  section { margin-bottom: 44px; scroll-margin-top: 20px; }
+
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border);
+    margin-bottom: 16px;
+  }
+
+  .section-num { font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--accent); }
+  h2 { font-size: 21px; line-height: 1.3; }
+  h3 { font-size: 16px; font-weight: 700; margin: 22px 0 8px; }
+
+  p { margin-bottom: 12px; color: var(--text-soft); }
+  p strong, li strong { color: var(--text); }
+  ul, ol { margin: 8px 0 14px 22px; color: var(--text-soft); }
+  li { margin-bottom: 6px; }
+
+  /* ---------- TABLAS ---------- */
+  .tabla-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); margin: 14px 0 18px; background: var(--surface); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+
+  th, td { padding: 10px 13px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+  th { background: var(--surface-2); font-size: 11px; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; color: var(--text-muted); }
+  tbody tr:last-child td { border-bottom: none; }
+  td code { font-size: 12px; }
+
+  /* ---------- AVISOS ---------- */
+  .callout {
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    background: var(--surface);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    margin: 16px 0;
+  }
+
+  .callout > strong { display: block; margin-bottom: 4px; }
+  .callout p { margin: 0; font-size: 14px; }
+  .callout p + p { margin-top: 8px; }
+  .callout.info { border-left-color: var(--accent); background: var(--accent-soft); }
+  .callout.ok { border-left-color: var(--success); background: var(--success-soft); }
+  .callout.warn { border-left-color: var(--warning); background: var(--warning-soft); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-soft); }
+
+  /* ---------- CAJAS DE EJEMPLO ---------- */
+  .ejemplo {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 16px 0;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .ejemplo-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--success);
+    background: var(--success-soft);
+    border-radius: 99px;
+    padding: 3px 9px;
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+
+  .ejemplo p { margin-bottom: 8px; font-size: 14px; }
+  .ejemplo p:last-child { margin-bottom: 0; }
+  .ejemplo .mal, .ejemplo .bien { display: block; font-size: 14px; margin: 6px 0; }
+  .ejemplo .mal { color: var(--danger); }
+  .ejemplo .bien { color: var(--success); }
+
+  /* ---------- DOS COLUMNAS ---------- */
+  .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 14px 0; }
+  .dos > div { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; }
+  .dos h4 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted); margin-bottom: 8px; }
+  .dos ul { margin: 0 0 0 18px; font-size: 14px; }
+
+  /* ---------- CHECKLIST ---------- */
+  .checklist { list-style: none; margin: 12px 0 0; }
+  .checklist li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 10px 14px;
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+
+  .checklist li::before {
+    content: "✓";
+    color: var(--success);
+    font-weight: 700;
+    flex: none;
+  }
+
+  /* ---------- PIE ---------- */
+  .module-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--border);
+    padding: 22px 0 8px;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+
+  .module-footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .module-footer a:hover { text-decoration: underline; }
+  .small { font-size: 13px; color: var(--text-muted); }
+
+  @media (max-width: 980px) {
+    .nav {
+      position: static;
+      width: auto;
+      height: auto;
+      border-right: none;
+      border-bottom: 1px solid var(--border);
+      padding: 16px 18px;
+    }
+    .nav-list { display: flex; flex-wrap: wrap; gap: 4px; }
+    .nav-list a { padding: 6px 10px; background: var(--surface-2); font-size: 12px; }
+    .nav-sep { display: none; }
+    .main { margin-left: 0; padding: 26px 18px 48px; }
+    .dos { grid-template-columns: 1fr; }
+    .hero { padding: 24px 22px; }
+    .hero h1 { font-size: 23px; }
+  }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Índice de la unidad">
+  <div class="nav-brand">MF1443_3 · Unidad 1</div>
+  <div class="nav-title">Diseño y elaboración de material didáctico impreso</div>
+  <div class="nav-hours">20 h orientativas · capacidad C1</div>
+  <ul class="nav-list">
+    <li><a href="#objetivos"><span class="num">00</span>Qué vas a saber hacer</a></li>
+    <li><a href="#s11"><span class="num">1.1</span>Finalidad y selección</a></li>
+    <li><a href="#s111"><span class="num">1.1.1</span>Material impreso</a></li>
+    <li><a href="#s12"><span class="num">1.2</span>Diseño gráfico</a></li>
+    <li><a href="#s121"><span class="num">1.2.1</span>Tipografía</a></li>
+    <li><a href="#s122"><span class="num">1.2.2</span>Párrafo</a></li>
+    <li><a href="#s123"><span class="num">1.2.3</span>Página</a></li>
+    <li><a href="#s124"><span class="num">1.2.4</span>Color</a></li>
+    <li><a href="#s13"><span class="num">1.3</span>Guion didáctico</a></li>
+    <li><a href="#s14"><span class="num">1.4</span>Selección y licencias</a></li>
+    <li><a href="#s15"><span class="num">1.5</span>PRL y medio ambiente</a></li>
+    <li class="nav-sep" aria-hidden="true"></li>
+    <li><a href="#resumen"><span class="num">≡</span>Resumen</a></li>
+    <li><a href="#checklist"><span class="num">✓</span>Checklist</a></li>
+    <li><a href="#seguir"><span class="num">→</span>Para seguir</a></li>
+    <li><a href="modulo_MF1443_3.html"><span class="num">↗</span>Ficha del módulo</a></li>
+  </ul>
+</nav>
+
+<main class="main">
+  <div class="hero">
+    <span class="hero-tag">UD 1 · Teoría desarrollada</span>
+    <h1>Diseño y elaboración de material didáctico impreso</h1>
+    <p class="lead">El papel sigue siendo el soporte más usado en el aula, y también el que más se improvisa. Esta unidad va de lo que se decide antes de abrir el editor: para qué sirve el material, a quién se dirige y cómo se organiza; y de lo que se decide al maquetar: tipografía, párrafo, página y color. Al final, dos filtros que suspenden más entregas que el diseño: la propiedad intelectual y la prevención de riesgos.</p>
+    <div class="hero-meta">
+      <span>20 h orientativas</span>
+      <span>Epígrafes 1.1 → 1.5</span>
+      <span>Capacidad C1</span>
+      <span>Material de estudio propio</span>
+    </div>
+  </div>
+
+  <section id="objetivos">
+    <div class="section-header"><span class="section-num">00</span><h2>Qué vas a saber hacer al terminar</h2></div>
+    <ul>
+      <li><strong>Justificar</strong> por qué un contenido pide un impreso y no una pantalla, un vídeo o una explicación oral.</li>
+      <li><strong>Distinguir</strong> medio didáctico de recurso didáctico, y usar cada término con precisión en una entrega.</li>
+      <li><strong>Aplicar</strong> criterios de diseño gráfico —jerarquía, tipografía, párrafo, página, retícula y color— a una ficha o una guía real.</li>
+      <li><strong>Comprobar</strong> si un documento tiene guion didáctico completo: partes generales y partes específicas.</li>
+      <li><strong>Seleccionar y adaptar</strong> material de terceros con licencia compatible y atribución correcta.</li>
+      <li><strong>Incorporar</strong> medidas de prevención de riesgos laborales y de protección ambiental al diseño y a la reproducción.</li>
+    </ul>
+    <div class="callout info">
+      <strong>La idea que ordena la unidad</strong>
+      <p>Un material impreso no es un documento con texto: es un <strong>objeto diseñado para que alguien aprenda sin ti delante</strong>. Primero se decide la función didáctica; después, el soporte; al final, la herramienta. Si empiezas por el editor, acabarás maquetando un texto que no enseña.</p>
+    </div>
+  </section>
+
+  <section id="s11">
+    <div class="section-header"><span class="section-num">1.1</span><h2>Finalidad didáctica y criterios de selección de los materiales impresos</h2></div>
+    <p>Antes de elegir el soporte hay que responder a una pregunta que casi nunca se escribe: <strong>¿qué tiene que pasar en el aula para que este material esté justificado?</strong> La respuesta no es «que quede claro» ni «que sea bonito», sino que el alumnado pueda hacer algo que sin el material le costaría más: comprender una secuencia, consultar un dato, practicar un procedimiento o comprobar si ha aprendido.</p>
+    <p>En la práctica conviven dos términos que se usan como sinónimos y no lo son. La diferencia está en la intención con la que se creó el objeto:</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Término</th><th>Qué es</th><th>Ejemplo</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Medio didáctico</strong></td><td>Creado con intención formativa explícita: alguien lo diseñó para enseñar.</td><td>Un manual, una guía didáctica, una ficha de actividades, un simulador pensado para clase.</td></tr>
+          <tr><td><strong>Recurso didáctico</strong></td><td>Creado para otro fin, pero se incorpora al aula porque ayuda a aprender.</td><td>Una noticia, una factura real, una película, un mapa histórico, una herramienta de gestión.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <strong>Por qué importa la diferencia</strong>
+      <p>Un <strong>medio</strong> trae la didáctica hecha: objetivos, secuencia y actividades. Un <strong>recurso</strong> trae contenido, no enseñanza: eres tú quien tiene que construir la actividad, el foco y la comprobación. Confundirlos es la causa habitual de una sesión con «mucho material» y ningún aprendizaje comprobable.</p>
+    </div>
+
+    <h3>Para qué sirve un material: seis funciones</h3>
+    <p>Los medios y recursos no «apoyan» sin más: cumplen funciones concretas. Reconocerlas ayuda a decidir cuál sobra en una sesión.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Función</th><th>Qué aporta</th><th>Se nota cuando…</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Motivar</strong></td><td>Conecta el contenido con los intereses y la experiencia del grupo.</td><td>El alumnado pregunta antes de que preguntes tú.</td></tr>
+          <tr><td><strong>Orientar</strong></td><td>Muestra el camino: qué se va a ver, en qué orden y hasta dónde.</td><td>Alguien puede decir en qué punto del tema está.</td></tr>
+          <tr><td><strong>Estructurar</strong></td><td>Organiza la información y establece jerarquías.</td><td>Se distinguen ideas principales, ejemplos y avisos de un vistazo.</td></tr>
+          <tr><td><strong>Facilitar la práctica</strong></td><td>Permite aplicar lo aprendido con instrucciones claras.</td><td>El grupo trabaja sin pedir permiso cada dos minutos.</td></tr>
+          <tr><td><strong>Comunicar</strong></td><td>Presenta información que sería lenta de explicar oralmente.</td><td>Se consulta en el momento en que hace falta.</td></tr>
+          <tr><td><strong>Evaluar</strong></td><td>Ofrece evidencias de lo que se ha aprendido.</td><td>Puedes señalar qué hizo el alumno y con qué criterio.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Los criterios que de verdad deciden</h3>
+    <p>Elegir un material es comparar alternativas, no aplicar una lista de la compra. Estos seis criterios funcionan como filtro, en este orden:</p>
+    <ol>
+      <li><strong>Objetivo</strong>: ¿qué capacidad o resultado de aprendizaje hace posible? Si no ayuda a ninguno, sobra.</li>
+      <li><strong>Contenido</strong>: ¿es correcto, está actualizado y coincide con lo que se va a evaluar?</li>
+      <li><strong>Grupo</strong>: ¿el nivel de lectura, la densidad y los ejemplos encajan con quienes van a usarlo?</li>
+      <li><strong>Contexto</strong>: ¿se puede usar en el espacio, el tiempo y los medios disponibles?</li>
+      <li><strong>Estrategia</strong>: ¿encaja con la metodología (expositiva, práctica, colaborativa) y con las actividades previstas?</li>
+      <li><strong>Coste de uso</strong>: ¿el resultado justifica el tiempo de preparación, la impresión y el mantenimiento?</li>
+    </ol>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Decisión razonada</span>
+      <p><span class="mal">✗ «Voy a hacer un dossier de 40 páginas con todo el tema.»</span>
+      <span class="bien">✓ «Voy a hacer una ficha de dos caras con el procedimiento, un ejemplo resuelto y tres comprobaciones; el resto se explica en clase y se practica.»</span></p>
+      <p>La segunda opción se justifica por objetivo (aplicar un procedimiento), grupo (adultos con poco tiempo de estudio) y estrategia (práctica guiada). La primera solo se justifica por costumbre.</p>
+    </div>
+    <div class="callout danger">
+      <strong>El mito del cono de la experiencia</strong>
+      <p>Es habitual leer que «recordamos el 10 % de lo que leemos y el 90 % de lo que hacemos». Esos porcentajes <strong>no salen de Edgar Dale</strong>: su cono describía grados de abstracción, no tasas de retención, y las cifras se añadieron después sin respaldo. Puedes usar la idea general —lo concreto y lo practicado se aprende mejor que lo solo leído—, pero no cites porcentajes en una entrega.</p>
+    </div>
+  </section>
+
+  <section id="s111">
+    <div class="section-header"><span class="section-num">1.1.1</span><h2>Material impreso: qué es, qué aporta y cuándo conviene</h2></div>
+    <p>El <strong>material impreso</strong> es el medio cuyo soporte principal es el papel: libro, guía, ficha, cuaderno, mapa, infografía o dossier. Sigue siendo el más utilizado porque no necesita batería, se puede anotar y se consulta a la vez que se escucha.</p>
+    <h3>Qué debe tener para ser material didáctico</h3>
+    <ul>
+      <li><strong>Estructura definida</strong>: responde a un plan de contenidos con objetivos y una secuencia comprensible.</li>
+      <li><strong>Adecuación al público</strong>: nivel de lectura, ejemplos y tono ajustados a quienes lo van a usar.</li>
+      <li><strong>Instrumentos de autorregulación</strong>: glosario, resúmenes, actividades y claves para que el alumno compruebe su avance.</li>
+      <li><strong>Claridad</strong>: frases cortas, ejemplos, señales visuales y un hilo que no obligue a releer.</li>
+      <li><strong>Contenido verificable</strong>: datos contrastables, fuentes identificadas y fecha de revisión.</li>
+    </ul>
+    <div class="dos">
+      <div>
+        <h4>Ventajas</h4>
+        <ul>
+          <li>Se usa sin electricidad ni conexión.</li>
+          <li>Permite estudiar a ritmo propio y volver atrás.</li>
+          <li>Facilita anotar, subrayar y comparar.</li>
+          <li>Se puede imprimir por partes o adaptar.</li>
+          <li>Sirve de guion para el docente y de apoyo para el alumno.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Límites</h4>
+        <ul>
+          <li>Se desactualiza si no se revisa.</li>
+          <li>Implica coste de impresión y de almacenamiento.</li>
+          <li>No muestra procesos dinámicos ni sonido.</li>
+          <li>Puede fomentar lectura pasiva si no lleva actividades.</li>
+          <li>Un documento mal maquetado cansa y se abandona.</li>
+        </ul>
+      </div>
+    </div>
+    <h3>Tipos que conviene distinguir</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Tipo</th><th>Para qué se usa</th><th>Riesgo si se abusa</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Libro de texto</strong></td><td>Desarrolla el temario completo con actividades.</td><td>Sustituye la programación en lugar de apoyarla.</td></tr>
+          <tr><td><strong>Libro de lectura</strong></td><td>Contextualiza y acerca el contenido a situaciones reales.</td><td>Queda como lectura sin conexión con la evaluación.</td></tr>
+          <tr><td><strong>Obra de consulta</strong></td><td>Diccionarios, enciclopedias, normativa, manuales técnicos.</td><td>Se copia sin adaptar al nivel del grupo.</td></tr>
+          <tr><td><strong>Cuaderno de autocontrol</strong></td><td>Ejercicios con claves para que el alumno se corrija.</td><td>Las claves se filtran o no se explican los errores.</td></tr>
+          <tr><td><strong>Ficha didáctica</strong></td><td>Una tarea concreta, autónoma y acotada.</td><td>Se convierte en un examen sorpresa sin criterios.</td></tr>
+          <tr><td><strong>Guía o dossier</strong></td><td>Reúne objetivo, contenidos, actividades y evaluación de una acción formativa.</td><td>Acumula información sin jerarquía ni instrucciones.</td></tr>
+          <tr><td><strong>Infografía o póster</strong></td><td>Resume un proceso o una comparación para consultarla en pared o pantalla.</td><td>Satura de datos y no se lee a distancia.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout ok">
+      <strong>Regla práctica</strong>
+      <p>Si el material va a durar más de un curso, diseña una <strong>ficha de revisión</strong> con fecha, fuente de cada dato y responsable. Un impreso sin fecha de caducidad es una fuente de errores garantizada.</p>
+    </div>
+  </section>
+
+  <section id="s12">
+    <div class="section-header"><span class="section-num">1.2</span><h2>Características del diseño gráfico aplicadas al material didáctico</h2></div>
+    <p>Diseñar no es decorar un texto: es <strong>tomar decisiones para que la información se encuentre, se entienda y se recuerde</strong>. En un material didáctico, el diseño tiene una consecuencia medible: si el alumno tarda más en localizar la instrucción que en hacer la tarea, el diseño está fallando.</p>
+    <div class="callout info">
+      <strong>La prueba de los tres segundos</strong>
+      <p>Enseña una página a alguien durante tres segundos y pregúntale qué es lo más importante. Si señala el titular o el paso que tú querías destacar, la jerarquía funciona. Si duda, el documento tiene un problema de diseño, no de contenido.</p>
+    </div>
+
+    <h3>Cinco principios que bastan</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Principio</th><th>Qué significa</th><th>Error habitual</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Jerarquía</strong></td><td>Lo importante se ve primero y ocupa más peso visual.</td><td>Todo en negrita y al mismo tamaño: nada destaca.</td></tr>
+          <tr><td><strong>Contraste</strong></td><td>Lo distinto se distingue: tamaños, pesos, color, espacio.</td><td>Gris claro sobre blanco o texto sobre foto con poco contraste.</td></tr>
+          <tr><td><strong>Proximidad</strong></td><td>Lo que va junto, se agrupa; lo que no, se separa.</td><td>El pie de foto lejos de su imagen.</td></tr>
+          <tr><td><strong>Alineación</strong></td><td>Los elementos comparten un eje invisible.</td><td>Cada bloque centrado a su manera, sin referencias comunes.</td></tr>
+          <tr><td><strong>Repetición</strong></td><td>Los mismos estilos para las mismas funciones.</td><td>Cinco colores de título y tres estilos de recuadro.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>A estos cinco se añade el <strong>espacio en blanco</strong>, que no es espacio perdido: es lo que permite que los grupos se lean como grupos. Un material con miedo al blanco transmite ansiedad y se abandona antes.</p>
+
+    <h3>Legibilidad no es lo mismo que lecturabilidad</h3>
+    <ul>
+      <li><strong>Legibilidad</strong>: que cada letra y cada palabra se perciban sin esfuerzo (tipo de letra, tamaño, contraste, interlineado).</li>
+      <li><strong>Lecturabilidad</strong>: que el conjunto se comprenda y se siga con facilidad (longitud de línea, estructura, vocabulario, ejemplos, señalización).</li>
+    </ul>
+    <p>Puedes tener un texto perfectamente legible y completamente ilegible en cuanto a lecturabilidad: párrafos correctos, pero sin títulos, sin orden y sin ideas señaladas.</p>
+
+    <h3>Del encargo a la imprenta: el flujo de trabajo</h3>
+    <ol>
+      <li><strong>Encargo</strong>: objetivo, destinatarios, uso previsto, extensión y plazo.</li>
+      <li><strong>Guion</strong>: qué secciones tendrá y qué debe hacer el alumno en cada una.</li>
+      <li><strong>Boceto</strong>: papeles o plantillas rápidas con la jerarquía, sin contenido definitivo.</li>
+      <li><strong>Maqueta</strong>: estilos, retícula, imágenes y textos reales.</li>
+      <li><strong>Revisión</strong>: ortografía, coherencia, accesibilidad, licencias y prueba de impresión.</li>
+      <li><strong>Producción y registro</strong>: PDF final, versión accesible y ficha de atribuciones.</li>
+    </ol>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Antes y después</span>
+      <p><span class="mal">✗ Un folio con cuatro párrafos seguidos, sin título, con la lista de pasos dentro del texto.</span>
+      <span class="bien">✓ Un titular que dice la tarea; un párrafo de contexto de tres líneas; los pasos numerados; un ejemplo resuelto en un recuadro; y al final, «comprueba que…» con tres casillas.</span></p>
+      <p>El contenido es el mismo. Lo que cambia es el tiempo que tarda el alumno en empezar a trabajar.</p>
+    </div>
+  </section>
+
+  <section id="s121">
+    <div class="section-header"><span class="section-num">1.2.1</span><h2>Tipografía: elegir y usar bien la letra</h2></div>
+    <p>La tipografía es la parte del diseño que más afecta a la lectura y la que menos se estudia. No hace falta ser tipógrafo: hace falta reconocer las piezas, saber clasificar las familias y respetar unas reglas de uso.</p>
+
+    <h3>Anatomía mínima</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Elemento</th><th>Qué es</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Asta</strong></td><td>Trazo principal de la letra.</td></tr>
+          <tr><td><strong>Remate o serif</strong></td><td>Pequeño trazo al final del asta; da continuidad a la lectura en papel.</td></tr>
+          <tr><td><strong>Ojo</strong></td><td>Espacio interior de letras como la <em>o</em>, la <em>e</em> o la <em>a</em>.</td></tr>
+          <tr><td><strong>Altura de la x</strong></td><td>Altura de las minúsculas sin ascendentes ni descendentes; determina la sensación de tamaño.</td></tr>
+          <tr><td><strong>Ascendente / descendente</strong></td><td>Partes que sobresalen por arriba (b, d, l) o por abajo (p, q, g).</td></tr>
+          <tr><td><strong>Contrapunzón</strong></td><td>Espacio interior cerrado o abierto que queda entre los trazos.</td></tr>
+          <tr><td><strong>Kerning / interletraje</strong></td><td>Ajuste del espacio entre dos letras concretas.</td></tr>
+          <tr><td><strong>Tracking / interletrado</strong></td><td>Ajuste uniforme del espacio entre todas las letras de un texto.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Clasificación de las familias</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Grupo</th><th>Rasgos</th><th>Uso recomendado en material didáctico</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Serif / romana</strong></td><td>Remates, contraste entre trazos gruesos y finos.</td><td>Textos largos en papel; da ritmo y facilita el seguimiento de la línea.</td></tr>
+          <tr><td><strong>Sans serif / palo seco</strong></td><td>Sin remates, trazo uniforme, formas geométricas.</td><td>Titulares, tablas, pantalla y señalización; muy útil en tamaños pequeños.</td></tr>
+          <tr><td><strong>Egipcia / slab</strong></td><td>Remates rectangulares y gruesos.</td><td>Titulares con peso, materiales infantiles o de taller.</td></tr>
+          <tr><td><strong>Caligráfica / script</strong></td><td>Imita la escritura manual.</td><td>Solo para acentos o portadas; nunca para párrafos.</td></tr>
+          <tr><td><strong>Decorativa / display</strong></td><td>Formas muy personales.</td><td>Una o dos palabras como máximo; pierde legibilidad al repetirse.</td></tr>
+          <tr><td><strong>Monoespaciada</strong></td><td>Todos los caracteres ocupan lo mismo.</td><td>Código, datos técnicos, ejemplos de sintaxis.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Dentro de una misma familia existen <strong>estilos</strong>: redonda (normal), <strong>negrita</strong>, <em>cursiva</em>, <em><strong>negrita cursiva</strong></em> y versalitas. Cada estilo debe tener un significado estable en todo el documento. Si la negrita sirve a la vez para títulos, avisos y palabras sueltas, deja de significar nada.</p>
+
+    <div class="callout warn">
+      <strong>Reglas de uso que evitan el 90 % de los problemas</strong>
+      <ul style="margin-bottom:0">
+        <li>Dos familias como máximo: una para títulos y otra para texto. Tres ya es un catálogo.</li>
+        <li>Cuerpo de texto entre <strong>10 y 12 puntos</strong> en papel; en materiales para personas mayores o con baja visión, 12–14.</li>
+        <li>Interlineado entre <strong>1,15 y 1,5</strong>. Un texto apretado cansa aunque la letra sea grande.</li>
+        <li>Líneas de <strong>45 a 75 caracteres</strong>. Más largas obligan a mover la cabeza; más cortas rompen el ritmo.</li>
+        <li>Nada de mayúsculas sostenidas en frases largas: se leen más despacio y ocupan más.</li>
+        <li>Evita el subrayado y la cursiva para frases enteras; reserva la cursiva para títulos de obra y términos extranjeros.</li>
+        <li>No justifiques sin partición de palabras ni control de viudas y huérfanas.</li>
+      </ul>
+    </div>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Microprueba de tipografía</span>
+      <p>Imprime tu documento al tamaño real, sin zoom, y colócalo a la distancia a la que se lee un folio. Lee tres líneas en voz baja. Si tienes que acercarte o separarlo, el cuerpo o el interlineado están mal. Repite la prueba en blanco y negro: si la jerarquía desaparece, estabas usando el color como muleta.</p>
+    </div>
+  </section>
+
+  <section id="s122">
+    <div class="section-header"><span class="section-num">1.2.2</span><h2>El párrafo: composición y alineación</h2></div>
+    <p>El párrafo es la unidad de lectura real. Un documento con párrafos de quince líneas se percibe como un muro, aunque las ideas estén bien. La regla editorial es sencilla: <strong>una idea por párrafo</strong> y entre tres y seis líneas como referencia.</p>
+
+    <h3>Tipos de párrafo según la entrada</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Tipo</th><th>Cómo se compone</th><th>Cuándo usarlo</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Español</strong></td><td>Sangría en la primera línea; sin espacio entre párrafos.</td><td>Textos largos y continuos, como un manual.</td></tr>
+          <tr><td><strong>Alemán</strong></td><td>Sangría en la primera línea y espacio entre párrafos.</td><td>Documentos con muchos apartados breves.</td></tr>
+          <tr><td><strong>Francés</strong></td><td>Sin sangría y con espacio entre párrafos.</td><td>Materiales modernos, fichas y documentos digitales.</td></tr>
+          <tr><td><strong>Bandera</strong></td><td>Líneas irregulares a la derecha, alineadas a la izquierda.</td><td>Textos con muchas palabras largas o términos técnicos.</td></tr>
+          <tr><td><strong>Lámpara</strong></td><td>Primera línea sangrada y el resto al margen; se usa en índices y bibliografías.</td><td>Listados y referencias.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Alineación: qué gana y qué pierde cada opción</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Alineación</th><th>Ventaja</th><th>Riesgo</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Izquierda (bandera)</strong></td><td>Ritmo natural y espacio uniforme entre palabras; la más legible.</td><td>Borde derecho irregular, que hay que controlar.</td></tr>
+          <tr><td><strong>Justificada</strong></td><td>Bloque limpio y formal; útil en columnas.</td><td>Ríos de espacio y separaciones enormes si no se parte palabras.</td></tr>
+          <tr><td><strong>Centrada</strong></td><td>Buena para titulares cortos, portadas y pies.</td><td>Mala para párrafos: obliga a buscar el inicio de cada línea.</td></tr>
+          <tr><td><strong>Derecha</strong></td><td>Recurso de diseño para pies, créditos o datos.</td><td>Muy incómoda para leer más de dos líneas.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout danger">
+      <strong>Viudas y huérfanas</strong>
+      <p>Una <strong>viuda</strong> es la última línea de un párrafo que queda sola al principio de una página o columna. Una <strong>huérfana</strong> es la primera línea que queda sola al final de la página anterior. Las dos rompen la lectura y se corrigen con el control automático del editor o ajustando el texto; nunca dejando que el azar decida.</p>
+    </div>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Revisión en dos minutos</span>
+      <p>Coge una página de tu material y cuenta: párrafos de más de ocho líneas, líneas de más de 90 caracteres y bloques justificados con huecos visibles. Cada uno de esos tres hallazgos es una corrección pendiente.</p>
+    </div>
+  </section>
+
+  <section id="s123">
+    <div class="section-header"><span class="section-num">1.2.3</span><h2>La página: márgenes, retícula y elementos</h2></div>
+    <p>La página es la unidad de producción. Antes de escribir, conviene decidir el <strong>formato</strong> (A4 para guías y dosieres, A5 para cuadernos de bolsillo, A3 para pósters), la <strong>orientación</strong> y el <strong>número de columnas</strong>. Cambiar esto al final obliga a rehacer la maqueta entera.</p>
+
+    <h3>Qué hay en una página bien resuelta</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Elemento</th><th>Función</th><th>Error frecuente</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Márgenes</strong></td><td>Dan aire, permiten encuadernar y sostienen el documento.</td><td>Márgenes mínimos que hacen que el texto choque con el borde.</td></tr>
+          <tr><td><strong>Caja de texto</strong></td><td>Zona útil donde se coloca el contenido.</td><td>Invadir el margen de encuadernación.</td></tr>
+          <tr><td><strong>Encabezado</strong></td><td>Identifica el documento o la unidad.</td><td>Repetir el título completo en cada página sin necesidad.</td></tr>
+          <tr><td><strong>Pie y folio</strong></td><td>Sitúan al lector y permiten citar el material.</td><td>Omitir la numeración en documentos de más de cuatro páginas.</td></tr>
+          <tr><td><strong>Título y subtítulos</strong></td><td>Construyen la jerarquía y permiten hojear.</td><td>Tres niveles con el mismo tamaño.</td></tr>
+          <tr><td><strong>Imagen</strong></td><td>Explica, ejemplifica o resume.</td><td>Decorar sin función y sin pie que la conecte con el texto.</td></tr>
+          <tr><td><strong>Pie de foto</strong></td><td>Interpreta la imagen y añade la fuente.</td><td>Dejar la imagen «hablando sola».</td></tr>
+          <tr><td><strong>Zona de anotación</strong></td><td>Permite escribir al alumno durante la sesión.</td><td>No preverla y encontrarla después en los márgenes.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>La retícula: por qué las páginas profesionales «respiran»</h3>
+    <p>La <strong>retícula</strong> es una cuadrícula invisible que reparte el espacio en columnas y módulos y fija una línea base para el texto. No es un adorno: es lo que permite que dos páginas distintas se parezcan sin copiarlas.</p>
+    <ul>
+      <li><strong>Una columna</strong>: guías y documentos de lectura continua.</li>
+      <li><strong>Dos columnas</strong>: manuales con imágenes y notas al margen.</li>
+      <li><strong>Tres o más</strong>: revistas, infografías y materiales con mucho dato.</li>
+      <li><strong>Módulos</strong>: bloques que se pueden combinar (texto + imagen + aviso) sin romper el ritmo.</li>
+    </ul>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Cuentas de una A4</span>
+      <p>A4 mide 210 × 297 mm. Con márgenes de 20 mm arriba y abajo, 25 mm a la izquierda y 20 mm a la derecha, la caja útil queda en <strong>165 × 257 mm</strong>. Con cuerpo de 11 pt e interlineado de 15 pt caben unas 48 líneas por página; a 65 caracteres por línea, unos 3.100 caracteres, es decir, unas 500 palabras. Si tu texto tiene 4.000 palabras, necesitas ocho páginas, no cuatro.</p>
+      <p>Estas cuentas evitan el error más caro del diseño editorial: descubrir en la revisión final que el material no cabe.</p>
+    </div>
+    <div class="callout info">
+      <strong>Preparar el archivo para imprenta</strong>
+      <p>Trabaja en <strong>CMYK</strong>, a <strong>300 ppp</strong> de resolución efectiva en imágenes, con <strong>3 mm de sangrado</strong> si algo llega al borde y con las fuentes incrustadas. Exporta un <strong>PDF</strong> de alta calidad y guarda también el archivo editable: la imprenta pedirá cambios y el centro, una versión accesible.</p>
+    </div>
+  </section>
+
+  <section id="s124">
+    <div class="section-header"><span class="section-num">1.2.4</span><h2>El color: modelos, armonía y accesibilidad</h2></div>
+    <p>El color es el recurso más potente y el más maltratado. Bien usado, guía la mirada y agrupa información; mal usado, distrae, pierde contraste y desaparece al imprimir o al proyectar.</p>
+
+    <h3>Dos modelos que no se mezclan</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Modelo</th><th>Cómo funciona</th><th>Dónde se usa</th></tr></thead>
+        <tbody>
+          <tr><td><strong>RGB</strong></td><td>Síntesis aditiva: luz roja, verde y azul. A más valor, más luz.</td><td>Pantallas: web, vídeo, presentaciones, PDF para leer en dispositivo.</td></tr>
+          <tr><td><strong>CMYK</strong></td><td>Síntesis sustractiva: cian, magenta, amarillo y negro.</td><td>Impresión en cuatricromía.</td></tr>
+          <tr><td><strong>HEX</strong></td><td>Notación de RGB en web (<code>#2563eb</code>).</td><td>Páginas y recursos digitales.</td></tr>
+          <tr><td><strong>Pantone</strong></td><td>Tinta directa con referencia física.</td><td>Identidad corporativa y trabajos de una o dos tintas.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout danger">
+      <strong>El color que no sale</strong>
+      <p>Un azul eléctrico en RGB puede imprimirse apagado o grisáceo en CMYK. Un amarillo puro en pantalla puede quedar casi invisible sobre papel blanco. Si el material se va a imprimir, elige la paleta en CMYK y haz una prueba; si solo se va a leer en pantalla, compruébala en un proyector y con el modo de alto contraste.</p>
+    </div>
+
+    <h3>Armonías que funcionan sin ser diseñador</h3>
+    <ul>
+      <li><strong>Complementarios</strong>: dos colores opuestos en el círculo cromático. Máximo contraste; úsalos para destacar, no para grandes superficies.</li>
+      <li><strong>Análogos</strong>: colores vecinos. Dan cohesión y un tono de familia; ideales para series de materiales.</li>
+      <li><strong>Tríada</strong>: tres colores equidistantes. Vivos y equilibrados, pero exigen disciplina.</li>
+      <li><strong>Neutros + un acento</strong>: la opción más segura para material didáctico. Un color de acento para lo accionable, grises para el resto.</li>
+    </ul>
+
+    <h3>Contraste y accesibilidad: la parte que se evalúa</h3>
+    <p>Las <strong>WCAG 2.2</strong> fijan mínimos de contraste que conviene aplicar aunque el material sea impreso, porque muchos se digitalizan después:</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Elemento</th><th>Contraste mínimo (AA)</th></tr></thead>
+        <tbody>
+          <tr><td>Texto normal (menos de 18 pt o menos de 14 pt en negrita)</td><td><strong>4,5:1</strong></td></tr>
+          <tr><td>Texto grande (18 pt o 14 pt en negrita)</td><td><strong>3:1</strong></td></tr>
+          <tr><td>Iconos, bordes y elementos de interfaz</td><td><strong>3:1</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <strong>El color no puede ser la única señal</strong>
+      <p>Si marcas los errores en rojo y los aciertos en verde, una persona con daltonismo pierde la información. Añade siempre un segundo canal: icono, texto («error» / «correcto»), forma o subrayado. La regla es simple: <strong>todo lo que se distingue por color debe distinguirse también sin color.</strong></p>
+    </div>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Paleta de tres colores</span>
+      <p>Elige un <strong>neutro oscuro</strong> para texto (#1a2332), un <strong>neutro claro</strong> para fondos (#f4f6f8) y un <strong>acento</strong> saturado (#2563eb) para enlaces, botones y avisos. Con esos tres colores se puede maquetar un módulo entero. Cada color adicional debe justificar su función; si no la tiene, sobra.</p>
+    </div>
+  </section>
+
+  <section id="s13">
+    <div class="section-header"><span class="section-num">1.3</span><h2>Elementos del guion didáctico: partes generales y específicas</h2></div>
+    <p>Un documento puede estar bien escrito y bien maquetado y no ser material didáctico. Le falta el <strong>guion</strong>: la estructura que dice qué se aprende, en qué orden, con qué práctica y cómo se comprueba. El guion se redacta antes de maquetar y se revisa al final.</p>
+
+    <h3>Partes generales: las que ordenan el documento</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Parte</th><th>Para qué sirve</th><th>Señal de que está bien hecha</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Portada</strong></td><td>Identifica el material: título, módulo, autoría, fecha y versión.</td><td>Se entiende de qué va sin abrir el documento.</td></tr>
+          <tr><td><strong>Índice</strong></td><td>Permite navegar y anticipar la estructura.</td><td>Coincide exactamente con los títulos y la paginación.</td></tr>
+          <tr><td><strong>Glosario</strong></td><td>Fija el significado de los términos técnicos.</td><td>Solo incluye términos que aparecen y se usan igual en todo el texto.</td></tr>
+          <tr><td><strong>Bibliografía y fuentes</strong></td><td>Permite verificar y ampliar.</td><td>Está citada de forma homogénea y con fecha de consulta.</td></tr>
+          <tr><td><strong>Anexos</strong></td><td>Guardan lo que estorbaría en el cuerpo: plantillas, tablas extensas, normativa.</td><td>Cada anexo está referenciado desde el texto.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Partes específicas: las que enseñan</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Parte</th><th>Qué debe contener</th><th>Error típico</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Introducción</strong></td><td>Situación de partida, utilidad del contenido y relación con lo ya aprendido.</td><td>Convertirla en un resumen del tema o en un texto motivacional vacío.</td></tr>
+          <tr><td><strong>Objetivos</strong></td><td>Qué será capaz de hacer el alumno al terminar, con verbos observables.</td><td>«Conocer», «saber», «comprender» sin nada que lo demuestre.</td></tr>
+          <tr><td><strong>Contenidos</strong></td><td>Conceptos, procedimientos y actitudes organizados y secuenciados.</td><td>Volcar información sin jerarquía ni progresión.</td></tr>
+          <tr><td><strong>Resúmenes</strong></td><td>Ideas clave al cerrar cada bloque, en pocas líneas.</td><td>Repetir el texto en vez de condensarlo.</td></tr>
+          <tr><td><strong>Infografías y esquemas</strong></td><td>Relaciones, procesos y comparaciones que el texto explica peor.</td><td>Meter datos que no se pueden leer sin zoom.</td></tr>
+          <tr><td><strong>Actividades</strong></td><td>Tareas con instrucciones, tiempo, criterios y producto esperado.</td><td>«Reflexiona sobre lo anterior»: no es una actividad.</td></tr>
+          <tr><td><strong>Autoevaluación</strong></td><td>Preguntas o casos con solución razonada para comprobar el avance.</td><td>Claves sin explicación o preguntas memorísticas.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="ejemplo">
+      <span class="ejemplo-label">Guion de una guía de 8 páginas</span>
+      <p><strong>1</strong> Portada e identificación · <strong>2</strong> Índice y datos de la acción formativa · <strong>3</strong> Introducción y objetivos · <strong>4–5</strong> Contenidos con ejemplo resuelto · <strong>6</strong> Actividades (una guiada y una autónoma) · <strong>7</strong> Autoevaluación con soluciones · <strong>8</strong> Glosario, fuentes y ficha de licencias.</p>
+      <p>Ocho páginas obligan a decidir qué se queda fuera. Ese recorte es la parte didáctica del trabajo, no la impresión.</p>
+    </div>
+    <div class="callout ok">
+      <strong>Prueba del guion</strong>
+      <p>Da el documento a alguien que no haya asistido a la sesión y pídele que haga la primera actividad sin ayuda. Si no sabe por dónde empezar, el problema no es el alumno: falta una instrucción, un ejemplo o un criterio.</p>
+    </div>
+  </section>
+
+  <section id="s14">
+    <div class="section-header"><span class="section-num">1.4</span><h2>Selección de materiales impresos según el objetivo, con respeto a la propiedad intelectual</h2></div>
+    <p>Seleccionar no es descargar lo primero que aparece: es <strong>verificar, descartar y justificar</strong>. Y adaptar no es recortar: es cambiar lo necesario para que el material sirva al objetivo y al grupo, dejando constancia de lo que se ha modificado.</p>
+
+    <h3>Cuatro filtros antes de usar un material ajeno</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Filtro</th><th>Preguntas</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Autoría y fiabilidad</strong></td><td>¿Quién lo firma? ¿Es una institución, una editorial, un blog sin autoría? ¿Hay fecha y fuentes?</td></tr>
+          <tr><td><strong>Vigencia</strong></td><td>¿La norma, el dato o el procedimiento siguen siendo válidos? ¿Se ha publicado algo posterior?</td></tr>
+          <tr><td><strong>Adecuación</strong></td><td>¿El nivel, la extensión y los ejemplos encajan con el grupo y con el objetivo?</td></tr>
+          <tr><td><strong>Licencia</strong></td><td>¿Permite el uso que voy a hacer (reproducir, adaptar, publicar en el aula virtual)? ¿Qué condiciones impone?</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Qué permite la ley y qué no</h3>
+    <p>En España, la <strong>Ley de Propiedad Intelectual</strong> (texto refundido aprobado por el Real Decreto Legislativo 1/1996) protege las obras desde su creación, sin necesidad de registro ni de aviso de copyright. La norma prevé límites para la docencia, pero son límites concretos, no una autorización general:</p>
+    <ul>
+      <li>Se puede <strong>citar</strong> una obra ajena ya divulgada e incluir fragmentos en un material propio con fines docentes, indicando autoría y fuente y en la medida justificada por la finalidad.</li>
+      <li>Se puede usar una obra para <strong>análisis, comentario o crítica</strong>, no para sustituirla.</li>
+      <li>No se puede <strong>reproducir un manual completo</strong>, ni convertir un curso en una recopilación de capítulos ajenos, ni vender un dossier con obras de terceros.</li>
+      <li>La reproducción masiva de copias en el centro debe apoyarse en la licencia de reprografía correspondiente o en una autorización expresa.</li>
+    </ul>
+    <div class="callout danger">
+      <strong>«Es con fines educativos» no es una licencia</strong>
+      <p>El fin educativo no convierte en libre una obra. Solo permite los usos que la ley delimita y en las condiciones que fija. Si el material se publica en abierto, se comparte fuera del aula o se usa en una acción formativa facturada, el margen se estrecha todavía más.</p>
+    </div>
+
+    <h3>Licencias que te vas a encontrar</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Licencia</th><th>Qué permite</th><th>Qué exige</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Dominio público / CC0</strong></td><td>Uso libre, incluso comercial, sin permiso.</td><td>Nada legalmente; por cortesía, citar la fuente.</td></tr>
+          <tr><td><strong>CC BY</strong></td><td>Copiar, adaptar y publicar, también con fines comerciales.</td><td>Atribución y mención de cambios.</td></tr>
+          <tr><td><strong>CC BY-SA</strong></td><td>Lo anterior, pero la obra derivada mantiene la misma licencia.</td><td>Atribución y compartir igual.</td></tr>
+          <tr><td><strong>CC BY-NC</strong></td><td>Uso no comercial.</td><td>Atribución y respetar la restricción de uso comercial.</td></tr>
+          <tr><td><strong>CC BY-ND</strong></td><td>Copiar sin modificaciones.</td><td>Atribución y no distribuir versiones adaptadas.</td></tr>
+          <tr><td><strong>Todos los derechos reservados</strong></td><td>Solo lo que permita la ley o una autorización expresa.</td><td>Permiso del titular para cualquier uso no amparado por un límite.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout info">
+      <strong>Cómo se atribuye bien (fórmula TASL)</strong>
+      <p><strong>T</strong>ítulo de la obra · <strong>A</strong>utor · <strong>S</strong>fuente con enlace · <strong>L</strong>icencia con su versión, más la indicación de si se ha modificado. Ejemplo: «Esquema de elaboración propia a partir de <em>Guía de materiales</em>, de A. Pérez (2024), disponible en [enlace], licencia CC BY-SA 4.0; se ha simplificado el apartado 2».</p>
+    </div>
+  </section>
+
+  <section id="s15">
+    <div class="section-header"><span class="section-num">1.5</span><h2>Prevención de riesgos laborales y protección medioambiental</h2></div>
+    <p>Diseñar y reproducir material también es trabajar: se pasa horas frente a una pantalla, se manipula papel y tóner, se usan guillotinas y plastificadoras. La prevención no es un trámite del centro: es parte de la competencia docente y aparece en los criterios de evaluación del módulo.</p>
+
+    <h3>Riesgos del puesto y medidas básicas</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Riesgo</th><th>Dónde aparece</th><th>Medida preventiva</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Fatiga visual</strong></td><td>Horas de maquetación y revisión en pantalla.</td><td>Iluminación de unos 500 lux, sin reflejos; monitor a 50–70 cm y a la altura de los ojos; pausas y regla 20-20-20.</td></tr>
+          <tr><td><strong>Trastornos musculoesqueléticos</strong></td><td>Postura mantenida, ratón y teclado.</td><td>Silla regulable, pies apoyados, muñecas neutras; cambiar de postura cada 30–45 minutos.</td></tr>
+          <tr><td><strong>Exposición a tóner y ozono</strong></td><td>Impresoras y fotocopiadoras.</td><td>Equipos en zona ventilada, mantenimiento al día; no soplar el tóner ni aspirar con aspiradora doméstica.</td></tr>
+          <tr><td><strong>Cortes y atrapamientos</strong></td><td>Guillotinas, cizallas, plastificadoras.</td><td>Respetar la protección, no anular sensores, formar antes de usar, mantener las manos fuera del área de corte.</td></tr>
+          <tr><td><strong>Sobreesfuerzos</strong></td><td>Cajas de papel y material almacenado.</td><td>Levantar con las piernas, usar carro, no superar pesos recomendados y pedir ayuda.</td></tr>
+          <tr><td><strong>Riesgo eléctrico e incendio</strong></td><td>Regletas sobrecargadas, cables, papel acumulado.</td><td>No encadenar regletas, revisar cables, no cubrir equipos, mantener extintor accesible y señalizado.</td></tr>
+          <tr><td><strong>Productos químicos</strong></td><td>Tintas, disolventes, limpieza de equipos.</td><td>Usar guantes, ventilar, conservar en su envase original con etiqueta y ficha de datos de seguridad.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <strong>Marco de referencia</strong>
+      <p>La <strong>Ley 31/1995 de Prevención de Riesgos Laborales</strong> establece el deber de proteger la seguridad y la salud; el <strong>RD 488/1997</strong> regula el trabajo con pantallas de visualización; el <strong>RD 1215/1997</strong>, los equipos de trabajo; y el <strong>RD 485/1997</strong>, la señalización. El centro debe tener evaluación de riesgos, plan de prevención, formación e información, y hacer seguimiento de la vigilancia de la salud.</p>
+    </div>
+
+    <h3>Protección ambiental: lo que sí está en tu mano</h3>
+    <ul>
+      <li><strong>Imprime lo necesario</strong>: revisa en pantalla, usa vista previa y evita tiradas de prueba en papel.</li>
+      <li><strong>Doble cara y dos páginas por hoja</strong> en los borradores; reserva la impresión a color para lo que aporte información.</li>
+      <li><strong>Papel con certificación</strong> (FSC, PEFC) o reciclado, y gramaje ajustado al uso: no hace falta 100 g para una ficha interna.</li>
+      <li><strong>Bajo demanda</strong>: guarda el PDF y reproduce solo las copias que se van a usar; evita almacenar material que caduca.</li>
+      <li><strong>Residuos separados</strong>: papel y cartón, tóner y cartuchos al punto de recogida, equipos electrónicos como <strong>RAEE</strong>, nada de pilas a la basura común.</li>
+      <li><strong>Durabilidad</strong>: un material reutilizable y actualizable genera menos residuo que cinco materiales desechables.</li>
+    </ul>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Antes de imprimir 30 copias</span>
+      <p>Comprueba en este orden: ¿está revisada la ortografía? ¿la paginación coincide con el índice? ¿las imágenes tienen resolución suficiente? ¿el PDF tiene las fuentes incrustadas? ¿la licencia de cada recurso está en la ficha de atribuciones? ¿hace falta color en todas las páginas?</p>
+      <p>Un error detectado después de imprimir cuesta papel, tóner y tiempo; detectado antes, cuesta dos minutos.</p>
+    </div>
+  </section>
+
+  <section id="resumen">
+    <div class="section-header"><span class="section-num">≡</span><h2>Resumen de la unidad</h2></div>
+    <p>Si solo te llevas ocho ideas, que sean estas:</p>
+    <ol>
+      <li><strong>Primero la función, luego el soporte.</strong> Un impreso se justifica por lo que permite hacer al alumno, no por costumbre ni por estética.</li>
+      <li><strong>Medio y recurso no son lo mismo.</strong> El medio trae la didáctica; el recurso trae contenido y exige que tú construyas la actividad.</li>
+      <li><strong>Un buen material se reconoce por su estructura</strong>: objetivo, contenidos secuenciados, actividades, resúmenes y autoevaluación.</li>
+      <li><strong>El diseño es jerarquía.</strong> Si todo destaca, nada destaca; el espacio en blanco también comunica.</li>
+      <li><strong>La tipografía se elige con números</strong>: dos familias, 10–12 puntos, interlineado 1,15–1,5 y 45–75 caracteres por línea.</li>
+      <li><strong>La página se planifica</strong>: márgenes, retícula, folio, pies de foto y zona de anotación. El formato se decide antes de escribir.</li>
+      <li><strong>El color necesita contraste y un segundo canal.</strong> Nada que se distinga solo por color; 4,5:1 para texto normal.</li>
+      <li><strong>La licencia es parte del material.</strong> Sin fuente, autor, licencia y fecha, el recurso no está listo para publicarse.</li>
+    </ol>
+    <div class="callout ok">
+      <strong>La frase que resume el módulo</strong>
+      <p>Un material didáctico impreso es un objeto que <strong>enseña sin ti</strong>. Si necesita tu voz para tener sentido, es un guion de clase; si necesita una licencia que no tienes, es un problema; si depende de una impresora que falla y no hay plan B, es una sesión perdida.</p>
+    </div>
+  </section>
+
+  <section id="checklist">
+    <div class="section-header"><span class="section-num">✓</span><h2>Checklist de la unidad</h2></div>
+    <p>Deberías poder explicar cada punto en dos frases, sin leer:</p>
+    <ul class="checklist">
+      <li>La diferencia entre medio didáctico y recurso didáctico, con un ejemplo de cada uno.</li>
+      <li>Las seis funciones de un material y cuál predomina en tu última entrega.</li>
+      <li>Los cuatro filtros que descartan un material ajeno antes de adaptarlo.</li>
+      <li>Qué es la jerarquía visual y cómo se comprueba en tres segundos.</li>
+      <li>Las reglas tipográficas básicas: familias, cuerpo, interlineado y longitud de línea.</li>
+      <li>Los tipos de párrafo y cuándo conviene cada alineación.</li>
+      <li>Qué son la retícula, el sangrado, el folio y el pie de foto.</li>
+      <li>Por qué RGB y CMYK no son intercambiables.</li>
+      <li>Qué partes generales y específicas debe tener un guion didáctico.</li>
+      <li>Qué permite y qué no el límite de cita con fines docentes.</li>
+      <li>Cómo se atribuye un recurso con la fórmula TASL.</li>
+      <li>Tres riesgos del puesto de trabajo y su medida preventiva.</li>
+    </ul>
+  </section>
+
+  <section id="seguir">
+    <div class="section-header"><span class="section-num">→</span><h2>Para seguir</h2></div>
+    <ul>
+      <li><a href="modulo_MF1443_3.html">Ficha del módulo</a>: capacidades, entregables, errores típicos y plan de estudio.</li>
+      <li><a href="modulos_SSCE0110.html">Índice de módulos</a>: situación del MF1443_3 dentro del certificado.</li>
+      <li><a href="portfolio.html">Portfolio</a>: calendario, seguimiento de entregables y evidencias.</li>
+      <li><a href="certificado_SSCE0110.html">El certificado SSCE0110</a>: unidades de competencia y módulos asociados.</li>
+    </ul>
+    <div class="callout warn">
+      <strong>Material de estudio propio</strong>
+      <p>Esta página se organiza con el índice oficial de la unidad, pero no reproduce el manual del centro ni documentos comerciales. Las referencias normativas se contrastan con el BOE; si hay discrepancia con la convocatoria de tu centro, prevalece la convocatoria.</p>
+    </div>
+    <p class="small">Fuentes de contraste: RD 1697/2011, anexo IV (MF1443_3), modificado por RD 625/2013; RD 86/2026 (certificado SSC_C_017_5B); Real Decreto Legislativo 1/1996 (Ley de Propiedad Intelectual, art. 32); Ley 31/1995 de Prevención de Riesgos Laborales; RD 488/1997; RD 1215/1997; RD 485/1997; WCAG 2.2 (W3C); licencias Creative Commons 4.0. Última revisión: 09/12/2026 · Aj Fonts · Andalucía.</p>
+  </section>
+
+  <footer class="module-footer">
+    <a href="modulo_MF1443_3.html">← Ficha del MF1443_3</a>
+    <a href="modulos_SSCE0110.html">Índice de módulos</a>
+    <a href="index.html">Inicio</a>
+  </footer>
+</main>
+</body>
+</html>
