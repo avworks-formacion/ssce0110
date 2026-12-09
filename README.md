@@ -87,6 +87,7 @@ sin instalación ni servidor, que guarda tu progreso en el navegador y lo export
 | [`teoria_MF1442_3_UD3.html`](teoria_MF1442_3_UD3.html) | Teoría desarrollada de la UD 3 | Los 12 epígrafes del MF1442_3 (3.1–3.12) explicados: objetivos, contenidos, secuenciación, actividades, metodología, modalidades, recursos y evaluación, con ejemplos, checklist y errores que restan puntos |
 | [`teoria_MF1442_3_UD4.html`](teoria_MF1442_3_UD4.html) | Teoría desarrollada de la UD 4 | Temporalización de la sesión formativa: método de importancia y reparto del 10 % de imprevistos con ejemplo resuelto, estructura de la sesión, guion y guía para la formación en línea |
 | [`teoria_MF1443_3_UD1.html`](teoria_MF1443_3_UD1.html) | Teoría desarrollada de la UD 1 del MF1443_3 | Diseño y elaboración de material impreso: finalidad y criterios de selección, tipografía, párrafo, página, color, guion didáctico, propiedad intelectual y prevención de riesgos, con ejemplos, checklist y errores típicos |
+| [`teoria_MF1443_3_UD2.html`](teoria_MF1443_3_UD2.html) | Teoría desarrollada de la UD 2 del MF1443_3 | Medios y recursos gráficos: características y finalidad, tipos, ubicación y visibilidad en el aula, recomendaciones de uso, guión de una sesión, imprevistos, PRL y accesibilidad |
 | [`resumen_MF1442_3.html`](resumen_MF1442_3.html) | Resumen del MF1442_3 en una página | Diccionario de siglas, esquema espejo y las UD 1–4 alineadas con la ficha oficial y la LO 3/2022, con cierre y trazabilidad |
 | [`certificado_SSCE0110.html`](certificado_SSCE0110.html) | Resumen del certificado | BOE (RD 625/2013 y anexo del RD 1697/2011): competencia general, 5 unidades de competencia, módulos y 380 h, prescripciones de formadores y espacios, y vías de obtención |
 | [`modulo_MF1443_3.html`](modulo_MF1443_3.html) | Ficha del MF1443_3 | Materiales, medios, recursos, Moodle, accesibilidad y test |
@@ -351,8 +352,9 @@ mp0353: añade diario de la primera observación
 
 **En curso**
 
-- [ ] **MF1443_3** (09/12 → 23/12): materiales, Moodle, screencast y SCORM. Teoría de la UD 1 publicada
-  ([`teoria_MF1443_3_UD1.html`](teoria_MF1443_3_UD1.html)); faltan las unidades 2–6 y los entregables.
+- [ ] **MF1443_3** (09/12 → 23/12): materiales, Moodle, screencast y SCORM. Teoría de las UD 1 y 2 publicada
+  ([`teoria_MF1443_3_UD1.html`](teoria_MF1443_3_UD1.html) y [`teoria_MF1443_3_UD2.html`](teoria_MF1443_3_UD2.html));
+  faltan las unidades 3–6 y los entregables.
 - [ ] **MF1442_3** (24/11 → 04/12): programación didáctica, matriz de alineación y ficha del grupo.
 - [ ] Completar el temario del MF1442_3 en el portfolio (12 temas, 3 por unidad).
 - [ ] Cerrar los 7 entregables del MF1442_3 y enlazarlos en *Entregables*.

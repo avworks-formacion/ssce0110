@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UD 2 · Planificación y utilización de medios y recursos gráficos · MF1443_3</title>
+<meta name="description" content="Teoría desarrollada de la Unidad Didáctica 2 del MF1443_3: tipos de medios y recursos gráficos, finalidad didáctica, ubicación en el aula, recomendaciones de uso, guión de utilización en una sesión y plan B ante imprevistos.">
+<meta name="author" content="Aj Fonts">
+<meta name="theme-color" content="#2563eb">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M6 13l10-4.2L26 13l-10 4.2z' fill='%23fff'/%3E%3Cpath d='M10.6 16v4.4c0 1.8 2.4 3 5.4 3s5.4-1.2 5.4-3V16' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #fafbfc;
+    --surface: #ffffff;
+    --surface-2: #f4f6f8;
+    --border: #e4e8ec;
+    --text: #1a2332;
+    --text-soft: #5a6676;
+    --text-muted: #8a94a3;
+    --accent: #2563eb;
+    --accent-soft: #dbeafe;
+    --accent-hover: #1d4ed8;
+    --success: #059669;
+    --success-soft: #d1fae5;
+    --warning: #d97706;
+    --warning-soft: #fef3c7;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: "SF Mono", Monaco, Consolas, "Courier New", monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+
+  body {
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+  code {
+    font-family: var(--mono);
+    font-size: 0.88em;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1px 5px;
+  }
+
+  /* ---------- NAV LATERAL ---------- */
+  .nav {
+    position: fixed;
+    top: 0; left: 0;
+    width: 260px;
+    height: 100vh;
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    padding: 22px 16px;
+    overflow-y: auto;
+    z-index: 100;
+  }
+
+  .nav-brand {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .nav-title { font-size: 17px; font-weight: 700; line-height: 1.3; margin-bottom: 6px; }
+  .nav-hours { font-size: 12px; color: var(--text-muted); margin-bottom: 18px; }
+  .nav-list { list-style: none; }
+
+  .nav-list a {
+    display: flex;
+    gap: 9px;
+    padding: 7px 9px;
+    color: var(--text-soft);
+    text-decoration: none;
+    font-size: 13px;
+    line-height: 1.4;
+    border-radius: var(--radius-sm);
+    transition: background 0.15s, color 0.15s;
+    margin-bottom: 2px;
+  }
+
+  .nav-list a:hover { background: var(--surface-2); color: var(--text); }
+  .nav-list a .num { font-family: var(--mono); font-size: 11px; color: var(--text-muted); min-width: 26px; }
+  .nav-list a.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .nav-list a.active .num { color: var(--accent); }
+  .nav-sep { margin: 14px 0 10px; border-top: 1px solid var(--border); }
+
+  /* ---------- MAIN ---------- */
+  .main { margin-left: 260px; padding: 42px 48px 64px; max-width: 1080px; }
+
+  .mobile-bar { display: none; }
+
+  .hero {
+    background: linear-gradient(135deg, #eff6ff 0%, #fafbfc 100%);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 34px;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 99px;
+    margin-bottom: 12px;
+  }
+
+  .hero h1 { font-size: 28px; line-height: 1.2; margin-bottom: 10px; letter-spacing: -0.3px; }
+  .hero .lead { font-size: 16px; color: var(--text-soft); max-width: 72ch; }
+  .hero-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+
+  .hero-meta span {
+    font-size: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 4px 10px;
+    color: var(--text-soft);
+  }
+
+  section { margin-bottom: 44px; scroll-margin-top: 20px; }
+
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border);
+    margin-bottom: 16px;
+  }
+
+  .section-num { font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--accent); }
+  h2 { font-size: 21px; line-height: 1.3; }
+  h3 { font-size: 16px; font-weight: 700; margin: 22px 0 8px; }
+
+  p { margin-bottom: 12px; color: var(--text-soft); }
+  p strong, li strong { color: var(--text); }
+  ul, ol { margin: 8px 0 14px 22px; color: var(--text-soft); }
+  li { margin-bottom: 6px; }
+
+  /* ---------- TABLAS ---------- */
+  .tabla-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); margin: 14px 0 18px; background: var(--surface); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+
+  th, td { padding: 10px 13px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+  th { background: var(--surface-2); font-size: 11px; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; color: var(--text-muted); }
+  tbody tr:last-child td { border-bottom: none; }
+  td code { font-size: 12px; }
+
+  /* ---------- AVISOS ---------- */
+  .callout {
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    background: var(--surface);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    margin: 16px 0;
+  }
+
+  .callout > strong { display: block; margin-bottom: 4px; }
+  .callout p { margin: 0; font-size: 14px; }
+  .callout p + p { margin-top: 8px; }
+  .callout.info { border-left-color: var(--accent); background: var(--accent-soft); }
+  .callout.ok { border-left-color: var(--success); background: var(--success-soft); }
+  .callout.warn { border-left-color: var(--warning); background: var(--warning-soft); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-soft); }
+
+  /* ---------- CAJAS DE EJEMPLO ---------- */
+  .ejemplo {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 16px 0;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .ejemplo-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--success);
+    background: var(--success-soft);
+    border-radius: 99px;
+    padding: 3px 9px;
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+
+  .ejemplo p { margin-bottom: 8px; font-size: 14px; }
+  .ejemplo p:last-child { margin-bottom: 0; }
+  .ejemplo .mal, .ejemplo .bien { display: block; font-size: 14px; margin: 6px 0; }
+  .ejemplo .mal { color: var(--danger); }
+  .ejemplo .bien { color: var(--success); }
+
+  /* ---------- DOS COLUMNAS ---------- */
+  .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 14px 0; }
+  .dos > div { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; }
+  .dos h4 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted); margin-bottom: 8px; }
+  .dos ul { margin: 0 0 0 18px; font-size: 14px; }
+
+  /* ---------- CHECKLIST ---------- */
+  .checklist { list-style: none; margin: 12px 0 0; }
+  .checklist li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 10px 14px;
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+
+  .checklist li::before {
+    content: "✓";
+    color: var(--success);
+    font-weight: 700;
+    flex: none;
+  }
+
+  /* ---------- PIE ---------- */
+  .module-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--border);
+    padding: 22px 0 8px;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+
+  .module-footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .module-footer a:hover { text-decoration: underline; }
+  .small { font-size: 13px; color: var(--text-muted); }
+
+  @media (max-width: 980px) {
+    .nav {
+      position: static;
+      width: auto;
+      height: auto;
+      border-right: none;
+      border-bottom: 1px solid var(--border);
+      padding: 16px 18px;
+    }
+    .nav-list { display: flex; flex-wrap: wrap; gap: 4px; }
+    .nav-list a { padding: 6px 10px; background: var(--surface-2); font-size: 12px; }
+    .nav-sep { display: none; }
+    .main { margin-left: 0; padding: 26px 18px 48px; }
+    .dos { grid-template-columns: 1fr; }
+    .hero { padding: 24px 22px; }
+    .hero h1 { font-size: 23px; }
+  }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Índice de la unidad">
+  <div class="nav-brand">MF1443_3 · Unidad 2</div>
+  <div class="nav-title">Medios y recursos gráficos</div>
+  <div class="nav-hours">15 h orientativas · capacidades C1 y C2</div>
+  <ul class="nav-list">
+    <li><a href="#objetivos"><span class="num">00</span>Qué vas a saber hacer</a></li>
+    <li><a href="#s21"><span class="num">2.1</span>Características y finalidad</a></li>
+    <li><a href="#s211"><span class="num">2.1.1</span>Tipos de medios</a></li>
+    <li><a href="#s212"><span class="num">2.1.2</span>Ubicación en el espacio</a></li>
+    <li><a href="#s213"><span class="num">2.1.3</span>Recomendaciones de uso</a></li>
+    <li><a href="#s22"><span class="num">2.2</span>Guión de una sesión</a></li>
+    <li><a href="#s23"><span class="num">2.3</span>Imprevistos, PRL y acceso</a></li>
+    <li class="nav-sep" aria-hidden="true"></li>
+    <li><a href="#resumen"><span class="num">≡</span>Resumen</a></li>
+    <li><a href="#checklist"><span class="num">✓</span>Checklist</a></li>
+    <li><a href="#seguir"><span class="num">→</span>Para seguir</a></li>
+    <li><a href="modulo_MF1443_3.html"><span class="num">↗</span>Ficha del módulo</a></li>
+  </ul>
+</nav>
+
+<main class="main">
+  <div class="hero">
+    <span class="hero-tag">UD 2 · Teoría desarrollada</span>
+    <h1>Planificación y utilización de medios y recursos gráficos</h1>
+    <p class="lead">En la unidad anterior el material se llevaba en la mano; en esta se queda en la pared. La pizarra, el rotafolio, el cartel, el mural, el mapa o la imagen ampliada son el punto donde el grupo mira mientras tú explicas, y de su elección, su sitio y su momento depende que la sesión se entienda o se convierta en un decorado. Aquí aprenderás a decidir el medio por su función, a colocarlo donde se vea y a usarlo con un guión, no por inspiración.</p>
+    <div class="hero-meta">
+      <span>15 h orientativas</span>
+      <span>Epígrafes 2.1 → 2.2</span>
+      <span>Capacidades C1 y C2</span>
+      <span>Material de estudio propio</span>
+    </div>
+  </div>
+
+  <section id="objetivos">
+    <div class="section-header"><span class="section-num">00</span><h2>Qué vas a saber hacer al terminar</h2></div>
+    <ul>
+      <li><strong>Distinguir</strong> los tipos de medios y recursos gráficos y decir para qué sirve cada uno sin recurrir a tópicos.</li>
+      <li><strong>Elegir</strong> el medio adecuado a partir del objetivo, el grupo, el espacio y el tiempo disponible.</li>
+      <li><strong>Ubicarlo</strong> en el aula con criterios de visibilidad, altura, distancia, luz y accesibilidad.</li>
+      <li><strong>Diseñar un guión de uso</strong> que diga qué medio entra en cada momento, qué hace el grupo y cómo se comprueba.</li>
+      <li><strong>Anticipar imprevistos</strong> y resolverlos con alternativas que no dependan de la tecnología.</li>
+      <li><strong>Integrar</strong> la prevención de riesgos laborales y las medidas de accesibilidad en el uso cotidiano de los medios.</li>
+    </ul>
+    <div class="callout info">
+      <strong>La idea que ordena la unidad</strong>
+      <p>Un medio gráfico no <em>apoya</em> la explicación: <strong>ocupa el sitio de la explicación durante unos segundos</strong>. Si en ese tiempo no muestra, ordena o provoca algo que la voz sola no consigue, el medio sobra. Y si el grupo no lo ve, no existe.</p>
+    </div>
+  </section>
+
+  <section id="s21">
+    <div class="section-header"><span class="section-num">2.1</span><h2>Características y finalidad didáctica</h2></div>
+    <p>Los <strong>medios y recursos gráficos</strong> son los soportes visuales que se usan en el espacio formativo mientras se explica: la pizarra, el rotafolio, el cartel, el mural, un mapa, una fotografía ampliada, una maqueta o un objeto real. Comparten tres rasgos que los definen frente al material impreso de la UD 1 y frente a los multimedia de la UD 3:</p>
+    <ul>
+      <li><strong>Son estáticos</strong>: la información no avanza sola; el ritmo lo marca quien explica.</li>
+      <li><strong>Están en el espacio</strong>: se consultan a la vez que se habla y comparten aula con el grupo, no se llevan a casa.</li>
+      <li><strong>Son visibles para todos a la vez</strong>: su éxito depende de la distancia, la altura y la luz, no solo de su diseño.</li>
+    </ul>
+    <div class="callout warn">
+      <strong>Gráfico no significa «impreso»</strong>
+      <p>Un cartel puede estar impreso y un mapa proyectado, pero el criterio que los agrupa aquí es otro: <strong>se usan para mostrar en el aula</strong>. En la UD 1 el problema era cómo se lee un documento en papel; en esta, cómo se ve un soporte mientras alguien lo señala.</p>
+    </div>
+
+    <h3>Para qué sirve un medio gráfico: cinco funciones</h3>
+    <p>La misma pizarra puede motivar, ordenar o evaluar. Lo que cambia no es el objeto, sino la función que le asignas. Reconocerla evita el error más común: usar un medio para todo.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Función</th><th>Qué hace</th><th>Se nota cuando…</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Mostrar</strong></td><td>Trae al aula lo que no está: un lugar, un objeto, un documento, un rostro.</td><td>El grupo mira y reconoce algo que antes solo imaginaba.</td></tr>
+          <tr><td><strong>Ordenar</strong></td><td>Hace visible una estructura: pasos, causas, partes, jerarquías.</td><td>Alguien puede resumir el esquema con sus palabras.</td></tr>
+          <tr><td><strong>Señalar</strong></td><td>Fija la atención en un detalle concreto dentro de un conjunto.</td><td>Las preguntas se dirigen al punto que has marcado.</td></tr>
+          <tr><td><strong>Provocar</strong></td><td>Plantea un contraste, un error o un caso que obliga a tomar postura.</td><td>Aparece la discusión antes de que la propongas.</td></tr>
+          <tr><td><strong>Fijar</strong></td><td>Deja a la vista lo esencial para consultarlo durante la práctica.</td><td>El grupo deja de preguntar lo que ya está escrito.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>El medio no enseña solo</h3>
+    <p>Cuando un medio nuevo entra en el aula, al principio parece que el grupo aprende más. Es el <strong>efecto novedad</strong>: la atención sube por lo llamativo, no por lo didáctico, y baja cuando el objeto se hace cotidiano. La consecuencia práctica es incómoda: <strong>no puedes evaluar un medio por la cara que pone el grupo el primer día</strong>, sino por lo que son capaces de hacer después sin él.</p>
+    <p>Por eso la planificación empieza por la tarea del alumno y no por el soporte. Si el objetivo es que sepa aplicar un procedimiento, el medio debe dejar el procedimiento a la vista; si el objetivo es que discuta un caso, el medio debe abrir una pregunta, no cerrarla con la respuesta escrita.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Misma pizarra, tres funciones</span>
+      <p><span class="mal">✗ «Escribo el tema en la pizarra y lo leo.»</span> El medio no aporta: solo duplica la voz.</p>
+      <p><span class="bien">✓ «Escribo los tres pasos del procedimiento y dejo el cuarto en blanco; el grupo lo completa y lo comprueba con la ficha.»</span> La pizarra ordena, señala el hueco y fija lo esencial mientras se practica.</p>
+    </div>
+  </section>
+
+  <section id="s211">
+    <div class="section-header"><span class="section-num">2.1.1</span><h2>Tipos de medios y recursos gráficos</h2></div>
+    <p>No existe un medio mejor que otro: existe un medio adecuado a una intención. Lo que sigue no es un catálogo para memorizar, sino una guía para decidir. De cada uno interesa saber <strong>qué permite hacer</strong>, <strong>cómo se usa bien</strong> y <strong>dónde está su límite</strong>.</p>
+
+    <h3>Pizarra tradicional y pizarra blanca</h3>
+    <p>Es el medio más disponible y el peor utilizado. Su valor no está en contener información, sino en <strong>construirla en directo</strong>: resolver un cálculo, corregir un error, ordenar ideas que el grupo aporta. Lo que se escribe delante de alguien se sigue con la mirada; lo que aparece ya escrito se lee o no se lee.</p>
+    <ul>
+      <li><strong>Para qué sirve:</strong> razonar paso a paso, recoger aportaciones, corregir en público, dejar un esquema mientras se practica.</li>
+      <li><strong>Cómo se usa bien:</strong> divide la superficie en tres zonas —fija, de desarrollo y de dudas—; escribe de lado para no dar la espalda; usa letra de 5 cm o más; no pases de 6-8 líneas visibles; borra lo que ya no se necesita.</li>
+      <li><strong>Límite:</strong> lo escrito desaparece al borrar y no se puede recuperar; en grupos grandes la parte inferior se pierde; la tiza genera polvo y los rotuladores de pizarra blanca, olores y manchas.</li>
+    </ul>
+
+    <h3>Rotafolio o papelógrafo</h3>
+    <p>Un bloc de hojas grandes sobre caballete. Su ventaja frente a la pizarra es que <strong>la secuencia está preparada</strong>: cada hoja es un paso y se puede volver atrás, arrancar y colgar en la pared para que quede a la vista durante la práctica.</p>
+    <ul>
+      <li><strong>Para qué sirve:</strong> explicar un proceso en etapas, presentar acuerdos, recoger la síntesis de un grupo, dejar instrucciones visibles.</li>
+      <li><strong>Cómo se usa bien:</strong> una idea por hoja; guía a lápiz muy suave para escribir recto; 6-7 líneas como máximo; letra de 4 cm o más; numera las hojas; fija el bloc con cinta para que no se mueva.</li>
+      <li><strong>Límite:</strong> se ve mal a partir de 20-25 personas; el papel se arruga y la tinta traspasa; corregir encima queda sucio.</li>
+    </ul>
+
+    <h3>Cartel y mural</h3>
+    <p>El <strong>cartel</strong> comunica una idea única y se lee de un vistazo; el <strong>mural</strong> reúne varias aportaciones y se construye, normalmente, con el grupo. El primero es del docente; el segundo suele ser una tarea de producción.</p>
+    <ul>
+      <li><strong>Para qué sirve:</strong> el cartel, para una norma, un aviso, una pregunta de apertura o una referencia permanente; el mural, para sintetizar un bloque, exponer conclusiones o hacer visible el trabajo del grupo.</li>
+      <li><strong>Cómo se usa bien:</strong> en el cartel, 6-10 palabras, tipografía grande y contraste alto; en el mural, título, autoría, fecha y una estructura clara por zonas; ambos se colocan a la altura de los ojos del grupo.</li>
+      <li><strong>Límite:</strong> ninguno de los dos sirve para explicar; el cartel se queda obsoleto y el mural se satura si no se retira a tiempo.</li>
+    </ul>
+
+    <h3>Mapas, planos y esquemas</h3>
+    <p>Son representaciones que <strong>reducen la realidad a sus relaciones</strong>: un mapa conceptual, un diagrama de flujo, un plano de taller, un organigrama. Su función es ordenar y ubicar, no decorar.</p>
+    <ul>
+      <li><strong>Para qué sirve:</strong> mostrar cómo se relacionan conceptos, cómo circula un proceso, dónde está cada cosa o quién depende de quién.</li>
+      <li><strong>Cómo se usa bien:</strong> limita los nodos a 7 ± 2; usa una sola dirección para las flechas; añade leyenda si hay símbolos; deja aire entre bloques; señala el punto de entrada.</li>
+      <li><strong>Límite:</strong> si necesitas un párrafo para explicar el esquema, no es un esquema: es un texto disfrazado.</li>
+    </ul>
+
+    <h3>Imágenes fijas y objetos reales</h3>
+    <p>Una fotografía, una ilustración, una muestra de material o una maqueta. Lo concreto se recuerda mejor que lo abstracto y, sobre todo, <strong>se observa</strong>: la imagen permite preguntar «¿qué ves?» antes de decir «esto es».</p>
+    <ul>
+      <li><strong>Para qué sirve:</strong> mostrar lo que no se puede traer al aula, activar conocimientos previos, comparar antes y después, reconocer un objeto o un riesgo.</li>
+      <li><strong>Cómo se usa bien:</strong> imagen grande y limpia, sin saturación; una imagen por idea; tapa partes si quieres dirigir la observación; pregunta antes de explicar; describe lo esencial en voz alta para quien no la ve bien.</li>
+      <li><strong>Límite:</strong> una imagen sin pie ni contexto se interpreta de cualquier manera; y si tiene personas identificables o no tiene licencia, el problema deja de ser didáctico y pasa a ser legal.</li>
+    </ul>
+    <div class="callout warn">
+      <strong>Antes de usar una imagen ajena</strong>
+      <p>Comprueba licencia, autoría y fecha, y atribuye como se indica en la UD 1. Si aparecen personas identificables, necesitas consentimiento; si son menores, además, autorización de quien ejerce la patria potestad. Un recurso excelente con un problema de derechos es un problema, no un recurso.</p>
+    </div>
+
+    <h3>Tarjetas y organizadores manipulables</h3>
+    <p>Tarjetas, notas adhesivas, fichas o piezas que el grupo mueve, clasifica y ordena. Convierten una explicación en una tarea y hacen visible el razonamiento de cada equipo.</p>
+    <ul>
+      <li><strong>Para qué sirve:</strong> clasificar, secuenciar, comparar, priorizar o construir un acuerdo en grupo.</li>
+      <li><strong>Cómo se usa bien:</strong> define la consigna en una frase y déjala a la vista; limita el número de piezas; pide que justifiquen cada colocación; fotografía el resultado antes de recoger.</li>
+      <li><strong>Límite:</strong> se pierden, se pegan torcidas y generan ruido; sin consigna clara, el grupo discute el material y no el contenido.</li>
+    </ul>
+
+    <h3>Qué medio elegir según la intención</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Si quieres…</th><th>Usa…</th><th>Porque…</th></tr></thead>
+        <tbody>
+          <tr><td>Construir un razonamiento paso a paso</td><td>Pizarra</td><td>Permite corregir en directo y adaptarse a las respuestas.</td></tr>
+          <tr><td>Mantener una secuencia visible y volver atrás</td><td>Rotafolio</td><td>Conserva las hojas y se puede retroceder sin borrar.</td></tr>
+          <tr><td>Fijar una idea o una norma permanente</td><td>Cartel</td><td>Se lee de un vistazo y queda a la vista toda la sesión.</td></tr>
+          <tr><td>Hacer visible el trabajo del grupo</td><td>Mural</td><td>Convierte la producción colectiva en referencia para todos.</td></tr>
+          <tr><td>Mostrar relaciones o recorridos</td><td>Mapa, plano o esquema</td><td>Reduce la complejidad a sus conexiones esenciales.</td></tr>
+          <tr><td>Observar lo real y activar experiencia previa</td><td>Imagen u objeto</td><td>Aporta concreción y permite preguntar antes de explicar.</td></tr>
+          <tr><td>Hacer que el grupo decida y justifique</td><td>Tarjetas y notas</td><td>Obliga a manipular, ordenar y argumentar.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s212">
+    <div class="section-header"><span class="section-num">2.1.2</span><h2>Ubicación en el espacio</h2></div>
+    <p>Un medio bien elegido y mal colocado es un medio perdido. La ubicación no es un detalle de montaje: decide quién puede leer, quién queda fuera y cuánto tiempo tarda el grupo en volver a mirarte. Antes de colgar nada hay que responder a tres preguntas: <strong>¿desde dónde se va a mirar?</strong>, <strong>¿a qué altura?</strong> y <strong>¿con qué luz?</strong></p>
+
+    <h3>Altura: la línea de los ojos manda</h3>
+    <p>El centro del soporte debe quedar a la altura de los ojos de una persona sentada, no de una persona de pie. En la práctica, el <strong>borde inferior de una pizarra o un rotafolio se sitúa en torno a 90 cm</strong> y la zona útil de escritura se mantiene entre 90 y 180 cm. Por encima de esa franja el grupo levanta la cabeza y se cansa; por debajo, la pierde tras las mesas.</p>
+    <ul>
+      <li><strong>Pizarra:</strong> borde inferior a 90 cm; no escribas por debajo de la línea que tapa la primera fila.</li>
+      <li><strong>Rotafolio:</strong> caballete a 1,10-1,30 m de altura de hoja; si es demasiado bajo, la última fila solo ve papel en blanco.</li>
+      <li><strong>Cartel y mural:</strong> centro a 1,40-1,60 m; si van a leerse de pie y en movimiento, sube el centro a 1,60 m.</li>
+      <li><strong>Material accesible:</strong> deja una franja entre 90 y 120 cm para quien consulta sentado o en silla de ruedas.</li>
+    </ul>
+
+    <h3>Distancia: el tamaño de la letra se calcula</h3>
+    <p>La legibilidad no depende solo de la tipografía, sino de la relación entre <strong>altura de letra y distancia</strong>. Una referencia práctica para calcular a ojo: <strong>1 cm de altura de letra por cada 2,5-3 m de distancia</strong> hasta la última fila.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Distancia a la última fila</th><th>Altura mínima de letra</th><th>Ejemplo de uso</th></tr></thead>
+        <tbody>
+          <tr><td>3 m</td><td>1,2 cm</td><td>Ficha ampliada o esquema en mesa</td></tr>
+          <tr><td>6 m</td><td>2,2 cm</td><td>Cartel de aula mediana</td></tr>
+          <tr><td>9 m</td><td>3,3 cm</td><td>Cartel de aula grande o salón</td></tr>
+          <tr><td>12 m</td><td>4,5 cm</td><td>Mural de pasillo o vestíbulo</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>En la pizarra y el rotafolio, la letra escrita a mano debe ser aún mayor: <strong>5 cm en pizarra y 4 cm en rotafolio</strong>. Si tienes que borrar para seguir escribiendo, el problema no es el tamaño de la letra: es que estás escribiendo demasiado.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Cálculo rápido en un aula real</span>
+      <p>Aula de 7 × 9 m con 24 personas en filas. La última fila está a 8 m de la pizarra. Con la regla de 1 cm por cada 3 m, ninguna letra debería bajar de <strong>2,7 cm</strong>; si escribes a 5 cm, cualquier persona de la sala lo lee sin esfuerzo. En el rotafolio, la hoja queda a 7 m: letra de 4 cm y, como máximo, siete líneas por hoja.</p>
+    </div>
+
+    <h3>Ángulo de visión: el centro importa más que el borde</h3>
+    <p>El detalle se aprecia bien dentro de un cono de unos <strong>60°</strong> respecto a la perpendicular del soporte. Fuera de ese cono, el grupo gira el cuello y empieza a mirar al compañero en lugar de al medio. De ahí tres consecuencias:</p>
+    <ul>
+      <li>Lo esencial va en el <strong>tercio central</strong> del soporte; lo secundario, en los bordes.</li>
+      <li>No coloques el medio en una esquina ni en una pared lateral: las dos últimas filas de un lado quedan fuera.</li>
+      <li>Revisa la disposición de las mesas: en filas estrechas, los laterales pierden el centro; en U o islas, todos tienen un ángulo razonable.</li>
+    </ul>
+
+    <h3>Luz: que se vea, no que brille</h3>
+    <p>La luz debe caer sobre el soporte sin reflejarse en la superficie ni dejar al grupo a contraluz. Como referencia, sobre la pizarra o el cartel conviene tener entre <strong>300 y 500 lux</strong>, con luz homogénea y sin sombras duras.</p>
+    <ul>
+      <li>Usa luz natural <strong>lateral</strong>, no frontal: la ventana detrás del grupo deja al docente a contraluz.</li>
+      <li>Baja persianas o cortinas si el sol da directamente en la pizarra o en la pantalla.</li>
+      <li>Evita los reflectores y las superficies brillantes: un cartel con plástico refleja más que un papel mate.</li>
+      <li>Comprueba la visibilidad <strong>desde la última fila y desde los extremos</strong>, no desde tu sitio.</li>
+    </ul>
+
+    <h3>Distribución: dónde va cada cosa</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Elemento</th><th>Ubicación</th><th>Motivo</th></tr></thead>
+        <tbody>
+          <tr><td>Pizarra</td><td>Pared frontal, sin obstáculos delante</td><td>Zona fija de referencia para todo el grupo.</td></tr>
+          <tr><td>Rotafolio</td><td>A un lado de la pizarra, en ángulo</td><td>Permite alternar sin tapar lo escrito y mirar al grupo de perfil.</td></tr>
+          <tr><td>Cartel de normas</td><td>Junto a la entrada o en la pared frontal</td><td>Se lee al entrar y queda como referencia permanente.</td></tr>
+          <tr><td>Mural</td><td>Zona de paso o pared lateral amplia</td><td>Se consulta en movimiento y no compite con la explicación.</td></tr>
+          <tr><td>Material de práctica</td><td>Mesa auxiliar accesible</td><td>Evita desplazamientos y deja libre la zona de visión.</td></tr>
+          <tr><td>Objetos o maquetas</td><td>Sobre mesa elevada, a 90-120 cm</td><td>Se ven desde la altura del grupo y se pueden tocar sin riesgo.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <strong>No cuelgues todo el material a la vez</strong>
+      <p>Un aula con cinco carteles, dos murales y un rotafolio abierto no informa más: <strong>reparte la atención</strong> y el grupo deja de saber dónde mirar. Deja a la vista solo lo que se está usando y retira lo demás. El espacio vacío también enseña dónde está lo importante.</p>
+    </div>
+  </section>
+
+  <section id="s213">
+    <div class="section-header"><span class="section-num">2.1.3</span><h2>Recomendaciones de utilización</h2></div>
+    <p>La diferencia entre un medio y un estorbo está en el uso. Estas recomendaciones valen para cualquier soporte y se comprueban en tres momentos: antes de la sesión, mientras se usa y al terminar.</p>
+
+    <h3>Antes: preparar es parte de enseñar</h3>
+    <ul>
+      <li><strong>Comprueba el material</strong>: rotuladores con tinta, borrador, cinta, hojas suficientes, cables y enchufes. Un rotulador seco convierte una explicación en una espera.</li>
+      <li><strong>Prepara la secuencia</strong>: sabe qué hoja va primero y qué queda en la pizarra al final. Si improvisas el orden, el grupo pierde la estructura.</li>
+      <li><strong>Ensayar la escritura</strong> no es exagerado: calcula cuántas líneas caben y si tu letra se lee a cinco metros.</li>
+      <li><strong>Ten un plan B</strong>: una ficha impresa, una fotografía en el móvil o el mismo esquema en la pizarra. Si el medio falla, la sesión no se detiene.</li>
+      <li><strong>Mira el aula desde la última fila</strong>: altura, reflejos, obstáculos y ángulo. Lo que tú ves desde tu sitio no es lo que ve el grupo.</li>
+    </ul>
+
+    <h3>Durante: el medio se usa, no se recita</h3>
+    <ul>
+      <li><strong>No leas lo que está escrito.</strong> Si el texto se lee solo, sobra tu voz; si necesita tu voz, no lo escribas entero.</li>
+      <li><strong>Señala el punto exacto</strong> con la mano, un puntero o un rotulador. «Aquí» sin señalar no significa nada.</li>
+      <li><strong>Escribe de lado o para y habla</strong>: hablar a la pizarra es hablar a nadie.</li>
+      <li><strong>Deja silencio para copiar</strong> cuando el dato sea imprescindible; si es mucho, mejor una ficha.</li>
+      <li><strong>Haz preguntas al soporte</strong>: «¿qué falta?», «¿qué cambiarías?», «¿por qué este paso va antes?».</li>
+      <li><strong>Retira lo que ya no se usa</strong>: un rotafolio abierto compite con lo que explicas ahora.</li>
+    </ul>
+    <div class="callout info">
+      <strong>La regla de los 15 minutos</strong>
+      <p>Un mismo soporte estático mantiene la atención entre 10 y 20 minutos. Pasado ese tiempo, cambia de canal: del esquema al ejemplo, del ejemplo a la práctica, de la práctica a la puesta en común. No hace falta otro medio: hace falta <strong>otra actividad</strong>.</p>
+    </div>
+
+    <h3>Después: recoger también es planificar</h3>
+    <ul>
+      <li><strong>Fotografía los rotafolios y murales</strong> antes de recogerlos: son evidencia de la sesión y material para la siguiente.</li>
+      <li><strong>Archiva lo reutilizable</strong> con título, fecha y grupo; lo que no se identifica no se vuelve a usar.</li>
+      <li><strong>Limpia y repón</strong>: pizarra borrada, rotuladores tapados, hojas y cinta en su sitio.</li>
+      <li><strong>Anota qué funcionó</strong>: dos líneas en tu guion ahorran media hora de dudas la próxima vez.</li>
+    </ul>
+
+    <h3>Seis reglas que valen para todos los medios</h3>
+    <ol>
+      <li><strong>Un medio, una función.</strong> Si no sabes qué función cumple, no lo pongas.</li>
+      <li><strong>No escribas lo que vas a decir.</strong> Escribe lo que el grupo necesita consultar.</li>
+      <li><strong>Si no se lee desde el último asiento, no está terminado.</strong></li>
+      <li><strong>El medio se retira cuando deja de usarse.</strong></li>
+      <li><strong>Habla al grupo, no al soporte.</strong></li>
+      <li><strong>Todo medio tiene un plan B.</strong></li>
+    </ol>
+
+    <h3>Errores típicos y cómo se corrigen</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Error</th><th>Qué provoca</th><th>Corrección</th></tr></thead>
+        <tbody>
+          <tr><td>Llenar la pizarra antes de empezar</td><td>El grupo copia y deja de escuchar</td><td>Escribir en directo o entregar una ficha con lo fijo</td></tr>
+          <tr><td>Letra pequeña y muchas líneas</td><td>La última fila abandona</td><td>5 cm de altura y 6-8 líneas visibles</td></tr>
+          <tr><td>Colores sin contraste</td><td>El texto no se lee y cansa</td><td>Contraste 4,5:1 y un segundo canal, no solo color</td></tr>
+          <tr><td>Dar la espalda mientras se escribe</td><td>Se pierde el hilo de la explicación</td><td>Escribir de lado o alternar escritura y pausa</td></tr>
+          <tr><td>Leer el cartel o la diapositiva</td><td>Duplica la voz y aburre</td><td>Usar el soporte para preguntar y señalar</td></tr>
+          <tr><td>Dejar todos los soportes a la vista</td><td>Ruido visual y atención repartida</td><td>Mostrar solo lo que se usa y retirar el resto</td></tr>
+          <tr><td>Improvisar sin comprobar el material</td><td>Esperas, manchas y medios muertos</td><td>Kit mínimo y comprobación previa</td></tr>
+          <tr><td>Mural sin título, autoría ni fecha</td><td>No se puede reutilizar ni evaluar</td><td>Firma el mural y fecharlo al terminarlo</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s22">
+    <div class="section-header"><span class="section-num">2.2</span><h2>Diseño de un guión con la estructura de uso en una sesión formativa</h2></div>
+    <p>El <strong>guión de uso</strong> es un documento breve que dice qué medio se utiliza en cada momento, qué se muestra con él, qué hace el grupo mientras tanto y cómo se comprueba que ha funcionado. No es el guión didáctico del material —el de la UD 1, donde se decide qué contiene y cómo se organiza—, sino la <strong>puesta en escena</strong> de ese material en el tiempo real de una sesión.</p>
+
+    <div class="dos">
+      <div>
+        <h4>Guion didáctico (UD 1)</h4>
+        <ul>
+          <li>Diseña el contenido y su estructura.</li>
+          <li>Se escribe antes de maquetar.</li>
+          <li>Responde a «qué aprende y en qué orden».</li>
+          <li>Vive en el material.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Guión de uso (UD 2)</h4>
+        <ul>
+          <li>Planifica cuándo y cómo se usa cada medio.</li>
+          <li>Se escribe antes de la sesión.</li>
+          <li>Responde a «qué se muestra, qué hace el grupo y qué compruebo».</li>
+          <li>Vive en la mesa del docente.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Las cinco columnas que no pueden faltar</h3>
+    <p>Un guión útil cabe en una hoja y se lee de pie. Si necesita párrafos, es un discurso; si solo tiene medios, es una lista de la compra.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Columna</th><th>Qué recoge</th><th>Ejemplo</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Momento y tiempo</strong></td><td>La fase y los minutos disponibles.</td><td>10-25 min · desarrollo</td></tr>
+          <tr><td><strong>Medio</strong></td><td>El soporte concreto que entra en juego.</td><td>Rotafolio, hoja 1</td></tr>
+          <tr><td><strong>Qué se muestra</strong></td><td>El contenido exacto, no el tema.</td><td>Los cuatro bloques del presupuesto</td></tr>
+          <tr><td><strong>Qué hace el grupo</strong></td><td>La tarea observable, con o sin material.</td><td>Copiar el esquema y responder a dos preguntas</td></tr>
+          <tr><td><strong>Evidencia</strong></td><td>Cómo sabes que ha funcionado.</td><td>Esquema completo y respuestas correctas</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Cómo se construye, en seis pasos</h3>
+    <ol>
+      <li><strong>Fija el objetivo y la duración real</strong> de la sesión. Sin minutos, el guión es una intención.</li>
+      <li><strong>Divide en fases</strong>: apertura, desarrollo, práctica y cierre. Cada fase tiene una función distinta y no admite el mismo medio.</li>
+      <li><strong>Asigna un medio a cada fase.</strong> Si una fase no necesita medio, déjala sin él: también se enseña hablando.</li>
+      <li><strong>Escribe la acción del grupo</strong> en verbo observable: copiar, calcular, clasificar, comparar, justificar.</li>
+      <li><strong>Define la evidencia</strong>: qué ves o recoges para saber que la fase ha cumplido su función.</li>
+      <li><strong>Añade transiciones y plan B.</strong> Cambiar de soporte cuesta tiempo; si algo falla, el guión debe decir qué se hace.</li>
+    </ol>
+
+    <h3>Ejemplo: sesión de 90 minutos</h3>
+    <p>Grupo de 18 personas en un curso de gestión administrativa. Objetivo: elaborar el presupuesto de un servicio sencillo. Estos son los medios y el uso previsto:</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Tiempo</th><th>Medio</th><th>Qué se muestra</th><th>Qué hace el grupo</th><th>Evidencia</th></tr></thead>
+        <tbody>
+          <tr><td>0-10</td><td>Pizarra</td><td>Pregunta de apertura y lista de partidas</td><td>Aporta partidas y las agrupa</td><td>Lista clasificada en la pizarra</td></tr>
+          <tr><td>10-25</td><td>Rotafolio, hoja 1</td><td>Los cuatro bloques del presupuesto</td><td>Copia el esquema y pregunta dudas</td><td>Esquema completo en su cuaderno</td></tr>
+          <tr><td>25-45</td><td>Pizarra y ficha</td><td>Ejemplo resuelto paso a paso</td><td>Resuelve con el docente y comprueba</td><td>Cálculo correcto en la ficha</td></tr>
+          <tr><td>45-70</td><td>Ficha y tarjetas</td><td>Caso con tres partidas ocultas</td><td>Calcula en parejas y ordena tarjetas</td><td>Presupuesto terminado y justificado</td></tr>
+          <tr><td>70-85</td><td>Mural o pizarra</td><td>Dos presupuestos distintos</td><td>Compara, detecta diferencias y argumenta</td><td>Corrección cruzada entre parejas</td></tr>
+          <tr><td>85-90</td><td>Cartel de cierre</td><td>Los tres errores más frecuentes</td><td>Marca su checklist personal</td><td>Checklist con al menos dos correcciones</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Reglas para que el guión funcione</h3>
+    <ul>
+      <li><strong>Un medio por fase.</strong> Dos soportes a la vez reparten la atención y ninguno se lee.</li>
+      <li><strong>Reserva tiempo para las transiciones</strong>: entre el 10 y el 15 % de la sesión se va en cambiar de soporte, repartir material o volver a centrar al grupo.</li>
+      <li><strong>Nada de medios decorativos.</strong> Cada fila del guión debe tener una evidencia asociada; si no la tiene, la fila sobra.</li>
+      <li><strong>Deja margen</strong>: si el grupo tarda más en la práctica, el cierre no puede desaparecer. Recorta el desarrollo, no la comprobación.</li>
+      <li><strong>Escribe el plan B en la misma hoja</strong>: «si falla el rotafolio, esquema en pizarra».</li>
+    </ul>
+    <div class="callout info">
+      <strong>Guión no es libreto</strong>
+      <p>No escribas lo que vas a decir palabra por palabra: escribe <strong>qué se muestra y qué hace el grupo</strong>. El libreto ata; el guión de uso ordena. Si te descubres escribiendo párrafos, estás preparando un discurso, no una sesión con medios.</p>
+    </div>
+
+    <div class="ejemplo">
+      <span class="ejemplo-label">Guión de una cara, en formato corto</span>
+      <p><span class="mal">✗ «Explicar el presupuesto con la presentación y luego hacer un ejercicio.»</span> No dice qué se muestra, ni cuánto dura, ni qué hace el grupo.</p>
+      <p><span class="bien">✓ «0-10 apertura con pregunta en pizarra · 10-25 rotafolio hoja 1 (bloques) · 25-45 ejemplo resuelto en pizarra + ficha · 45-70 caso en parejas con tarjetas · 70-85 comparación en mural · 85-90 checklist en cartel. Plan B: sin rotafolio, esquema en pizarra.»</span></p>
+      <p>Cabe en cinco líneas, se lee de pie y cualquiera puede sustituirte siguiéndolo.</p>
+    </div>
+  </section>
+
+  <section id="s23">
+    <div class="section-header"><span class="section-num">2.3</span><h2>Imprevistos, prevención de riesgos y accesibilidad</h2></div>
+    <p>Un medio que no se puede usar no es un medio: es una intención. En una sesión real fallan los rotuladores, se cae la cinta, el grupo es más numeroso de lo previsto o alguien no puede leer lo que está escrito. Prever estas tres dimensiones —<strong>fallos, riesgos y acceso</strong>— es parte de la competencia, no un añadido.</p>
+
+    <h3>Cuando algo falla: alternativas que no dependen de la tecnología</h3>
+    <p>La regla es simple: <strong>nunca hay un solo soporte para lo esencial</strong>. Si el medio principal falla, el contenido crítico debe poder mostrarse de otra forma en menos de un minuto.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Fallo</th><th>Alternativa inmediata</th></tr></thead>
+        <tbody>
+          <tr><td>Rotulador seco o sin tinta</td><td>Rotulador de repuesto, tiza o escribir con otro color y avisar</td></tr>
+          <tr><td>Rotafolio sin hojas o roto</td><td>Esquema en pizarra o ficha proyectada en papel</td></tr>
+          <tr><td>La cinta no sujeta el cartel</td><td>Masilla adhesiva, atril o apoyarlo en la pared con la mano al señalarlo</td></tr>
+          <tr><td>No hay pared libre</td><td>Caballete, biombo o pizarra portátil</td></tr>
+          <tr><td>Grupo más numeroso de lo previsto</td><td>Copias del esquema, letra mayor y mostrar el original por zonas</td></tr>
+          <tr><td>Corte de luz</td><td>Material impreso y pizarra; el guión continúa sin pantallas</td></tr>
+          <tr><td>El aula se queda sin proyector</td><td>Ficha impresa con el mismo contenido y explicación con pizarra</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>El kit mínimo del docente</h3>
+    <ul>
+      <li>Dos rotuladores de pizarra (uno de repuesto) y borrador.</li>
+      <li>Cinta de papel, masilla adhesiva y notas adhesivas.</li>
+      <li>Rotafolio con hojas suficientes y una pinza.</li>
+      <li>Puntero o regla para señalar sin tapar.</li>
+      <li>Alargador y cables ordenados; adaptadores si hay proyector.</li>
+      <li>Copias de respaldo del esquema esencial y un temporizador visible.</li>
+    </ul>
+
+    <h3>Prevención de riesgos laborales</h3>
+    <p>Los riesgos de esta unidad son poco espectaculares, y precisamente por eso se ignoran. Estos son los que aparecen en el uso cotidiano de medios gráficos:</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Riesgo</th><th>Situación típica</th><th>Medida preventiva</th></tr></thead>
+        <tbody>
+          <tr><td>Sobreesfuerzo</td><td>Transportar rotafolios, cajas de material o mesas</td><td>Reducir la carga, usar ruedas y pedir ayuda; técnica de levantamiento con piernas</td></tr>
+          <tr><td>Posturas forzadas</td><td>Escribir bajo, girar el tronco hacia la pizarra</td><td>Regular la altura del caballete, colocarse de frente al grupo y alternar tareas</td></tr>
+          <tr><td>Trabajo de pie prolongado</td><td>Sesiones largas sin pausa</td><td>Calzado adecuado, apoyo y pausas activas; sentarse en las fases de práctica</td></tr>
+          <tr><td>Caídas y golpes</td><td>Cables por la zona de paso, subir a una silla para colgar un cartel</td><td>Cinta para cables, escalera estable y ayuda de otra persona</td></tr>
+          <tr><td>Contacto químico</td><td>Rotuladores, limpiadores de pizarra, aerosoles adhesivos</td><td>Ventilación, guantes si indica la etiqueta y fichas de datos de seguridad</td></tr>
+          <tr><td>Incendio</td><td>Papel y cartón acumulados junto a enchufes o radiadores</td><td>Retirar material acumulado y no cubrir fuentes de calor</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>La base normativa es la <strong>Ley 31/1995 de Prevención de Riesgos Laborales</strong>, con el <strong>RD 485/1997</strong> (señalización), el <strong>RD 1215/1997</strong> (utilización de equipos de trabajo) y el <strong>RD 487/1997</strong> (manipulación manual de cargas). El <strong>RD 488/1997</strong> se aplica al trabajo con pantallas de visualización: relevante si preparas materiales durante horas, no por colgar un cartel.</p>
+
+    <h3>Protección medioambiental</h3>
+    <ul>
+      <li><strong>Reutiliza</strong> carteles y murales con fundas o soportes rígidos; un cartel que sirve tres cursos contamina menos que tres carteles.</li>
+      <li><strong>Separa residuos</strong>: papel y cartón, plásticos, pilas y, en el punto limpio, lámparas y fluorescentes (RAEE, RD 110/2015).</li>
+      <li><strong>Dosifica</strong> rotuladores y limpiadores; un bote abierto se seca y se tira antes de tiempo.</li>
+      <li><strong>Imprime solo lo necesario</strong> y, cuando puedas, a doble cara; el material de respaldo puede ser digital.</li>
+    </ul>
+
+    <h3>Accesibilidad: que todos puedan usar el medio</h3>
+    <p>La accesibilidad no es un requisito adicional de determinados alumnos: es una condición de calidad del medio. Un cartel que solo lee quien está en primera fila está mal diseñado, aunque nadie lo reclame.</p>
+    <ul>
+      <li><strong>Contraste suficiente</strong>: 4,5:1 para texto normal y 3:1 para texto grande (WCAG 2.2, nivel AA). Evita amarillo sobre blanco, verde sobre rojo y grises claros.</li>
+      <li><strong>Tamaño y cantidad</strong>: letra grande, pocas líneas y frases cortas. La lectura fácil beneficia a todo el grupo, no solo a quien tiene dificultades.</li>
+      <li><strong>No uses el color como único código</strong>: añade símbolos, etiquetas o formas. Quien no distingue rojo y verde debe poder seguir la explicación.</li>
+      <li><strong>Ubicación accesible</strong>: altura de lectura, espacio de aproximación y hueco para silla de ruedas; evita atriles que obliguen a torcer el cuello.</li>
+      <li><strong>Alternativa a lo visual</strong>: describe en voz alta lo esencial de una imagen y reparte por escrito el dato que no debe perderse. Si el medio es digital, añade texto alternativo.</li>
+      <li><strong>Materiales manipulables</strong>: piezas grandes, bordes sin riesgo y contraste táctil cuando sea posible.</li>
+    </ul>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Un cartel que no se leía</span>
+      <p><span class="mal">✗ Cartel A3 con amarillo sobre blanco, letra de 2 cm, colgado a 2,2 m y con el sol de la ventana dándole de lleno.</span> A cinco metros no se lee; a diez, ni se ve.</p>
+      <p><span class="bien">✓ Letra negra sobre fondo claro, 4 cm de altura, borde inferior a 1,40 m, luz lateral y solo tres líneas.</span> El mismo contenido, leído desde cualquier sitio y por cualquier persona.</p>
+    </div>
+    <div class="callout danger">
+      <strong>La prevención se ve en los detalles</strong>
+      <p>Un cable cruzado en la zona de paso, una silla usada como escalera o un rotafolio que se cae son accidentes evitables con dos minutos de previsión. La evaluación de riesgos del aula no es un documento: es lo que haces antes de que llegue el grupo.</p>
+    </div>
+  </section>
+
+  <section id="resumen">
+    <div class="section-header"><span class="section-num">≡</span><h2>Resumen de la unidad</h2></div>
+    <p>Si solo te llevas ocho ideas, que sean estas:</p>
+    <ol>
+      <li><strong>El medio ocupa el sitio de la explicación</strong> durante unos segundos: si no muestra, ordena o provoca algo que la voz sola no consigue, sobra.</li>
+      <li><strong>La función manda</strong>: mostrar, ordenar, señalar, provocar o fijar. El mismo objeto cambia de sentido según la función que le asignes.</li>
+      <li><strong>El efecto novedad engaña</strong>: un medio se evalúa por lo que el grupo hace después sin él, no por la atención del primer día.</li>
+      <li><strong>Cada medio tiene un límite</strong>: la pizarra borra, el rotafolio no se ve de lejos, el cartel no explica y el mural se satura.</li>
+      <li><strong>Se ve desde el último asiento</strong>: borde inferior a 90 cm, letra de 1 cm por cada 2,5-3 m, luz lateral y lo esencial en el tercio central.</li>
+      <li><strong>El aula no es un expositor</strong>: se muestra solo lo que se usa y se retira lo demás.</li>
+      <li><strong>El guión de uso cabe en una cara</strong>: momento, medio, qué se muestra, qué hace el grupo y qué evidencia lo demuestra.</li>
+      <li><strong>Todo medio tiene plan B</strong>, y la prevención de riesgos y la accesibilidad forman parte del diseño, no del remate.</li>
+    </ol>
+    <div class="callout ok">
+      <strong>La frase que resume la unidad</strong>
+      <p>Un medio gráfico no es lo que cuelgas en la pared: es <strong>lo que el grupo mira en el momento en que necesita mirarlo</strong>. Si no se ve, no se entiende o no hay alternativa cuando falla, todavía no está listo.</p>
+    </div>
+  </section>
+
+  <section id="checklist">
+    <div class="section-header"><span class="section-num">✓</span><h2>Checklist de la unidad</h2></div>
+    <p>Deberías poder explicar cada punto en dos frases, sin leer:</p>
+    <ul class="checklist">
+      <li>Qué distingue un medio gráfico de un material impreso y de un multimedia.</li>
+      <li>Las cinco funciones de un medio gráfico, con un ejemplo de cada una.</li>
+      <li>Qué es el efecto novedad y por qué no sirve para evaluar un medio.</li>
+      <li>Para qué sirve la pizarra y cuáles son sus tres zonas.</li>
+      <li>Cuándo conviene un rotafolio y cómo se prepara una hoja.</li>
+      <li>Qué diferencia hay entre cartel y mural, y qué debe llevar un mural.</li>
+      <li>Qué altura y qué tamaño de letra necesita un soporte según la distancia.</li>
+      <li>Por qué importa el ángulo de visión y dónde va lo esencial.</li>
+      <li>Qué cinco columnas tiene un guión de uso y qué evidencia se asocia a cada fase.</li>
+      <li>Tres fallos típicos de medios gráficos y su alternativa inmediata.</li>
+      <li>Tres riesgos laborales del uso de medios gráficos y su medida preventiva.</li>
+      <li>Qué exige la accesibilidad en contraste, tamaño, color y ubicación.</li>
+    </ul>
+  </section>
+
+  <section id="seguir">
+    <div class="section-header"><span class="section-num">→</span><h2>Para seguir</h2></div>
+    <ul>
+      <li><a href="teoria_MF1443_3_UD1.html">UD 1 · Diseño y elaboración de material didáctico impreso</a>: la base gráfica que esta unidad da por supuesta.</li>
+      <li><a href="modulo_MF1443_3.html">Ficha del módulo</a>: capacidades, entregables, errores típicos y plan de estudio.</li>
+      <li><a href="modulos_SSCE0110.html">Índice de módulos</a>: situación del MF1443_3 dentro del certificado.</li>
+      <li><a href="portfolio.html">Portfolio</a>: calendario, seguimiento de entregables y evidencias.</li>
+      <li><a href="certificado_SSCE0110.html">El certificado SSCE0110</a>: unidades de competencia y módulos asociados.</li>
+    </ul>
+    <div class="callout warn">
+      <strong>Material de estudio propio</strong>
+      <p>Esta página se organiza con el índice oficial de la unidad, pero no reproduce el manual del centro ni documentos comerciales. Las referencias normativas se contrastan con el BOE; si hay discrepancia con la convocatoria de tu centro, prevalece la convocatoria.</p>
+    </div>
+    <p class="small">Fuentes de contraste: RD 1697/2011, anexo IV (MF1443_3), modificado por RD 625/2013; RD 86/2026 (certificado SSC_C_017_5B); Ley 31/1995 de Prevención de Riesgos Laborales; RD 485/1997; RD 487/1997; RD 488/1997; RD 1215/1997; RD 110/2015 (residuos de aparatos eléctricos y electrónicos); UNE-EN 12464-1 (iluminación de interiores); WCAG 2.2 (W3C); Real Decreto Legislativo 1/1996 (propiedad intelectual) y LO 1/1982 (derecho a la propia imagen). Última revisión: 09/12/2026 · Aj Fonts · Andalucía.</p>
+  </section>
+
+  <footer class="module-footer">
+    <a href="teoria_MF1443_3_UD1.html">← UD 1</a>
+    <a href="modulo_MF1443_3.html">Ficha del MF1443_3</a>
+    <a href="modulos_SSCE0110.html">Índice de módulos</a>
+    <a href="index.html">Inicio</a>
+  </footer>
+</main>
+</body>
+</html>
