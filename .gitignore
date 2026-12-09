@@ -49,6 +49,12 @@ book-attachment-*.pdf
 /MF1442_3/Diapositivas de Contenidos . Programación.pdf
 /MF1442_3/Diapositivas T. de Bloom.pdf
 
+# MF1443_3: la evaluación que entrega el centro y la muestra del manual de la
+# editorial. La muestra ya cae en «*muestra*.pdf», pero la dejo explícita junto
+# a la evaluación para que quede claro por qué esta carpeta no se publica.
+/MF1443_3/Evaluacion_MF1443_3.pdf
+/MF1443_3/*muestra*.pdf
+
 # Fichas de sesión ajenas usadas solo como modelo de formato: las cita
 # MF1442_3/ficha_sesion_salvaguardas.md («formato tomado de…»).
 /MF1442_3/ficha_ejemplo_*.pdf
