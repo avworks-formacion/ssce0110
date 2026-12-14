@@ -24,6 +24,7 @@ ignorePaths:
   - "MF1442_3/fuentes/*.fodt"
   - "MF1442_3/fuentes/*.fodp"
 words:
+  - aarch64
   - Absurdamente
   - acreditable
   - acreditables
@@ -44,6 +45,7 @@ words:
   - autodidáctica
   - autodidáctico
   - Autoempleo
+  - backupfilename
   - Biggs
   - Bollullos
   - bórralas
@@ -52,6 +54,7 @@ words:
   - CALSCALE
   - Canva
   - CARDBG
+  - CAX11
   - CE
   - CEFI
   - cellstyle
@@ -113,14 +116,17 @@ words:
   - FPE
   - Fraunces
   - FUNDAE
+  - GiB
   - gototemario
   - Guionizar
   - gz
   - h5p
   - heterodidáctica
   - heterodidáctico
+  - Hetzner
   - Huévar
   - iconbtn
+  - idnumber
   - impartición
   - implicarlo
   - imprimible
@@ -143,6 +149,7 @@ words:
   - macrocontroles
   - Mager
   - markdownlint
+  - mbz
   - MDK
   - metacognitivo
   - metacognitivos
@@ -160,6 +167,7 @@ words:
   - modtag
   - moodle
   - MoodleCloud
+  - moodledata
   - moodlehq
   - moodpick
   - MP0353
@@ -171,6 +179,7 @@ words:
   - netiqueta
   - nojekyll
   - nsmap
+  - numfmt
   - odf
   - opendocument
   - openflag
@@ -181,6 +190,7 @@ words:
   - pdffonts
   - pdftoppm
   - pdftotext
+  - PENTEST
   - phpcbf
   - phpcs
   - phpdoc
@@ -214,6 +224,8 @@ words:
   - segs
   - semipresencial
   - SEPE
+  - shellcheck
+  - shortname
   - Sociocomunitaria
   - sociolaboral
   - soffice
@@ -253,6 +265,7 @@ words:
   - UF
   - UF1645
   - UF1646
+  - usezipbackups
   - utf
   - valorativa
   - VCALENDAR

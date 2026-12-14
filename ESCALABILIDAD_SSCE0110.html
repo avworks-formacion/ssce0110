@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escalabilidad · Publicar los cinco módulos del SSCE0110 en Moodle</title>
+<meta name="description" content="Estado real, hallazgos medidos y siguientes pasos para publicar el SSCE0110 en el Moodle 5.3: un curso por módulo, movidos como .mbz. Todo verificado contra el VPS el 14/12/2026.">
+<meta name="author" content="Aj Fonts">
+<meta name="theme-color" content="#2563eb">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Escalabilidad · Publicar los cinco módulos del SSCE0110 en Moodle">
+<meta property="og:description" content="Lo que ya está hecho en el aula, lo que se midió y lo que falta, paso a paso, para pasar de un curso a cinco.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M8 22V19M13 22V15M18 22V11M23 22V7' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #fafbfc;
+    --surface: #ffffff;
+    --surface-2: #f4f6f8;
+    --border: #e4e8ec;
+    --text: #1a2332;
+    --text-soft: #5a6676;
+    --text-muted: #8a94a3;
+    --accent: #2563eb;
+    --accent-soft: #dbeafe;
+    --accent-hover: #1d4ed8;
+    --warning: #d97706;
+    --warning-soft: #fef3c7;
+    --ok: #15803d;
+    --ok-soft: #dcfce7;
+    --bad: #b91c1c;
+    --bad-soft: #fee2e2;
+    --radius: 10px;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: "SF Mono", Monaco, Consolas, "Courier New", monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+  body {
+    margin: 0;
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); }
+
+  a:focus-visible, .btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .skip {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--accent);
+    color: #fff;
+    padding: 10px 16px;
+    z-index: 200;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .skip:focus { left: 8px; top: 8px; }
+
+  .wrap {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .topbar .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    min-height: 62px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--text);
+  }
+
+  .brand svg { width: 32px; height: 32px; flex: none; }
+  .brand b { display: block; font-size: 15px; letter-spacing: 0.3px; }
+  .brand small { display: block; font-size: 11px; color: var(--text-muted); }
+
+  .topnav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+
+  .topnav a {
+    padding: 7px 11px;
+    border-radius: 99px;
+    font-size: 14px;
+    color: var(--text-soft);
+    text-decoration: none;
+    transition: background 0.15s, color 0.15s;
+  }
+
+  .topnav a:hover { background: var(--surface-2); color: var(--text); }
+  .topnav a.cta { background: var(--accent); color: #fff; font-weight: 600; }
+  .topnav a.cta:hover { background: var(--accent-hover); color: #fff; }
+
+  .hero {
+    background: linear-gradient(135deg, #eff6ff 0%, #fafbfc 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 44px 0 30px;
+  }
+
+  .kicker {
+    margin: 0 0 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .hero h1 {
+    margin: 0 0 12px;
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.15;
+    letter-spacing: -0.4px;
+    max-width: 22ch;
+  }
+
+  .hero p.lead {
+    margin: 0;
+    max-width: 70ch;
+    font-size: 17px;
+    color: var(--text-soft);
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 0;
+  }
+
+  .chips li {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 5px 12px;
+    font-size: 13px;
+    color: var(--text-soft);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .chips li b { color: var(--text); }
+
+  .body { padding: 28px 0 20px; }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  .toc {
+    position: sticky;
+    top: 82px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .toc h2 {
+    font-size: 11.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin: 0 0 8px;
+  }
+
+  .toc ol { margin: 0; padding: 0; list-style: none; counter-reset: toc; }
+  .toc li { counter-increment: toc; margin: 0; }
+
+  .toc a {
+    display: block;
+    padding: 5px 0;
+    font-size: 13.5px;
+    color: var(--text-soft);
+    text-decoration: none;
+    border-bottom: 1px solid var(--surface-2);
+  }
+
+  .toc li:last-child a { border-bottom: 0; }
+
+  .toc a::before {
+    content: counter(toc) ". ";
+    color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .toc a:hover { color: var(--accent); }
+
+  main { min-width: 0; }
+
+  section { margin: 0 0 40px; scroll-margin-top: 82px; }
+
+  h2 {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin: 0 0 10px;
+    font-size: 24px;
+    letter-spacing: -0.3px;
+  }
+
+  h2 .num {
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: var(--accent-soft);
+    color: var(--accent-hover);
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  h3 { margin: 26px 0 8px; font-size: 17.5px; letter-spacing: -0.1px; }
+
+  h3.mini {
+    margin: 18px 0 6px;
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--text-muted);
+  }
+
+  p { margin: 0 0 12px; }
+  ul, ol { margin: 0 0 14px; padding-left: 22px; }
+  li { margin: 0 0 5px; }
+
+  .lead { color: var(--text-soft); font-size: 16.5px; }
+
+  code {
+    font-family: var(--mono);
+    font-size: 0.88em;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    padding: 1px 5px;
+    overflow-wrap: anywhere;
+  }
+
+  pre {
+    background: #0f172a;
+    color: #e2e8f0;
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    overflow: auto;
+    font-size: 13px;
+    line-height: 1.55;
+    margin: 0 0 16px;
+  }
+
+  pre code {
+    background: none;
+    border: 0;
+    padding: 0;
+    font-size: inherit;
+    color: inherit;
+    white-space: pre;
+  }
+
+  .scroll { overflow-x: auto; margin: 0 0 16px; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-size: 14.5px;
+  }
+
+  caption {
+    caption-side: top;
+    text-align: left;
+    color: var(--text-muted);
+    font-size: 12.5px;
+    padding: 0 0 6px;
+  }
+
+  th {
+    background: var(--surface-2);
+    color: var(--text-soft);
+    text-align: left;
+    font-size: 11.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: bottom;
+  }
+
+  td {
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--surface-2);
+    vertical-align: top;
+  }
+
+  tbody tr:last-child td { border-bottom: 0; }
+  td code { white-space: nowrap; }
+
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    margin: 0 0 18px;
+  }
+
+  .kpi {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 12px 14px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .kpi b {
+    display: block;
+    font-size: 22px;
+    line-height: 1.15;
+    color: var(--accent-hover);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .kpi span { font-size: 12.5px; color: var(--text-soft); }
+
+  .callout {
+    border: 1px solid;
+    border-radius: var(--radius);
+    padding: 13px 16px;
+    margin: 0 0 16px;
+    font-size: 15px;
+  }
+
+  .callout > b:first-child {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 12.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .callout ul, .callout ol { margin: 8px 0 0; }
+
+  .info { background: #eff6ff; border-color: #bfdbfe; color: #1e3a5f; }
+  .info > b:first-child { color: var(--accent-hover); }
+  .tip { background: var(--ok-soft); border-color: #bbf7d0; color: #14532d; }
+  .tip > b:first-child { color: var(--ok); }
+  .warn { background: var(--warning-soft); border-color: #fde68a; color: #5c3d00; }
+  .warn > b:first-child { color: var(--warning); }
+  .danger { background: var(--bad-soft); border-color: #fecaca; color: #5c1010; }
+  .danger > b:first-child { color: var(--bad); }
+
+  .grid2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 12px;
+    margin: 0 0 16px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .card h3 { margin: 0 0 6px; font-size: 15.5px; }
+  .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+
+  .tag {
+    display: inline-block;
+    padding: 1px 8px;
+    border-radius: 99px;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .tag.ok { background: var(--ok-soft); color: var(--ok); }
+  .tag.next { background: var(--accent-soft); color: var(--accent-hover); }
+  .tag.block { background: var(--bad-soft); color: var(--bad); }
+  .tag.wait { background: var(--warning-soft); color: #92400e; }
+
+  .steps { list-style: none; padding: 0; counter-reset: s; }
+
+  .steps > li {
+    position: relative;
+    padding-left: 38px;
+    margin: 0 0 14px;
+  }
+
+  .steps > li::before {
+    counter-increment: s;
+    content: counter(s);
+    position: absolute;
+    left: 0;
+    top: 1px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    display: grid;
+    place-items: center;
+  }
+
+  .steps > li > b:first-child { display: block; }
+
+  .checklist { list-style: none; padding: 0; }
+
+  .checklist li { position: relative; padding-left: 26px; margin-bottom: 7px; }
+
+  .checklist li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 14px;
+    height: 14px;
+    border: 2px solid var(--accent);
+    border-radius: 4px;
+    background: #fff;
+  }
+
+  footer.end {
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+    padding: 22px 0 30px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+
+  footer.end p { margin: 0 0 6px; }
+
+  @media (max-width: 900px) {
+    .layout { grid-template-columns: 1fr; }
+    .toc { position: static; }
+    .hero { padding-top: 32px; }
+  }
+
+  @media print {
+    .topbar, .toc, .skip { display: none; }
+    body { background: #fff; font-size: 11pt; }
+    .hero { background: #fff; border-bottom: 2px solid var(--accent); padding: 0 0 12px; }
+    .layout { display: block; }
+    section, .card, .callout, table, pre, .kpi { break-inside: avoid; }
+    pre { background: #f4f6f8; color: var(--text); border: 1px solid var(--border); }
+    a { color: var(--text); }
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect width="32" height="32" rx="8" fill="#2563eb"></rect>
+        <path d="M8 22V19M13 22V15M18 22V11M23 22V7" stroke="#fff" stroke-width="2.4" stroke-linecap="round"></path>
+      </svg>
+      <span>
+        <b>SSCE0110 · Aula Moodle</b>
+        <small>Escalabilidad · documento operativo</small>
+      </span>
+    </a>
+    <nav class="topnav" aria-label="Secciones">
+      <a href="#estado">Estado</a>
+      <a href="#entorno">Entorno</a>
+      <a href="#hallazgos">Hallazgos</a>
+      <a href="#ciclo">Ciclo</a>
+      <a href="#escalera">Escalera</a>
+      <a href="#siguiente">Siguiente</a>
+      <a class="cta" href="#comandos">Comandos</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <p class="kicker">Documento operativo · 14 de diciembre de 2026 · v1.0</p>
+    <h1>De un curso de prueba a cinco módulos publicados</h1>
+    <p class="lead">Lo que ya está hecho en el aula, lo que se midió contra el servidor real y lo que queda
+    por hacer, en orden. Cada afirmación de esta página se comprobó en el VPS el 14/12/2026; lo que
+    falta se dice tal cual, sin adornos, en el apartado 1.</p>
+    <ul class="chips">
+      <li><b>Moodle</b> 5.3.1+ · <code>2026100501.02</code> · build 20261124</li>
+      <li><b>Categoría</b> <code>SSCE0110 · 2026-2027</code> · id 2</li>
+      <li><b>Formato</b> un curso por módulo</li>
+      <li><b>Transporte</b> <code>.mbz</code> (tar.gz)</li>
+      <li><b>Publicado</b> 0 de 5 módulos</li>
+    </ul>
+  </div>
+</div>
+
+<div class="body">
+  <div class="wrap layout">
+
+    <nav class="toc" aria-label="Índice de la página">
+      <h2>Índice</h2>
+      <ol>
+        <li><a href="#estado">Qué está hecho</a></li>
+        <li><a href="#entorno">El entorno, medido</a></li>
+        <li><a href="#hallazgos">Los tres hallazgos</a></li>
+        <li><a href="#piezas">Las piezas del repositorio</a></li>
+        <li><a href="#ciclo">El ciclo completo</a></li>
+        <li><a href="#escalera">La escalera: de 1 a 5</a></li>
+        <li><a href="#siguiente">Siguientes pasos</a></li>
+        <li><a href="#comandos">Comandos</a></li>
+        <li><a href="#trampas">Trampas y riesgos</a></li>
+        <li><a href="#puertas">Puertas de fase</a></li>
+        <li><a href="#decisiones">Decisiones abiertas</a></li>
+      </ol>
+    </nav>
+
+    <main id="contenido">
+
+      <section id="estado">
+        <h2><span class="num">1</span> Qué está hecho</h2>
+        <p class="lead">La infraestructura, el formato de transporte y el método están probados de punta a
+        punta. Lo que no está hecho es lo que no se automatiza: el contenido de cada curso dentro del aula.</p>
+
+        <div class="kpis">
+          <div class="kpi"><b>1</b><span>categoría lista, con id 2</span></div>
+          <div class="kpi"><b>5</b><span>módulos por publicar</span></div>
+          <div class="kpi"><b>1</b><span>script operativo: listar, exportar, importar</span></div>
+          <div class="kpi"><b>0</b><span>cursos nuevos en producción</span></div>
+        </div>
+
+        <div class="scroll">
+          <table>
+            <caption>Hecho y verificado contra el servidor el 14/12/2026</caption>
+            <thead>
+              <tr><th>Qué</th><th>Cómo se comprobó</th><th>Estado</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Acceso al VPS y a los contenedores</td>
+                <td><code>ssh komanda</code> a <code>2.31.142.141</code>, repositorio en <code>/opt/moodle</code>;
+                  <code>docker compose ps</code> devuelve <code>db</code>, <code>web</code> y <code>cron</code> arriba</td>
+                <td><span class="tag ok">Hecho</span></td>
+              </tr>
+              <tr>
+                <td>Versión real y raíz web</td>
+                <td><code>public/version.php</code>: <code>$version = 2026100501.02</code>. El código de Moodle 5
+                  cuelga de <code>public/</code>, no de la raíz</td>
+                <td><span class="tag ok">Hecho</span></td>
+              </tr>
+              <tr>
+                <td>Script de cursos</td>
+                <td><code>curso-moodle.sh listar</code> contra el aula real; <code>exportar</code> e
+                  <code>importar</code> ejecutados sobre cursos de laboratorio</td>
+                <td><span class="tag ok">Hecho</span></td>
+              </tr>
+              <tr>
+                <td>Categoría de la edición</td>
+                <td><code>SSCE0110 · 2026-2027</code>, <code>idnumber</code> <code>SSCE0110-2026-2027</code>,
+                  visible, <strong>id 2</strong>; creada con la API porque en 5.3 no hay CLI de categorías</td>
+                <td><span class="tag ok">Hecho</span></td>
+              </tr>
+              <tr>
+                <td>Ciclo completo de laboratorio</td>
+                <td>Dos cursos de prueba (uno oculto, otro visible): crear, exportar, restaurar, inspeccionar y
+                  borrar. Al terminar solo quedaban los cursos 1 y 2 y <code>backups/cursos/</code> vacío</td>
+                <td><span class="tag ok">Hecho</span></td>
+              </tr>
+              <tr>
+                <td>Semántica de la restauración</td>
+                <td>Medida con los dos cursos: qué copia la ficha, qué pierde y cómo trata la visibilidad
+                  (apartado 3)</td>
+                <td><span class="tag ok">Hecho</span></td>
+              </tr>
+              <tr>
+                <td>Documento, script y atajos</td>
+                <td><code>docs/curso_moodle_ssce0110.md</code>, <code>deploy/moodle/scripts/curso-moodle.sh</code>
+                  y tres objetivos nuevos en <code>deploy/moodle/Makefile</code></td>
+                <td><span class="tag ok">Hecho</span></td>
+              </tr>
+              <tr>
+                <td>Verificaciones del propio material</td>
+                <td><code>bash -n</code> y <code>shellcheck</code> al script; simulación <code>DRY=1</code> de
+                  exportar e importar; comprobador de Markdown; <code>md5</code> local y servidor idénticos</td>
+                <td><span class="tag ok">Hecho</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout warn"><b>Lo que todavía no está hecho</b>
+          <ul>
+            <li>Ningún curso del SSCE0110 vive aún en el aula: no hay <code>MF1442_3</code> ni los otros cuatro.</li>
+            <li>No existe una <strong>cuenta de prueba</strong> con rol Estudiante, y sin ella no se puede verificar nada.</li>
+            <li>No hay ningún <code>.mbz</code> archivado: el de laboratorio se borró al limpiar.</li>
+            <li>La copia del sitio no está programada: la última es del 3 de diciembre, lanzada a mano, y su
+              propio registro avisa de que <code>MOODLE_OFFSITE_RSYNC</code> no está definido, así que solo
+              existe en este servidor.</li>
+            <li>El curso <code>id 2</code> del aula se llama <code>PENTEST &lt;script&gt;alert(1)&lt;/script&gt;</code>:
+              es un resto de una prueba de seguridad y conviene borrarlo antes de enseñar el aula.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="entorno">
+        <h2><span class="num">2</span> El entorno, medido</h2>
+        <p class="lead">Los números que condicionan el método. Se leyeron en el servidor, no en la
+        documentación del proveedor.</p>
+
+        <div class="scroll">
+          <table>
+            <caption>Ficha del servidor y del aula (14/12/2026)</caption>
+            <thead>
+              <tr><th>Dato</th><th>Valor</th><th>Por qué importa</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Servidor</td><td>Hetzner CAX11 · ARM64 (aarch64) · Ubuntu 26.04.1 LTS</td><td>Este proveedor no permite reducir disco al bajar de plan: el tamaño se decide al subir</td></tr>
+              <tr><td>Docker</td><td>Compose 5.7.0 · contenedores <code>db</code>, <code>web</code>, <code>cron</code></td><td>Todo se ejecuta con <code>docker compose … exec</code>; no hay puertos publicados</td></tr>
+              <tr><td>Moodle</td><td>5.3.1+ (<code>2026100501.02</code>) · PHP 8.4.28 · MariaDB 11.4.14</td><td>El CLI está en <code>admin/cli/</code>; la raíz web es <code>public/</code></td></tr>
+              <tr><td>Memoria</td><td>3,7 GiB en total · <code>memory_limit</code> 384 MB</td><td>Una restauración que muere por memoria se arregla subiendo el límite, no el servidor</td></tr>
+              <tr><td>Disco</td><td>38 GB útiles (40 GB del plan) · 16 GB ocupados</td><td>Sin vídeo propio en <code>moodledata</code>: los screencasts se enlazan por URL</td></tr>
+              <tr><td>Subida web</td><td><code>upload_max_filesize</code> y <code>post_max_size</code> 2 GB</td><td>Un <code>.mbz</code> mayor solo entra por CLI, que no pasa por la subida de PHP</td></tr>
+              <tr><td>Tiempo máximo</td><td>300 s por petición</td><td>Corta la restauración hecha por la web; por CLI el límite práctico es la memoria</td></tr>
+              <tr><td>Copias del sitio</td><td><code>/var/backups/moodle</code>, modo <code>700</code>; la última copia es del 03/12 y se lanzó a mano</td><td>No hay cron ni temporizador: hoy el aula no tiene copia automática. Y no sustituye al <code>.mbz</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout info"><b>La regla que se repite</b>
+          Todo lo que se hace por la interfaz choca con los 2 GB y los 300 s; todo lo que se hace por CLI
+          choca con los 384 MB. Por eso el ciclo de trabajo va por CLI y la interfaz se reserva para la
+          ficha del curso y para mirar.
+        </div>
+
+      </section>
+
+      <section id="hallazgos">
+        <h2><span class="num">3</span> Los tres hallazgos que cambian el método</h2>
+        <p class="lead">Ninguno se deduce leyendo la documentación de Moodle: los tres aparecieron al ejecutar
+        el ciclo en el servidor y contradicen lo que se suele dar por supuesto.</p>
+
+        <div class="grid2">
+          <div class="card">
+            <h3>1 · El <code>.mbz</code> no es un ZIP</h3>
+            <p>Moodle empaqueta con <code>tar</code> y comprime con gzip salvo que <code>$CFG-&gt;usezipbackups</code>
+            esté activo. En esta instalación no lo está: los ficheros empiezan por los bytes <code>1f 8b</code>,
+            no por <code>PK</code>.</p>
+            <p>La comprobación del script acepta los dos formatos: mira el <em>magic number</em> con <code>od</code>
+            y valida el contenido con <code>tar -tzf</code> o <code>unzip -l</code>. Cualquier utilidad que
+            exija ZIP rechazará un backup válido.</p>
+          </div>
+          <div class="card">
+            <h3>2 · La restauración copia la ficha</h3>
+            <p>El curso nuevo no se llama «Restaurando curso…»: hereda nombre completo con el sufijo
+            «copia 1», nombre corto con <code>_1</code>, fechas, formato, número de secciones y
+            <strong>la visibilidad del original</strong>.</p>
+            <p>Dos consecuencias: si exportas desde un curso oculto, las copias nacen ocultas; y el
+            <code>idnumber</code> se pierde, porque Moodle lo vacía para no duplicar identificadores.</p>
+          </div>
+          <div class="card">
+            <h3>3 · La categoría no tiene CLI</h3>
+            <p>En 5.3 no hay comando para crear categorías. Se hace en <em>Gestionar cursos y categorías</em>
+            o con un script de un solo uso que llama a <code>core_course_category::create()</code>.</p>
+            <p>Lo que sí hace falta es el <strong>id</strong>: es el número de <code>--categoryid</code> al
+            restaurar. Aquí ya está creada y vale <strong>2</strong>.</p>
+          </div>
+        </div>
+
+        <h3>Qué se lleva la copia y qué deja atrás</h3>
+        <div class="scroll">
+          <table>
+            <caption>Medido con dos cursos de laboratorio, uno oculto y otro visible</caption>
+            <thead>
+              <tr><th>Se copia</th><th>No se copia</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Secciones, actividades, recursos y sus archivos</td>
+                <td>Matrículas, métodos de matriculación y bloques del curso</td>
+              </tr>
+              <tr>
+                <td>Nombre completo con «copia 1», nombre corto con <code>_1</code>, fechas, formato y número de secciones</td>
+                <td><code>idnumber</code>: la copia lo deja vacío</td>
+              </tr>
+              <tr>
+                <td>La visibilidad del original: curso oculto, copia oculta</td>
+                <td>Roles de administración y ajustes del sitio</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout danger"><b>Trampa que cuesta un curso entero</b>
+          <strong>Restaurar sobre un curso existente no reemplaza: añade.</strong>
+          <code>restore_backup.php --courseid=N</code> usa <code>TARGET_EXISTING_ADDING</code> y duplica
+          secciones y actividades; el CLI no tiene modo «reemplazar». Para cambiar un PDF se reemplaza el
+          archivo dentro del recurso, que conserva su identificador, su URL y la finalización del alumnado.
+        </div>
+
+      </section>
+
+      <section id="piezas">
+        <h2><span class="num">4</span> Las piezas del repositorio</h2>
+        <p class="lead">Cada pieza tiene un dueño claro: el documento explica, el script ejecuta, el
+        <code>Makefile</code> recuerda y el <code>.gitignore</code> impide publicar lo que no debe.</p>
+
+        <div class="scroll">
+          <table>
+            <caption>Dónde vive cada cosa y para qué se usa</caption>
+            <thead>
+              <tr><th>Pieza</th><th>Qué hace</th><th>Cuándo se toca</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="docs/curso_moodle_ssce0110.md"><code>docs/curso_moodle_ssce0110.md</code></a></td>
+                <td>El método completo: nombres, secciones, ciclo del <code>.mbz</code>, publicación, límites y problemas típicos</td>
+                <td>Cuando cambie el método, no cuando cambie una duda puntual</td>
+              </tr>
+              <tr>
+                <td><a href="deploy/moodle/scripts/curso-moodle.sh"><code>deploy/moodle/scripts/curso-moodle.sh</code></a></td>
+                <td><code>listar</code>, <code>exportar</code> e <code>importar</code>: crea el directorio dentro del contenedor, ejecuta el CLI de Moodle, valida el paquete y lo trae o lo lleva</td>
+                <td>Al añadir un subcomando o al cambiar la verificación</td>
+              </tr>
+              <tr>
+                <td><a href="deploy/moodle/Makefile"><code>deploy/moodle/Makefile</code></a></td>
+                <td>Atajos <code>cursos-listar</code>, <code>cursos-exportar</code> y <code>cursos-importar</code> con sus variables</td>
+                <td>Cuando se repita un comando tres veces</td>
+              </tr>
+              <tr>
+                <td><a href="deploy/moodle/README.md"><code>deploy/moodle/README.md</code></a></td>
+                <td>Cómo está desplegado el aula, rutas, copias y operación diaria</td>
+                <td>Al cambiar el despliegue o las rutas</td>
+              </tr>
+              <tr>
+                <td><a href=".gitignore"><code>.gitignore</code></a></td>
+                <td>Deja fuera <code>deploy/moodle/backups/</code>: dentro van los <code>.mbz</code>, con material del curso y posibles datos de personas</td>
+                <td>Nunca, salvo que aparezca una ruta nueva de copias</td>
+              </tr>
+              <tr>
+                <td><a href="cspell.config.yaml"><code>cspell.config.yaml</code></a></td>
+                <td>Diccionario del proyecto: <code>mbz</code>, <code>idnumber</code>, <code>shortname</code>, <code>moodledata</code>, <code>usezipbackups</code>…</td>
+                <td>Al estrenar un término del dominio</td>
+              </tr>
+              <tr>
+                <td><a href="guia_moodle.html"><code>guia_moodle.html</code></a></td>
+                <td>Guía local del aula: qué hay montado, acceso, operación y problemas típicos</td>
+                <td>Cuando cambie la infraestructura</td>
+              </tr>
+              <tr>
+                <td><a href="DEPLOY.md"><code>DEPLOY.md</code></a></td>
+                <td>Despliegue del repositorio en el servidor</td>
+                <td>Al tocar infraestructura</td>
+              </tr>
+              <tr>
+                <td><a href="ESCALABILIDAD.md"><code>ESCALABILIDAD.md</code></a></td>
+                <td>El marco de negocio: qué se escala, con qué margen y con qué límites legales</td>
+                <td>Cuando cambie la norma o el modelo comercial, no este plan</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout tip"><b>Por qué el <code>.mbz</code> no se versiona</b>
+          Un backup de curso pesa megas, lleva material que puede no ser propio y —si se exportó con
+          usuarios— datos personales. Se archiva fuera del repositorio y se guarda el nombre en la
+          documentación, no el fichero.
+        </div>
+
+      </section>
+
+      <section id="ciclo">
+        <h2><span class="num">5</span> El ciclo completo</h2>
+        <p class="lead">Seis pasos, siempre en el mismo orden. El paso caro es el primero; los otros cinco son
+        mecánicos y se repiten una vez por módulo.</p>
+
+<pre><code>autoría oculta  →  exportar .mbz  →  archivar fuera del repo
+                        │
+                        ▼
+      restaurar en la categoría 2  →  ajustar ficha  →  publicar  →  verificar</code></pre>
+
+        <ol class="steps">
+          <li><b>Autoría, en la interfaz y oculto</b>
+            Un curso completo: formato Temas, cuatro a seis secciones (las unidades, «Evaluación» y
+            «Recursos»), cada PDF como <em>Archivo</em>, cada HTML con su CSS como <em>Carpeta</em> con
+            <em>Forzar descarga</em>, el cuestionario y las tareas con sus fechas. Es la parte que no se
+            automatiza: decide secciones, tipos de actividad y finalización, y eso es criterio docente.</li>
+
+          <li><b>Exportar</b>
+<pre><code>cd /opt/moodle/deploy/moodle
+bash scripts/curso-moodle.sh exportar --curso=MF1442_3</code></pre>
+            El nombre del fichero lo pone Moodle y no se puede componer a mano: en un sitio en español sale
+            <code>copia_de_seguridad-moodle2-course-3-MF1442_3-20261214-1013.mbz</code>. El script recoge el
+            último que aparece en destino en lugar de adivinarlo.</li>
+
+          <li><b>Restaurar en la categoría</b>
+<pre><code>bash scripts/curso-moodle.sh importar --archivo=backups/cursos/MF1442_3.mbz --categoria=2</code></pre>
+            La salida termina con el identificador del curso creado: <code>== ID del curso restaurado: 4 ==</code>.
+            Purgar cachés va incluido.</li>
+
+          <li><b>Ajustar la ficha</b>
+            Curso → <em>Ajustes</em>, en este orden: nombre completo, nombre corto, <code>idnumber</code>,
+            fechas de la ventana CEFI y visibilidad.</li>
+
+          <li><b>Publicar</b>
+            Auto-matriculación (rol Estudiante, clave opcional, fechas del módulo) → visibilidad del curso
+            <em>Mostrar</em> → categoría visible → botón de invitado desactivado en el sitio
+            (<code>guestloginbutton</code> a 0).</li>
+
+          <li><b>Verificar con una cuenta de alumnado</b>
+            Nunca con <code>admin</code>: ve los cursos ocultos y se salta las restricciones de acceso. La
+            lista de comprobación está al final de este apartado.</li>
+        </ol>
+
+        <h3>Lo que hay que retocar en cada copia</h3>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr><th>Campo</th><th>Qué deja la restauración</th><th>Qué hay que poner</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Nombre completo</td><td><code>MF1442_3 · …</code> acabado en «copia 1»</td><td><code>MF1442_3 · Programación didáctica de acciones formativas</code></td></tr>
+              <tr><td>Nombre corto</td><td><code>MF1442_3_1</code></td><td><code>MF1442_3</code>; en la edición 2027-2028, un nombre nuevo porque es único en todo el sitio</td></tr>
+              <tr><td><code>idnumber</code></td><td>Vacío</td><td><code>SSCE0110-MF1442_3</code></td></tr>
+              <tr><td>Fechas</td><td>Las del original</td><td>Las de la ventana CEFI del módulo</td></tr>
+              <tr><td>Visibilidad</td><td>La del original</td><td>Oculto hasta terminar la publicación</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Comprobación final, con la cuenta de prueba</h3>
+        <ul class="checklist">
+          <li>El curso aparece en «Mis cursos» y en la portada.</li>
+          <li>Cada PDF se descarga y se abre.</li>
+          <li>Cada carpeta baja el ZIP completo y el HTML conserva sus estilos.</li>
+          <li>El cuestionario corrige y guarda la nota.</li>
+          <li>La tarea acepta una entrega y la finalización la refleja.</li>
+          <li>Un curso oculto no aparece con la cuenta de alumnado.</li>
+        </ul>
+
+      </section>
+
+      <section id="escalera">
+        <h2><span class="num">6</span> La escalera: de 1 a 5</h2>
+        <p class="lead">El método no cambia al pasar de un módulo a cinco; lo único que cambia es cuánto
+        material hay que meter dentro. Y ahí no todos los módulos están igual.</p>
+
+        <div class="scroll">
+          <table>
+            <caption>Los cinco módulos: material disponible, estado y siguiente acción</caption>
+            <thead>
+              <tr><th>Módulo</th><th>Horas</th><th>Ventana CEFI</th><th>Material en el repositorio</th><th>Estado</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="modulo_MF1442_3.html"><code>MF1442_3</code></a></td>
+                <td>60</td>
+                <td>24/11 → 04/12/2026</td>
+                <td>Completo: teoría de las cuatro unidades, fichas, plantillas de programación, resumen y banco de preguntas</td>
+                <td><span class="tag next">Listo para autoría</span></td>
+              </tr>
+              <tr>
+                <td><a href="modulo_MF1443_3.html"><code>MF1443_3</code></a></td>
+                <td>90</td>
+                <td>09/12 → 23/12/2026</td>
+                <td>Parcial: teoría de las dos unidades, el epígrafe 1.2.2 ampliado y su presentación</td>
+                <td><span class="tag wait">Falta material</span></td>
+              </tr>
+              <tr>
+                <td><a href="modulo_MF1444_3.html"><code>MF1444_3</code></a></td>
+                <td>100</td>
+                <td>28/12/2026 → 22/01/2027</td>
+                <td>Solo la ficha del módulo</td>
+                <td><span class="tag block">Estructura mínima</span></td>
+              </tr>
+              <tr>
+                <td><a href="modulo_MF1445_3.html"><code>MF1445_3</code></a></td>
+                <td>60</td>
+                <td>25/01 → 04/02/2027</td>
+                <td>Solo la ficha del módulo</td>
+                <td><span class="tag block">Estructura mínima</span></td>
+              </tr>
+              <tr>
+                <td><a href="modulo_MF1446_3.html"><code>MF1446_3</code></a></td>
+                <td>30</td>
+                <td>12/02 → 18/02/2027</td>
+                <td>Solo la ficha del módulo</td>
+                <td><span class="tag block">Estructura mínima</span></td>
+              </tr>
+              <tr>
+                <td><a href="modulo_MP0353.html">PRL y <code>MP0353</code></a></td>
+                <td>— · 40</td>
+                <td>05/02 → 11/02 · 25/02 → 12/03/2027</td>
+                <td>Nada propio: PRL es del centro y las prácticas no tienen material de aula</td>
+                <td><span class="tag wait">Fuera de la tanda</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout warn"><b>El calendario no espera al aula</b>
+          La ventana de <code>MF1442_3</code> cerró el 04/12 y la de <code>MF1443_3</code> está en curso.
+          Publicar un curso con fechas ya pasadas no rompe nada técnico, pero sí la experiencia: el
+          alumnado ve un curso «cerrado» el primer día. Hay que decidir si el aula se publica como
+          <strong>repositorio de material por módulo</strong> (fechas amplias, sin caducidad) o como
+          <strong>curso en vivo</strong> atado al cronograma. Es la decisión D3 del apartado 11.
+        </div>
+
+        <div class="callout info"><b>Dónde está el ahorro real</b>
+          La autoría de <code>MF1442_3</code> no se repite: se hace una vez, se exporta una vez y se
+          restaura cinco veces. Lo que se repite por módulo es solo el contenido. La estructura —secciones,
+          tipos de recurso, ajustes del cuestionario y de las tareas— viaja dentro del <code>.mbz</code> y
+          sale gratis en cada restauración.
+        </div>
+
+      </section>
+
+      <section id="siguiente">
+        <h2><span class="num">7</span> Siguientes pasos</h2>
+        <p class="lead">En orden de dependencia: lo que bloquea va primero. Cada paso lleva su criterio de
+        aceptación, para que «hecho» no sea una opinión.</p>
+
+        <ol class="steps">
+          <li><b>Limpiar el aula <span class="tag block">Bloqueante</span></b>
+            Confirmar que el curso <code>id 2</code> (<code>PENTEST &lt;script&gt;alert(1)&lt;/script&gt;</code>)
+            es resto de una prueba de seguridad y borrarlo, junto con las categorías vacías que hayan
+            quedado. No se borra por intuición: se comprueba el nombre, el contenido y la fecha.
+            <br><em>Criterio:</em> en <em>Gestionar cursos y categorías</em> solo quedan el curso del aula
+            virtual, dentro de su categoría, y la categoría <code>SSCE0110 · 2026-2027</code> vacía.
+          </li>
+
+          <li><b>Crear la cuenta de prueba <span class="tag block">Bloqueante</span></b>
+            Un usuario con rol <strong>Estudiante</strong> matriculado en el curso de prueba, y una cuenta
+            de docente con rol <em>Manager</em> o <em>Teacher</em> para el día a día. <code>admin</code> deja
+            de usarse para comprobar.
+            <br><em>Criterio:</em> la cuenta de alumnado entra, ve la portada y no ve ningún curso oculto.
+          </li>
+
+          <li><b>Programar la copia y sacarla del servidor <span class="tag block">Bloqueante</span></b>
+            Tarea diaria para <code>/var/backups/moodle</code> y un destino externo para
+            <code>MOODLE_OFFSITE_RSYNC</code>. Mientras no exista, cualquier fallo del servidor borra el aula
+            sin vuelta atrás.
+            <br><em>Criterio:</em> dos noches seguidas con «BD OK» y «moodledata OK» en
+            <code>backup.log</code>, y una copia que no esté en el mismo servidor.
+          </li>
+
+          <li><b>Autorar <code>MF1442_3</code> oculto <span class="tag next">Siguiente</span></b>
+            Cuatro unidades + «Evaluación» + «Recursos». Cuestionario de 40 preguntas (las de
+            <code>modulo_MF1442_3.html</code>, apartado 4.3) y dos tareas: programación didáctica y matriz de
+            alineación. PDF como <em>Archivo</em>; HTML con CSS como <em>Carpeta</em> con descarga forzada.
+            <br><em>Criterio:</em> la cuenta de prueba recorre el módulo entero, descarga los PDF, abre las
+            carpetas con estilos y entrega las dos tareas.
+          </li>
+
+          <li><b>Exportar y archivar el <code>.mbz</code> <span class="tag next">Siguiente</span></b>
+            <code>bash scripts/curso-moodle.sh exportar --curso=MF1442_3</code>. Copia de seguridad fuera del
+            repositorio, con el nombre que puso Moodle.
+            <br><em>Criterio:</em> un fichero validado (tar.gz con <code>moodle_backup.xml</code>) guardado en
+            dos sitios; ninguno de los dos versionado.
+          </li>
+
+          <li><b>Restaurar como curso definitivo</b>
+            <code>importar --categoria=2</code> sobre la categoría de la edición, no sobre un curso existente.
+            <br><em>Criterio:</em> el CLI imprime el id del curso y el curso aparece dentro de la categoría,
+            con sus secciones y sin matrículas.
+          </li>
+
+          <li><b>Ajustar la ficha</b>
+            Nombre completo, nombre corto, <code>idnumber</code>, fechas y visibilidad, en ese orden.
+            <br><em>Criterio:</em> los cinco campos coinciden con la tabla de <code>docs/curso_moodle_ssce0110.md</code>
+            y el curso sigue oculto.
+          </li>
+
+          <li><b>Publicar y verificar</b>
+            Auto-matriculación, curso visible, categoría visible, invitados fuera, y la lista de comprobación
+            del apartado 5 con la cuenta de alumnado.
+            <br><em>Criterio:</em> todas las casillas marcadas por una persona que no sea administradora.
+          </li>
+
+          <li><b>Repetir con los otros cuatro módulos</b>
+            Primero <code>MF1443_3</code>, que ya tiene dos unidades escritas; después <code>MF1444_3</code>,
+            <code>MF1445_3</code> y <code>MF1446_3</code> con la estructura mínima (ficha, tarea y carpeta de
+            recursos) hasta que exista material.
+            <br><em>Criterio:</em> cinco cursos en la categoría, cada uno con su <code>idnumber</code> y su
+            ventana de fechas.
+          </li>
+
+          <li><b>Versionar lo que está sin commitear</b>
+            El documento, el script, el <code>Makefile</code>, el README del despliegue, el diccionario y esta
+            página se versionan juntos. El material de los módulos (fichas, PDF, autoevaluación) y
+            <code>ESCALABILIDAD.md</code> siguen fuera del historial.
+            <br><em>Criterio:</em> <code>git status</code> sin cambios en esos seis ficheros y el repositorio
+            del servidor con los mismos <code>md5</code> que el local.
+          </li>
+
+          <li><b>Decidir lo que queda fuera</b>
+            PRL y <code>MP0353</code> (curso propio o sección transversal), la clave de matriculación y quién
+            publica. Son las decisiones D1, D2 y D4 del apartado 11.
+            <br><em>Criterio:</em> la decisión escrita en <code>docs/curso_moodle_ssce0110.md</code> antes de
+            crear el sexto curso.
+          </li>
+        </ol>
+
+      </section>
+
+      <section id="comandos">
+        <h2><span class="num">8</span> Comandos</h2>
+        <p class="lead">Todo se ejecuta desde <code>/opt/moodle/deploy/moodle</code>, en el servidor. Los
+        atajos con <code>make</code> son para el equipo local, que sí lo tiene instalado; en el VPS no lo
+        está y por eso el script se invoca con <code>bash</code>.</p>
+
+        <h3 class="mini">Entrar y mirar</h3>
+<pre><code>ssh komanda
+cd /opt/moodle/deploy/moodle
+
+docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod ps
+bash scripts/curso-moodle.sh listar</code></pre>
+
+        <h3 class="mini">Exportar un curso</h3>
+<pre><code>bash scripts/curso-moodle.sh exportar --curso=MF1442_3
+# opcional: cambiar el destino
+bash scripts/curso-moodle.sh exportar --curso=MF1442_3 --salida=/ruta/destino</code></pre>
+
+        <h3 class="mini">Restaurar en la categoría de la edición</h3>
+<pre><code>bash scripts/curso-moodle.sh importar \
+  --archivo=backups/cursos/MF1442_3.mbz \
+  --categoria=2</code></pre>
+
+        <h3 class="mini">Equivalente sin el script (una sola vez, para entenderlo)</h3>
+<pre><code>C="docker compose -f infra/docker-compose.prod.yml --env-file infra/.env.prod"
+$C exec -T -u 33:33 web mkdir -p /var/www/moodledata/tmp/cursos
+$C cp web:/var/www/moodledata/tmp/cursos/NOMBRE.mbz ./MF1442_3.mbz
+$C exec -T -u 33:33 web php admin/cli/restore_backup.php \
+  --file=/tmp/curso.mbz --categoryid=2
+$C exec -T -u 33:33 web php admin/cli/purge_caches.php</code></pre>
+
+        <h3 class="mini">Comprobar que el paquete es válido</h3>
+<pre><code>od -An -tx1 -N2 MF1442_3.mbz          # 1f 8b = tar.gz · 50 4b = zip
+tar -tzf MF1442_3.mbz | head           # debe listar moodle_backup.xml</code></pre>
+
+        <h3 class="mini">Atajos del equipo local</h3>
+<pre><code>make cursos-listar
+make cursos-exportar CURSO=MF1442_3
+make cursos-importar ARCHIVO=backups/cursos/MF1442_3.mbz CATEGORIA=2</code></pre>
+
+        <div class="callout warn"><b>Cuidado con el número 2</b>
+          En este aula el <strong>2</strong> es la categoría <em>y</em> el curso de prueba. En
+          <code>--categoria=2</code> el número es la categoría; <code>--courseid=2</code> sería el curso. Se
+          parecen demasiado, así que el script exige el nombre completo del parámetro y no acepta posicionales.
+        </div>
+
+      </section>
+
+      <section id="trampas">
+        <h2><span class="num">9</span> Trampas y riesgos</h2>
+        <p class="lead">Las filas de la tabla se resuelven con un comando si se conocen; los riesgos de
+        abajo no se resuelven con un comando.</p>
+
+        <div class="scroll">
+          <table>
+            <caption>Síntomas que ya han aparecido en este aula</caption>
+            <thead>
+              <tr><th>Qué se ve</th><th>Por qué pasa</th><th>Qué se hace</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>«Destination directory does not exists or not writable»</td><td>El directorio no existe dentro del contenedor o no es del uid 33</td><td><code>mkdir -p</code> y <code>chown 33:33</code>; lo hace el script</td></tr>
+              <tr><td>La copia se llama «… copia 1» y nace visible</td><td>La restauración hereda la ficha del original, visibilidad incluida</td><td>Renombrar en Ajustes y exportar siempre desde un curso oculto</td></tr>
+              <tr><td>El <code>idnumber</code> desaparece</td><td>Moodle lo vacía al crear el curso para no duplicar identificadores</td><td>Volver a escribirlo en Ajustes</td></tr>
+              <tr><td>Restaura pero el alumnado no lo ve</td><td>Curso oculto, sin método de matriculación o categoría oculta</td><td>Los pasos del apartado 5, en orden</td></tr>
+              <tr><td>Actividades duplicadas</td><td><code>TARGET_EXISTING_ADDING</code> sobre un curso con contenido</td><td>Reemplazar el archivo dentro del recurso, no restaurar encima</td></tr>
+              <tr><td>La carpeta abre el HTML sin estilos</td><td>Se subió como <em>Archivo</em> o se abrió desde el aula</td><td>Subirlo en <em>Carpeta</em> y activar <em>Forzar descarga</em></td></tr>
+              <tr><td>«Maximum execution time exceeded» al restaurar</td><td>Se hizo por la web, no por CLI</td><td>Repetir con <code>restore_backup.php</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Riesgos que no arregla un comando</h3>
+        <div class="grid2">
+          <div class="card">
+            <h3>El <code>.mbz</code> caduca</h3>
+            <p>Es una foto, no un enlace: un curso restaurado no se entera de que has vuelto a exportar el
+            original. Si se edita el curso publicado, el <code>.mbz</code> deja de representarlo. Hay que
+            decidir cuál manda y anotarlo.</p>
+          </div>
+          <div class="card">
+            <h3>El aula sin copia</h3>
+            <p>La carpeta de copias existe y el script funciona, pero nada lo lanza: no hay cron ni
+            temporizador, y el registro del 3 de diciembre termina avisando de que la copia no sale del
+            servidor. Es el riesgo mayor de todos porque no se ve.</p>
+          </div>
+          <div class="card">
+            <h3>Datos de personas dentro</h3>
+            <p>Un backup exportado con usuarios lleva nombres, correos y actividad. Se exporta sin usuarios y
+            se guarda fuera del repositorio, que es público.</p>
+          </div>
+          <div class="card">
+            <h3>Material que no es propio</h3>
+            <p>Las diapositivas del centro, el manual comercial y las fotos de clase no se suben al aula: un
+            <code>.mbz</code> los propaga sin dejar rastro en <code>git</code>. La frontera ya está escrita
+            en <code>.gitignore</code>.</p>
+          </div>
+          <div class="card">
+            <h3>La segunda edición choca</h3>
+            <p>El nombre corto es único en todo el sitio: en 2027-2028 el <code>.mbz</code> se restaura igual,
+            pero hay que renombrar (<code>MF1442_3-2728</code>) antes de publicar.</p>
+          </div>
+        </div>
+
+        <div class="callout danger"><b>Lo que no se publica</b>
+          Nada con datos de alumnado, nada del centro y nada de editorial. Y el curso no se publica
+          «a medias»: si falta material, se publica la estructura con las secciones vacías y el curso oculto.
+        </div>
+
+      </section>
+
+      <section id="puertas">
+        <h2><span class="num">10</span> Puertas de fase</h2>
+        <p class="lead">No se pasa a la siguiente por entusiasmo: se pasa por número. Si una puerta no se abre,
+        se corrige lo anterior antes de añadir cursos.</p>
+
+        <div class="scroll">
+          <table>
+            <caption>Condiciones verificables antes de escalar la publicación</caption>
+            <thead>
+              <tr><th>Puerta</th><th>Métrica</th><th>Umbral</th><th>Si no se alcanza</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>P0</strong> · Copia viva</td>
+                <td>Copia del sitio de las últimas 24 h · <code>.mbz</code> del módulo archivado fuera del servidor</td>
+                <td><strong>2 de 2</strong></td>
+                <td>No se toca nada más: sin copia, un error de publicación no se deshace</td>
+              </tr>
+              <tr>
+                <td><strong>P1</strong> · Aula limpia</td>
+                <td>Cursos y categorías que no son del SSCE0110</td>
+                <td><strong>0</strong> restos de pruebas</td>
+                <td>No se autoriza ningún curso: los restos confunden al alumnado y a quien administra</td>
+              </tr>
+              <tr>
+                <td><strong>P2</strong> · Un curso completo</td>
+                <td>Casillas de la comprobación final, con cuenta de alumnado</td>
+                <td><strong>6 de 6</strong></td>
+                <td>El problema es el contenido, no la infraestructura: no se replica a los demás</td>
+              </tr>
+              <tr>
+                <td><strong>P3</strong> · Ciclo reproducible</td>
+                <td>Exportar, restaurar y comparar con el original</td>
+                <td>Misma estructura y ficha, <strong>0 duplicados</strong></td>
+                <td>Revisar el script antes de tocar un curso real</td>
+              </tr>
+              <tr>
+                <td><strong>P4</strong> · Los cinco módulos</td>
+                <td>Cursos visibles en la categoría, con <code>idnumber</code> y fechas</td>
+                <td><strong>5 de 5</strong></td>
+                <td>Falta contenido: publicar estructura oculta y ampliar plazo, no inventar secciones</td>
+              </tr>
+              <tr>
+                <td><strong>P5</strong> · Segunda edición</td>
+                <td>Restauración en 2027-2028 sin colisión de nombre corto</td>
+                <td><strong>1</strong> restauración limpia</td>
+                <td>Renombrar antes de publicar; dos cursos con el mismo nombre corto rompen la matriculación</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="decisiones">
+        <h2><span class="num">11</span> Decisiones abiertas</h2>
+        <p class="lead">Ninguna bloquea el trabajo técnico de esta semana; todas bloquean la primera
+        publicación real. Se escriben aquí para no decidirlas por inercia.</p>
+
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr><th>#</th><th>Decisión</th><th>Opciones</th><th>Recomendación</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>D1</strong></td>
+                <td>PRL y <code>MP0353</code></td>
+                <td>Curso propio en la categoría · secciones dentro de un curso transversal · quedarse fuera</td>
+                <td>Fuera de la primera tanda: no hay material propio. Revisar cuando exista</td>
+              </tr>
+              <tr>
+                <td><strong>D2</strong></td>
+                <td>Clave de matriculación</td>
+                <td>Con clave por curso · sin clave, matriculación manual</td>
+                <td>Clave si el aula es solo para el grupo de CEFI; sin clave si se matricula a mano</td>
+              </tr>
+              <tr>
+                <td><strong>D3</strong></td>
+                <td>Fechas del curso</td>
+                <td>Repositorio de material (fechas amplias) · curso en vivo (ventana CEFI)</td>
+                <td>Repositorio: el cronograma ya va por delante y las fechas pasadas no aportan nada</td>
+              </tr>
+              <tr>
+                <td><strong>D4</strong></td>
+                <td>Quién publica</td>
+                <td>Administración o <em>Manager</em> · cualquier <em>Teacher</em></td>
+                <td>Publicar y matricular en <em>Manager</em>; el profesorado edita contenido, no abre cursos</td>
+              </tr>
+              <tr>
+                <td><strong>D5</strong></td>
+                <td>Retención de los <code>.mbz</code></td>
+                <td>Solo en el equipo local · también en <code>/var/backups/moodle</code></td>
+                <td>Dos copias, una fuera del servidor; conservar solo la última de cada módulo y edición</td>
+              </tr>
+              <tr>
+                <td><strong>D6</strong></td>
+                <td>Módulo sin material</td>
+                <td>Crear la estructura oculta · no crear nada hasta tener contenido</td>
+                <td>Estructura oculta: el alumnado no ve nada y tú no improvisas secciones a mitad de módulo</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout tip"><b>Lo que ya no es una decisión</b>
+          Un curso por módulo, el transporte en <code>.mbz</code>, la categoría <code>SSCE0110 · 2026-2027</code>,
+          el formato Temas, la auto-matriculación y el cierre del acceso de invitados están decididos y
+          probados. Este documento no los vuelve a discutir.
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<footer class="end">
+  <div class="wrap">
+    <p><strong>Documento vivo.</strong> Se actualiza cuando cambia el servidor o el estado de los cursos; la
+    fecha de la portada es la de la última verificación.</p>
+    <p>Fuentes de esta página: <a href="docs/curso_moodle_ssce0110.md">el método</a> ·
+    <a href="deploy/moodle/scripts/curso-moodle.sh">el script</a> ·
+    <a href="deploy/moodle/README.md">el despliegue</a> ·
+    <a href="guia_moodle.html">la guía del aula</a> ·
+    <a href="ESCALABILIDAD.md">el marco de escalabilidad</a>.</p>
+    <p>Aj Fonts · Andalucía · 14/12/2026 · HTML estático, sin dependencias, sin red y sin JavaScript.</p>
+  </div>
+</footer>
+
+</body>
+</html>
+

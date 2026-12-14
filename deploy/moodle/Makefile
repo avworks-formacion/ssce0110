@@ -5,7 +5,7 @@ ENV     := infra/.env.prod
 COMPOSE := docker compose -f infra/docker-compose.prod.yml --env-file $(ENV)
 SHELL   := /bin/bash
 
-.PHONY: help preflight provision install up down restart pull php ps logs backup backup-instalar upgrade shell digest
+.PHONY: help preflight provision install up down restart pull php ps logs backup backup-instalar upgrade shell digest cursos-listar cursos-exportar cursos-importar
 
 help:
 	@echo "make preflight        diagnóstico de solo lectura (red, RAM, swap, puertos)"
@@ -19,6 +19,9 @@ help:
 	@echo "make upgrade          backup + mantenimiento + código + upgrade + cachés"
 	@echo "make shell            consola dentro del contenedor web"
 	@echo "make digest           digest de la imagen, para fijarla y poder volver atrás"
+	@echo "make cursos-listar    cursos con id, categoría y visibilidad"
+	@echo "make cursos-exportar  CURSO=MF1442_3 · genera el .mbz en backups/cursos"
+	@echo "make cursos-importar  ARCHIVO=… CATEGORIA=2 · restaura como curso nuevo"
 
 preflight:
 	bash preflight.sh
@@ -68,6 +71,19 @@ upgrade:
 
 shell:
 	$(COMPOSE) exec web bash
+
+# Un curso por módulo: ver docs/curso_moodle_ssce0110.md
+cursos-listar:
+	bash scripts/curso-moodle.sh listar
+
+cursos-exportar:
+	@if [ -z "$(CURSO)" ]; then echo "Uso: make cursos-exportar CURSO=MF1442_3 [SALIDA=/tmp]"; exit 1; fi
+	bash scripts/curso-moodle.sh exportar --curso=$(CURSO) $(if $(SALIDA),--salida=$(SALIDA),)
+
+cursos-importar:
+	@if [ -z "$(ARCHIVO)" ] || [ -z "$(CATEGORIA)" ]; then \
+	  echo "Uso: make cursos-importar ARCHIVO=backups/cursos/x.mbz CATEGORIA=2"; exit 1; fi
+	bash scripts/curso-moodle.sh importar --archivo=$(ARCHIVO) --categoria=$(CATEGORIA)
 
 digest:
 	@$(COMPOSE) images --format '{{.Repository}}:{{.Tag}} {{.ID}}' | head -5

@@ -88,7 +88,8 @@ deploy/moodle/
     ├── install-moodle.sh        instalación por CLI (idempotente)
     ├── backup-moodle.sh         dump + moodledata con verificación
     ├── install-backup-cron.sh   deja el backup en /usr/local/sbin + cron.d
-    └── upgrade-moodle.sh        mantenimiento + upgrade + cachés en una pasada
+    ├── upgrade-moodle.sh        mantenimiento + upgrade + cachés en una pasada
+    └── curso-moodle.sh          cursos como .mbz: listar, exportar y restaurar
 ```
 
 El código de Moodle **no** se versiona aquí: `provision` lo clona en `src/moodle/`
@@ -323,6 +324,30 @@ docker run --rm -v moodle_moodledata:/data -v /var/backups/moodle:/backup alpine
   sh -c 'rm -rf /data/* && tar xzf /backup/moodle-data-XXXX.tar.gz -C /data && chown -R 33:33 /data'
 $C up -d && $C exec -T -u 33:33 web php admin/cli/purge_caches.php
 ```
+
+### Curso a curso: `.mbz`
+
+El backup de arriba salva el sitio entero. Para mover **un curso** (plantilla, duplicado entre
+ediciones, traslado a otra aula) el formato es `.mbz`, y para eso está `scripts/curso-moodle.sh`:
+
+```bash
+bash scripts/curso-moodle.sh listar                                        # id, categoría, visibilidad
+bash scripts/curso-moodle.sh exportar --curso=MF1442_3                     # deja el .mbz en backups/cursos
+bash scripts/curso-moodle.sh importar --archivo=backups/cursos/x.mbz --categoria=2
+DRY=1 bash scripts/curso-moodle.sh exportar --curso=MF1442_3               # solo imprime los comandos
+```
+
+Envuelve `admin/cli/backup.php` y `admin/cli/restore_backup.php` con los tres detalles que se
+olvidan: el destino tiene que existir **dentro** del contenedor, lo escribe `www-data` (uid 33) y el
+nombre lo pone Moodle. El `.mbz` va a `deploy/moodle/backups/cursos/`, que está en `.gitignore`.
+
+Dos cosas que conviene saber antes de usarlo: el `.mbz` de esta instalación es **tar.gz**, no ZIP
+(Moodle solo empaqueta en ZIP si `$CFG->usezipbackups` está activo), y la restauración **copia la
+ficha del original** —nombre «… copia 1», nombre corto con sufijo `_1`, mismas fechas, `idnumber`
+vacío y la misma visibilidad—, así que después hay que ajustarla a mano.
+
+Cómo se organiza el curso, qué sección lleva cada material y cómo se publica para el alumnado
+matriculado: [`docs/curso_moodle_ssce0110.md`](../../docs/curso_moodle_ssce0110.md).
 
 ## 8. Seguridad
 
