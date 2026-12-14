@@ -1030,12 +1030,13 @@ bash scripts/curso-moodle.sh exportar --curso=MF1442_3</code></pre>
             ventana de fechas.
           </li>
 
-          <li><b>Versionar lo que está sin commitear</b>
-            El documento, el script, el <code>Makefile</code>, el README del despliegue, el diccionario y esta
-            página se versionan juntos. El material de los módulos (fichas, PDF, autoevaluación) y
-            <code>ESCALABILIDAD.md</code> siguen fuera del historial.
-            <br><em>Criterio:</em> <code>git status</code> sin cambios en esos seis ficheros y el repositorio
-            del servidor con los mismos <code>md5</code> que el local.
+          <li><b>Desplegar lo versionado en el servidor</b>
+            Los seis ficheros ya están en el historial (commit del 14/12). Falta que el clon de
+            <code>/opt/moodle</code> los tenga: conserva el diccionario anterior y no tiene esta página, y
+            arrastra cambios propios del servidor (<code>infra/config-local.php</code>,
+            <code>scripts/install-moodle.sh</code>) que no se suben.
+            <br><em>Criterio:</em> el mismo <code>md5</code> en local y servidor para los seis ficheros, sin
+            tocar los dos ficheros propios del despliegue.
           </li>
 
           <li><b>Decidir lo que queda fuera</b>
