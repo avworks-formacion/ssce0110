@@ -30,6 +30,7 @@ words:
   - acreditables
   - actualízala
   - adminer
+  - AGPL
   - ajfonts
   - ajústala
   - ajústalo
@@ -42,6 +43,11 @@ words:
   - Anonimizarlos
   - antetítulo
   - apa
+  - aspose
+  - autoalojada
+  - autoalojadas
+  - autoalojado
+  - autoalojar
   - autodidáctica
   - autodidáctico
   - Autoempleo
@@ -53,6 +59,7 @@ words:
   - CALNAME
   - CALSCALE
   - Canva
+  - canvix
   - CARDBG
   - CAX11
   - CE
@@ -127,6 +134,7 @@ words:
   - heterodidáctico
   - Hetzner
   - Huévar
+  - hycanvas
   - iconbtn
   - idnumber
   - impartición
@@ -140,6 +148,7 @@ words:
   - interoperabilidad
   - ishead
   - iso
+  - jaaz
   - kinestésico
   - Krathwohl
   - leexonline
@@ -183,8 +192,10 @@ words:
   - nsmap
   - numfmt
   - odf
+  - ollama
   - opendocument
   - openflag
+  - opentempl
   - pagebreak
   - pbar
   - PCPI
@@ -200,9 +211,11 @@ words:
   - pinflag
   - pptx
   - prefs
+  - presenton
   - PRL
   - PRODID
   - profesionalizadores
+  - propresenter
   - pstyle
   - puntúate
   - pylance
@@ -229,6 +242,7 @@ words:
   - SEPE
   - shellcheck
   - shortname
+  - slidev
   - Sociocomunitaria
   - sociolaboral
   - soffice
@@ -246,6 +260,7 @@ words:
   - Taranjales
   - teleformación
   - teleformador
+  - theopenpresenter
   - tline
   - topbar
   - toplinks

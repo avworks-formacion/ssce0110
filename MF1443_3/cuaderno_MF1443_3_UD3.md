@@ -39,6 +39,8 @@ láminas han cambiado antes y después.
 | WCAG 2.2 | Contraste, tamaño de texto, alternativa textual | Citado de memoria; sin copia en el repositorio |
 | `notebook.google.com/intl/es-ES` | El producto se llama Gemini Notebook (NotebookLM) desde julio de 2026 | **Consultado el 16/12/2026**; es la FAQ oficial |
 | `beautiful.ai` (producto, precios y blog) | Contraste de 3.2.5: cómo funciona una retícula automática, familias de plantillas, planes y exportación | **Consultado el 16/12/2026.** Precios y catálogo son datos de producto y cambian: se citan con fecha en [`../docs/investigacion_presentaciones.md`](../docs/investigacion_presentaciones.md) |
+| GitHub: `presenton/presenton`, `hyscaler/HyCanvas`, `mir-ashiq/canvix`, `noah-thing/opentempl`, `slidevjs/slidev`, `hakimel/reveal.js` | Contraste de 3.2.5: familia abierta y autoalojada; licencia (Apache-2.0, MIT, AGPL-3.0), exportación, requisitos y actividad | **Consultados el 16/12/2026** en la API de GitHub y en el `README`/`LICENSE` de cada repositorio. Estrellas, licencias y envíos cambian: se citan con fecha |
+| GitHub: `11cafe/jaaz`, `Vija02/TheOpenPresenter`, `aspose-slides/Awesome-Presentations` | Lo que se descarta y por qué: licencia dual que no es abierta (jaaz), herramienta de directo (TheOpenPresenter), lista curada caducada (último envío 2021) | **Consultados el 16/12/2026** |
 | Tu cuaderno de NotebookLM (`ee2b71d4-…`) | Fuente potencial de la UD 3 desarrollada | **No accesible**: el enlace exige sesión de Google. Pendiente de enlace público o exportación |
 
 Los datos técnicos de la lámina 4 y 5 (lúmenes orientativos, resoluciones,
@@ -93,6 +95,15 @@ manual desarrollado, es lo primero que se sustituye.
    en la nube. El contraste completo está en
    [`../docs/investigacion_presentaciones.md`](../docs/investigacion_presentaciones.md);
    el deck no se toca (la lámina 10 no tiene fila libre y no hacía falta).
+8. **La familia abierta se cita con su licencia y su coste de mantenimiento.** El
+   apartado 3.2.5 nombra Presenton, Slidev y reveal.js como familia «abierta y
+   autoalojada», pide mirar la licencia (MIT, Apache, AGPL), los envíos recientes y
+   quién mantiene el proyecto, y avisa de que el modelo de IA sea local: si es de
+   nube, los textos salen del centro. Se descarta cambiar nuestro generador de decks
+   por una de estas herramientas (no pide Docker ni Postgres y funciona sin conexión)
+   y se deja el caso `jaaz` como ejemplo de que «gratis» no es «abierto». El detalle
+   está en
+   [`../docs/investigacion_presentaciones.md`](../docs/investigacion_presentaciones.md).
 
 ## Anotaciones del formador
 

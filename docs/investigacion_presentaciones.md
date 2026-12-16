@@ -1,10 +1,12 @@
-# Investigación · herramientas y reglas para presentaciones (Beautiful.ai)
+# Investigación · herramientas y reglas para presentaciones (Beautiful.ai y alternativas abiertas)
 
 Nota interna, no entregable. Se consultó la web pública de **Beautiful.ai** el
 **16/12/2026** para decidir qué entra en el apartado 3.2.5 de
 [`../teoria_MF1443_3_UD3.html`](../teoria_MF1443_3_UD3.html) y para contrastar las
-reglas de diseño que ya enseña el módulo. Precios, catálogo y planes cambian: lo
-que sigue vale con la fecha puesta.
+reglas de diseño que ya enseña el módulo. El mismo día se hizo una segunda ronda,
+ésta en **GitHub**, para ver las alternativas de código abierto y autoalojadas
+(sección propia más abajo). Precios, catálogo, planes, licencias y actividad de los
+repositorios cambian: lo que sigue vale con la fecha puesta.
 
 ## Qué es y por qué interesa
 
@@ -88,9 +90,21 @@ nueva: **¿cuánto cuesta al año y qué pasa con mis láminas si dejo de pagar?
   al contenido, y mención en el *callout* de la IA como apoyo.
 - Fila en la tabla de fuentes de [`../MF1443_3/cuaderno_MF1443_3_UD3.md`](../MF1443_3/cuaderno_MF1443_3_UD3.md).
 
+Y de la ronda de GitHub:
+
+- Fila nueva en la misma tabla de 3.2.5: «Abierta y autoalojada» (Presenton, Slidev,
+  reveal.js).
+- Sexto criterio: si es de código abierto, qué licencia trae (MIT, Apache, AGPL) y
+  cuánta gente lo mantiene.
+- *Callout* «Autoalojar no es «gratis»»: dónde se va el coste, que la licencia se lee
+  en `LICENSE`, que el proyecto tenga envíos recientes y que el modelo de IA sea local
+  y no de nube de pago.
+
 **No** se ha adoptado: copiar sus plantillas o su estética (licencia propia y
-dependencia de suscripción) ni las animaciones automáticas, que en este módulo son
-justamente lo que se enseña a no poner.
+dependencia de suscripción), las animaciones automáticas —en este módulo son
+justamente lo que se enseña a no poner—, ni cambiar nuestro generador de decks por
+una de estas herramientas: el nuestro no pide Docker ni Postgres y funciona sin
+conexión.
 
 ## Lo que destapa en nuestro propio material
 
@@ -108,6 +122,53 @@ como pregunta abierta en el cuaderno: o se declara eso mismo en el material, o s
 prepara un deck de proyección ligera (6×6 de verdad, cuerpo ≥ 24 pt) separado del
 deck-documento.
 
+## Alternativas abiertas y autoalojadas (ronda de GitHub, 16/12/2026)
+
+La ronda anterior miró producto comercial. Ésta mira la otra vía que el módulo debe
+conocer: programas que se descargan o se instalan en un servidor del centro y no
+cobran cuota. Todo lo que sigue está comprobado en la API de GitHub y en el
+`README`/`LICENSE` de cada proyecto el 16/12/2026; estrellas, licencias y último
+envío cambian cada semana y se citan con fecha.
+
+| Proyecto | Licencia · actividad | Qué hace de verdad | Veredicto para el aula |
+|---|---|---|---|
+| [`presenton/presenton`](https://github.com/presenton/presenton) | Apache-2.0 · 12.329 ★ · último envío 16/12/2026 | Genera desde un texto o un documento y exporta **.pptx editable y .pdf**; Docker o app de escritorio; modelo local con **Ollama** o de nube (OpenAI, Gemini, Anthropic…) | La más cercana a Beautiful.ai/Gamma sin cuota: retícula automática en tu servidor. Con modelo en nube, los textos salen; con Ollama, no |
+| [`hyscaler/HyCanvas`](https://github.com/hyscaler/HyCanvas) | AGPL-3.0 · 399 ★ · 14/12/2026 | Canva autoalojado: diapositivas, carteles, vídeo, pizarra y documentos; 140 plantillas; exporta PDF, PPTX, PNG y MP4 **sin marca**; modo presentador con vista de ponente | Completo y serio, pero en producción pide Postgres, proxy TLS y almacenamiento S3: para un centro con informático, no para la mochila del docente |
+| [`mir-ashiq/canvix`](https://github.com/mir-ashiq/canvix) | MIT · 1.015 ★ · 16/12/2026 | Editor de arrastrar y soltar con plantillas; exporta PNG, PDF, PPTX, vídeo y GIF **sin marca de agua y gratis**; autoalojado con Node 20+ y Postgres | La licencia más permisiva (MIT) y comunidad viva; en obras: va por la v0.4 y presume de «Magic Suite». Probar antes de citar |
+| [`noah-thing/opentempl`](https://github.com/noah-thing/opentempl) | MIT · 63 ★ · 21/11/2026 | 337 plantillas en 34 estilos (12 decks completos); exporta PNG, JPG, PDF, SVG, PowerPoint y GIF; **funciona sin conexión y sin cuenta** | El más fácil de usar en casa: app de escritorio. Avisos: lo mantiene una sola persona, el instalador no está firmado y envía métricas anónimas (se pueden desactivar) |
+| [`slidevjs/slidev`](https://github.com/slidevjs/slidev) | MIT · 49.867 ★ · 16/12/2026 | Diapositivas web escritas en **Markdown**; exporta PDF, PNG y PPTX; graba vídeo, dibuja sobre la lámina y admite diagramas animados | Público: profesorado técnico. No es para quien acaba de conocer el proyector |
+| [`hakimel/reveal.js`](https://github.com/hakimel/reveal.js) | MIT · 72.778 ★ · 30/09/2026 | Framework HTML: navegación no lineal, Auto-Animate, vídeo y Markdown dentro | Máximo control y mínima dependencia; se paga en editar HTML y CSS |
+| [`Vija02/TheOpenPresenter`](https://github.com/Vija02/TheOpenPresenter) | AGPL-3.0 · 49 ★ · 65 incidencias abiertas | No hace láminas: controla pantallas y vídeo en eventos (alternativa a ProPresenter) | Joven y para directo; no es herramienta de aula |
+| [`11cafe/jaaz`](https://github.com/11cafe/jaaz) | Licencia **dual propia** · 6.774 ★ | Imagen y vídeo con IA en local; no genera diapositivas | **No es código abierto**: su `LICENSE` sólo autoriza a las organizaciones el uso sin modificar y no comercial; un centro necesitaría licencia comercial |
+| [`aspose-slides/Awesome-Presentations`](https://github.com/aspose-slides/Awesome-Presentations) | MIT · último envío 24/12/2021 | Lista curada de herramientas gratuitas y bancos de recursos | Sirve para rastrear, no para citar como vigente: una lista de 2021 está caducada |
+
+### Cómo se lee
+
+- **«Gratis» no es «abierto».** `jaaz` es el caso perfecto para 3.2.4: se presenta como
+  alternativa abierta, tiene miles de estrellas y su licencia deja a una organización
+  en evaluación sin modificar y no comercial. La licencia se lee en el archivo
+  `LICENSE`, no en la descripción del repositorio.
+- **La licencia decide qué puedes hacer.** MIT y Apache permiten casi todo (usar,
+  modificar, cerrar el código); AGPL obliga a publicar los cambios si dejas el
+  programa funcionando para otros. HyCanvas lo explica en su propio `README`: para
+  mantener cambios privados vende una licencia comercial. Es material de 3.2.4, no
+  de 3.2.5.
+- **Autoalojar cambia el coste de sitio, no lo quita.** Se ahorra la cuota y se paga
+  en instalación, actualizaciones, copias y en alguien que responda cuando falla:
+  Postgres, TLS y S3 en HyCanvas; Node 20 y Postgres en Canvix. Encaja en un centro
+  con informático; para un docente solo, no.
+- **Estrellas no es madurez.** Mirar el último envío, las incidencias abiertas y
+  cuántos lo mantienen. `TheOpenPresenter` tiene 49 estrellas y 65 incidencias
+  abiertas; `OpenTempl` lo dice sin adornos: «un solo mantenedor».
+- **Privacidad en dos capas.** Autoalojar el programa no basta si el modelo de IA
+  está en la nube: Presenton con OpenAI o Gemini saca los textos del centro; con
+  Ollama, no. Y OpenTempl cuenta copias y exportaciones de forma anónima
+  (desactivable desde el menú).
+- **Lo que cambia en 3.2.5.** No son dos mundos (nube de pago frente a escritorio):
+  hay un tercero, la herramienta abierta y autoalojada, y se juzga con los mismos
+  criterios: ¿sin conexión?, ¿exporta `.pptx` y `.pdf`?, ¿qué licencia?, ¿quién la
+  mantiene?
+
 ## Fuentes
 
 | Fuente | Para qué | Fecha |
@@ -120,7 +181,12 @@ deck-documento.
 | [`/blog/how-to-choose-a-color-scheme-for-your-presentation`](https://www.beautiful.ai/blog/how-to-choose-a-color-scheme-for-your-presentation) | 3-5 colores, contraste, probar en proyector | 16/12/2026 |
 | [`/blog/5-design-tips-for-more-impactful-charts-graphs`](https://www.beautiful.ai/blog/5-design-tips-for-more-impactful-charts-graphs) | Gráficos: un mensaje, título con la cifra, color con criterio | 16/12/2026 |
 | [`/blog/best-fonts-for-presentations-powerpoint-or-otherwise`](https://www.beautiful.ai/blog/best-fonts-for-presentations-powerpoint-or-otherwise) | Tipografía como parte de la marca | 16/12/2026 |
+| [`presenton/presenton`](https://github.com/presenton/presenton) · [`hyscaler/HyCanvas`](https://github.com/hyscaler/HyCanvas) · [`mir-ashiq/canvix`](https://github.com/mir-ashiq/canvix) | Generadores y editores abiertos: licencia, exportación, qué piden para instalarse | 16/12/2026 |
+| [`noah-thing/opentempl`](https://github.com/noah-thing/opentempl) · [`slidevjs/slidev`](https://github.com/slidevjs/slidev) · [`hakimel/reveal.js`](https://github.com/hakimel/reveal.js) | Plantillas sin conexión, Markdown y framework HTML | 16/12/2026 |
+| [`Vija02/TheOpenPresenter`](https://github.com/Vija02/TheOpenPresenter) · [`11cafe/jaaz`](https://github.com/11cafe/jaaz) · [`aspose-slides/Awesome-Presentations`](https://github.com/aspose-slides/Awesome-Presentations) | Lo que no es para el aula: directo, licencia restrictiva, lista caducada | 16/12/2026 |
 
 Las cifras de precio y el recuento de plantillas son **datos de producto, no
 norma**: se citan con fecha y no se usan para calificar ninguna otra herramienta.
+Lo mismo vale para las estrellas, licencias y últimos envíos de la ronda de GitHub:
+son datos con fecha, no una recomendación.
 
