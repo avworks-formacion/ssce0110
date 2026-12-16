@@ -67,23 +67,23 @@ d.meta(
 s = Slide(d, 'Portada')
 dark_bg(s)
 chip(s, 2.3, 2.35, 'SESIÓN FORMATIVA · NIVEL BÁSICO', 'BtnTeal')
-ty = 3.65
+ty = 3.3
 tw = 19.0
 titulo = 'Presentación multimedia – Google Slides'
 th = block_h(s, [{'s': 'TitleD', 'r': [(titulo, None)]}], tw)
 s.text(2.3, ty, tw, th + 0.35,
        [{'s': 'TitleD', 'r': [(titulo, None)]}], name='titulo')
-sy = ty + th + 0.5
+sy = ty + th + 0.35
 subtitulo = ('Aprende a crear, editar y presentar una presentación sencilla '
              'con texto, imágenes y algún elemento multimedia.')
 sh = block_h(s, [{'s': 'SubLD', 'r': [(subtitulo, None)]}], 18.8)
 s.text(2.3, sy, 18.8, sh + 0.3,
        [{'s': 'SubLD', 'r': [(subtitulo, None)]}], name='subtitulo')
-cy = sy + sh + 0.65
+cy = sy + sh + 0.45
 chips(s, 2.3, cy, [('20–30 MIN', 'BtnMagenta'),
                    ('PRÁCTICA GUIADA', 'BtnAmber'),
                    ('0 INSTALACIONES', 'BtnTeal')])
-s.text(2.3, cy + 1.55, 18.8, 1.8,
+s.text(2.3, cy + 1.2, 18.8, 0.9,
        [{'s': 'BodySLight', 'r': [('Imparten: ', None), (AUTOR, 'WhiteSpanG')]}],
        name='autoria')
 s.image(os.path.join(ASSETS, 'portada_animada.gif'), 23.1, 3.1, 8.4, 12.775,
@@ -203,16 +203,16 @@ s.text(lx + 0.55, iy + 0.3, lw - 1.1, 1.0,
 rows = [
     ('1', 'Menú Insertar', 'Imagen, texto, forma o vídeo.'),
     ('2', 'Herramienta Texto', 'Crea un cuadro de texto.'),
-    ('3', 'Lienzo', 'Arrastra y cambia el tamaño.'),
+    ('3', 'Lienzo', 'Arrastra y mueve la caja.'),
 ]
-yy = iy + 1.45
+yy = iy + 1.28
 for num, title, desc in rows:
     items = [{'s': 'BodySG', 'r': [(title, 'AccentSpanG')]},
-             {'s': 'BodySG', 'r': [(desc, None)]}]
+             {'s': 'CardBodyG', 'r': [(desc, None)]}]
     hrow = block_h(s, items, lw - 2.0)
     _badge(s, lx + 0.55, yy + 0.05, num, size=0.68)
     s.text(lx + 1.5, yy, lw - 1.95, hrow + 0.2, items)
-    yy += hrow + 0.38
+    yy += hrow + 0.28
 b = callout(s, iy + ih + 0.3, 'ok',
             [{'s': 'BodySG', 'r': [('Prueba: inserta una imagen y escribe un título de seis palabras.', None)]}])
 check_space(b, 'cierre de la lámina 4')

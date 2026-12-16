@@ -410,35 +410,35 @@
             <text:p text:style-name="ChipText">SESIÓN FORMATIVA · NIVEL BÁSICO</text:p>
           </draw:text-box>
         </draw:frame>
-        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.3cm" svg:y="3.65cm" svg:width="19.0cm" svg:height="7.816258333333333cm">
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.3cm" svg:y="3.3cm" svg:width="19.0cm" svg:height="7.816258333333333cm">
           <draw:text-box>
             <text:p text:style-name="TitleD">Presentación multimedia – Google Slides</text:p>
           </draw:text-box>
         </draw:frame>
-        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.3cm" svg:y="11.616258333333333cm" svg:width="18.8cm" svg:height="3.6569149999999997cm">
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.3cm" svg:y="11.116258333333333cm" svg:width="18.8cm" svg:height="3.6569149999999997cm">
           <draw:text-box>
             <text:p text:style-name="SubLD">Aprende a crear, editar y presentar una presentación sencilla con texto, imágenes y algún elemento multimedia.</text:p>
           </draw:text-box>
         </draw:frame>
-        <draw:rect draw:style-name="BtnMagenta" draw:name="r8" svg:x="2.3cm" svg:y="15.623173333333332cm" svg:width="3.4882864583333335cm" svg:height="0.95cm"/>
-        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.5cm" svg:y="15.843173333333333cm" svg:width="3.0882864583333336cm" svg:height="0.62cm">
+        <draw:rect draw:style-name="BtnMagenta" draw:name="r8" svg:x="2.3cm" svg:y="14.923173333333331cm" svg:width="3.4882864583333335cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.5cm" svg:y="15.143173333333332cm" svg:width="3.0882864583333336cm" svg:height="0.62cm">
           <draw:text-box>
             <text:p text:style-name="ChipText">20–30 MIN</text:p>
           </draw:text-box>
         </draw:frame>
-        <draw:rect draw:style-name="BtnAmber" draw:name="r10" svg:x="6.138286458333333cm" svg:y="15.623173333333332cm" svg:width="5.848617838541666cm" svg:height="0.95cm"/>
-        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="6.338286458333333cm" svg:y="15.843173333333333cm" svg:width="5.448617838541666cm" svg:height="0.62cm">
+        <draw:rect draw:style-name="BtnAmber" draw:name="r10" svg:x="6.138286458333333cm" svg:y="14.923173333333331cm" svg:width="5.848617838541666cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="6.338286458333333cm" svg:y="15.143173333333332cm" svg:width="5.448617838541666cm" svg:height="0.62cm">
           <draw:text-box>
             <text:p text:style-name="ChipText">PRÁCTICA GUIADA</text:p>
           </draw:text-box>
         </draw:frame>
-        <draw:rect draw:style-name="BtnTeal" draw:name="r12" svg:x="12.336904296874998cm" svg:y="15.623173333333332cm" svg:width="5.623722005208333cm" svg:height="0.95cm"/>
-        <draw:frame draw:style-name="frTop" draw:name="t13" svg:x="12.536904296874997cm" svg:y="15.843173333333333cm" svg:width="5.223722005208333cm" svg:height="0.62cm">
+        <draw:rect draw:style-name="BtnTeal" draw:name="r12" svg:x="12.336904296874998cm" svg:y="14.923173333333331cm" svg:width="5.623722005208333cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t13" svg:x="12.536904296874997cm" svg:y="15.143173333333332cm" svg:width="5.223722005208333cm" svg:height="0.62cm">
           <draw:text-box>
             <text:p text:style-name="ChipText">0 INSTALACIONES</text:p>
           </draw:text-box>
         </draw:frame>
-        <draw:frame draw:style-name="frTop" draw:name="autoria" svg:x="2.3cm" svg:y="17.17317333333333cm" svg:width="18.8cm" svg:height="1.8cm">
+        <draw:frame draw:style-name="frTop" draw:name="autoria" svg:x="2.3cm" svg:y="16.12317333333333cm" svg:width="18.8cm" svg:height="0.9cm">
           <draw:text-box>
             <text:p text:style-name="BodySLight">Imparten: <text:span text:style-name="WhiteSpanG">Amelia, Antonio Jesús, Jacob y María Gallego</text:span></text:p>
           </draw:text-box>
@@ -646,46 +646,46 @@
             <text:p text:style-name="CardTitleG">Los tres clics</text:p>
           </draw:text-box>
         </draw:frame>
-        <draw:rect draw:style-name="BtnIndigo" draw:name="r9" svg:x="21.85cm" svg:y="7.648557361111112cm" svg:width="0.68cm" svg:height="0.68cm"/>
-        <draw:frame draw:style-name="frMid" draw:name="t10" svg:x="21.85cm" svg:y="7.648557361111112cm" svg:width="0.68cm" svg:height="0.68cm">
+        <draw:rect draw:style-name="BtnIndigo" draw:name="r9" svg:x="21.85cm" svg:y="7.478557361111112cm" svg:width="0.68cm" svg:height="0.68cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t10" svg:x="21.85cm" svg:y="7.478557361111112cm" svg:width="0.68cm" svg:height="0.68cm">
           <draw:text-box>
             <text:p text:style-name="NumMini">1</text:p>
           </draw:text-box>
         </draw:frame>
-        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="22.8cm" svg:y="7.598557361111112cm" svg:width="8.55cm" svg:height="3.0236259722222223cm">
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="22.8cm" svg:y="7.428557361111112cm" svg:width="8.55cm" svg:height="3.1140958333333337cm">
           <draw:text-box>
             <text:p text:style-name="BodySG">
               <text:span text:style-name="AccentSpanG">Menú Insertar</text:span>
             </text:p>
-            <text:p text:style-name="BodySG">Imagen, texto, forma o vídeo.</text:p>
+            <text:p text:style-name="CardBodyG">Imagen, texto, forma o vídeo.</text:p>
           </draw:text-box>
         </draw:frame>
-        <draw:rect draw:style-name="BtnIndigo" draw:name="r12" svg:x="21.85cm" svg:y="10.852183333333334cm" svg:width="0.68cm" svg:height="0.68cm"/>
-        <draw:frame draw:style-name="frMid" draw:name="t13" svg:x="21.85cm" svg:y="10.852183333333334cm" svg:width="0.68cm" svg:height="0.68cm">
+        <draw:rect draw:style-name="BtnIndigo" draw:name="r12" svg:x="21.85cm" svg:y="10.672653194444447cm" svg:width="0.68cm" svg:height="0.68cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t13" svg:x="21.85cm" svg:y="10.672653194444447cm" svg:width="0.68cm" svg:height="0.68cm">
           <draw:text-box>
             <text:p text:style-name="NumMini">2</text:p>
           </draw:text-box>
         </draw:frame>
-        <draw:frame draw:style-name="frTop" draw:name="t14" svg:x="22.8cm" svg:y="10.802183333333334cm" svg:width="8.55cm" svg:height="2.1641622916666665cm">
+        <draw:frame draw:style-name="frTop" draw:name="t14" svg:x="22.8cm" svg:y="10.622653194444446cm" svg:width="8.55cm" svg:height="2.2093972222222225cm">
           <draw:text-box>
             <text:p text:style-name="BodySG">
               <text:span text:style-name="AccentSpanG">Herramienta Texto</text:span>
             </text:p>
-            <text:p text:style-name="BodySG">Crea un cuadro de texto.</text:p>
+            <text:p text:style-name="CardBodyG">Crea un cuadro de texto.</text:p>
           </draw:text-box>
         </draw:frame>
-        <draw:rect draw:style-name="BtnIndigo" draw:name="r15" svg:x="21.85cm" svg:y="13.196345625000001cm" svg:width="0.68cm" svg:height="0.68cm"/>
-        <draw:frame draw:style-name="frMid" draw:name="t16" svg:x="21.85cm" svg:y="13.196345625000001cm" svg:width="0.68cm" svg:height="0.68cm">
+        <draw:rect draw:style-name="BtnIndigo" draw:name="r15" svg:x="21.85cm" svg:y="12.962050416666669cm" svg:width="0.68cm" svg:height="0.68cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t16" svg:x="21.85cm" svg:y="12.962050416666669cm" svg:width="0.68cm" svg:height="0.68cm">
           <draw:text-box>
             <text:p text:style-name="NumMini">3</text:p>
           </draw:text-box>
         </draw:frame>
-        <draw:frame draw:style-name="frTop" draw:name="t17" svg:x="22.8cm" svg:y="13.146345625cm" svg:width="8.55cm" svg:height="3.0236259722222223cm">
+        <draw:frame draw:style-name="frTop" draw:name="t17" svg:x="22.8cm" svg:y="12.912050416666668cm" svg:width="8.55cm" svg:height="2.2093972222222225cm">
           <draw:text-box>
             <text:p text:style-name="BodySG">
               <text:span text:style-name="AccentSpanG">Lienzo</text:span>
             </text:p>
-            <text:p text:style-name="BodySG">Arrastra y cambia el tamaño.</text:p>
+            <text:p text:style-name="CardBodyG">Arrastra y mueve la caja.</text:p>
           </draw:text-box>
         </draw:frame>
         <draw:rect draw:style-name="CallTeal" draw:name="r18" svg:x="2.0cm" svg:y="15.568371422703208cm" svg:width="29.8cm" svg:height="1.5094636805555555cm"/>
