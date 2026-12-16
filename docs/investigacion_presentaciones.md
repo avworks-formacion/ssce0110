@@ -117,10 +117,10 @@ conexión.
 | Contraste y alternativa textual | 4,5:1 | Alt text y decorativas marcadas; el contraste no se mide |
 
 Los decks son **material de estudio**, no láminas para leer desde la última fila:
-por eso el cuerpo es pequeño (cabrían 60 palabras en una lámina). Queda anotado
-como pregunta abierta en el cuaderno: o se declara eso mismo en el material, o se
-prepara un deck de proyección ligera (6×6 de verdad, cuerpo ≥ 24 pt) separado del
-deck-documento.
+por eso el cuerpo es pequeño (cabrían 60 palabras en una lámina). La respuesta a
+esa pregunta abierta está al final de este documento: el 1.2.2 ya tiene un deck de
+proyección ligera (cuerpo ≥ 24 pt) separado del deck-documento, y la entrega se
+hizo con Google Slides.
 
 ## Alternativas abiertas y autoalojadas (ronda de GitHub, 16/12/2026)
 
@@ -168,6 +168,43 @@ envío cambian cada semana y se citan con fecha.
   hay un tercero, la herramienta abierta y autoalojada, y se juzga con los mismos
   criterios: ¿sin conexión?, ¿exporta `.pptx` y `.pdf`?, ¿qué licencia?, ¿quién la
   mantiene?
+
+## Entrega del deck de aula (16/12/2026)
+
+La pregunta abierta de arriba ya tiene respuesta. El epígrafe 1.2.2 tiene dos
+decks del mismo motor y con el mismo contenido: el de 23 láminas (9–12 pt) es el
+material de lectura y el de 13 (`presentacion_MF1443_3_1.2.2_parrafo_aula.pptx`)
+es el de proyección, con cuerpo de 22–28 pt, seis líneas por lámina como máximo y
+notas del orador en las trece. No se ha cambiado el deck de estudio: se le ha
+puesto al lado la versión de aula, que es lo que pedía el 3.2.5.
+
+| Paso | Con qué se hace | Por qué así |
+|---|---|---|
+| 1. Subir el `.pptx` a Drive | Google Drive | El archivo entra en su formato original; forzar el tipo de Google Slides en la subida devuelve un 400 `invalidContentType` |
+| 2. Convertirlo a Slides | «Abrir con → Google Slides» o copia con el tipo `application/vnd.google-apps.presentation` | Las diapositivas quedan editables en la nube y las notas del orador sobreviven a la conversión |
+| 3. Presentar | Botón «Presentar» y vista de presentador | Un solo clic; las notas se leen en la pantalla del ponente y no en la proyectada |
+| 4. Copia sin conexión | El `.pdf` de la misma carpeta | Si falla la wifi o el navegador, el PDF se proyecta igual |
+| 5. Reparto | Enlace de la carpeta de Drive con permiso de lectura para cualquiera con el enlace | Los compañeros abren sin cuenta, sin instalar nada y sin tocar el repositorio |
+
+El reparto se hizo por **enlace a una carpeta de Drive** («MF1443_3 · 1.2.2 El
+párrafo») y no como material de Classroom: la cuenta con la que se hizo la prueba
+(`crujeink@gmail.com`) está matriculada **como alumna** en `CEFI.SSCE0110`, así que
+Classroom responde 403 al crear material. La vía de entrega que funciona sin
+pedir permisos a nadie es el enlace de Drive y, si el centro lo prefiere, la
+profesora pega ese mismo enlace en el aula virtual.
+
+Para que no dependa de que alguien explique el proceso en voz alta, los cinco
+pasos están en una hoja aparte, en lenguaje llano:
+[`MF1443_3/guia_aula_1.2.2.html`](../MF1443_3/guia_aula_1.2.2.html), publicada en
+<https://avworks-formacion.github.io/ssce0110/MF1443_3/guia_aula_1.2.2.html>. Se
+abre en el móvil, trae el botón a la carpeta de Drive y se imprime en una cara.
+
+Para el aula importa que la herramienta **no se convierta en el tema**: el objetivo
+del 3.2.5 es que la presentación se lea, no que el ponente sepa de licencias o de
+Docker. Por eso la entrega es Google Slides (un navegador, un botón) y no una de
+las alternativas abiertas de la ronda anterior, que siguen citadas arriba como lo
+que son: la opción de quien quiere el material en su propio servidor, con
+Presenton como la más cercana si algún día hace falta generar desde texto.
 
 ## Fuentes
 
