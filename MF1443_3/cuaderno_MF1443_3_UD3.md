@@ -38,6 +38,7 @@ láminas han cambiado antes y después.
 | RD 110/2015 (RAEE) | Residuo del equipo al retirarlo | Enlazado al texto consolidado del BOE (`BOE-A-2015-1762`), comprobado el 16/12/2026 en la lámina 11 y en la teoría HTML |
 | WCAG 2.2 | Contraste, tamaño de texto, alternativa textual | Citado de memoria; sin copia en el repositorio |
 | `notebook.google.com/intl/es-ES` | El producto se llama Gemini Notebook (NotebookLM) desde julio de 2026 | **Consultado el 16/12/2026**; es la FAQ oficial |
+| `beautiful.ai` (producto, precios y blog) | Contraste de 3.2.5: cómo funciona una retícula automática, familias de plantillas, planes y exportación | **Consultado el 16/12/2026.** Precios y catálogo son datos de producto y cambian: se citan con fecha en [`../docs/investigacion_presentaciones.md`](../docs/investigacion_presentaciones.md) |
 | Tu cuaderno de NotebookLM (`ee2b71d4-…`) | Fuente potencial de la UD 3 desarrollada | **No accesible**: el enlace exige sesión de Google. Pendiente de enlace público o exportación |
 
 Los datos técnicos de la lámina 4 y 5 (lúmenes orientativos, resoluciones,
@@ -84,8 +85,14 @@ manual desarrollado, es lo primero que se sustituye.
    `teoria_MF1443_3_UD3.html`, con el mismo esqueleto que la UD 2 (3.1 → 3.3.4)
    y enlazada desde `modulo_MF1443_3.html`, la UD 2, `README.md` y el mapa del
    curso. Las normas de las láminas 9 y 11 se enlazan al texto consolidado del
-   BOE en lugar de dejarlas solo con el nombre: se ven en azul y subrayadas, y
    el enlace sobrevive a la conversión (ver la decisión 7 de `fuentes/README.md`).
+7. **Las herramientas con retícula automática se citan con su límite.** El
+   apartado 3.2.5 nombra a Beautiful.ai, Gamma y Canva con IA porque automatizan
+   las seis decisiones de 3.2.1, pero se dice lo que no resuelven: plan de pago
+   para exportar y para temas propios, plantillas con licencia propia y archivo
+   en la nube. El contraste completo está en
+   [`../docs/investigacion_presentaciones.md`](../docs/investigacion_presentaciones.md);
+   el deck no se toca (la lámina 10 no tiene fila libre y no hacía falta).
 
 ## Anotaciones del formador
 
@@ -97,7 +104,12 @@ _(vacío: la primera anotación entra aquí)_
 
 ## Preguntas abiertas
 
-_(ninguna: las dos que había se cerraron el 16/12/2026)_
+- **¿Deck de estudio o lámina de proyección?** La teoría de 3.2.1 pide cuerpo de
+  24-28 pt y la regla 6×6; los decks generados usan 10-12 pt (mínimo 8 pt en
+  `check_deck.py`) porque en una lámina caben sesenta palabras. Dos salidas:
+  declararlo en `fuentes/README.md` y en la lámina 2, o generar además un deck
+  ligero de proyección. Sin decidir (abierto el 16/12/2026).
+- _(Las dos preguntas anteriores se cerraron el 16/12/2026.)_
 
 - ~~¿Se autoriza `teoria_MF1443_3_UD3.html`?~~ **Hecho.** La página existe con el
   mismo esqueleto que la UD 2 (3.1 → 3.3.4, resumen, checklist y «para seguir») y
