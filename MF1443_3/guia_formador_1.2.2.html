@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía del formador · 1.2.2 El párrafo en Google Workspace · MF1443_3</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4ed8'/%3E%3Ctext x='16' y='23' font-size='18' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23fff'%3EG%3C/text%3E%3C/svg%3E">
+<style>
+  :root { --accent:#1d4ed8; --accent-soft:#eff6ff; --ink:#1a2332; --soft:#5a6676; --border:#dfe5ec; --surface-2:#f6f8fb; --ok:#047857; --ok-soft:#ecfdf5; --warn:#b45309; --warn-soft:#fffbeb; --radius:12px; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f6f9; color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 16px; line-height: 1.6; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 24px 18px 30px; }
+  .hero { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 22px 26px; margin-bottom: 16px; }
+  .tag { display: inline-block; background: var(--accent-soft); color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; padding: 3px 9px; border-radius: 99px; margin: 0 0 8px; }
+  h1 { font-size: 29px; line-height: 1.18; margin: 0 0 8px; }
+  .lead { margin: 0; color: var(--soft); font-size: 17px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 12px 0 0; padding: 0; }
+  .meta li { font-size: 12px; border: 1px solid var(--border); border-radius: 99px; padding: 3px 10px; color: var(--soft); background: var(--surface-2); }
+  .card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 24px; margin-bottom: 14px; }
+  h2 { display: flex; gap: 12px; align-items: center; font-size: 21px; margin: 0 0 10px; }
+  h2.plain { display: block; }
+  .num { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: var(--accent); color: #fff; font-size: 15px; font-weight: 700; line-height: 1; }
+  h3 { font-size: 16.5px; margin: 16px 0 6px; }
+  p { margin: 0 0 9px; }
+  ul, ol { margin: 0 0 9px; padding-left: 22px; }
+  li { margin-bottom: 4px; }
+  .small { font-size: 13.5px; color: var(--soft); }
+  .callout { background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; padding: 10px 14px; margin: 10px 0; }
+  .callout.ok { background: var(--ok-soft); border-color: var(--ok); }
+  .callout.warn { background: var(--warn-soft); border-color: var(--warn); }
+  .callout p:last-child { margin: 0; }
+  a { color: var(--accent); font-weight: 600; }
+  .boton { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; padding: 10px 18px; border-radius: 10px; margin: 6px 0 10px; }
+  kbd { font-family: inherit; font-size: 14px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 6px; padding: 1px 7px; }
+  code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 13.5px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 5px; padding: 0 4px; }
+  pre { background: #0f172a; color: #e6edf7; border-radius: 10px; padding: 12px 14px; overflow-x: auto; font-size: 13px; line-height: 1.5; margin: 8px 0 10px; }
+  pre code { background: none; border: 0; color: inherit; padding: 0; font-size: 13px; }
+  .tabla-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; margin: 8px 0 10px; }
+  th, td { border: 1px solid var(--border); padding: 7px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--surface-2); font-size: 13.5px; }
+  tbody tr:nth-child(even) { background: #fafbfc; }
+  .checklist { list-style: none; padding-left: 0; }
+  .checklist li { padding-left: 24px; position: relative; }
+  .checklist li::before { content: "☐"; position: absolute; left: 0; color: var(--accent); }
+  footer.pie { max-width: 980px; margin: 0 auto; padding: 0 18px 26px; font-size: 13px; color: var(--soft); }
+  footer.pie p { margin-bottom: 4px; }
+  @media print {
+    @page { size: A4; margin: 11mm; }
+    body { background: #fff; font-size: 10.5pt; line-height: 1.42; }
+    .wrap { max-width: none; padding: 0; }
+    .hero, .card { border: 1px solid #ccc; padding: 8px 10px; margin-bottom: 6px; }
+    .boton { background: #fff; color: #000; border: 1px solid #666; padding: 5px 8px; }
+    pre { background: #f6f8fb; color: #111; border: 1px solid #ccc; font-size: 8.6pt; }
+    a { color: inherit; text-decoration: none; }
+    table { font-size: 8.8pt; }
+    thead { display: table-header-group; }
+    tr { page-break-inside: avoid; break-inside: avoid; }
+    th, td { padding: 3px 5px; }
+    footer.pie { padding: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <p class="tag">MF1443_3 · Epígrafe 1.2.2 «El párrafo» · guía del formador</p>
+  <h1>Montar el deck de aula en Google Workspace</h1>
+  <p class="lead">Cómo pasar de los archivos del repositorio a la carpeta que abre el alumnado: qué se sube, qué se convierte, qué permisos se ponen, cómo se presenta y cómo se regenera. Sin instalar nada.</p>
+  <ul class="meta">
+    <li>Revisado el 16/12/2026</li>
+    <li>Google Drive + Google Slides</li>
+    <li>0 complementos</li>
+    <li>13 láminas · 16:9</li>
+    <li>Cuenta de prueba: crujeink@gmail.com</li>
+  </ul>
+</header>
+
+<div class="card">
+  <h2 class="plain">Qué es esta guía y para quién</h2>
+  <p>Esta guía explica <strong>el envoltorio</strong>: los archivos que se entregan, dónde se publican y con qué permisos. El contenido del epígrafe (qué es un párrafo, tipos, longitud, sangría) está en <code>MF1443_3/teoria_MF1443_3_1.2.2_parrafo.html</code> y en los propios decks; esto no lo repite.</p>
+  <p>Está escrita para <strong>quien monta o imparte</strong> (formador/a, profesor/a del módulo). Al alumnado no se le entrega esta página: se le entrega un solo enlace, el de la carpeta de Drive.</p>
+  <div class="tabla-wrap">
+  <table>
+    <thead><tr><th>Pieza</th><th>Archivo</th><th>Para qué sirve</th></tr></thead>
+    <tbody>
+      <tr><td>Deck de proyección (13 láminas)</td><td><code>MF1443_3/presentacion_MF1443_3_1.2.2_parrafo_aula.pptx</code> (y su <code>.pdf</code>)</td><td>Es el que se proyecta en clase: cuerpo 24–28 pt, seis líneas por lámina como máximo, notas del orador en las trece</td></tr>
+      <tr><td>Deck de estudio (23 láminas)</td><td><code>MF1443_3/presentacion_MF1443_3_1.2.2_parrafo.pptx</code></td><td>Material de lectura, con el test de diez preguntas al final. No se proyecta</td></tr>
+      <tr><td>Generadores y auditoría</td><td><code>MF1443_3/fuentes/</code></td><td>Regenerar los decks sin PowerPoint y comprobar que caben (sección 8)</td></tr>
+      <tr><td>Entrega en la nube</td><td>Carpeta de Drive «MF1443_3 · 1.2.2 El párrafo»</td><td>Dos presentaciones nativas de Slides (13 y 23) y el PDF, compartidas por enlace (secciones 2 a 5)</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div>
+
+<div class="card">
+  <h2 class="plain">Lo primero: no hay ningún complemento que instalar</h2>
+  <div class="callout ok">
+    <p>Drive y Slides se usan <strong>desde el navegador</strong> con una cuenta de Google. No hay que descargar nada de Google Workspace: ni Drive para escritorio, ni plantillas, ni complementos del Marketplace. Si alguien te dice que hace falta un complemento para presentar este deck, no es cierto.</p>
+  </div>
+  <h3>Por qué no hace falta</h3>
+  <ul>
+    <li><strong>Las notas del orador viajan dentro del archivo</strong>: las 13 láminas del deck de aula llevan <code>notesSlide</code> y sobreviven a la conversión a Slides.</li>
+    <li><strong>La vista de presentador es nativa</strong>: en el desplegable junto a <kbd>Presentar</kbd> (según la versión de la interfaz, una opción o casilla «Vista de presentador») se abre una ventana con las notas y el cronómetro. Hay que permitir ventanas emergentes en ese navegador.</li>
+    <li><strong>Los complementos no viajan con el enlace</strong>: se instalan en la cuenta de cada persona, no en el archivo. Quien reciba la carpeta no los tendría y no vería lo mismo.</li>
+    <li><strong>Y piden permisos</strong>: los complementos de Slides suelen solicitar acceso a tus archivos de Drive. Para proyectar trece láminas es un riesgo gratuito.</li>
+  </ul>
+  <h3>Si aun así se quieren: son opcionales y de quien prepara</h3>
+  <div class="tabla-wrap">
+  <table>
+    <thead><tr><th>Complemento (Marketplace)</th><th>Para qué</th><th>Aviso</th></tr></thead>
+    <tbody>
+      <tr><td>Remote for Slides</td><td>Pasar láminas desde el móvil</td><td>Pide acceso a tus presentaciones; con un teclado o un mando USB no hace falta</td></tr>
+      <tr><td>Slides Timer</td><td>Cronómetro visible en la lámina</td><td>Se instala por cuenta; el público no lo ve si no se instala en el equipo del aula</td></tr>
+      <tr><td>Unsplash Photos</td><td>Fotos con licencia libre</td><td>Solo con cuenta de Google; pide permiso de lectura. El deck no usa fotos</td></tr>
+      <tr><td>Slides Toolbox</td><td>Alinear y limpiar formas</td><td>Útil para editar; estorba en clase</td></tr>
+      <tr><td>Pear Deck / Nearpod</td><td>Preguntas en directo</td><td>Cambia el deck y pide cuenta de centro; es otro modelo de clase</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="small">Ninguno es necesario para lo que hay montado. Si se instala uno, se hace en el equipo desde el que se presenta, se comprueba antes de clase y se desinstala al terminar si no se va a usar más.</p>
+</div>
+
+<div class="card">
+  <h2><span class="num">1</span> Cuenta, rol y navegador</h2>
+  <p>Lo único imprescindible es <strong>una cuenta de Google y un navegador actualizado</strong>. La entrega que hay montada se hizo con una cuenta personal (<code>crujeink@gmail.com</code>), y por eso las opciones de compartir no dependen de ningún administrador.</p>
+  <ul>
+    <li><strong>Cuenta personal o cuenta del centro.</strong> Con una cuenta de Google Workspace del centro, el administrador puede bloquear «cualquiera con el enlace»: en ese caso hay que compartir con personas o grupos concretos del dominio, o pedir que habiliten el enlace público. Con cuenta personal no hay esa traba.</li>
+    <li><strong>Ojo con la cuenta que caduca.</strong> Si se usa la cuenta de alumno o una cuenta temporal, los archivos se van con ella: lo que se comparte por enlace deja de funcionar cuando se cierra la cuenta. Para material de curso, cuenta del centro o cuenta propia, no la del aula.</li>
+    <li><strong>Rol en Classroom.</strong> Con una cuenta matriculada como <em>alumna</em> en el curso no se puede crear material: la API de Classroom responde <code>403</code>. Para publicar hay que ser profesor del curso o crear uno propio (sección 7).</li>
+    <li><strong>Navegador.</strong> Permitir ventanas emergentes de <code>docs.google.com</code> (la vista de presentador se abre en una). Nada más: no hace falta instalar Drive para escritorio ni la app de Slides. La app de Slides en el móvil es opcional, para leer o presentar desde el teléfono.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2><span class="num">2</span> Preparar la carpeta en Drive</h2>
+  <ol>
+    <li>En <strong>Mi unidad</strong>, crear una carpeta con nombre estable. La que está en uso es <code>MF1443_3 · 1.2.2 El párrafo</code>, dentro de <code>CEFI.SSCE0110 HABILITACIÓN DOCENTE</code>.</li>
+    <li>El nombre importa: es lo primero que ve quien recibe el enlace y es lo que se cita en Classroom. Módulo, epígrafe y título, en ese orden.</li>
+    <li>Si el centro tiene <strong>unidades compartidas</strong>, mejor crearla ahí: el material sobrevive a cambios de profesorado y no depende de la cuenta de una persona. Las reglas de compartir de una unidad compartida las fija el administrador.</li>
+  </ol>
+  <p class="small">Una sola carpeta y no una por archivo: se comparte un enlace, no tres, y si mañana se sustituye el PDF o se añade una versión, el enlace sigue valiendo.</p>
+</div>
+
+<div class="card">
+  <h2><span class="num">3</span> Subir los originales, sin forzar el formato</h2>
+  <p>Se suben los archivos <strong>tal como salen del repositorio</strong>: el <code>.pptx</code> de 13 láminas, el <code>.pptx</code> de 23 y el <code>.pdf</code> de proyección. Arrastrarlos a la carpeta o <kbd>Nuevo</kbd> → <kbd>Subir archivos</kbd>.</p>
+  <div class="callout warn">
+    <p><strong>No se fuerza el tipo «Presentación de Google» en la subida.</strong> Si se hace por API, Drive devuelve <code>HTTP 400 invalidContentType</code>: el binario <code>.pptx</code> entra como <code>application/vnd.openxmlformats-officedocument.presentationml.presentation</code> y la conversión es un paso aparte (sección 4). En la interfaz pasa lo mismo: subir un <code>.pptx</code> no lo convierte, solo lo guarda.</p>
+  </div>
+  <p>No conviene activar «Convertir los archivos subidos a formato de Google» en la configuración de Drive: es global para todas las subidas y hace que se pierda el original <code>.pptx</code> sin avisar. Es preferible convertir copiando, que es lo que se explica después.</p>
+</div>
+
+<div class="card">
+  <h2><span class="num">4</span> Convertir a presentación de Google</h2>
+  <ol>
+    <li>Doble clic en el <code>.pptx</code> de 13 láminas: se abre en Slides como «archivo de PowerPoint». Si el doble clic lo abre con otro programa, clic derecho → <kbd>Abrir con</kbd> → <kbd>Presentaciones de Google</kbd>.</li>
+    <li>Menú <kbd>Archivo</kbd> → <kbd>Guardar como presentación de Google</kbd>. Crea una copia nativa en la misma carpeta; el <code>.pptx</code> original se queda donde estaba.</li>
+    <li>Renombrar la copia nueva con el nombre que va a ver el alumnado: <code>1.2.2 El párrafo · proyección (13 láminas)</code>. Y la de 23: <code>1.2.2 El párrafo · estudio (23 láminas)</code>.</li>
+    <li>Comprobar la copia antes de borrar nada: <strong>13 diapositivas</strong> (o 23), <strong>16:9</strong> y las <strong>notas del orador</strong> en su sitio (<kbd>Ver</kbd> → <kbd>Mostrar notas del orador</kbd>).</li>
+    <li>Borrar los <code>.pptx</code> intermedios de la carpeta compartida, para que queden tres archivos y no cinco. El original sigue en el repositorio.</li>
+  </ol>
+  <p class="small">Por API, la conversión es una copia con tipo <code>application/vnd.google-apps.presentation</code> y después el borrado del <code>.pptx</code>; la comprobación de notas es la misma.</p>
+  <div class="callout warn">
+    <p><strong>La conversión congela una foto del archivo.</strong> Si después se regenera el <code>.pptx</code>, la presentación de Slides no cambia sola: hay que volver a subir, convertir y sustituir (sección 8). Y al revés: lo que se edite en Slides no vuelve al repositorio.</p>
+  </div>
+</div>
+
+<div class="card">
+  <h2><span class="num">5</span> Compartir la carpeta: lector, por enlace</h2>
+  <ol>
+    <li>Clic derecho en la <strong>carpeta</strong> → <kbd>Compartir</kbd> → <kbd>Compartir con otros</kbd>.</li>
+    <li>En «Acceso general», cambiar de «Restringido» a <strong>Cualquier persona que tenga el enlace</strong> y dejar el rol en <strong>Lector</strong>.</li>
+    <li>Copiar el enlace (<kbd>Copiar enlace</kbd>) y abrirlo en una ventana privada, sin sesión de Google: tiene que verse la carpeta con sus tres archivos y poder abrir la presentación.</li>
+  </ol>
+  <div class="tabla-wrap">
+  <table>
+    <thead><tr><th>Rol</th><th>Qué puede hacer</th><th>Cuándo usarlo</th></tr></thead>
+    <tbody>
+      <tr><td>Lector</td><td>Ver, presentar y (si está permitido) descargar, imprimir y copiar</td><td>El que está puesto: es el que necesita el alumnado</td></tr>
+      <tr><td>Comentador</td><td>Además, dejar comentarios</td><td>Para devolver observaciones sobre el material, si interesa</td></tr>
+      <tr><td>Editor</td><td>Cambiar el archivo: un cambio se ve en la misma presentación que abren los demás</td><td>Nunca para el grupo entero: quien edita descuadra el diseño que el generador ha medido</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul>
+    <li><strong>El permiso se hereda.</strong> Compartida la carpeta, los tres archivos quedan en lector. Si alguien restringe un archivo concreto, deja de heredar y el enlace de la carpeta puede no abrirlo: en la ficha del archivo, el candado debe estar en «Compartir con la carpeta».</li>
+    <li><strong>Dejar activado que se pueda descargar, imprimir y copiar</strong> (Configuración de uso compartido). Si se desactiva, el PDF de respaldo no se puede bajar y se pierde la copia sin conexión.</li>
+    <li><strong>Por API</strong>, el permiso que está activo es <code>anyoneWithLink</code>, <code>role: reader</code>, con <code>allowFileDiscovery: false</code>: se abre con el enlace, pero no aparece en búsquedas de Google ni en Drive de nadie.</li>
+    <li><strong>Cuenta del centro:</strong> si el dominio limita el enlace público, «Cualquier persona que tenga el enlace» no aparecerá disponible; en ese caso se comparte con el grupo o las personas del dominio y se pierde el acceso sin cuenta.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2><span class="num">6</span> Presentar en clase</h2>
+  <h3>Antes de entrar</h3>
+  <ul class="checklist">
+    <li>Abrir la presentación de <strong>13 láminas</strong> (no la de 23) y confirmar que arriba pone 13.</li>
+    <li>Permitir ventanas emergentes de <code>docs.google.com</code> y probar la vista de presentador una vez.</li>
+    <li>Silenciar notificaciones del equipo; comprobar que el proyector está en 16:9.</li>
+    <li>Tener la pestaña del PDF abierta como respaldo.</li>
+  </ul>
+  <h3>En clase</h3>
+  <ul>
+    <li><kbd>Presentar</kbd> arriba a la derecha. Con la vista de presentador, las notas y el cronómetro salen en una ventana aparte: esa ventana se queda en tu pantalla, no en el proyector.</li>
+    <li>Teclas habituales: <kbd>→</kbd> o espacio avanzan, <kbd>←</kbd> retrocede, <kbd>B</kbd> deja la pantalla en negro, <kbd>S</kbd> muestra u oculta las notas, <kbd>Esc</kbd> sale.</li>
+    <li>Si se abre en el proyector en vez de en tu pantalla, mueve la ventana de la presentación a la otra pantalla; la de notas se queda donde está.</li>
+  </ul>
+  <div class="callout warn">
+    <p><strong>El PDF es respaldo de la imagen, no del guion.</strong> Tiene las mismas 13 láminas a 16:9, pero <strong>no lleva las notas del orador</strong> (son 13 páginas de diapositiva, sin notas). Si cae la red y se proyecta el PDF, hay que llevar las notas impresas o en el cuaderno.</p>
+  </div>
+  <div class="callout">
+    <p><strong>No se edita en clase.</strong> La presentación es un archivo compartido: un cambio de texto se ve en el mismo archivo que abren los demás y descuadra las tarjetas, que están medidas para ese texto. Para anotar, abrir una copia propia (<kbd>Archivo</kbd> → <kbd>Crear una copia</kbd>) y trabajar sobre ella.</p>
+  </div>
+</div>
+
+<div class="card">
+  <h2><span class="num">7</span> Publicar en Classroom (hace falta rol de profesor)</h2>
+  <ol>
+    <li>Entrar en <a href="https://classroom.google.com/">classroom.google.com</a> con la cuenta que sea <strong>profesora del curso</strong> y abrir la clase.</li>
+    <li><kbd>Trabajo en clase</kbd> → <kbd>Crear</kbd> → <kbd>Material</kbd>.</li>
+    <li><kbd>Añadir</kbd> → <kbd>Google Drive</kbd> → elegir la presentación de 13 láminas; o <kbd>Añadir</kbd> → <kbd>Enlace</kbd> y pegar el enlace de la carpeta.</li>
+    <li>Rellenar título e instrucciones y publicar. El material apunta al archivo: el alumnado ve esa misma presentación, no una copia.</li>
+  </ol>
+  <p>Si se prefiere que cada estudiante tenga su propia copia (para anotar), se publica como <kbd>Tarea</kbd> con la opción de crear copia para cada estudiante; el original de la carpeta no se toca. Para el PDF y para la de 23, material normal.</p>
+  <div class="callout warn">
+    <p><strong>Con cuenta de alumno no se puede.</strong> La cuenta con la que se probó (<code>crujeink@gmail.com</code>) está matriculada como alumna en <code>CEFI.SSCE0110</code>: crear material devuelve <code>403</code>. Salidas: la profesora pega el enlace de la carpeta en el aula, o se crea un curso propio (botón <kbd>+</kbd> → <kbd>Crear clase</kbd>, que con cuenta personal funciona) y se invita con el código.</p>
+  </div>
+</div>
+
+<div class="card">
+  <h2><span class="num">8</span> Regenerar el deck si cambia el contenido</h2>
+  <p>Los decks no se editan a mano: se escriben con un generador y se convierten con LibreOffice. El <code>.fodp</code> es el origen generado, no un archivo para tocar.</p>
+  <div class="tabla-wrap">
+  <table>
+    <thead><tr><th>Herramienta</th><th>Para qué</th><th>Comprobación</th></tr></thead>
+    <tbody>
+      <tr><td>Python 3.9+</td><td>Generar y auditar</td><td><code>python3 -V</code></td></tr>
+      <tr><td><code>lxml</code></td><td>Auditar y posprocesar el <code>.pptx</code></td><td><code>python3 -c "import lxml"</code></td></tr>
+      <tr><td>LibreOffice 7+</td><td>Convertir <code>.fodp</code> a <code>.pptx</code> y <code>.pdf</code></td><td><code>command -v soffice</code></td></tr>
+      <tr><td><code>poppler-utils</code></td><td>Revisar el PDF como imagen</td><td><code>command -v pdftoppm</code></td></tr>
+      <tr><td>Pillow + <code>fonts-liberation</code></td><td>Medir el texto y calcular la altura de tarjetas y bandas</td><td><code>python3 -c "from PIL import ImageFont"</code></td></tr>
+    </tbody>
+  </table>
+  </div>
+<pre><code>cd MF1443_3/fuentes
+python3 generar_presentacion_112_aula.py
+soffice --headless --convert-to pptx --outdir .. presentacion_MF1443_3_1.2.2_parrafo_aula.fodp
+soffice --headless --convert-to pdf  --outdir .. presentacion_MF1443_3_1.2.2_parrafo_aula.fodp
+python3 postprocess_pptx.py ../presentacion_MF1443_3_1.2.2_parrafo_aula.pptx \
+        --alt presentacion_MF1443_3_1.2.2_parrafo_aula.alt.json
+python3 check_deck.py ../presentacion_MF1443_3_1.2.2_parrafo_aula.pptx --strict</code></pre>
+  <ul>
+    <li><strong>El orden importa:</strong> primero se genera, luego se convierte, después se posprocesa y al final se audita, porque la auditoría comprueba justo lo que arregla el posproceso.</li>
+    <li><strong>Salida esperada del deck de aula:</strong> 13 diapositivas, 13 con notas, 119 decorativas marcadas, una sola tipografía (Arial) y 12 pt como mínimo (el pie; el cuerpo va a 22–24 pt).</li>
+    <li><strong>El deck de 23</strong> se regenera igual con <code>generar_presentacion_112.py</code> y su nombre de archivo; la salida esperada es 23 diapositivas, 23 con notas, 285 decorativas y 9 pt de cuerpo mínimo.</li>
+    <li><strong>Altura medida:</strong> <code>card()</code> y <code>band()</code> de <code>theme_aula.py</code> miden el texto con Liberation Sans y devuelven su borde inferior; <code>check_space()</code> avisa si algo baja del límite del pie. Si se añade texto, se ejecuta la cadena y se revisan las láminas en imagen (<code>pdftoppm -r 70 -png</code>) antes de dar nada por bueno.</li>
+    <li><strong>Después de regenerar</strong>, volver a subir el <code>.pptx</code>, convertirlo y sustituir la presentación de Slides de la carpeta; el enlace de la carpeta no cambia, el de cada archivo sí.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2 class="plain">Publicar o cambiar esta guía</h2>
+  <p>Esta página es un archivo autónomo del repositorio, sin CSS ni fuentes externas:</p>
+  <p><code>MF1443_3/guia_formador_1.2.2.html</code><br>
+  <a href="https://avworks-formacion.github.io/ssce0110/MF1443_3/guia_formador_1.2.2.html">avworks-formacion.github.io/ssce0110/MF1443_3/guia_formador_1.2.2.html</a></p>
+  <p>Se publica con GitHub Pages: se edita, se hace <em>commit</em> y <em>push</em> a la rama principal, y en un minuto está. El detalle de la entrega y las decisiones está en <a href="https://github.com/avworks-formacion/ssce0110/blob/main/docs/investigacion_presentaciones.md"><code>docs/investigacion_presentaciones.md</code></a> (sección «Entrega del deck de aula»).</p>
+</div>
+
+<div class="card">
+  <h2 class="plain">Lista de comprobación final</h2>
+  <ul class="checklist">
+    <li>La carpeta tiene exactamente <strong>tres archivos</strong>: Slides de 13, Slides de 23 y el PDF.</li>
+    <li>Permiso <strong>Cualquier persona que tenga el enlace → Lector</strong>, comprobado en una ventana privada sin sesión.</li>
+    <li>La presentación nativa de 13 tiene <strong>13 diapositivas, 16:9 y notas</strong> en todas.</li>
+    <li>El PDF se <strong>descarga sin cuenta</strong> (la opción de descargar, imprimir y copiar está activa).</li>
+    <li>Ventanas emergentes permitidas y <strong>vista de presentador probada</strong> en el equipo del aula.</li>
+    <li>Enlace de la carpeta <strong>publicado en Classroom</strong> (por la profesora) o entregado a quien imparte.</li>
+    <li><strong>Nada instalado</strong>: ni complementos, ni Drive para escritorio, ni aplicaciones.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2 class="plain">Dónde está cada cosa</h2>
+  <div class="tabla-wrap">
+  <table>
+    <thead><tr><th>Qué</th><th>Dónde</th></tr></thead>
+    <tbody>
+      <tr><td>Carpeta compartida</td><td><a href="https://drive.google.com/drive/folders/1OlQdBRh9vNvGv-v44Ag8iVKIRSa0E5v0?usp=sharing">drive.google.com/drive/folders/1OlQdBRh9vNvGv-v44Ag8iVKIRSa0E5v0</a></td></tr>
+      <tr><td>Presentación de 13 láminas</td><td><a href="https://docs.google.com/presentation/d/1LsNUPLKbGz88E4Z56mgB2zwJeOpablHo5dVN0BVDLDc/edit">docs.google.com/presentation/d/1LsNUPLKbGz88E4Z56mgB2zwJeOpablHo5dVN0BVDLDc</a></td></tr>
+      <tr><td>Presentación de 23 láminas</td><td><a href="https://docs.google.com/presentation/d/1aK4WT-6OkY_BDSeY7DdjZKfVGqVACqY1IuE5VoVFkC4/edit">docs.google.com/presentation/d/1aK4WT-6OkY_BDSeY7DdjZKfVGqVACqY1IuE5VoVFkC4</a></td></tr>
+      <tr><td>PDF de proyección</td><td><a href="https://drive.google.com/file/d/1XgETU7qdvgO1YTqvJgnFsR9nJ8W4qPg-/view">drive.google.com/file/d/1XgETU7qdvgO1YTqvJgnFsR9nJ8W4qPg-</a></td></tr>
+      <tr><td>Generadores y tema</td><td><a href="https://github.com/avworks-formacion/ssce0110/tree/main/MF1443_3/fuentes">github.com/avworks-formacion/ssce0110/tree/main/MF1443_3/fuentes</a></td></tr>
+      <tr><td>Requisitos y cadena de generación</td><td><a href="https://github.com/avworks-formacion/ssce0110/blob/main/MF1443_3/fuentes/README.md"><code>MF1443_3/fuentes/README.md</code></a></td></tr>
+      <tr><td>Esta guía</td><td><a href="https://avworks-formacion.github.io/ssce0110/MF1443_3/guia_formador_1.2.2.html">avworks-formacion.github.io/ssce0110/MF1443_3/guia_formador_1.2.2.html</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+</div>
+
+</div>
+<footer class="pie">
+  <p>MF1443_3 · SSCE0110 · epígrafe 1.2.2 «El párrafo» · Aj Fonts · CEFI Formación (Almonte) · revisado el 16/12/2026.</p>
+  <p class="small">Documento de apoyo del formador. Autónomo, sin dependencias externas; imprimible en A4 (los colores se simplifican y los bloques de código pasan a fondo claro).</p>
+</footer>
+</body>
+</html>

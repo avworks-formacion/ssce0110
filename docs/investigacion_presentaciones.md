@@ -193,11 +193,16 @@ Classroom responde 403 al crear material. La vía de entrega que funciona sin
 pedir permisos a nadie es el enlace de Drive y, si el centro lo prefiere, la
 profesora pega ese mismo enlace en el aula virtual.
 
-Para que no dependa de que alguien explique el proceso en voz alta, los cinco
-pasos están en una hoja aparte, en lenguaje llano:
-[`MF1443_3/guia_aula_1.2.2.html`](../MF1443_3/guia_aula_1.2.2.html), publicada en
-<https://avworks-formacion.github.io/ssce0110/MF1443_3/guia_aula_1.2.2.html>. Se
-abre en el móvil, trae el botón a la carpeta de Drive y se imprime en una cara.
+Los pasos completos, para quien monte o imparta el epígrafe, están en la guía
+del formador:
+[`MF1443_3/guia_formador_1.2.2.html`](../MF1443_3/guia_formador_1.2.2.html),
+publicada en
+<https://avworks-formacion.github.io/ssce0110/MF1443_3/guia_formador_1.2.2.html>.
+Recorre lo que no se ve del material: cuenta y rol, creación de la carpeta,
+subida de los originales, conversión a Slides, permisos, presentación en aula,
+publicación en Classroom, regeneración del deck y comprobaciones. Empieza
+diciendo lo que no hay que instalar (ni complementos del Marketplace ni Drive de
+escritorio) y por qué los complementos no viajan con el enlace.
 
 Para el aula importa que la herramienta **no se convierta en el tema**: el objetivo
 del 3.2.5 es que la presentación se lea, no que el ponente sepa de licencias o de

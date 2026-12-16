@@ -132,6 +132,10 @@ sola tipografía (Arial) y 12 pt como tamaño mínimo (el pie; el cuerpo mínimo
 | `presentacion_MF1443_3_1.2.2_parrafo_aula.fodp` | Origen generado del deck de aula |
 | `presentacion_MF1443_3_1.2.2_parrafo_aula.alt.json` | Mapa `lámina + forma → alt text` del deck de aula |
 
+La entrega en Drive y los pasos para el formador (subir, convertir a Slides,
+permisos, Classroom, presentar en aula, por qué no hace falta ningún complemento)
+están en [`../guia_formador_1.2.2.html`](../guia_formador_1.2.2.html).
+
 `card()` y `band()` de `theme_aula.py` **miden el texto** con Liberation Sans
 (métrica idéntica a Arial) y calculan su altura: a 24 pt una tarjeta pasa de dos
 a cuatro líneas según lo que mida el texto, y a ojo siempre queda corta o larga.
