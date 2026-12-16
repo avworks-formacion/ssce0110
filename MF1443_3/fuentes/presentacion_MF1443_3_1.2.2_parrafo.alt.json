@@ -1,0 +1,404 @@
+{
+ "slides": [
+  {
+   "name": "Portada",
+   "shapes": {
+    "fondo": "",
+    "r2": "",
+    "r3": "",
+    "r4": ""
+   }
+  },
+  {
+   "name": "Recorrido",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": "",
+    "r18": "",
+    "r21": "",
+    "r22": "",
+    "r25": "",
+    "r26": "",
+    "r29": "",
+    "r30": "",
+    "r33": "",
+    "r34": "",
+    "r37": "",
+    "r38": "",
+    "r41": "",
+    "r42": "",
+    "r45": "",
+    "r46": "",
+    "r49": "",
+    "r50": "",
+    "r53": ""
+   }
+  },
+  {
+   "name": "Definicion",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": ""
+   }
+  },
+  {
+   "name": "Propiedades",
+   "shapes": {
+    "barra-lateral": "",
+    "propiedades-c0-0": "",
+    "propiedades-c0-1": "",
+    "propiedades-c1-0": "",
+    "propiedades-c1-1": "",
+    "propiedades-c2-0": "",
+    "propiedades-c2-1": "",
+    "propiedades-c3-0": "",
+    "propiedades-c3-1": "",
+    "propiedades-c4-0": "",
+    "propiedades-c4-1": "",
+    "propiedades-c5-0": "",
+    "propiedades-c5-1": "",
+    "r29": "",
+    "r32": "",
+    "r35": "",
+    "r38": ""
+   }
+  },
+  {
+   "name": "DoceTipos",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": "",
+    "r18": "",
+    "r21": "",
+    "r22": "",
+    "r25": "",
+    "r26": "",
+    "r29": "",
+    "r30": "",
+    "r33": "",
+    "r34": "",
+    "r37": "",
+    "r38": "",
+    "r41": "",
+    "r42": "",
+    "r45": "",
+    "r46": "",
+    "r49": "",
+    "r50": "",
+    "r53": "",
+    "r55": ""
+   }
+  },
+  {
+   "name": "Presentan",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": ""
+   }
+  },
+  {
+   "name": "Comprender",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": "",
+    "r18": "",
+    "r21": ""
+   }
+  },
+  {
+   "name": "Razonan",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": "",
+    "r19": ""
+   }
+  },
+  {
+   "name": "Cierran",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": "",
+    "r18": ""
+   }
+  },
+  {
+   "name": "Longitud",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": ""
+   }
+  },
+  {
+   "name": "Oraciones",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r15": "",
+    "r19": ""
+   }
+  },
+  {
+   "name": "Alineacion1",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": "",
+    "r18": ""
+   }
+  },
+  {
+   "name": "Alineacion2",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": ""
+   }
+  },
+  {
+   "name": "Sangrado",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": "",
+    "r18": ""
+   }
+  },
+  {
+   "name": "UnaSenal",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r15": ""
+   }
+  },
+  {
+   "name": "Lineas1",
+   "shapes": {
+    "barra-lateral": "",
+    "lineas1-c0-0": "",
+    "lineas1-c0-1": "",
+    "lineas1-c0-2": "",
+    "lineas1-c1-0": "",
+    "lineas1-c1-1": "",
+    "lineas1-c1-2": "",
+    "lineas1-c2-0": "",
+    "lineas1-c2-1": "",
+    "lineas1-c2-2": "",
+    "lineas1-c3-0": "",
+    "lineas1-c3-1": "",
+    "lineas1-c3-2": "",
+    "lineas1-c4-0": "",
+    "lineas1-c4-1": "",
+    "lineas1-c4-2": "",
+    "r35": ""
+   }
+  },
+  {
+   "name": "Lineas2",
+   "shapes": {
+    "barra-lateral": "",
+    "lineas2-c0-0": "",
+    "lineas2-c0-1": "",
+    "lineas2-c0-2": "",
+    "lineas2-c1-0": "",
+    "lineas2-c1-1": "",
+    "lineas2-c1-2": "",
+    "lineas2-c2-0": "",
+    "lineas2-c2-1": "",
+    "lineas2-c2-2": "",
+    "lineas2-c3-0": "",
+    "lineas2-c3-1": "",
+    "lineas2-c3-2": "",
+    "lineas2-c4-0": "",
+    "lineas2-c4-1": "",
+    "lineas2-c4-2": "",
+    "r35": ""
+   }
+  },
+  {
+   "name": "Formas",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r18": "",
+    "r20": ""
+   }
+  },
+  {
+   "name": "Modelo",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r12": "",
+    "r15": "",
+    "r18": "",
+    "r21": "",
+    "r24": "",
+    "r27": "",
+    "r30": "",
+    "r33": "",
+    "r36": "",
+    "r39": ""
+   }
+  },
+  {
+   "name": "Checklist",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r8": "",
+    "r9": "",
+    "errores-c0-0": "",
+    "errores-c0-1": "",
+    "errores-c0-2": "",
+    "errores-c1-0": "",
+    "errores-c1-1": "",
+    "errores-c1-2": "",
+    "errores-c2-0": "",
+    "errores-c2-1": "",
+    "errores-c2-2": "",
+    "errores-c3-0": "",
+    "errores-c3-1": "",
+    "errores-c3-2": "",
+    "errores-c4-0": "",
+    "errores-c4-1": "",
+    "errores-c4-2": "",
+    "errores-c5-0": "",
+    "errores-c5-1": "",
+    "errores-c5-2": ""
+   }
+  },
+  {
+   "name": "Test1",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r11": "",
+    "r17": "",
+    "r23": "",
+    "r29": ""
+   }
+  },
+  {
+   "name": "Test2",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r11": "",
+    "r17": "",
+    "r23": "",
+    "r29": ""
+   }
+  },
+  {
+   "name": "Clave",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": "",
+    "r18": "",
+    "r21": "",
+    "r22": "",
+    "r25": "",
+    "r26": "",
+    "r29": "",
+    "r30": "",
+    "r33": "",
+    "r34": "",
+    "r37": "",
+    "r38": "",
+    "r41": "",
+    "r42": "",
+    "r45": "",
+    "r46": "",
+    "r49": "",
+    "r50": "",
+    "r53": ""
+   }
+  }
+ ]
+}

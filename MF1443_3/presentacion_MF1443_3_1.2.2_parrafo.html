@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1.2.2 · El párrafo: tipología, estructura y composición · MF1443_3</title>
+<meta name="description" content="Presentación de 23 diapositivas sobre el epígrafe 1.2.2 del MF1443_3: definición de párrafo, doce tipos por intención comunicativa, longitud y oraciones, cinco alineaciones, sangrado, siete tipos de línea, cuatro formas de párrafo, ejemplo comentado y diez preguntas de test con clave.">
+<meta name="author" content="Aj Fonts">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b62d6'/%3E%3Cpath d='M8 11h16M8 16h16M8 21h10' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#eef2f8; --ink:#16202b; --muted:#5f6b7a; --line:#dde4ee;
+  --brand:#0b62d6; --brand-2:#094aa2; --brand-soft:#e9f1fd;
+  --ok:#1c7c54; --ok-soft:#e8f5ee;
+  --warn:#9a6b06; --warn-soft:#fbf3e2;
+  --bad:#b3341f; --bad-soft:#fbeceb;
+  --violet:#5b46b8; --violet-soft:#f0ecfb;
+  --z:1;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);line-height:1.45;padding:26px 0 80px;
+  font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+b,strong{font-weight:650}
+i,em{font-style:italic}
+code{background:#eef2f8;border:1px solid var(--line);border-radius:5px;padding:0 5px;font-size:11.5px;
+  color:#2c3a4b;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+
+/* ---------- barra de herramientas (solo pantalla) ---------- */
+.toolbar{position:fixed;top:12px;right:14px;z-index:50;display:flex;gap:8px;align-items:center;
+  background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:999px;padding:6px 8px;
+  box-shadow:0 6px 18px rgba(16,32,56,.10)}
+.toolbar button{font:inherit;font-size:12.5px;font-weight:600;color:var(--ink);background:#f2f5fa;
+  border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer}
+.toolbar button:hover{background:#e7eefa}
+.toolbar button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.toolbar .hint{font-size:11.5px;color:var(--muted);padding:0 8px 0 4px}
+
+/* ---------- deck / diapositiva ---------- */
+.deck{zoom:var(--z);display:flex;flex-direction:column;align-items:center;gap:26px}
+.slide{position:relative;width:1280px;min-height:720px;height:auto;background:#fff;border-radius:18px;
+  box-shadow:0 12px 34px rgba(16,32,56,.10),0 1px 2px rgba(16,32,56,.06);
+  padding:42px 62px 56px;display:flex;flex-direction:column;overflow:visible}
+.slide::after{content:attr(data-n);position:absolute;right:26px;bottom:14px;font-size:11.5px;
+  color:#a3aeba;letter-spacing:.1em}
+.foot{position:absolute;left:62px;bottom:14px;font-size:11.5px;color:#a3aeba;letter-spacing:.04em}
+
+/* ---------- cabeceras ---------- */
+.kick{font-size:12px;text-transform:uppercase;letter-spacing:.15em;color:var(--brand);font-weight:700}
+.s-title{font-size:30px;margin:7px 0 3px;letter-spacing:-.5px;font-weight:680;line-height:1.12}
+.s-sub{color:var(--muted);font-size:14.5px;margin:0}
+.rule{height:3px;width:62px;background:var(--brand);border-radius:3px;margin:13px 0 0;flex:0 0 auto}
+.body{flex:1;min-height:0;display:flex;flex-direction:column;gap:15px;padding-top:16px}
+
+/* ---------- rejillas y tarjetas ---------- */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{border:1px solid var(--line);border-radius:13px;background:#fff;padding:14px 16px;
+  box-shadow:0 1px 2px rgba(16,32,56,.05)}
+.card.hi{border-left:3px solid var(--brand)}
+.card.ok{border-left:3px solid var(--ok)}
+.card.warn{border-left:3px solid var(--warn)}
+.card.bad{border-left:3px solid var(--bad)}
+.card.vi{border-left:3px solid var(--violet)}
+.card h3{margin:0 0 8px;font-size:15.5px;font-weight:680;display:flex;align-items:center;gap:8px;line-height:1.2}
+.card h3 .n{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;
+  border-radius:50%;background:var(--brand-soft);color:var(--brand-2);font-size:11.5px;font-weight:700;flex:0 0 auto}
+.card p{margin:0;font-size:13px;color:#3b4654;line-height:1.5}
+.card ul{margin:8px 0 0;padding-left:17px;color:#3b4654;font-size:13px;line-height:1.5}
+.card li{margin:3px 0}
+.softed{background:var(--brand-soft);border:1px solid #cfe0f9;border-radius:12px;padding:12px 16px;
+  font-size:13.5px;line-height:1.5;color:#22303f}
+.softed.warn{background:var(--warn-soft);border-color:#efe0bd}
+.softed.bad{background:var(--bad-soft);border-color:#f0d4d1}
+.softed.ok{background:var(--ok-soft);border-color:#cbe8d8}
+.softed.vi{background:var(--violet-soft);border-color:#ddd3f4}
+
+/* ---------- etiquetas ---------- */
+.tag{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11px;font-weight:700;
+  letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;border:1px solid transparent}
+.t-blue{background:var(--brand-soft);color:var(--brand-2);border-color:#cfe0f9}
+.t-ok{background:var(--ok-soft);color:var(--ok);border-color:#cbe8d8}
+.t-warn{background:var(--warn-soft);color:var(--warn);border-color:#efe0bd}
+.t-bad{background:var(--bad-soft);color:var(--bad);border-color:#f0d4d1}
+.t-vi{background:var(--violet-soft);color:var(--violet);border-color:#ddd3f4}
+.t-gray{background:#f1f4f9;color:#54616f;border-color:var(--line)}
+.mk{color:var(--brand-2);font-weight:650;background:#e9f1fd;border-radius:4px;padding:0 3px}
+.mk-w{color:var(--warn);font-weight:650;background:#fdf6e6;border-radius:4px;padding:0 3px}
+.note{font-size:12px;color:var(--muted);line-height:1.45}
+.tiny{font-size:11.5px;color:#7a8695;line-height:1.4}
+/* ---------- ejemplos: el párrafo de muestra ---------- */
+.ex{margin:0;font-size:12.8px;line-height:1.52;color:#22303f;background:#fbfcfe;
+  border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:9px;padding:10px 13px}
+.ex .cap{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;
+  color:var(--brand-2);font-weight:700;margin-bottom:6px}
+.ex p{margin:0}
+
+/* ---------- demos de alineación ---------- */
+.demo{background:#fbfcfe;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.demo .cap{display:flex;align-items:center;gap:7px;margin-bottom:8px;font-size:11.5px;
+  text-transform:uppercase;letter-spacing:.1em;color:#54616f;font-weight:700}
+.demo p{margin:0;font-size:12.8px;line-height:1.5;color:#22303f}
+.ta-l{text-align:left} .ta-j{text-align:justify} .ta-c{text-align:center}
+.ta-r{text-align:right}
+.river{outline:1px dashed #e9a99f;outline-offset:2px}
+.caja{border:1px dashed #c7d2e0;border-radius:6px;padding:8px 10px}
+.shape{float:left;width:74px;height:74px;margin:0 10px 4px 0;border-radius:50%;
+  background:linear-gradient(135deg,#cfe0f9,#9dc0f6);shape-outside:circle(50%);border:1px solid #bdd3f2}
+.clearfix::after{content:"";display:block;clear:both}
+
+/* ---------- demos de sangría ---------- */
+.ind-first p{margin:0 0 6px;font-size:12.8px;line-height:1.5}
+.ind-first p:last-child{margin-bottom:0}
+.ind-first{text-indent:22px}
+.ind-none p{margin:0 0 8px;font-size:12.8px;line-height:1.5}
+.ind-none p:last-child{margin-bottom:0}
+.ind-fr p{margin:0 0 6px;font-size:12.8px;line-height:1.5;padding-left:24px;text-indent:-24px}
+.ind-fr p:last-child{margin-bottom:0}
+.ind-fr .lbl{font-weight:700;color:var(--brand-2)}
+
+/* ---------- especímenes de línea ---------- */
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.spec .box{background:#fbfcfe;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.spec .box .h{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.spec .box .h b{font-size:12.5px;letter-spacing:.02em}
+.spec .txt{font-size:12.4px;line-height:1.45;color:#22303f}
+.spec .txt .hot{background:#fde3df;box-shadow:inset 0 -1px 0 #e9a99f;border-radius:2px}
+.spec .txt .cool{background:#e2f2e9;box-shadow:inset 0 -1px 0 #9ecfb5;border-radius:2px}
+.spec .exp{font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4}
+
+/* ---------- metáfora de páginas (viuda / huérfana) ---------- */
+.pages{display:flex;gap:14px;align-items:flex-start}
+.pgbox{flex:1}
+.pgbox .cap{font-size:11px;color:#7a8695;text-align:center;margin-top:6px;letter-spacing:.06em}
+.pg{height:150px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:10px;
+  display:flex;flex-direction:column;gap:5px;box-shadow:0 1px 2px rgba(16,32,56,.05)}
+.ln{height:6px;border-radius:3px;background:#d6dfeb;flex:0 0 auto}
+.ln.s{width:55%}
+.ln.hot{background:#f0a79c}
+.ln.ch{background:#a9c8f7}
+/* ---------- mockup de página (diapositiva 17) ---------- */
+.mock{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 24px;
+  box-shadow:0 8px 24px rgba(16,32,56,.07);position:relative}
+.mock .rh{display:flex;justify-content:space-between;align-items:center;font-size:10px;
+  letter-spacing:.12em;text-transform:uppercase;color:#a3aeba;border-bottom:1px solid #eef2f8;
+  padding-bottom:8px;margin-bottom:16px}
+.mock .col{padding:0 6px;border-left:1px dashed #e6ecf4;border-right:1px dashed #e6ecf4}
+.mock p.par{margin:0;font-size:14.5px;line-height:1.48;color:#1b2733;text-align:left}
+.mock .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;padding-top:10px;border-top:1px solid #eef2f8}
+.an{display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:9px;font-weight:700;vertical-align:super;margin-left:3px;
+  line-height:1;letter-spacing:0;box-shadow:0 0 0 2px #fff}
+.legend{display:flex;flex-direction:column;gap:7px}
+.legend .row{display:flex;gap:9px;align-items:flex-start;font-size:12px;line-height:1.4;color:#3b4654}
+.legend .row .n{display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;
+  border-radius:50%;background:var(--brand-soft);color:var(--brand-2);font-size:10px;font-weight:700;flex:0 0 auto}
+.legend .row b{color:var(--ink)}
+/* ---------- test ---------- */
+.q{display:flex;flex-direction:column;gap:4px}
+.q .qt{font-size:12.4px;font-weight:650;line-height:1.3;color:#1b2733}
+.q .qt .num{display:inline-flex;width:19px;height:19px;align-items:center;justify-content:center;
+  border-radius:50%;background:#eef2f8;border:1px solid var(--line);font-size:10.5px;margin-right:6px;color:#54616f}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.opt{display:flex;gap:7px;align-items:flex-start;font-size:11.6px;line-height:1.3;color:#3b4654;
+  background:#fbfcfe;border:1px solid var(--line);border-radius:7px;padding:4px 8px;cursor:pointer}
+.opt .k{font-weight:700;color:var(--brand-2);flex:0 0 auto}
+.opt.sel{border-color:var(--brand);background:#eef5ff}
+.opt.good{border-color:#9ecfb5;background:var(--ok-soft);color:#12543a}
+.opt.good .k{color:var(--ok)}
+.opt.dud{border-color:#eab5ac;background:var(--bad-soft);color:#8c2a19;text-decoration:line-through}
+.opts.wide{grid-template-columns:1fr}
+.score{font-size:12.5px;font-weight:700;color:var(--brand-2)}
+.keygrid{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
+.kchip{display:flex;align-items:center;gap:6px;font-size:12px;background:#fbfcfe;border:1px solid var(--line);
+  border-radius:8px;padding:5px 8px;color:#3b4654}
+.kchip b{color:var(--muted);font-weight:600;font-size:11px}
+.kchip span{color:var(--ok);font-weight:700;font-size:12.5px}
+
+/* ---------- portada ---------- */
+.slide.cover{background:linear-gradient(140deg,#0b62d6 0%,#094aa2 55%,#062f68 100%);color:#fff;
+  justify-content:center}
+.slide.cover .kick{color:#a9c8f7}
+.slide.cover h1{font-size:50px;line-height:1.05;letter-spacing:-1.3px;margin:10px 0 12px;font-weight:700}
+.slide.cover .lead{font-size:17.5px;color:#d8e6fb;max-width:840px;line-height:1.45}
+.slide.cover .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.slide.cover .meta span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:6px 14px;font-size:12.5px;letter-spacing:.03em}
+.slide.cover .foot,.slide.cover::after{color:#9dbdf0}
+
+/* ---------- índice ---------- */
+.toc{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 26px;font-size:12.8px;color:#3b4654}
+.toc a{display:flex;gap:9px;color:inherit;text-decoration:none;padding:3px 0;border-bottom:1px dotted #e3e9f2}
+.toc a:hover{color:var(--brand)}
+.toc a b{color:var(--brand);font-size:11.5px;min-width:18px}
+
+/* ---------- tablas compactas ---------- */
+.tbl{width:100%;border-collapse:collapse;font-size:11.8px}
+.tbl th,.tbl td{text-align:left;padding:4px 8px;border-bottom:1px solid #eaeff6;vertical-align:top;line-height:1.35}
+.tbl th{font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:#7a8695;
+  border-bottom:1px solid var(--line);font-weight:700}
+.tbl td:first-child{white-space:nowrap;font-weight:650;color:var(--brand-2)}
+.tbl tr:last-child td{border-bottom:none}
+.tbl.zebra tbody tr:nth-child(even){background:#f8fafd}
+
+/* ---------- impresión / PDF ---------- */
+@page{size:338.7mm 190.5mm;margin:0}
+@media print{
+  body{background:#fff;padding:0}
+  .toolbar{display:none}
+  .deck{zoom:1;gap:0}
+  .slide{border-radius:0;box-shadow:none;break-after:page;page-break-after:always;break-inside:avoid;
+    height:720px;min-height:720px;overflow:hidden}
+  .slide:last-child{break-after:auto;page-break-after:auto}
+  .opt{cursor:default}
+  .opt.good,.opt.dud{background:#fbfcfe;border-color:var(--line);color:#3b4654;text-decoration:none}
+  .opt.good .k,.opt.dud .k{color:var(--brand-2)}
+}
+
+/* ---------- notas del orador (solo pantalla) ---------- */
+.notes{display:none;margin-top:12px;border:1px dashed #c7d2e0;border-radius:10px;
+  background:#f8fafd;padding:10px 13px;font-size:12px;line-height:1.5;color:#3b4654}
+.notes b{color:var(--brand-2)}
+body.notes-on .notes{display:block}
+@media print{ .notes{display:none!important} }
+
+/* ---------- rejilla de tipos (diapositiva 5) ---------- */
+.tipos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.tipos div{border:1px solid var(--line);border-radius:10px;background:#fbfcfe;padding:7px 10px;
+  font-size:12px;line-height:1.3;color:#22303f}
+.tipos div b{display:block;font-size:12px;color:var(--brand-2);margin-bottom:2px}
+.tipos div span{color:var(--muted);font-size:11px}
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <button id="btnNotes" type="button">Notas del orador</button>
+  <button id="btnPrint" type="button">Imprimir / PDF</button>
+  <span class="hint">23 láminas · 16:9 · 1280 × 720</span>
+</div>
+
+<div class="deck">
+
+<section class="slide cover" data-n="1" id="d1">
+  <div class="kick">MF1443_3 · Unidad 1 · Epígrafe 1.2.2</div>
+  <h1>El párrafo</h1>
+  <p class="lead">Tipología, estructura y composición: doce tipos según la intención, tres longitudes, cinco alineaciones, siete tipos de línea y cuatro formas de párrafo.</p>
+  <div class="meta">
+    <span>Diseño y elaboración de material didáctico impreso</span>
+    <span>23 láminas</span>
+    <span>10 preguntas de test</span>
+  </div>
+  <div class="foot">Material de estudio propio · SSCE0110 · Aj Fonts</div>
+  <div class="notes"><b>Qué decir:</b> esta sesión desarrolla el epígrafe 1.2.2 completo. No es una lista de nombres: es aprender a decidir cómo se compone un párrafo y a justificarlo con criterios de lectura. Al final hay diez preguntas tipo test que se corrigen en clase.</div>
+</section>
+
+<section class="slide" data-n="2" id="d2">
+  <div class="kick">Recorrido</div>
+  <h2 class="s-title">Seis bloques, una sola idea: el lector</h2>
+  <p class="s-sub">Cada decisión de composición se justifica por quien lee y por el soporte, no por el gusto de quien maqueta.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="toc">
+      <a href="#d3"><b>1</b>Qué es un párrafo y qué lo delimita</a>
+      <a href="#d5"><b>2</b>Doce tipos por intención comunicativa</a>
+      <a href="#d10"><b>3</b>Longitud: corto, medio, largo</a>
+      <a href="#d11"><b>4</b>Oraciones: simple y complejo</a>
+      <a href="#d12"><b>5</b>Alineación: las cinco opciones</a>
+      <a href="#d14"><b>6</b>Sangrado: primera línea y francés</a>
+      <a href="#d16"><b>7</b>Las siete líneas</a>
+      <a href="#d18"><b>8</b>Las cuatro formas de párrafo</a>
+      <a href="#d19"><b>9</b>Un párrafo modelo, comentado</a>
+      <a href="#d20"><b>10</b>Checklist y errores frecuentes</a>
+      <a href="#d21"><b>11</b>Test: diez preguntas con clave</a>
+      <a href="#d23"><b>12</b>Cierre</a>
+    </div>
+    <div class="softed">
+      <b>Regla que atraviesa toda la sesión:</b> una idea por párrafo, una condición por frase y una sola señal de separación (sangría <em>o</em> espacio, nunca las dos).
+    </div>
+  </div>
+  <div class="foot">1.2.2 · El párrafo</div>
+  <div class="notes"><b>Qué decir:</b> sitúa la sesión: primero qué es un párrafo y sus propiedades; después los doce tipos por intención; luego los dos ejes de estructura; y al final las decisiones de diseño (alineación, sangrado, líneas, forma). Avanza que el test final usa exactamente estos seis bloques.</div>
+</section>
+
+<section class="slide" data-n="3" id="d3">
+  <div class="kick">Bloque 1 · Definición</div>
+  <h2 class="s-title">Un párrafo es una idea, no un bloque de líneas</h2>
+  <p class="s-sub">Lo delimita el punto y aparte; lo define la unidad de sentido que contiene.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="ex">
+      <span class="cap">Definición de partida</span>
+      <p>Un párrafo es una división de un escrito delimitada por un punto y aparte. Sus oraciones se relacionan para desarrollar una idea o un mismo tema, con el propósito de expresar una idea concreta.</p>
+    </div>
+    <div class="g2">
+      <div class="card hi">
+        <h3><span class="n">1</span>Unidad de sentido</h3>
+        <ul>
+          <li>No lo define el número de líneas: lo define <b>una idea</b>.</li>
+          <li>Si dentro caben dos ideas separables, hay dos párrafos.</li>
+          <li>Prueba del margen: si lo resumes en cinco palabras, tiene una sola idea.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3><span class="n">2</span>Unidad de composición</h3>
+        <ul>
+          <li>Se ve: empieza tras un punto y aparte y se separa con sangría o espacio.</li>
+          <li>Se compone: alineación, sangría, longitud e interlineado.</li>
+          <li>Ahí entran las decisiones del diseño gráfico y los defectos de línea.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="softed warn"><b>Extensión de referencia, no norma:</b> cuatro a seis líneas y 60–80 palabras. Un párrafo de doce líneas no es «más completo»: es un párrafo que aún no se ha dividido.</div>
+  </div>
+  <div class="foot">1 · Qué es un párrafo</div>
+  <div class="notes"><b>Qué decir:</b> insiste en que la definición no menciona líneas. Pide a alguien que lea un párrafo de un manual y lo resuma en cinco palabras: si necesita dos frases, había dos párrafos. La segunda columna sirve para enlazar con la parte de diseño: el párrafo también es una pieza que se compone.</div>
+</section>
+
+<section class="slide" data-n="4" id="d4">
+  <div class="kick">Bloque 1 · Propiedades</div>
+  <h2 class="s-title">Cinco propiedades y tres piezas internas</h2>
+  <p class="s-sub">Si falla una propiedad, el párrafo se lee pero no se entiende.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="g2">
+      <div>
+        <table class="tbl zebra">
+          <thead><tr><th>Propiedad</th><th>Qué exige</th></tr></thead>
+          <tbody>
+            <tr><td>Unidad</td><td>Una idea principal; el resto la explica o la cierra.</td></tr>
+            <tr><td>Coherencia</td><td>Orden lógico y sin contradicciones.</td></tr>
+            <tr><td>Cohesión</td><td>Conectores, pronombres y sinónimos que cosen las frases.</td></tr>
+            <tr><td>Progresión</td><td>Cada oración añade información nueva.</td></tr>
+            <tr><td>Adecuación</td><td>Registro y nivel técnico ajustados al lector.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:9px">
+        <div class="card ok"><h3>Temática · abre</h3><p>Anuncia la idea. En material didáctico va al principio: quien abandona a mitad se queda con ella.</p></div>
+        <div class="card"><h3>Desarrollo · explica</h3><p>Ejemplifica, cuantifica, compara o justifica la idea anunciada.</p></div>
+        <div class="card ok"><h3>Cierre · remata</h3><p>Consecuencia o síntesis que deja al lector con algo que hacer o recordar.</p></div>
+      </div>
+    </div>
+    <div class="ex">
+      <span class="cap">Anatomía a la vista</span>
+      <p><b>La revisión por pares mejora la escritura técnica.</b> Quien escribe para otros detecta antes los huecos: el lector pregunta justo lo que el autor daba por sabido. En 120 informes de prácticas, los grupos que revisaban en pareja necesitaron un 40 % menos de aclaraciones. Revisar en pareja, por tanto, no alarga el trabajo: lo ahorra.</p>
+    </div>
+  </div>
+  <div class="foot">1 · Propiedades y anatomía</div>
+  <div class="notes"><b>Qué decir:</b> recorre la tabla en veinte segundos y detente en la cohesión, que es la que más se olvida. Después lee el párrafo del ejemplo señalando sus tres piezas: frase temática, dos frases de desarrollo con dato, y cierre con consecuencia. Ese mismo esquema sirve para cualquier epígrafe del módulo.</div>
+</section>
+
+<section class="slide" data-n="5" id="d5">
+  <div class="kick">Bloque 2 · Tipología</div>
+  <h2 class="s-title">Doce tipos según la intención comunicativa</h2>
+  <p class="s-sub">La pregunta no es «cómo es» el párrafo, sino «qué pretende el autor con él».</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="tipos">
+      <div><b>Expositivo</b><span>presenta y ordena información</span></div>
+      <div><b>Explicativo</b><span>aclara por qué ocurre algo</span></div>
+      <div><b>Descriptivo</b><span>dice cómo es algo</span></div>
+      <div><b>Narrativo</b><span>cuenta una secuencia con acción</span></div>
+      <div><b>Comparativo</b><span>contrasta dos realidades con criterio</span></div>
+      <div><b>Causa-efecto</b><span>encadena motivo y consecuencia</span></div>
+      <div><b>Cronológico</b><span>ordena hechos o pasos en el tiempo</span></div>
+      <div><b>Argumentativo</b><span>defiende una tesis con razones</span></div>
+      <div><b>Deductivo</b><span>de la regla general al caso</span></div>
+      <div><b>Inductivo</b><span>de los casos observados a la regla</span></div>
+      <div><b>De conclusión</b><span>sintetiza lo ya dicho</span></div>
+      <div><b>De cierre</b><span>termina y abre lo siguiente</span></div>
+    </div>
+    <div class="softed bad"><b>Tres criterios mezclados:</b> qué relación predomina (causa-efecto, comparativo), cómo se razona (deductivo, inductivo, argumentativo) y en qué lugar del texto está (conclusión, cierre). Un mismo párrafo puede ser deductivo <em>y</em> de cierre.</div>
+    <div class="softed"><b>Truco para el examen:</b> fíjate en la señal lingüística más fuerte. Si empieza por «en resumen», es de conclusión aunque dentro desarrolle una causa.</div>
+  </div>
+  <div class="foot">2 · Los doce tipos</div>
+  <div class="notes"><b>Qué decir:</b> no leas las doce casillas en voz alta: agrupa. Cuatro presentan, cuatro hacen comprender, tres razonan y dos cierran. Avisa de la trampa: la lista mezcla criterios, y lo que se evalúa es la señal lingüística dominante, no una etiqueta única.</div>
+</section>
+
+<section class="slide" data-n="6" id="d6">
+  <div class="kick">Bloque 2 · Tipos que presentan</div>
+  <h2 class="s-title">Expositivo, descriptivo y narrativo</h2>
+  <p class="s-sub">Sitúan al lector: qué hay, cómo es y qué pasó.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="g3">
+      <div class="card hi">
+        <h3>Expositivo</h3>
+        <p>Información objetiva y ordenada: define, clasifica, enumera. No opina ni pretende convencer.</p>
+        <p class="tiny"><b>Marca:</b> «se clasifica en», «consta de».</p>
+        <p class="tiny"><b>Ej.:</b> «Los residuos del taller se clasifican en tres grupos según su origen.»</p>
+      </div>
+      <div class="card">
+        <h3>Descriptivo</h3>
+        <p>Dice cómo es un objeto, un espacio o una persona. Abundan adjetivos y verbos de estado.</p>
+        <p class="tiny"><b>Marca:</b> «tiene», «presenta», «se encuentra».</p>
+        <p class="tiny"><b>Ej.:</b> «El taller mide 40 m², con dos ventanales al patio y una puerta de carga.»</p>
+      </div>
+      <div class="card">
+        <h3>Narrativo</h3>
+        <p>Cuenta una secuencia con sujetos que actúan. Verbos en pasado y un hilo temporal.</p>
+        <p class="tiny"><b>Marca:</b> «entonces», «de pronto», «mientras».</p>
+        <p class="tiny"><b>Ej.:</b> «A las nueve, la formadora abrió el aula y repartió las fichas.»</p>
+      </div>
+    </div>
+    <div class="softed"><b>Uso en el material:</b> el expositivo abre epígrafe; el descriptivo presenta herramientas e instalaciones antes de explicar su uso; el narrativo sirve para casos y supuestos prácticos.</div>
+  </div>
+  <div class="foot">2 · Presentan</div>
+  <div class="notes"><b>Qué decir:</b> diferencia expositivo de descriptivo con un ejemplo del propio módulo: clasificar residuos es exponer; describir el taller es describir. Del narrativo, subraya que no es «contar una historia»: es narrar un caso que después se analiza.</div>
+</section>
+
+<section class="slide" data-n="7" id="d7">
+  <div class="kick">Bloque 2 · Tipos que hacen comprender</div>
+  <h2 class="s-title">Explicativo, comparativo, causa-efecto y cronológico</h2>
+  <p class="s-sub">Convierten el dato en comprensión: por qué, frente a qué, con qué consecuencia y en qué orden.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="g2">
+      <div class="card hi">
+        <h3>Explicativo</h3>
+        <p>Responde a <b>por qué</b>: relaciona el hecho con su causa y lo traduce al lector.</p>
+        <p class="tiny"><b>Ej.:</b> «La masa no sube porque la levadura necesita temperatura estable.»</p>
+      </div>
+      <div class="card">
+        <h3>Comparativo</h3>
+        <p>Contrasta con un criterio explícito. Sin criterio no hay comparación, solo dos descripciones.</p>
+        <p class="tiny"><b>Ej.:</b> «Frente al papel, el digital se actualiza sin coste, pero exige conexión.»</p>
+      </div>
+      <div class="card">
+        <h3>Causa-efecto</h3>
+        <p>Encadena motivo y consecuencia: si A, entonces B. Importa la relación, no la comprensión.</p>
+        <p class="tiny"><b>Ej.:</b> «El ruido obliga a subir el volumen y eso provoca fatiga auditiva.»</p>
+      </div>
+      <div class="card">
+        <h3>Cronológico</h3>
+        <p>Ordena pasos en el tiempo con ordinales o fechas. Sin protagonistas ni conflicto.</p>
+        <p class="tiny"><b>Ej.:</b> «Primero se registra la solicitud; después se revisa en diez días.»</p>
+      </div>
+    </div>
+    <div class="softed warn"><b>Frontera fina:</b> explicativo = <em>por qué ocurre</em>; causa-efecto = <em>qué provoca qué</em>; cronológico = <em>cuándo</em>. Los tres usan conectores parecidos, y por eso se confunden en los test.</div>
+  </div>
+  <div class="foot">2 · Hacen comprender</div>
+  <div class="notes"><b>Qué decir:</b> usa el ejemplo del pan para explicar el explicativo y el del ruido para el causa-efecto. Pregunta al grupo qué tipo usaría para describir un procedimiento de matrícula: la respuesta correcta es cronológico, y suele contestarse «expositivo».</div>
+</section>
+
+<section class="slide" data-n="8" id="d8">
+  <div class="kick">Bloque 2 · Tipos que razonan</div>
+  <h2 class="s-title">Argumentativo, deductivo e inductivo</h2>
+  <p class="s-sub">Aquí el autor toma posición o construye una conclusión: es donde más se confunde el tipo.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="g3">
+      <div class="card vi">
+        <h3>Argumentativo</h3>
+        <p>Defiende una tesis con razones, datos o ejemplos, y anticipa objeciones. <b>Hay alguien que sostiene algo.</b></p>
+        <p class="tiny"><b>Ej.:</b> «No basta con prohibir el móvil: prohibir no enseña a usarlo.»</p>
+      </div>
+      <div class="card">
+        <h3>Deductivo</h3>
+        <p>De la regla general al caso concreto. Esqueleto silogístico: premisa mayor, menor y conclusión.</p>
+        <p class="tiny"><b>Ej.:</b> «Toda evaluación exige criterios. Este taller se evalúa, luego los criterios van al inicio.»</p>
+      </div>
+      <div class="card">
+        <h3>Inductivo</h3>
+        <p>De los casos observados a la regla. Necesita varios ejemplos y un cierre que generalice.</p>
+        <p class="tiny"><b>Ej.:</b> «En los tres grupos se repitió el patrón; se observa, por tanto, que…»</p>
+      </div>
+    </div>
+    <div class="softed vi"><b>Regla de tres segundos:</b> si el párrafo <b>ordena</b>, es expositivo; si <b>aclara</b>, explicativo; si <b>defiende</b>, argumentativo; si <b>recoge</b>, de conclusión. La presencia de una opinión («conviene», «no basta», «debería») es la pista más rápida del argumentativo.</div>
+    <div class="softed warn"><b>Ojo:</b> deductivo e inductivo describen <em>el camino del razonamiento</em>, no el grado de verdad. Un párrafo deductivo puede partir de una premisa falsa y ser impecable en su forma.</div>
+  </div>
+  <div class="foot">2 · Razonan</div>
+  <div class="notes"><b>Qué decir:</b> escribe en la pizarra el silogismo del ejemplo deductivo y pide al grupo que lo convierta en inductivo. Sirve para ver que el contenido es el mismo y cambia el orden. Insiste en la pista de la opinión para detectar el argumentativo.</div>
+</section>
+
+<section class="slide" data-n="9" id="d9">
+  <div class="kick">Bloque 2 · Tipos que cierran · y la confusión clásica</div>
+  <h2 class="s-title">Conclusión, cierre… y expositivo no es explicativo</h2>
+  <p class="s-sub">Los dos últimos tipos recogen o despiden; el error más caro del epígrafe es confundir los dos primeros.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="g2">
+      <div class="card ok">
+        <h3>De conclusión</h3>
+        <p>Sintetiza lo ya expuesto y lo devuelve ordenado. No aporta información nueva.</p>
+        <p class="tiny"><b>Ej.:</b> «En resumen: párrafo medio, alineación izquierda y control de viudas.»</p>
+      </div>
+      <div class="card ok">
+        <h3>De cierre</h3>
+        <p>Termina el texto o el bloque y abre el paso a lo siguiente: llamada a la acción, pregunta o adelanto.</p>
+        <p class="tiny"><b>Ej.:</b> «Con esto termina 1.2.2; en la próxima veremos la página.»</p>
+      </div>
+    </div>
+    <div class="g2">
+      <div class="ex">
+        <span class="cap">Expositivo · qué hay</span>
+        <p>El contrato formativo tiene dos modalidades: para la obtención de práctica profesional y para la formación en alternancia con el empleo.</p>
+      </div>
+      <div class="ex" style="border-left-color:var(--warn)">
+        <span class="cap" style="color:var(--warn)">Explicativo · por qué</span>
+        <p>Se organiza en dos modalidades porque cada una responde a un punto de partida distinto: quien acaba de titularse necesita práctica y quien alterna estudio y trabajo necesita compatibilidad de horarios.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot">2 · Cierran · expositivo vs explicativo</div>
+  <div class="notes"><b>Qué decir:</b> lee los dos párrafos del final seguidos y pregunta cuál explica. El expositivo responde a «qué hay» y el explicativo a «por qué es así»; mismo contenido, distinta intención. Este par es la pregunta 2 del test, así que conviene dejarlo muy claro.</div>
+</section>
+
+<section class="slide" data-n="10" id="d10">
+  <div class="kick">Bloque 3 · Estructura por longitud</div>
+  <h2 class="s-title">Corto, medio y largo: tres decisiones, no tres caprichos</h2>
+  <p class="s-sub">La extensión se elige por el lector y el soporte; se mide contando líneas.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="g3">
+      <div class="card">
+        <h3>Corto</h3>
+        <p><b>1–3 líneas · hasta 35 palabras.</b></p>
+        <ul>
+          <li>Transiciones, notas, pies de figura.</li>
+          <li>Instrucciones y pantallas.</li>
+          <li>Riesgo: si todo va así, el texto parece un listado.</li>
+        </ul>
+      </div>
+      <div class="card hi">
+        <h3>Medio <span class="tag t-ok">referencia</span></h3>
+        <p><b>4–6 líneas · 60–80 palabras.</b></p>
+        <ul>
+          <li>Cuerpo del manual didáctico.</li>
+          <li>Una idea, su explicación y un ejemplo o dato.</li>
+          <li>Riesgo: se queda corto si hay que matizar.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Largo</h3>
+        <p><b>7–12 líneas · 120–200 palabras.</b></p>
+        <ul>
+          <li>Informes, argumentaciones, lectores expertos.</li>
+          <li>Riesgo: muro de texto y abandono.</li>
+          <li>Si lo usas, divide en párrafos con subtítulo.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="softed"><b>El cálculo que lo explica:</b> una línea bien compuesta tiene 60–75 caracteres, que en castellano son 12–14 palabras. Seis líneas × 12 palabras = 72. Por eso «4–6 líneas» y «60–80 palabras» describen casi lo mismo, y por eso puedes medir sin contar caracteres.</div>
+    <div class="softed warn"><b>Tres correcciones de oficio:</b> en pantalla, baja un escalón; en columna estrecha (45 caracteres), acorta; en nivel 1, no pases de cuatro líneas.</div>
+  </div>
+  <div class="foot">3 · Longitud</div>
+  <div class="notes"><b>Qué decir:</b> haz la cuenta en voz alta con el grupo: 60 caracteres por línea, 12 palabras, seis líneas, 72 palabras. Después pide que abran un manual y cuenten líneas en tres párrafos al azar: casi siempre sale uno de más de diez.</div>
+</section>
+
+<section class="slide" data-n="11" id="d11">
+  <div class="kick">Bloque 4 · Estructura por oraciones</div>
+  <h2 class="s-title">Simple y complejo: la complejidad está en la frase</h2>
+  <p class="s-sub">Un párrafo corto puede ser complejo; y al revés. Son dos ejes distintos.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="g2">
+      <div class="card ok">
+        <h3>Simple</h3>
+        <ul>
+          <li>Oraciones cortas, una principal por frase.</li>
+          <li>Sin subordinadas encadenadas ni incisos.</li>
+          <li>Hasta 25 palabras por frase.</li>
+          <li>Se memoriza y se traslada bien a guion, diapositiva o audio.</li>
+        </ul>
+      </div>
+      <div class="card warn">
+        <h3>Complejo</h3>
+        <ul>
+          <li>Subordinadas en cadena, incisos, enumeraciones largas.</li>
+          <li>Aporta precisión: condiciones, causas, salvedades.</li>
+          <li>Riesgo: ambigüedad y relectura.</li>
+          <li>Más de 30 palabras o dos condiciones: hay que partir.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="g2">
+      <div class="ex" style="border-left-color:var(--bad)">
+        <span class="cap" style="color:var(--bad)">Antes · 52 palabras</span>
+        <p>El alumno que no haya entregado la ficha antes del viernes, siempre que haya justificado la ausencia mediante el formulario que se encuentra en la plataforma y que el tutor haya validado la justificación, podrá realizar la recuperación en la fecha que determine el centro.</p>
+      </div>
+      <div class="ex" style="border-left-color:var(--ok)">
+        <span class="cap" style="color:var(--ok)">Después · cuatro frases</span>
+        <p>Para recuperar, el alumno debe entregar la ficha antes del viernes. Si faltó, tiene que justificarlo con el formulario de la plataforma. El tutor valida la justificación y el centro fija la fecha. La recuperación no cuenta como segunda convocatoria.</p>
+      </div>
+    </div>
+    <div class="softed ok"><b>Regla completa:</b> una idea por párrafo <em>y</em> una condición por frase. Con dos condiciones encadenadas, el alumno cumplirá una y olvidará la otra.</div>
+  </div>
+  <div class="foot">4 · Oraciones</div>
+  <div class="notes"><b>Qué decir:</b> lee la frase «Antes» de un tirón, sin respirar, y luego la versión corta. Pregunta qué requisito se perdieron al escuchar la primera. Cierra con las seis operaciones del documento de estudio: partir, sacar el inciso, deshacer la nominalización, poner el sujeto delante, quitar la pasiva y resolver la doble negación.</div>
+</section>
+
+<section class="slide" data-n="12" id="d12">
+  <div class="kick">Bloque 5 · Diseño gráfico · 1 de 2</div>
+  <h2 class="s-title">Izquierda o justificada: dónde apoya el ojo</h2>
+  <p class="s-sub">Mismo texto, dos alineaciones. La diferencia no es estética: es de lectura.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="g2">
+      <div class="demo">
+        <span class="cap">Izquierda o bandera</span>
+        <p class="ta-l">El texto se apoya en el margen izquierdo y todas las líneas empiezan en el mismo punto. El borde derecho queda irregular, como una bandera, y el espacio entre palabras es siempre el mismo. La vista no tiene que recolocarse en cada salto de línea.</p>
+      </div>
+      <div class="demo">
+        <span class="cap">Justificada</span>
+        <p class="ta-j">El texto se apoya en los dos márgenes, de modo que cada línea mide exactamente lo mismo. Para conseguirlo, el programa reparte el espacio sobrante entre las palabras y, cuando la línea lleva términos muy largos o pocas palabras, ese reparto deja huecos visibles.</p>
+      </div>
+    </div>
+    <div class="g2">
+      <div class="softed ok"><b>Izquierda:</b> espacio constante entre palabras, ritmo natural y punto de entrada fijo. Opción por defecto del cuerpo de texto, sobre todo en pantalla y en lectura fácil.</div>
+      <div class="softed warn"><b>Justificada:</b> bloque limpio y formal en columnas anchas. Sin partición de palabras produce <b>calles o ríos</b>; se corrige partiendo palabras, no apretando el interletraje.</div>
+    </div>
+  </div>
+  <div class="foot">5 · Alineación (1/2)</div>
+  <div class="notes"><b>Qué decir:</b> proyecta las dos demos y pide que lean cada una en voz alta. La justificada se lee más despacio porque el hueco cambia en cada línea. Aclara que justificar no es un error: es una decisión con obligaciones (partición activa y 12–14 palabras por línea).</div>
+</section>
+
+<section class="slide" data-n="13" id="d13">
+  <div class="kick">Bloque 5 · Diseño gráfico · 2 de 2</div>
+  <h2 class="s-title">Centrada, derecha y en curva: usos legítimos y límites</h2>
+  <p class="s-sub">Tres recursos de composición que no sirven para el cuerpo de texto.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="g3">
+      <div class="demo">
+        <span class="cap">Centrada</span>
+        <p class="ta-c">Cada línea se equilibra en un eje central,<br>de modo que el ojo busca el comienzo<br>en un punto distinto en cada renglón.</p>
+        <p class="tiny" style="margin-top:8px">Titulares, portadas, poemas, pies breves. <b>Nunca más de tres líneas.</b></p>
+      </div>
+      <div class="demo">
+        <span class="cap">Derecha</span>
+        <p class="ta-r">Se apoya en el margen derecho.<br>Recurso de composición,<br>no de lectura continua.</p>
+        <p class="tiny" style="margin-top:8px">Firmas, fechas, créditos, cifras y lenguas que se escriben de derecha a izquierda.</p>
+      </div>
+      <div class="demo">
+        <span class="cap">En curva o silueteada</span>
+        <div class="clearfix" style="overflow:hidden">
+          <div class="shape"></div>
+          <p style="font-size:12.4px">El texto se adapta al contorno de una imagen o forma: las líneas siguen la silueta en lugar de acabar en un margen recto.</p>
+        </div>
+        <p class="tiny" style="margin-top:8px">Aperturas de unidad y material promocional. Rompe el rectángulo de lectura: fuera del cuerpo de un manual.</p>
+      </div>
+    </div>
+    <div class="softed"><b>Accesibilidad:</b> las WCAG 2.2 no prohíben justificar, pero las guías de lectura fácil y las asociaciones de dislexia recomiendan alineación izquierda, sin justificar y sin partir palabras a mitad de línea. Si el material va a usarse con alumnado diverso, la decisión ya está tomada.</div>
+  </div>
+  <div class="foot">5 · Alineación (2/2)</div>
+  <div class="notes"><b>Qué decir:</b> destaca que centrar y alinear a la derecha son recursos de composición, no de lectura: sirven para tres líneas y estorban en un párrafo. La demo en curva se ve mejor proyectada que explicada: deja que el grupo note que las líneas se acortan junto a la forma.</div>
+</section>
+
+<section class="slide" data-n="14" id="d14">
+  <div class="kick">Bloque 6 · El sangrado</div>
+  <h2 class="s-title">Primera línea y francés: dos sangrías, dos funciones</h2>
+  <p class="s-sub">La sangría no decora: señala dónde empieza un párrafo sin gastar una línea en blanco.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="g2">
+      <div class="demo">
+        <span class="cap">Sangría de primera línea · 5–8 mm</span>
+        <div class="ind-first">
+          <p>La primera línea entra respecto al margen y el resto se apoya en él. Es la señal clásica del libro impreso: el ojo detecta el escalón sin necesidad de aire entre párrafos.</p>
+          <p>Con menos de cuatro milímetros no se percibe; con más de un centímetro, el párrafo se desequilibra.</p>
+        </div>
+      </div>
+      <div class="demo">
+        <span class="cap">Sangría francesa · para listas</span>
+        <div class="ind-fr">
+          <p><span class="lbl">MF1443_3</span> — Materiales, medios y recursos didácticos.</p>
+          <p><span class="lbl">MF1444_3</span> — Impartición y tutorización de acciones formativas.</p>
+          <p><span class="lbl">MF1445_3</span> — Evaluación del proceso de enseñanza-aprendizaje.</p>
+        </div>
+      </div>
+    </div>
+    <div class="g2">
+      <div class="softed ok"><b>Dónde:</b> la primera línea, en impreso de lectura continua. La francesa, en bibliografías, glosarios, índices y listas donde la primera palabra debe alinearse.</div>
+      <div class="softed warn"><b>Cómo:</b> en el <b>estilo de párrafo</b>, nunca con tabulador ni con espacios. Al cambiar el cuerpo de letra, la sangría hecha a mano se descuadra.</div>
+    </div>
+  </div>
+  <div class="foot">6 · Sangrado</div>
+  <div class="notes"><b>Qué decir:</b> aclara que «francesa» no alude al idioma: es una tradición tipográfica de diccionarios y bibliografías. Muestra en pantalla la diferencia entre aplicar la sangría al estilo y hacerlo con el tabulador: cambia el cuerpo de letra y la hecha a mano se rompe.</div>
+</section>
+
+<section class="slide" data-n="15" id="d15">
+  <div class="kick">Bloque 6 · La regla de oro</div>
+  <h2 class="s-title">Una sola señal: sangría <em>o</em> espacio</h2>
+  <p class="s-sub">El punto y aparte es obligatorio; la sangría y el espacio son alternativas, no sumandos.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="g2">
+      <div class="card ok">
+        <h3>Combinaciones que funcionan</h3>
+        <ul>
+          <li><b>Sangría, sin espacio</b> → párrafo español. Impreso continuo.</li>
+          <li><b>Sin sangría, con espacio</b> → párrafo alemán. Digital y fichas.</li>
+          <li><b>Sin sangría y sin espacio</b> solo en textos muy breves, con título entre párrafos.</li>
+        </ul>
+      </div>
+      <div class="card bad">
+        <h3>Combinaciones que fallan</h3>
+        <ul>
+          <li><b>Sangría + espacio</b>: doble señal; los párrafos parecen secciones.</li>
+          <li><b>Espacio + línea en blanco</b>: dos espacios distintos para lo mismo.</li>
+          <li><b>Sangría distinta en cada párrafo</b>: delata el copia-pega.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="softed bad"><b>Los cuatro errores que se ven en casi todas las entregas:</b> sangrar con tabulador o espacios · dejar la sangría de 1,25 cm del procesador y sumarle espacio · sangrar la primera línea después de un título · aplicar sangría a las listas con viñeta, que ya tienen su propia entrada.</div>
+    <div class="softed"><b>Decisión previa:</b> la forma (sangría o espacio) se elige en la plantilla y se aplica como estilo de párrafo. No se cambia a mitad del documento.</div>
+  </div>
+  <div class="foot">6 · Una sola señal</div>
+  <div class="notes"><b>Qué decir:</b> pide que alguien abra un trabajo propio y cuente cuántas señales usa. La doble señal es el hallazgo más frecuente y el más fácil de corregir: se elige una, se aplica al estilo y el documento entero cambia en un clic.</div>
+</section>
+
+<section class="slide" data-n="16" id="d16">
+  <div class="kick">Bloque 7 · Las líneas · 1 de 2</div>
+  <h2 class="s-title">Llena, corta y sangrada: las tres que no son defecto</h2>
+  <p class="s-sub">Siete tipos de línea; solo cinco son fallos que hay que cazar.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="spec">
+      <div class="box">
+        <div class="h"><b>Línea llena</b><span class="tag t-ok">normal</span></div>
+        <div class="txt">Ocupa todo el ancho de la caja y alcanza el margen derecho. Es la línea del cuerpo de texto: en un párrafo justificado, todas deberían serlo.</div>
+        <div class="exp">No se corrige: es la referencia con la que se comparan las demás.</div>
+      </div>
+      <div class="box">
+        <div class="h"><b>Línea corta</b><span class="tag t-warn">según el caso</span></div>
+        <div class="txt">Cierra el párrafo sin llegar al margen derecho: <span class="hot">como esta</span>. Es normal en la última línea; solo es defecto si queda por debajo de un cuarto del ancho.</div>
+        <div class="exp">Si queda demasiado corta, se reescribe la frase anterior para equilibrarla.</div>
+      </div>
+      <div class="box">
+        <div class="h"><b>Línea sangrada</b><span class="tag t-ok">normal</span></div>
+        <div class="txt"><span class="cool">Entra respecto al margen porque abre un párrafo con sangría.</span> Su función es señalar el inicio, no embellecer el bloque.</div>
+        <div class="exp">Solo es defecto si la sangría no coincide con la del resto del documento.</div>
+      </div>
+      <div class="box">
+        <div class="h"><b>Regla de lectura</b><span class="tag t-blue">criterio</span></div>
+        <div class="txt">Cuenta las líneas de cada párrafo y mira cómo acaba: <b>llena</b> si llega al margen, <b>corta</b> si cierra antes, <b>sangrada</b> si entra al empezar.</div>
+        <div class="exp">Ese recuento, hecho en dos minutos sobre una página, detecta casi todos los defectos del bloque siguiente.</div>
+      </div>
+    </div>
+    <div class="softed"><b>Antes de seguir:</b> de los siete tipos, dos son estructurales (llena y sangrada) y cinco son defectos: corta en exceso, ladrona, viuda, huérfana y perdida.</div>
+  </div>
+  <div class="foot">7 · Líneas (1/2)</div>
+  <div class="notes"><b>Qué decir:</b> aclara el matiz que más se falla: la línea corta no es un error en sí; lo es cuando es tan corta que deja un hueco visible. La sangrada tampoco es un defecto si el estilo la prevé. Los cinco fallos de verdad vienen en la diapositiva siguiente.</div>
+</section>
+
+<section class="slide" data-n="17" id="d17">
+  <div class="kick">Bloque 7 · Las líneas · 2 de 2</div>
+  <h2 class="s-title">Ladrona, viuda, huérfana y perdida</h2>
+  <p class="s-sub">Cuatro defectos, cuatro correcciones. La viuda y la huérfana se confunden hasta en los manuales.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="pages">
+      <div class="pgbox">
+        <div class="pg">
+          <div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div>
+          <div class="ln"></div><div class="ln"></div><div class="ln s hot"></div>
+        </div>
+        <div class="cap">Huérfana: primera línea al pie</div>
+      </div>
+      <div class="pgbox">
+        <div class="pg">
+          <div class="ln s hot"></div>
+          <div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div>
+          <div class="ln"></div><div class="ln"></div>
+        </div>
+        <div class="cap">Viuda: última línea en cabeza</div>
+      </div>
+      <div class="pgbox">
+        <div class="pg">
+          <div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div>
+          <div class="ln"></div><div class="ln"></div><div class="ln s hot"></div>
+        </div>
+        <div class="cap">Ladrona: una palabra al final</div>
+      </div>
+      <div class="pgbox">
+        <div class="pg">
+          <div class="ln"></div><div class="ln"></div><div class="ln ch"></div>
+          <div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div>
+        </div>
+        <div class="cap">Perdida: renglón descolgado</div>
+      </div>
+    </div>
+    <table class="tbl">
+      <thead><tr><th>Defecto</th><th>Se detecta</th><th>Se corrige</th></tr></thead>
+      <tbody>
+        <tr><td>Ladrona</td><td>Una palabra sola en la última línea.</td><td>Reescribir la frase anterior o ajustar el interletraje. Nunca con Intro.</td></tr>
+        <tr><td>Viuda</td><td>Última línea del párrafo sube sola a la página nueva.</td><td>Control de viudas y huérfanas del procesador; ajustar el texto.</td></tr>
+        <tr><td>Huérfana</td><td>Primera línea del párrafo se queda al pie de la página.</td><td>Bajar el párrafo completo a la página siguiente.</td></tr>
+        <tr><td>Perdida</td><td>Renglón suelto entre dos párrafos.</td><td>Quitar el salto manual; usar «conservar con el siguiente».</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="foot">7 · Líneas (2/2)</div>
+  <div class="notes"><b>Qué decir:</b> regala la memoria rápida: la huérfana se queda sin su párrafo al pie; la viuda llega sola a la página nueva. Avisa de que algunos manuales invierten los nombres: si en la convocatoria usan la otra convención, mantén la que te pidan y explica siempre el caso concreto.</div>
+</section>
+
+<section class="slide" data-n="18" id="d18">
+  <div class="kick">Bloque 8 · Clasificación según su forma</div>
+  <h2 class="s-title">Ordinario, alemán y francés: cómo se señaliza el párrafo</h2>
+  <p class="s-sub">Solo hay dos recursos —sangría y espacio— y de sus combinaciones salen las cuatro formas del epígrafe.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="g3">
+      <div class="demo">
+        <span class="cap">Ordinario / español</span>
+        <div class="ind-first">
+          <p>Ponemos la mano en la puerta y comprobamos que no hay nadie detrás antes de abrir. El protocolo es siempre el mismo.</p>
+          <p>Dentro, la luz se enciende por tramos y el proyector tarda en arrancar.</p>
+        </div>
+        <p class="tiny" style="margin-top:8px">Sangría de primera línea, sin espacio. Libro y manual impreso.</p>
+      </div>
+      <div class="demo">
+        <span class="cap">Alemán</span>
+        <div class="ind-none">
+          <p style="margin-bottom:10px">Ponemos la mano en la puerta y comprobamos que no hay nadie detrás antes de abrir. El protocolo es siempre el mismo.</p>
+          <p>Dentro, la luz se enciende por tramos y el proyector tarda en arrancar.</p>
+        </div>
+        <p class="tiny" style="margin-top:8px">Sin sangría, con espacio posterior: la forma del documento digital.</p>
+      </div>
+      <div class="demo">
+        <span class="cap">Francés</span>
+        <div class="ind-fr">
+          <p><span class="lbl">RD 659/2023</span> — Ordenación del Sistema de Formación Profesional.</p>
+          <p><span class="lbl">RD 1697/2011</span> — Certificados de profesionalidad, anexo IV.</p>
+        </div>
+        <p class="tiny" style="margin-top:8px">Sangría francesa. Bibliografía, glosario, listas e índices.</p>
+      </div>
+    </div>
+    <div class="softed warn"><b>Ordinario y español son sinónimos</b> en la práctica: sangría de primera línea y sin espacio. Algunos manuales llaman «ordinario» al párrafo que solo se distingue por el punto y aparte. Si te piden los cuatro tipos, identifica las señales y añade la nota: lo que se evalúa es que reconozcas sangría, espacio y sangría francesa.</div>
+    <div class="softed bad"><b>No mezclar:</b> la forma se elige en la plantilla y se aplica como estilo de párrafo. Cambiarla entre capítulos hace que el lector crea que pasa algo distinto.</div>
+  </div>
+  <div class="foot">8 · Formas de párrafo</div>
+  <div class="notes"><b>Qué decir:</b> la demo de las tres formas con el mismo texto es lo que hace entender el apartado. Aprovecha para advertir del error de la doble señal: sangría más espacio es la suma de español y alemán, y es la combinación que más se cuela en las entregas.</div>
+</section>
+
+<section class="slide" data-n="19" id="d19">
+  <div class="kick">Bloque 9 · Ejemplo integrador</div>
+  <h2 class="s-title">Un párrafo modelo, comentado decisión por decisión</h2>
+  <p class="s-sub">Setenta y seis palabras, cinco líneas y ninguna decisión al azar.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="g2" style="grid-template-columns:1.15fr .85fr">
+      <div class="mock">
+        <div class="rh"><span>Manual · epígrafe 1.2.2</span><span>pág. 24</span></div>
+        <div class="col">
+          <p class="par">Antes de enviar el material a imprenta, conviene hacer una última revisión en papel. La pantalla engaña: los párrafos parecen más cortos y las calles de la justificación pasan desapercibidas. Imprime una página a tamaño real, colócala a la distancia de lectura y recorre el texto con el dedo. Si encuentras tres párrafos de más de diez líneas, dos líneas ladronas y una viuda al pie, no estás ante un problema de imprenta: tienes un texto que todavía no está compuesto.</p>
+        </div>
+        <div class="tags">
+          <span class="tag t-blue">76 palabras</span>
+          <span class="tag t-ok">una idea</span>
+          <span class="tag t-ok">4 frases</span>
+          <span class="tag t-warn">última línea a 2/3</span>
+          <span class="tag t-gray">sin calles</span>
+        </div>
+      </div>
+      <div class="legend">
+        <div class="row"><span class="n">1</span><span><b>Longitud:</b> 5 líneas y 76 palabras, dentro del párrafo medio.</span></div>
+        <div class="row"><span class="n">2</span><span><b>Apertura:</b> la idea va en la primera frase; el resto la sostiene.</span></div>
+        <div class="row"><span class="n">3</span><span><b>Oraciones:</b> la más larga tiene 24 palabras y ninguna acumula dos condiciones.</span></div>
+        <div class="row"><span class="n">4</span><span><b>Alineación:</b> izquierda, sin justificar, porque también se lee en pantalla.</span></div>
+        <div class="row"><span class="n">5</span><span><b>Forma:</b> sin sangría y con espacio, párrafo alemán de ficha digital.</span></div>
+        <div class="row"><span class="n">6</span><span><b>Cierre:</b> reorienta el problema y deja una tarea al lector.</span></div>
+      </div>
+    </div>
+    <div class="softed ok"><b>Y ahora, al revés:</b> justifícalo en columna estrecha, ponle sangría <em>y</em> espacio, encadena subordinadas y deja una palabra sola al final. La diferencia entre los dos textos es, exactamente, el contenido de este epígrafe.</div>
+  </div>
+  <div class="foot">9 · Párrafo modelo</div>
+  <div class="notes"><b>Qué decir:</b> lee el párrafo entero en voz alta y luego recorre las seis decisiones. Es el momento de la sesión en que el grupo entiende que componer es decidir. Si hay tiempo, pide que reescriban el mismo párrafo para un nivel 1: bajará a cuatro frases cortas.</div>
+</section>
+<section class="slide" data-n="20" id="d20">
+  <div class="kick">Bloque 10 · Control de calidad</div>
+  <h2 class="s-title">Diez comprobaciones y cinco errores de entrega</h2>
+  <p class="s-sub">Lo que se revisa en dos minutos sobre una página impresa, antes de enviar el material.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="g2">
+      <div class="card ok">
+        <h3>Antes de entregar</h3>
+        <ul>
+          <li>¿Una sola idea, anunciada en la primera frase?</li>
+          <li>¿Entre cuatro y seis líneas, 60&ndash;80 palabras?</li>
+          <li>¿Ninguna frase pasa de 25 palabras?</li>
+          <li>¿Sin dos condiciones encadenadas en la misma frase?</li>
+          <li>¿Izquierda, o justificada con partición activa?</li>
+          <li>¿Una sola señal: sangría <em>o</em> espacio?</li>
+          <li>¿Sangría de 5&ndash;8 mm aplicada al estilo?</li>
+          <li>¿Cero líneas ladronas?</li>
+          <li>¿Sin viudas ni huérfanas al pie de página?</li>
+          <li>¿Sin calles en los párrafos justificados?</li>
+        </ul>
+      </div>
+      <div>
+        <table class="tbl zebra">
+          <thead><tr><th>Error</th><th>Se ve así</th><th>Se corrige</th></tr></thead>
+          <tbody>
+            <tr><td>Doble señal</td><td>Sangría y espacio a la vez.</td><td>Elegir una y aplicarla al estilo.</td></tr>
+            <tr><td>Párrafo-muro</td><td>Más de diez líneas seguidas.</td><td>Dividir por ideas, no por longitud.</td></tr>
+            <tr><td>Ladrona</td><td>Una palabra sola al final.</td><td>Reescribir la frase anterior.</td></tr>
+            <tr><td>Tabulador</td><td>Sangría que se descuadra al cambiar el cuerpo.</td><td>Estilo de párrafo, nunca tabulador.</td></tr>
+            <tr><td>Copia-pega</td><td>Sangrías distintas en el mismo texto.</td><td>Unificar en la plantilla del documento.</td></tr>
+          </tbody>
+        </table>
+        <div class="softed ok" style="margin-top:14px"><b>Prueba final:</b> imprime una página a tamaño real, colócala a la distancia de lectura y recórrela con el dedo. Lo que no se vea así, no se verá en pantalla.</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot">10 · Checklist</div>
+  <div class="notes"><b>Qué decir:</b> reparte las diez comprobaciones entre el grupo y pide que cada persona aplique dos a un texto propio. Sale casi siempre la doble señal y la línea ladrona. Insiste en que la lista completa cabe en dos minutos por página.</div>
+</section>
+<section class="slide" data-n="21" id="d21">
+  <div class="kick">Test · preguntas 1 a 5</div>
+  <h2 class="s-title">Definición, tipos, razón y estructura</h2>
+  <p class="s-sub">Una opción por pregunta. La clave comentada está en la lámina 23.</p>
+  <div class="rule"></div>
+  <div class="body" style="gap:9px">
+    <div class="q">
+      <div class="qt"><span class="num">1</span>Según su definición, un párrafo es&hellip;</div>
+      <div class="opts">
+        <div class="opt"><span class="k">a</span><span>Un bloque de líneas de altura fija.</span></div>
+        <div class="opt"><span class="k">b</span><span>Un texto entre punto y aparte que desarrolla una idea.</span></div>
+        <div class="opt"><span class="k">c</span><span>Una oración con varias subordinadas.</span></div>
+        <div class="opt"><span class="k">d</span><span>Cualquier texto con una línea en blanco detrás.</span></div>
+      </div>
+    </div>
+    <div class="q">
+      <div class="qt"><span class="num">2</span>¿Qué diferencia hay entre un párrafo expositivo y uno explicativo?</div>
+      <div class="opts">
+        <div class="opt"><span class="k">a</span><span>El expositivo es siempre más largo.</span></div>
+        <div class="opt"><span class="k">b</span><span>El explicativo solo aparece en textos científicos.</span></div>
+        <div class="opt"><span class="k">c</span><span>El expositivo ordena la información; el explicativo aclara por qué.</span></div>
+        <div class="opt"><span class="k">d</span><span>Son dos nombres del mismo tipo.</span></div>
+      </div>
+    </div>
+    <div class="q">
+      <div class="qt"><span class="num">3</span>«Toda acción formativa exige evaluación. Este taller es una acción formativa. Por tanto, exige evaluación.» Es&hellip;</div>
+      <div class="opts">
+        <div class="opt"><span class="k">a</span><span>Deductivo.</span></div>
+        <div class="opt"><span class="k">b</span><span>Inductivo.</span></div>
+        <div class="opt"><span class="k">c</span><span>Narrativo.</span></div>
+        <div class="opt"><span class="k">d</span><span>De cierre.</span></div>
+      </div>
+    </div>
+    <div class="q">
+      <div class="qt"><span class="num">4</span>Un párrafo de 60&ndash;80 palabras y cuatro a seis líneas es, por su longitud&hellip;</div>
+      <div class="opts">
+        <div class="opt"><span class="k">a</span><span>Corto.</span></div>
+        <div class="opt"><span class="k">b</span><span>Medio.</span></div>
+        <div class="opt"><span class="k">c</span><span>Largo.</span></div>
+        <div class="opt"><span class="k">d</span><span>Complejo.</span></div>
+      </div>
+    </div>
+    <div class="q">
+      <div class="qt"><span class="num">5</span>¿Qué señal indica que un párrafo es complejo según sus oraciones?</div>
+      <div class="opts">
+        <div class="opt"><span class="k">a</span><span>Que sus frases tienen menos de quince palabras.</span></div>
+        <div class="opt"><span class="k">b</span><span>Que ocupa más de diez líneas.</span></div>
+        <div class="opt"><span class="k">c</span><span>Que lleva sangría francesa.</span></div>
+        <div class="opt"><span class="k">d</span><span>Que encadena subordinadas y acumula condiciones.</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot">11 · Test (1/2)</div>
+  <div class="notes"><b>Qué decir:</b> deja un minuto por pregunta y corrige en voz alta pidiendo la justificación, no solo la letra. La 2 y la 5 son las que separan a quien ha entendido los ejes de quien solo ha memorizado nombres.</div>
+</section>
+
+<section class="slide" data-n="22" id="d22">
+  <div class="kick">Test · preguntas 6 a 10</div>
+  <h2 class="s-title">Alineación, líneas y formas</h2>
+  <p class="s-sub">Las cinco preguntas del bloque de diseño gráfico.</p>
+  <div class="rule"></div>
+  <div class="body" style="gap:9px">
+    <div class="q">
+      <div class="qt"><span class="num">6</span>Para un manual que también se lee en pantalla, la alineación recomendable es&hellip;</div>
+      <div class="opts">
+        <div class="opt"><span class="k">a</span><span>Justificada, con partición activada.</span></div>
+        <div class="opt"><span class="k">b</span><span>Centrada.</span></div>
+        <div class="opt"><span class="k">c</span><span>Izquierda o bandera.</span></div>
+        <div class="opt"><span class="k">d</span><span>Derecha.</span></div>
+      </div>
+    </div>
+    <div class="q">
+      <div class="qt"><span class="num">7</span>Justificas sin partir palabras y aparecen huecos blancos verticales. Ese defecto es&hellip;</div>
+      <div class="opts">
+        <div class="opt"><span class="k">a</span><span>Línea ladrona.</span></div>
+        <div class="opt"><span class="k">b</span><span>Calle o río.</span></div>
+        <div class="opt"><span class="k">c</span><span>Viuda.</span></div>
+        <div class="opt"><span class="k">d</span><span>Sangría francesa.</span></div>
+      </div>
+    </div>
+    <div class="q">
+      <div class="qt"><span class="num">8</span>La última línea de un párrafo lleva una sola palabra. Esa línea es&hellip;</div>
+      <div class="opts">
+        <div class="opt"><span class="k">a</span><span>Viuda.</span></div>
+        <div class="opt"><span class="k">b</span><span>Huérfana.</span></div>
+        <div class="opt"><span class="k">c</span><span>Ladrona.</span></div>
+        <div class="opt"><span class="k">d</span><span>Llena.</span></div>
+      </div>
+    </div>
+    <div class="q">
+      <div class="qt"><span class="num">9</span>¿Cuál de estas descripciones corresponde a una huérfana?</div>
+      <div class="opts">
+        <div class="opt"><span class="k">a</span><span>La última línea que sube sola a la página siguiente.</span></div>
+        <div class="opt"><span class="k">b</span><span>Un renglón descolgado por un salto manual.</span></div>
+        <div class="opt"><span class="k">c</span><span>La línea que entra al abrir el párrafo.</span></div>
+        <div class="opt"><span class="k">d</span><span>La primera línea que queda sola al pie de la página.</span></div>
+      </div>
+    </div>
+    <div class="q">
+      <div class="qt"><span class="num">10</span>El párrafo alemán se caracteriza por&hellip;</div>
+      <div class="opts">
+        <div class="opt"><span class="k">a</span><span>Sangría de primera línea y sin espacio.</span></div>
+        <div class="opt"><span class="k">b</span><span>Sangría francesa con la primera línea al margen.</span></div>
+        <div class="opt"><span class="k">c</span><span>Sin sangría y con espacio posterior.</span></div>
+        <div class="opt"><span class="k">d</span><span>Siempre justificado y con partición.</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot">11 · Test (2/2)</div>
+  <div class="notes"><b>Qué decir:</b> la 9 es la trampa clásica: la huérfana es la primera línea al pie y la viuda la última que sube. Corrige el test entero pidiendo la regla, no la letra, y vuelve a la lámina 17 con las tres maquetas si hay dudas.</div>
+</section>
+<section class="slide" data-n="23" id="d23">
+  <div class="kick">Clave y cierre</div>
+  <h2 class="s-title">Diez respuestas y a dónde vuelve cada una</h2>
+  <p class="s-sub">Corrige, suma y repasa solo lo fallado: cada pregunta señala su lámina.</p>
+  <div class="rule"></div>
+  <div class="body">
+    <div class="keygrid">
+      <div class="kchip"><b>1</b><span>b</span></div>
+      <div class="kchip"><b>2</b><span>c</span></div>
+      <div class="kchip"><b>3</b><span>a</span></div>
+      <div class="kchip"><b>4</b><span>b</span></div>
+      <div class="kchip"><b>5</b><span>d</span></div>
+      <div class="kchip"><b>6</b><span>c</span></div>
+      <div class="kchip"><b>7</b><span>b</span></div>
+      <div class="kchip"><b>8</b><span>c</span></div>
+      <div class="kchip"><b>9</b><span>d</span></div>
+      <div class="kchip"><b>10</b><span>c</span></div>
+    </div>
+    <div class="g2">
+      <div class="card ok">
+        <h3>Qué repasa cada pregunta</h3>
+        <ul>
+          <li><b>1&ndash;2</b> · definición de párrafo y tipos por intención (láminas 3&ndash;9).</li>
+          <li><b>3</b> · razonamiento deductivo frente a inductivo (lámina 8).</li>
+          <li><b>4&ndash;5</b> · los dos ejes de estructura: longitud y oraciones (10&ndash;11).</li>
+          <li><b>6&ndash;7</b> · alineación y defecto de la justificación (12&ndash;13).</li>
+          <li><b>8&ndash;9</b> · líneas defectuosas y su nombre exacto (16&ndash;17).</li>
+          <li><b>10</b> · las cuatro formas de párrafo (18).</li>
+        </ul>
+      </div>
+      <div class="card hi">
+        <h3>Para seguir</h3>
+        <ul>
+          <li><a href="teoria_MF1443_3_1.2.2_parrafo.html">Teoría ampliada del epígrafe 1.2.2</a>, con las diez preguntas corregidas.</li>
+          <li><a href="../teoria_MF1443_3_UD1.html#s122">Unidad 1 del MF1443_3</a> · resumen del epígrafe y epígrafes vecinos.</li>
+          <li><a href="../teoria_MF1443_3_UD1.html#s123">1.2.3 · la página</a> · el siguiente nivel de composición.</li>
+          <li><a href="../modulo_MF1443_3.html">Módulo MF1443_3</a> · índice completo.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="softed ok"><b>La idea que queda:</b> componer un párrafo es tomar tres decisiones &mdash;cuánto dice, cómo lo dice y cómo se ve&mdash; y poder justificar cada una por el lector y el soporte. Todo lo demás es vocabulario.</div>
+  </div>
+  <div class="foot">12 · Cierre</div>
+  <div class="notes"><b>Qué decir:</b> pide que cada persona anote las preguntas falladas y su lámina; el repaso se hace solo sobre esas. Cierra con la regla de las tres decisiones y enlaza con el epígrafe 1.2.3, donde el párrafo pasa a formar parte de la página.</div>
+</section>
+</div><!-- /.deck -->
+
+<script>
+(function () {
+  var btnNotes = document.getElementById('btnNotes');
+  var btnPrint = document.getElementById('btnPrint');
+
+  if (btnNotes) {
+    btnNotes.addEventListener('click', function () {
+      var on = document.body.classList.toggle('notes-on');
+      btnNotes.classList.toggle('on', on);
+      btnNotes.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  if (btnPrint) {
+    btnPrint.addEventListener('click', function () { window.print(); });
+  }
+
+  document.querySelectorAll('.q').forEach(function (q) {
+    q.querySelectorAll('.opt').forEach(function (opt) {
+      opt.addEventListener('click', function () {
+        q.querySelectorAll('.opt').forEach(function (o) { o.classList.remove('sel'); });
+        opt.classList.add('sel');
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

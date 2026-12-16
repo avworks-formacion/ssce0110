@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1.2.2 · El párrafo: tipología, estructura y composición · MF1443_3</title>
+<meta name="description" content="Desarrollo ampliado del epígrafe 1.2.2 del MF1443_3: qué es un párrafo, doce tipos según la intención comunicativa, estructura por longitud y por oraciones, cinco alineaciones, sangrado, siete tipos de línea, cuatro formas de párrafo, errores típicos, checklist y diez preguntas de autoevaluación.">
+<meta name="author" content="Aj Fonts">
+<meta name="theme-color" content="#2563eb">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M8 11h16M8 16h16M8 21h10' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root {
+    color-scheme: light;
+    --bg: #fafbfc;
+    --surface: #ffffff;
+    --surface-2: #f4f6f8;
+    --border: #e4e8ec;
+    --text: #1a2332;
+    --text-soft: #5a6676;
+    --text-muted: #8a94a3;
+    --accent: #2563eb;
+    --accent-soft: #dbeafe;
+    --accent-hover: #1d4ed8;
+    --success: #059669;
+    --success-soft: #d1fae5;
+    --warning: #d97706;
+    --warning-soft: #fef3c7;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: "SF Mono", Monaco, Consolas, "Courier New", monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+
+  body {
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+  code {
+    font-family: var(--mono);
+    font-size: 0.88em;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1px 5px;
+  }
+
+  /* ---------- NAV LATERAL ---------- */
+  .nav {
+    position: fixed;
+    top: 0; left: 0;
+    width: 260px;
+    height: 100vh;
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    padding: 22px 16px;
+    overflow-y: auto;
+    z-index: 100;
+  }
+
+  .nav-brand {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .nav-title { font-size: 17px; font-weight: 700; line-height: 1.3; margin-bottom: 6px; }
+  .nav-hours { font-size: 12px; color: var(--text-muted); margin-bottom: 18px; }
+  .nav-list { list-style: none; }
+
+  .nav-list a {
+    display: flex;
+    gap: 9px;
+    padding: 7px 9px;
+    color: var(--text-soft);
+    text-decoration: none;
+    font-size: 13px;
+    line-height: 1.4;
+    border-radius: var(--radius-sm);
+    transition: background 0.15s, color 0.15s;
+    margin-bottom: 2px;
+  }
+
+  .nav-list a:hover { background: var(--surface-2); color: var(--text); }
+  .nav-list a .num { font-family: var(--mono); font-size: 11px; color: var(--text-muted); min-width: 26px; }
+  .nav-list a.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .nav-list a.active .num { color: var(--accent); }
+  .nav-sep { margin: 14px 0 10px; border-top: 1px solid var(--border); }
+
+  /* ---------- MAIN ---------- */
+  .main { margin-left: 260px; padding: 42px 48px 64px; max-width: 1080px; }
+
+  .mobile-bar { display: none; }
+
+  .hero {
+    background: linear-gradient(135deg, #eff6ff 0%, #fafbfc 100%);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 34px;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 99px;
+    margin-bottom: 12px;
+  }
+
+  .hero h1 { font-size: 28px; line-height: 1.2; margin-bottom: 10px; letter-spacing: -0.3px; }
+  .hero .lead { font-size: 16px; color: var(--text-soft); max-width: 72ch; }
+  .hero-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+
+  .hero-meta span {
+    font-size: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 4px 10px;
+    color: var(--text-soft);
+  }
+
+  section { margin-bottom: 44px; scroll-margin-top: 20px; }
+
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border);
+    margin-bottom: 16px;
+  }
+
+  .section-num { font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--accent); }
+  h2 { font-size: 21px; line-height: 1.3; }
+  h3 { font-size: 16px; font-weight: 700; margin: 22px 0 8px; }
+
+  p { margin-bottom: 12px; color: var(--text-soft); }
+  p strong, li strong { color: var(--text); }
+  ul, ol { margin: 8px 0 14px 22px; color: var(--text-soft); }
+  li { margin-bottom: 6px; }
+
+  /* ---------- TABLAS ---------- */
+  .tabla-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); margin: 14px 0 18px; background: var(--surface); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+
+  th, td { padding: 10px 13px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+  th { background: var(--surface-2); font-size: 11px; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; color: var(--text-muted); }
+  tbody tr:last-child td { border-bottom: none; }
+  td code { font-size: 12px; }
+
+  /* ---------- AVISOS ---------- */
+  .callout {
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    background: var(--surface);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    margin: 16px 0;
+  }
+
+  .callout > strong { display: block; margin-bottom: 4px; }
+  .callout p { margin: 0; font-size: 14px; }
+  .callout p + p { margin-top: 8px; }
+  .callout.info { border-left-color: var(--accent); background: var(--accent-soft); }
+  .callout.ok { border-left-color: var(--success); background: var(--success-soft); }
+  .callout.warn { border-left-color: var(--warning); background: var(--warning-soft); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-soft); }
+
+  /* ---------- CAJAS DE EJEMPLO ---------- */
+  .ejemplo {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 16px 0;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .ejemplo-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--success);
+    background: var(--success-soft);
+    border-radius: 99px;
+    padding: 3px 9px;
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+
+  .ejemplo p { margin-bottom: 8px; font-size: 14px; }
+  .ejemplo p:last-child { margin-bottom: 0; }
+  .ejemplo .mal, .ejemplo .bien { display: block; font-size: 14px; margin: 6px 0; }
+  .ejemplo .mal { color: var(--danger); }
+  .ejemplo .bien { color: var(--success); }
+
+  /* ---------- DOS COLUMNAS ---------- */
+  .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 14px 0; }
+  .dos > div { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; }
+  .dos h4 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted); margin-bottom: 8px; }
+  .dos ul { margin: 0 0 0 18px; font-size: 14px; }
+
+  /* ---------- CHECKLIST ---------- */
+  .checklist { list-style: none; margin: 12px 0 0; }
+  .checklist li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 10px 14px;
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+
+  .checklist li::before {
+    content: "✓";
+    color: var(--success);
+    font-weight: 700;
+    flex: none;
+  }
+
+  /* ---------- PIE ---------- */
+  .module-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--border);
+    padding: 22px 0 8px;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+
+  .module-footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .module-footer a:hover { text-decoration: underline; }
+  .small { font-size: 13px; color: var(--text-muted); }
+
+  @media (max-width: 980px) {
+    .nav {
+      position: static;
+      width: auto;
+      height: auto;
+      border-right: none;
+      border-bottom: 1px solid var(--border);
+      padding: 16px 18px;
+    }
+    .nav-list { display: flex; flex-wrap: wrap; gap: 4px; }
+    .nav-list a { padding: 6px 10px; background: var(--surface-2); font-size: 12px; }
+    .nav-sep { display: none; }
+    .main { margin-left: 0; padding: 26px 18px 48px; }
+    .dos { grid-template-columns: 1fr; }
+    .hero { padding: 24px 22px; }
+    .hero h1 { font-size: 23px; }
+  }
+
+  /* ---------- ampliaciones de esta página ---------- */
+  .demo {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    padding: 12px 14px;
+    margin: 12px 0;
+  }
+  .demo > .cap {
+    display: block;
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 7px;
+  }
+  .demo p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--text); }
+  .demo p + p { margin-top: 7px; }
+  .demo .mk { background: var(--danger-soft); border-radius: 2px; padding: 0 2px; }
+  .al-l { text-align: left; }
+  .al-j { text-align: justify; }
+  .al-c { text-align: center; }
+  .al-r { text-align: right; }
+  .al-shape { overflow: hidden; }
+  .circle {
+    float: left; width: 92px; height: 92px; border-radius: 50%;
+    margin: 2px 12px 4px 0; border: 1px solid #bfdbfe;
+    background: linear-gradient(135deg, #dbeafe, #93c5fd);
+    shape-outside: circle(50%);
+  }
+  .ind-1 { text-indent: 24px; }
+  .ind-1 p, .ind-fr p, .ind-none p { margin: 0 0 7px; font-size: 14px; line-height: 1.55; color: var(--text); }
+  .ind-1 p:last-child, .ind-fr p:last-child, .ind-none p:last-child { margin-bottom: 0; }
+  .ind-fr p { padding-left: 26px; text-indent: -26px; }
+  .ind-fr .lbl { font-weight: 700; color: var(--accent); }
+  .ind-none { text-indent: 0; }
+  .lineas { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 12px 0; }
+  .lineas > div {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius-sm); padding: 11px 13px;
+  }
+  .lineas .rot {
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    font-family: var(--mono); font-size: 10px; text-transform: uppercase;
+    letter-spacing: 0.5px; color: var(--text-muted); margin-bottom: 6px;
+  }
+  .lineas .txt { font-size: 13.5px; line-height: 1.5; color: var(--text); }
+  .lineas .txt .hot { background: var(--danger-soft); box-shadow: inset 0 -1px 0 #fca5a5; border-radius: 2px; }
+  .lineas .txt .cool { background: var(--success-soft); box-shadow: inset 0 -1px 0 #86efac; border-radius: 2px; }
+  .pila { display: flex; flex-direction: column; gap: 4px; }
+  .pila i { display: block; height: 7px; border-radius: 3px; background: #dbe3ee; }
+  .pila i.s { width: 58%; }
+  .pila i.x { background: #fca5a5; }
+  /* ---------- autoevaluación ---------- */
+  .test .preg {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    margin-bottom: 10px;
+  }
+  .test .preg > p { font-weight: 600; color: var(--text); margin: 0 0 9px; font-size: 15px; }
+  .test .preg > p .n {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 22px; height: 22px; border-radius: 50%; margin-right: 7px;
+    background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 700;
+  }
+  .test .opt {
+    display: flex; gap: 9px; align-items: flex-start;
+    font-size: 14px; color: var(--text-soft); background: var(--surface);
+    border: 1px solid var(--border); border-radius: var(--radius-sm);
+    padding: 8px 11px; margin-bottom: 6px; cursor: pointer;
+    transition: background 0.12s, border-color 0.12s;
+  }
+  .test .opt:hover { background: var(--surface-2); }
+  .test .opt .k { font-weight: 700; color: var(--accent); flex: none; }
+  .test .opt.sel { border-color: var(--accent); background: var(--accent-soft); color: var(--text); }
+  .test .opt.good { border-color: var(--success); background: var(--success-soft); color: #065f46; }
+  .test .opt.dud { border-color: var(--danger); background: var(--danger-soft); color: #991b1b; }
+  .test .exp {
+    display: none; margin-top: 9px; font-size: 13px; line-height: 1.55;
+    border-left: 3px solid var(--success); background: var(--success-soft);
+    color: #065f46; padding: 8px 12px; border-radius: 4px;
+  }
+  .test.revealed .exp { display: block; }
+  .btn-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 12px 0 18px; }
+  .btn {
+    font: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer;
+    background: var(--accent); color: #fff; border: 1px solid var(--accent);
+    border-radius: 99px; padding: 8px 16px;
+  }
+  .btn:hover { background: var(--accent-hover); }
+  .btn.ghost { background: var(--surface); color: var(--text); border-color: var(--border); }
+  .btn.ghost:hover { background: var(--surface-2); }
+  .score { font-size: 14px; font-weight: 700; color: var(--accent); }
+
+  /* ---------- impresión ---------- */
+  @page { size: A4; margin: 16mm 15mm; }
+  @media print {
+    body { background: #fff; font-size: 11pt; }
+    .nav, .btn-row { display: none !important; }
+    .main { margin: 0; padding: 0; max-width: none; }
+    .hero { border: none; background: none; padding: 0 0 6mm; margin-bottom: 6mm; }
+    section { margin-bottom: 7mm; }
+    h2, h3, .section-header { break-after: avoid; }
+    .tabla-wrap, .ejemplo, .callout, .demo, .dos, .lineas, .test .preg { break-inside: avoid; }
+    a { color: inherit; text-decoration: none; }
+    .test .exp { display: block; }
+    .demo, .ejemplo, .callout { box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Índice del epígrafe">
+  <div class="nav-brand">MF1443_3 · Unidad 1</div>
+  <div class="nav-title">El párrafo: tipología, estructura y composición</div>
+  <div class="nav-hours">Epígrafe 1.2.2 · desarrollo ampliado</div>
+  <ul class="nav-list">
+    <li><a href="#objetivos"><span class="num">00</span>Qué vas a saber hacer</a></li>
+    <li><a href="#s1"><span class="num">1</span>Qué es un párrafo</a></li>
+    <li><a href="#s11"><span class="num">1.1</span>Doce tipos por intención</a></li>
+    <li><a href="#s111"><span class="num">1.1.1</span>Los doce, uno a uno</a></li>
+    <li><a href="#s2"><span class="num">2</span>Estructura</a></li>
+    <li><a href="#s21"><span class="num">2.1</span>Según la longitud</a></li>
+    <li><a href="#s22"><span class="num">2.2</span>Según las oraciones</a></li>
+    <li><a href="#s3"><span class="num">3</span>Diseño gráfico: alineación</a></li>
+    <li><a href="#s4"><span class="num">4</span>El sangrado</a></li>
+    <li><a href="#s5"><span class="num">5</span>Las líneas</a></li>
+    <li><a href="#s6"><span class="num">6</span>Clasificación por su forma</a></li>
+    <li><a href="#s7"><span class="num">7</span>Párrafo modelo comentado</a></li>
+    <li><a href="#s8"><span class="num">8</span>Errores y checklist</a></li>
+    <li><a href="#s9"><span class="num">9</span>Autoevaluación (10)</a></li>
+    <li class="nav-sep" aria-hidden="true"></li>
+    <li><a href="#glosario"><span class="num">≡</span>Glosario</a></li>
+    <li><a href="#seguir"><span class="num">→</span>Para seguir</a></li>
+    <li><a href="../teoria_MF1443_3_UD1.html#s122"><span class="num">↗</span>UD 1 completa</a></li>
+  </ul>
+</nav>
+
+<main class="main">
+  <div class="hero">
+    <span class="hero-tag">UD 1 · Epígrafe 1.2.2 · Desarrollo ampliado</span>
+    <h1>El párrafo: definición, tipología y composición</h1>
+    <p class="lead">Un texto no se lee por frases: se lee por párrafos. De dónde empieza y dónde acaba cada uno depende que un material didáctico se entienda a la primera o se abandone a la segunda línea. Esta página desarrolla los seis apartados del epígrafe: qué es un párrafo y cuáles son sus propiedades, cómo se clasifica según la intención comunicativa, cómo se estructura por longitud y por oraciones, cómo se alinea, cómo se sangra, qué defectos de línea hay que cazar y qué cuatro formas de párrafo existen.</p>
+    <div class="hero-meta">
+      <span>12 tipos por intención</span>
+      <span>3 longitudes · 2 complejidades</span>
+      <span>5 alineaciones</span>
+      <span>7 tipos de línea</span>
+      <span>10 preguntas de autoevaluación</span>
+    </div>
+  </div>
+
+  <section id="objetivos">
+    <div class="section-header"><span class="section-num">00</span><h2>Qué vas a saber hacer al terminar</h2></div>
+    <p>El epígrafe no pide memorizar una lista de nombres: pide <strong>decidir</strong> cómo se compone un párrafo y <strong>justificarlo</strong>. Al terminar deberías poder hacer estas cinco cosas sin mirar apuntes.</p>
+    <ul>
+      <li><strong>Definir el párrafo por su función</strong> —unidad de sentido delimitada por punto y aparte— y no por su longitud, y reconocer sus cinco propiedades: unidad, coherencia, cohesión, progresión y adecuación.</li>
+      <li><strong>Identificar los doce tipos</strong> de párrafo según la intención comunicativa, con sus marcadores lingüísticos, y elegir el adecuado para cada momento de una unidad didáctica.</li>
+      <li><strong>Medir y corregir</strong>: contar líneas y palabras para situar un párrafo en corto, medio o largo; distinguir simple de complejo; y reescribir un párrafo-muro o una oración encadenada sin perder el contenido.</li>
+      <li><strong>Componer</strong>: elegir alineación y sangrado con criterio, aplicar una sola señal de separación y detectar los defectos de línea (corta, ladrona, viuda, huérfana, perdida, sangrada).</li>
+      <li><strong>Distinguir las cuatro formas</strong> —ordinario/español, alemán, francés— y no mezclarlas dentro del mismo documento.</li>
+    </ul>
+    <div class="dos">
+      <div>
+        <h4>El esquema que se desarrolla</h4>
+        <ul>
+          <li><strong>1.</strong> Qué es un párrafo y qué lo delimita.</li>
+          <li><strong>1.1.</strong> Clasificación según la intención comunicativa (12 tipos).</li>
+          <li><strong>2.</strong> Estructura: <strong>2.1</strong> longitud y <strong>2.2</strong> oraciones.</li>
+          <li><strong>3.</strong> Desde el diseño gráfico: las cinco alineaciones.</li>
+          <li><strong>4.</strong> El sangrado: primera línea y francés.</li>
+          <li><strong>5.</strong> Las líneas: siete tipos, varios de ellos defectos.</li>
+          <li><strong>6.</strong> Clasificación según su forma: cuatro modelos.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Cómo se te va a evaluar</h4>
+        <ul>
+          <li><strong>Vocabulario preciso:</strong> usar «viuda» y «huérfana» donde corresponde y no al revés.</li>
+          <li><strong>Decisión justificada:</strong> «justifico porque…», «uso párrafo alemán porque el documento es digital».</li>
+          <li><strong>Ojo clínico:</strong> abrir un material real y señalar en dos minutos qué párrafos hay que rehacer y por qué.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section id="s1">
+    <div class="section-header"><span class="section-num">1</span><h2>Qué es un párrafo</h2></div>
+    <p><strong>Un párrafo es una división de un escrito delimitada por un punto y aparte. Sus oraciones se relacionan entre sí para desarrollar una idea o un mismo tema, con el propósito de expresar una idea concreta.</strong> De esa definición se deducen tres cosas que conviene retener.</p>
+    <div class="dos">
+      <div>
+        <h4>Es una unidad de sentido</h4>
+        <ul>
+          <li>No lo define el número de líneas, sino <strong>una idea</strong>.</li>
+          <li>Si dentro caben dos ideas que podrían ir separadas, hay dos párrafos.</li>
+          <li>Prueba del margen: si puedes resumirlo en cinco palabras, tiene una sola idea.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Es una unidad de composición</h4>
+        <ul>
+          <li>Se ve: empieza tras un <strong>punto y aparte</strong> y se separa con sangría o con espacio.</li>
+          <li>Se compone: tiene alineación, sangría, longitud e interlineado.</li>
+          <li>Ahí entra el diseño gráfico, y ahí se cometen los defectos del apartado 5.</li>
+        </ul>
+      </div>
+    </div>
+    <h3>Las cinco propiedades que debe cumplir</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Propiedad</th><th>Qué significa</th><th>Cómo se rompe</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Unidad</strong></td><td>Una sola idea principal; el resto la explica, la ejemplifica o la cierra.</td><td>Meter dos temas porque «venían a cuento».</td></tr>
+          <tr><td><strong>Coherencia</strong></td><td>Las oraciones siguen un orden lógico y no se contradicen.</td><td>Saltar del efecto a la causa y volver al efecto.</td></tr>
+          <tr><td><strong>Cohesión</strong></td><td>Están cosidas: conectores, pronombres, sinónimos, elipsis.</td><td>Oraciones yuxtapuestas sin nexo o repetir el sujeto hasta la saciedad.</td></tr>
+          <tr><td><strong>Progresión</strong></td><td>Cada oración añade información; no da vueltas sobre lo mismo.</td><td>Reformular tres veces la misma idea con otras palabras.</td></tr>
+          <tr><td><strong>Adecuación</strong></td><td>Registro y nivel técnico ajustados al lector.</td><td>Tecnicismos sin definir en un nivel 1 o tono infantil en un nivel 3.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>La anatomía interna: tres piezas que casi nunca se nombran</h3>
+    <p>Un párrafo bien construido suele tener <strong>oración temática</strong> (anuncia la idea), <strong>oraciones de desarrollo</strong> (explican, ejemplifican, cuantifican o comparan) y <strong>oración de cierre</strong> (consecuencia o síntesis). No hace falta que estén siempre las tres, pero en material didáctico conviene que la temática vaya al principio: el alumno que abandona la lectura a mitad de párrafo se queda, al menos, con la idea.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Anatomía a la vista</span>
+      <p><strong>La revisión por pares mejora la escritura técnica.</strong> <span class="small">(temática)</span> Quien escribe para otros detecta antes los huecos de información, porque el lector pregunta justo lo que el autor daba por sabido. En un estudio con 120 informes de prácticas, los grupos que revisaban en pareja necesitaron un 40 % menos de aclaraciones posteriores. <span class="small">(desarrollo: causa + dato)</span> Revisar en pareja, por tanto, no alarga el trabajo: lo ahorra. <span class="small">(cierre)</span></p>
+    </div>
+    <div class="callout warn">
+      <strong>Extensión: la referencia, no la regla</strong>
+      <p>En material didáctico se trabaja con <strong>cuatro a seis líneas</strong> y <strong>60–80 palabras</strong> por párrafo. No es una norma tipográfica: es la medida que el alumno abarca de un vistazo sin perder el hilo. Un párrafo de doce líneas no es «más completo»: es un párrafo que todavía no se ha dividido.</p>
+    </div>
+  </section>
+  <section id="s11">
+    <div class="section-header"><span class="section-num">1.1</span><h2>Clasificación según la intención comunicativa</h2></div>
+    <p>Clasificar párrafos «según su intención» es preguntarse <strong>qué pretende el autor con ese párrafo</strong>: presentar un dato, hacer comprender una causa, defender una postura, ordenar unos hechos o cerrar el texto. De ahí salen los doce tipos del epígrafe. Antes de verlos uno a uno, conviene tener el mapa completo, porque en el examen se mezclan y en la vida real también.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Tipo</th><th>Para qué sirve</th><th>Marcadores típicos</th><th>Arranque de ejemplo</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Expositivo</strong></td><td>Presentar información ordenada y objetiva para que se entienda.</td><td>«se clasifica en», «consta de», definiciones</td><td>«Los plásticos se clasifican en dos grandes familias…»</td></tr>
+          <tr><td><strong>Explicativo</strong></td><td>Hacer comprender <em>por qué</em> ocurre algo.</td><td>«esto ocurre porque», «de ahí que», «es decir»</td><td>«La masa no sube porque el horno pierde calor…»</td></tr>
+          <tr><td><strong>Descriptivo</strong></td><td>Pintar cómo es algo: objetos, espacios, personas.</td><td>adjetivos, verbos de estado, «por fuera / por dentro»</td><td>«El aula tiene 40 m², dos ventanales al patio…»</td></tr>
+          <tr><td><strong>Narrativo</strong></td><td>Contar una secuencia en la que alguien actúa.</td><td>«entonces», «de pronto», pasado, verbos de acción</td><td>«A las nueve, la formadora abrió el aula y…»</td></tr>
+          <tr><td><strong>Comparativo</strong></td><td>Confrontar dos realidades para decidir.</td><td>«a diferencia de», «mientras que», «frente a»</td><td>«Frente al papel, la pantalla reduce el contraste…»</td></tr>
+          <tr><td><strong>Causa-efecto</strong></td><td>Encadenar un motivo con su consecuencia.</td><td>«debido a», «provoca», «por consiguiente»</td><td>«El ruido de la calle obliga a subir el volumen…»</td></tr>
+          <tr><td><strong>Cronológico</strong></td><td>Ordenar hechos o pasos en el tiempo.</td><td>«primero», «después», «mientras», fechas</td><td>«El proceso empieza el lunes con el registro…»</td></tr>
+          <tr><td><strong>Argumentativo</strong></td><td>Defender una tesis con razones y pruebas.</td><td>«porque», «sin embargo», «conviene», «en consecuencia»</td><td>«No basta con prohibir el móvil; por eso proponemos…»</td></tr>
+          <tr><td><strong>Deductivo</strong></td><td>Ir de la regla general al caso concreto.</td><td>«todo X…», «por tanto», «luego»</td><td>«Toda evaluación exige criterios; por tanto, este…»</td></tr>
+          <tr><td><strong>Inductivo</strong></td><td>Ir de los casos observados a la regla.</td><td>«en los tres casos», «se observa que», «en suma»</td><td>«En los tres grupos se repitió el mismo patrón…»</td></tr>
+          <tr><td><strong>De conclusión</strong></td><td>Sintetizar lo ya dicho antes de cerrar.</td><td>«en resumen», «recapitulando», «queda claro»</td><td>«En resumen: párrafo medio, alineación izquierda…»</td></tr>
+          <tr><td><strong>De cierre</strong></td><td>Terminar el texto y abrir el paso a lo siguiente.</td><td>«para terminar», «en la próxima sesión»</td><td>«Con esto termina 1.2.2; en la próxima veremos…»</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout info">
+      <strong>Tres criterios mezclados (y por qué no pasa nada)</strong>
+      <p>La lista mezcla tres cosas distintas: <strong>qué relación predomina</strong> (causa-efecto, comparativo), <strong>cómo se razona</strong> (deductivo, inductivo, argumentativo) y <strong>en qué lugar del texto está</strong> (conclusión, cierre). Un mismo párrafo puede ser «deductivo» y «de cierre» a la vez. Cuando te pregunten el tipo, fíjate en la <strong>señal lingüística más fuerte</strong>: si el párrafo empieza por «en resumen», es de conclusión aunque desarrolle una causa.</p>
+    </div>
+  </section>
+  <section id="s111">
+    <div class="section-header"><span class="section-num">1.1.1</span><h2>Los doce tipos, uno a uno</h2></div>
+    <p>Se explican en cuatro grupos según lo que hacen con la información: <strong>presentarla</strong>, <strong>hacerla comprender</strong>, <strong>razonar con ella</strong> o <strong>cerrarla</strong>. En cada uno, la clave es reconocer el marcador y saber cuándo conviene en una unidad didáctica.</p>
+
+    <h3>A · Párrafos que presentan</h3>
+    <p><strong>Expositivo.</strong> Presenta información de forma <em>objetiva y ordenada</em>: define, clasifica, enumera partes. No opina ni pretende convencer; su tarea es que el lector sepa qué hay. Es el párrafo base de cualquier manual. <em>En el material:</em> definiciones y clasificaciones al principio de cada epígrafe.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Expositivo</span>
+      <p>Los residuos del aula taller se clasifican en tres grupos según su origen: restos de material, envases contaminados y residuos electrónicos. Cada grupo tiene un contenedor identificado y un responsable de retirada semanal.</p>
+    </div>
+    <p><strong>Descriptivo.</strong> Dice cómo es algo —un objeto, un espacio, una persona, un proceso— apelando a los sentidos y a la observación. Abusa de adjetivos y de verbos de estado («tiene», «presenta», «se encuentra»). <em>En el material:</em> presentar herramientas, instalaciones o el puesto de trabajo antes de explicar su uso.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Descriptivo</span>
+      <p>El taller mide cuarenta metros cuadrados, con dos ventanales al patio y una puerta de carga en el extremo norte. A la izquierda se alinean las mesas de trabajo; al fondo, el armario de productos químicos, cerrado con llave.</p>
+    </div>
+    <p><strong>Narrativo.</strong> Cuenta una secuencia en la que alguien actúa: hay sujetos, acciones y un hilo temporal. Los verbos van en pasado y aparecen marcadores como «entonces» o «de pronto». <em>En el material:</em> casos, anécdotas de aula y supuestos prácticos que se resuelven «en directo».</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Narrativo</span>
+      <p>A las nueve en punto, la formadora abrió el aula y repartió las fichas. Un alumno levantó la mano: no había podido descargar el material. Mientras ella comprobaba la conexión, el grupo empezó a comentar el caso del día anterior.</p>
+    </div>
+
+    <h3>B · Párrafos que hacen comprender</h3>
+    <p><strong>Explicativo.</strong> Responde a <em>por qué</em> ocurre algo: relaciona un hecho con su causa y lo traduce a términos del lector. No se queda en el dato: lo interpreta. <em>En el material:</em> después de una definición, para justificar por qué se hace así y no de otra manera.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Explicativo</span>
+      <p>El pan no sube cuando el horno pierde calor porque la masa necesita una temperatura estable para que la levadura fermente. Si la puerta se abre a mitad del levado, el descenso térmico frena la fermentación y el resultado queda compacto.</p>
+    </div>
+    <p><strong>Comparativo.</strong> Confronta dos o más realidades con un criterio explícito: ventajas, costes, rapidez, riesgo. Sin criterio no hay comparación, solo dos descripciones seguidas. <em>En el material:</em> elegir soporte, herramienta o método.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Comparativo</span>
+      <p>Frente al material impreso, el digital se actualiza sin coste y se busca por palabra, pero exige un dispositivo y una conexión que el papel no necesita. En aulas sin cobertura estable, el papel sigue ganando en fiabilidad; en cambio, el digital gana en actualización.</p>
+    </div>
+    <p><strong>Causa-efecto.</strong> Encadena un motivo y su consecuencia, a veces en cadena. Se distingue del explicativo en el foco: aquí importa <em>la relación</em> (si A, entonces B), no la comprensión del fenómeno. <em>En el material:</em> prevención de riesgos, diagnóstico de fallos, consecuencias de una mala práctica.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Causa-efecto</span>
+      <p>El ruido de la calle obliga a subir el volumen del equipo, y el volumen alto provoca fatiga auditiva en las últimas horas de sesión. Debido a esa fatiga, el grupo deja de atender justo cuando se explican las conclusiones.</p>
+    </div>
+    <p><strong>Cronológico.</strong> Ordena hechos o pasos en el tiempo, con fechas, ordinales o marcadores temporales. No confundir con el narrativo: aquí no hay protagonistas ni conflicto, solo secuencia. <em>En el material:</em> procedimientos, itinerarios y planificación de tareas.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Cronológico</span>
+      <p>El proceso empieza el lunes con el registro de la solicitud. Después, en un plazo máximo de diez días, se revisa la documentación; a continuación se cita al aspirante y, por último, se publica la resolución.</p>
+    </div>
+    <h3>C · Párrafos que razonan</h3>
+    <p><strong>Argumentativo.</strong> Defiende una tesis con razones, datos o ejemplos, y anticipa objeciones. Se reconoce porque hay <em>alguien que sostiene algo</em>. Es el párrafo que más se evalúa en una exposición y el que más se confunde con el expositivo: si el autor opina, argumenta. <em>En el material:</em> justificar una propuesta metodológica o una medida del aula.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Argumentativo</span>
+      <p>No basta con prohibir el móvil en el aula: prohibir no enseña a usarlo. Conviene, en cambio, fijar momentos de uso con una finalidad declarada, porque el alumno que practica el uso regulado llega al puesto de trabajo con un criterio que la prohibición nunca le dio.</p>
+    </div>
+    <p><strong>Deductivo.</strong> Parte de una regla general y la aplica a un caso concreto. Su esqueleto es silogístico: premisa mayor, premisa menor, conclusión. <em>En el material:</em> llevar una norma o un principio a la situación del aula.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Deductivo</span>
+      <p>Toda evaluación exige criterios conocidos antes de la tarea. Este taller se evalúa con rúbrica, luego los criterios deben entregarse al inicio y no al final. Publicarlos el último día invalidaría la propia evaluación.</p>
+    </div>
+    <p><strong>Inductivo.</strong> Recorre el camino inverso: de los casos observados extrae la regla. Necesita varios ejemplos y un cierre que generalice («se observa que», «en suma»). <em>En el material:</em> cuando el alumno debe descubrir el patrón antes de que se lo expliques.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Inductivo</span>
+      <p>En los tres grupos se repitió el mismo patrón: los materiales con párrafos de más de diez líneas se abandonaban antes del final. En el cuarto grupo, con párrafos de cinco líneas, se llegó al último apartado. Se observa, por tanto, que la extensión del párrafo condiciona el abandono.</p>
+    </div>
+
+    <h3>D · Párrafos que cierran</h3>
+    <p><strong>De conclusión.</strong> Sintetiza lo ya expuesto antes de terminar: recoge las ideas principales y las devuelve ordenadas. No aporta información nueva; su función es que el lector se quede con lo esencial. <em>En el material:</em> al final de cada apartado o de cada unidad.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">De conclusión</span>
+      <p>En resumen: párrafo medio de cuatro a seis líneas, alineación izquierda en el cuerpo, una sola señal de separación y control de viudas y huérfanas. Con esas cuatro decisiones, el material se lee sin esfuerzo.</p>
+    </div>
+    <p><strong>De cierre.</strong> Termina el texto —o un bloque— y abre el paso a lo que viene. Puede incluir una llamada a la acción, una pregunta o un adelanto. <em>En el material:</em> última página de la unidad, transición a la siguiente sesión.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">De cierre</span>
+      <p>Con esto termina el epígrafe 1.2.2. En la próxima sesión veremos la página: márgenes, retícula y elementos fijos. Trae un material impreso propio: lo mediremos con la checklist de hoy.</p>
+    </div>
+
+    <div class="callout danger">
+      <strong>Expositivo no es explicativo (la confusión que más puntos cuesta)</strong>
+      <p><strong>Expositivo</strong> = <em>qué</em> hay, ordenado y objetivo. <strong>Explicativo</strong> = <em>por qué</em> es así. Mismo tema, dos párrafos distintos:</p>
+      <p><strong>Expositivo:</strong> «El contrato formativo tiene dos modalidades: para la obtención de práctica profesional y para la formación en alternancia con el empleo.»</p>
+      <p><strong>Explicativo:</strong> «El contrato formativo se organiza en dos modalidades porque cada una responde a un punto de partida distinto: quien acaba de titularse necesita práctica, y quien alterna estudio y trabajo necesita compatibilidad de horarios.»</p>
+    </div>
+    <div class="callout ok">
+      <strong>Regla de tres segundos</strong>
+      <p>Pregúntate qué hace el párrafo con la información: si la <strong>ordena</strong>, es expositivo; si la <strong>aclara</strong>, explicativo; si la <strong>defiende</strong>, argumentativo; si la <strong>cuenta</strong>, narrativo; si la <strong>mide o la contrasta</strong>, comparativo o causa-efecto; si la <strong>recoge</strong>, de conclusión o de cierre.</p>
+    </div>
+  </section>
+  <section id="s2">
+    <div class="section-header"><span class="section-num">2</span><h2>Estructura de los párrafos</h2></div>
+    <p>La estructura se mira desde dos ejes que no son lo mismo: <strong>cuánto ocupa</strong> el párrafo (longitud) y <strong>cómo están construidas sus oraciones</strong> (complejidad). Un párrafo puede ser corto y complejo a la vez —tres frases larguísimas— y esa combinación es la peor para un alumno con poca costumbre de lectura.</p>
+  </section>
+
+  <section id="s21">
+    <div class="section-header"><span class="section-num">2.1</span><h2>En función de su longitud: corto, medio y largo</h2></div>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Longitud</th><th>Medida</th><th>Para qué funciona</th><th>Riesgo</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Corto</strong></td><td>1–3 líneas · hasta 35 palabras</td><td>Transiciones, notas, pies de figura, instrucciones, pantallas y presentaciones.</td><td>Si todo el texto va así, el documento pierde cuerpo y parece un listado.</td></tr>
+          <tr><td><strong>Medio</strong></td><td>4–6 líneas · 60–80 palabras</td><td><strong>Cuerpo de un manual didáctico</strong>: una idea, su explicación y un ejemplo o dato.</td><td>Se queda corto en argumentaciones que necesitan matices.</td></tr>
+          <tr><td><strong>Largo</strong></td><td>7–12 líneas · 120–200 palabras</td><td>Textos literarios, informes, argumentaciones con objeciones, lectores expertos.</td><td>Muro de texto: se pierde el punto de lectura y aumenta el abandono.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>De dónde salen las cifras</h3>
+    <p>Una línea de texto bien compuesta tiene entre <strong>60 y 75 caracteres</strong>, que en castellano son unas <strong>12 o 14 palabras</strong>. Multiplica: seis líneas por doce palabras son setenta y dos. Por eso «cuatro a seis líneas» y «60–80 palabras» describen casi lo mismo, y por eso puedes comprobar la extensión sin abrir el cuenta-caracteres: <strong>cuenta líneas</strong>.</p>
+    <p>Tres correcciones que se aplican siempre: <strong>en pantalla, baja un escalón</strong> (un párrafo de seis líneas impresas son muchas en un móvil); <strong>en columna estrecha, acorta</strong> (a 45 caracteres por línea, seis líneas son menos texto); y <strong>en material para nivel 1, no pases de cuatro líneas</strong>.</p>
+    <div class="demo">
+      <span class="cap">El mismo contenido en tres longitudes</span>
+      <p><strong>Corto:</strong> El contrato formativo tiene dos modalidades: práctica profesional y alternancia.</p>
+      <p><strong>Medio:</strong> El contrato formativo se ofrece en dos modalidades. La primera, para la obtención de práctica profesional, se dirige a quien acaba de terminar sus estudios y necesita aplicar lo aprendido en un puesto real. La segunda, para la formación en alternancia, combina trabajo y formación reglada en la misma semana, con un tutor en la empresa y otro en el centro.</p>
+      <p><strong>Largo:</strong> El contrato formativo se ofrece hoy en dos modalidades que responden a puntos de partida distintos y que, sin embargo, comparten la misma finalidad: que la persona adquiera competencia en un entorno real de trabajo. La primera, la de práctica profesional, se dirige a quien acaba de obtener un título y necesita un periodo puente entre el aula y el puesto, con un tutor que oriente y evalúe; su duración y su retribución se fijan por convenio y por normativa. La segunda, la de formación en alternancia, permite compaginar la actividad laboral con los estudios, de modo que la persona no tiene que elegir entre cobrar y formarse; exige un acuerdo entre empresa y centro que reparta tiempos y responsabilidades.</p>
+      <p class="small">Los tres párrafos son correctos. La diferencia es el lector y el soporte: en un manual de nivel 1, el tercero se convierte en tres párrafos medios.</p>
+    </div>
+    <div class="callout warn">
+      <strong>La prueba del dedo</strong>
+      <p>Antes de dar un párrafo por bueno, tapa el resto del texto con la mano y lee solo ese párrafo en voz alta. Si al terminar no sabrías decir en una frase de qué iba, es demasiado largo. Si al empezar ya sabes cómo acaba, es demasiado corto.</p>
+    </div>
+  </section>
+  <section id="s22">
+    <div class="section-header"><span class="section-num">2.2</span><h2>En función de las oraciones: simple y complejo</h2></div>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Párrafo</th><th>Cómo está construido</th><th>Ventaja</th><th>Riesgo</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Simple</strong></td><td>Oraciones cortas, una principal por oración, sin subordinadas encadenadas ni incisos. Hasta 25 palabras por frase.</td><td>Se entiende a la primera, se memoriza y se traduce bien a guion, diapositiva o audio.</td><td>Si se abusa, el texto suena telegráfico y pierde matices.</td></tr>
+          <tr><td><strong>Complejo</strong></td><td>Subordinadas en cadena, incisos entre comas o paréntesis, enumeraciones largas, matices y excepciones.</td><td>Precisión: permite decir condiciones, causas y salvedades en una sola unidad.</td><td>Ambigüedad y relectura; en pantalla, abandono.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Los umbrales que conviene manejar</h3>
+    <ul>
+      <li><strong>15–20 palabras</strong>: longitud media de una frase legible en material didáctico.</li>
+      <li><strong>Más de 30</strong>: el lector tiene que volver atrás. Toca partir.</li>
+      <li><strong>Más de 40</strong>: casi garantiza que se pierda una condición o un «no».</li>
+      <li><strong>Más de dos subordinadas</strong> en la misma frase: señal de alarma, aunque cada una sea corta.</li>
+    </ul>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Antes y después</span>
+      <p class="mal">✗ «El alumno que no haya entregado la ficha antes del viernes, siempre que haya justificado la ausencia mediante el formulario que se encuentra en la plataforma y que el tutor haya validado la justificación, podrá realizar la recuperación en la fecha que determine el centro, sin que ello suponga una segunda convocatoria.» <span class="small">(52 palabras, tres subordinadas y un inciso: se pierde el requisito principal)</span></p>
+      <p class="bien">✓ «Para recuperar, el alumno debe entregar la ficha antes del viernes. Si faltó, tiene que justificarlo con el formulario de la plataforma. El tutor valida la justificación y el centro fija la fecha. La recuperación no cuenta como segunda convocatoria.» <span class="small">(cuatro frases de 12–14 palabras, mismo contenido, cero ambigüedad)</span></p>
+    </div>
+    <h3>Seis operaciones para simplificar sin empobrecer</h3>
+    <ol>
+      <li><strong>Partir</strong> la frase por el «que» o por el «y» que esconde dos ideas.</li>
+      <li><strong>Sacar el inciso</strong>: lo que va entre comas, a una frase aparte o a una nota.</li>
+      <li><strong>Deshacer la nominalización</strong>: «la realización de la comprobación» → «comprobar».</li>
+      <li><strong>Poner el sujeto delante</strong> del verbo y cerca del inicio.</li>
+      <li><strong>Quitar la pasiva</strong> cuando no importa quién actúa: «será evaluado por el tutor» → «el tutor evaluará».</li>
+      <li><strong>Resolver la doble negación</strong>: «no es improbable que no venga» → «es probable que venga».</li>
+    </ol>
+    <div class="callout info">
+      <strong>Complejo no es lo mismo que difícil</strong>
+      <p>Un párrafo puede tener oraciones simples y ser <strong>conceptualmente denso</strong> —cinco ideas nuevas en cuatro frases—, y entonces también hay que partirlo. La regla completa tiene dos mitades: <strong>una idea por párrafo</strong> y <strong>una condición por frase</strong>. Si en una misma frase hay dos condiciones encadenadas, el alumno cumplirá una y olvidará la otra.</p>
+    </div>
+  </section>
+  <section id="s3">
+    <div class="section-header"><span class="section-num">3</span><h2>Desde el punto de vista del diseño gráfico: la alineación</h2></div>
+    <p>La alineación decide <strong>dónde se apoya el ojo</strong> al empezar y al terminar cada línea. No es una preferencia estética: es una decisión de lectura, y en material didáctico se justifica por el lector y el soporte, no por el gusto de quien maqueta. El epígrafe recoge cinco opciones.</p>
+
+    <h3>3.1 · Alineación izquierda (bandera)</h3>
+    <div class="demo">
+      <span class="cap">Izquierda · borde derecho irregular</span>
+      <p class="al-l">El texto se apoya en el margen izquierdo y todas las líneas empiezan en el mismo punto. El borde derecho queda irregular, como una bandera, y el espacio entre palabras es siempre el mismo. Por eso la vista no tiene que recolocarse en cada salto de línea.</p>
+    </div>
+    <p><strong>Qué gana:</strong> espacio constante entre palabras, ritmo natural y el punto de entrada más fácil de seguir. <strong>Qué pierde:</strong> el bloque no queda cerrado, y en un texto ya existente puede dejar un borde irregular muy marcado si faltan palabras que partan. Es la <strong>opción por defecto para el cuerpo de texto</strong>, sobre todo en pantalla y en cualquier material que pueda leer una persona con dislexia.</p>
+    <div class="callout ok">
+      <strong>Cuándo usarla</strong>
+      <p>Siempre que el párrafo tenga más de dos líneas, en soporte digital, en materiales de apoyo y en columnas estrechas. Si dudas entre justificar o no en un manual de ofimática que se lee en pantalla, no justifiques.</p>
+    </div>
+
+    <h3>3.2 · Alineación justificada</h3>
+    <div class="demo">
+      <span class="cap">Justificada · bordes rectos, espacio variable</span>
+      <p class="al-j">El texto se apoya en los dos márgenes, de modo que cada línea mide exactamente lo mismo. Para conseguirlo, el programa reparte el espacio sobrante entre las palabras, y cuando la línea contiene términos larguísimos o pocas palabras, ese reparto deja huecos visibles que dibujan caminos blancos dentro del párrafo.</p>
+    </div>
+    <p><strong>Qué gana:</strong> un bloque limpio y formal, con dos bordes rectos que estructuran la columna; funciona bien en columnas anchas y en impresión de calidad. <strong>Qué pierde:</strong> si no se parte palabras, aparecen <strong>calles o ríos</strong> (los huecos verticales de la demo) y separaciones enormes; en pantallas estrechas el efecto se multiplica.</p>
+    <p>Si decides justificar, tienes tres obligaciones: activar la <strong>partición con guiones</strong> en español, limitar el número de palabras por línea a 12–14 y revisar la página a tamaño real buscando calles. La alternativa —desactivar la justificación— casi nunca se echa de menos.</p>
+    <div class="callout warn">
+      <strong>La prueba del río</strong>
+      <p>Entrecierra los ojos hasta que el texto se vuelva manchas grises. Si ves líneas blancas que bajan en vertical atravesando el párrafo, hay calles. Cada calle se corrige reescribiendo una palabra o partiendo un término; nunca apretando el interletraje a ciegas.</p>
+    </div>
+    <h3>3.3 · Alineación centrada</h3>
+    <div class="demo">
+      <span class="cap">Centrada · eje en el medio</span>
+      <p class="al-c">Cada línea se equilibra respecto a un eje central,<br>de modo que el ojo busca el comienzo en un punto distinto<br>en cada renglón.</p>
+    </div>
+    <p><strong>Qué gana:</strong> solemnidad y foco; es la alineación de portadas, titulares, cubiertas, poemas y dedicatorias. <strong>Qué pierde:</strong> la vista no tiene un punto fijo de entrada, así que en párrafos de más de dos o tres líneas obliga a buscar el inicio de cada renglón. Regla práctica: <strong>centrado, nunca más de tres líneas</strong>.</p>
+
+    <h3>3.4 · Alineación derecha</h3>
+    <div class="demo">
+      <span class="cap">Derecha · apoyo en el margen derecho</span>
+      <p class="al-r">Se apoya en el margen derecho.<br>Recurso de composición, no de lectura continua.<br>Fechas, firmas, créditos y notas al margen.</p>
+    </div>
+    <p><strong>Qué gana:</strong> ordena elementos que se leen de uno en uno —firmas, fechas, importes, créditos, numeración de una tabla— y equilibra una página cuando a la izquierda hay una imagen. <strong>Qué pierde:</strong> es incómoda para más de dos líneas, porque el ojo entra por la izquierda. Un detalle que se pregunta a veces: en lenguas que se escriben de derecha a izquierda (árabe, hebreo) la alineación natural es la derecha, no la izquierda.</p>
+
+    <h3>3.5 · Alineación en curva o silueteada</h3>
+    <div class="demo al-shape">
+      <span class="cap">En curva · el texto rodea la forma</span>
+      <div class="circle"></div>
+      <p>El texto se adapta al contorno de una imagen o de una forma, de manera que las líneas no acaban en un margen recto sino que siguen la silueta del objeto. Se consigue con ajustes de texto alrededor de una imagen: contorno, cuadrado, estrecho o propia forma. En una maqueta digital se resuelve con una forma flotante y un contorno; en un procesador de texto, con «ajustar texto».</p>
+    </div>
+    <p><strong>Qué gana:</strong> integra imagen y texto con intención expresiva; útil en portadas, reportajes, materiales promocionales y pies de foto largos. <strong>Qué pierde:</strong> rompe el rectángulo de lectura y genera líneas muy cortas junto a la forma, con lo que la velocidad de lectura baja. En material didáctico se admite en la apertura de una unidad o en una ficha divulgativa, nunca en el cuerpo de un manual ni en un texto que haya que estudiar.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Alineación</th><th>Cuándo sí</th><th>Cuándo no</th><th>Riesgo principal</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Izquierda</strong></td><td>Cuerpo de texto, pantalla, columnas estrechas, lectura fácil.</td><td>Casi nunca: es la opción segura.</td><td>Borde derecho irregular sin controlar.</td></tr>
+          <tr><td><strong>Justificada</strong></td><td>Impresión cuidada, columnas anchas, con partición de palabras activa.</td><td>Pantalla, columnas estrechas, textos con palabras muy largas.</td><td>Calles o ríos de espacio blanco.</td></tr>
+          <tr><td><strong>Centrada</strong></td><td>Titulares, portadas, poemas, pies breves.</td><td>Párrafos de más de tres líneas.</td><td>Punto de entrada variable en cada línea.</td></tr>
+          <tr><td><strong>Derecha</strong></td><td>Firmas, fechas, créditos, cifras, lenguas RTL.</td><td>Texto continuo de más de dos líneas.</td><td>Lectura forzada de izquierda a derecha.</td></tr>
+          <tr><td><strong>En curva</strong></td><td>Aperturas de unidad, reportajes, material promocional.</td><td>Cuerpo de manual, textos de estudio, tablas.</td><td>Líneas muy cortas y contornos que marean.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout info">
+      <strong>Accesibilidad: lo que dice la norma y lo que dice la práctica</strong>
+      <p>Las WCAG 2.2 no prohíben justificar, pero exigen que el texto se pueda leer y ampliar sin pérdida de contenido. En la práctica, las guías de lectura fácil y las asociaciones de dislexia recomiendan <strong>alineación izquierda, sin justificar y sin partir palabras a mitad de línea</strong>, porque el espacio irregular entre palabras ralentiza la lectura. Si tu material va a usarse con alumnado diverso, la decisión ya está tomada.</p>
+    </div>
+  </section>
+  <section id="s4">
+    <div class="section-header"><span class="section-num">4</span><h2>El sangrado</h2></div>
+    <p>El <strong>sangrado</strong> —o sangría— es el desplazamiento del bloque de texto respecto al margen. Su función no es decorativa: es <strong>señalar dónde empieza un párrafo</strong> sin gastar una línea en blanco. En un texto con decenas de párrafos, esa señal ahorra papel, espacio y saltos visuales. El epígrafe distingue dos modalidades.</p>
+
+    <h3>4.1 · Sangría de primera línea</h3>
+    <div class="demo">
+      <span class="cap">Primera línea · entra solo el primer renglón</span>
+      <div class="ind-1">
+        <p>La primera línea de cada párrafo entra respecto al margen izquierdo; el resto de líneas se apoyan en el margen. Es la señal clásica del libro impreso, y funciona porque el ojo detecta el escalón sin necesidad de espacio en blanco entre párrafos.</p>
+        <p>La medida habitual está entre cinco y ocho milímetros, es decir, medio centímetro: lo justo para que se vea el escalón y no tanto como para que la primera línea parezca un elemento aparte. Con menos de cuatro milímetros no se percibe; con más de un centímetro, el párrafo se desequilibra.</p>
+      </div>
+    </div>
+    <p><strong>Cómo se aplica:</strong> en el procesador de texto, sobre el estilo del párrafo —«Sangría → Especial → Primera línea»—, nunca con el tabulador ni con espacios. Si se aplica al estilo, todos los párrafos del documento comparten la misma medida y se corrige en un solo sitio. <strong>Cuándo:</strong> impreso de lectura continua, manuales densos, novelas, informes de varias páginas.</p>
+
+    <h3>4.2 · Sangría francesa</h3>
+    <div class="demo">
+      <span class="cap">Francesa · la primera línea queda al margen</span>
+      <div class="ind-fr">
+        <p><span class="lbl">MF1443_3</span> — Materiales, medios y recursos didácticos. Módulo del certificado SSCE0110.</p>
+        <p><span class="lbl">MF1444_3</span> — Impartición y tutorización de acciones formativas para el empleo.</p>
+        <p><span class="lbl">MF1445_3</span> — Evaluación del proceso de enseñanza-aprendizaje en formación profesional para el empleo.</p>
+      </div>
+    </div>
+    <p>La <strong>sangría francesa</strong> es la contraria: la primera línea se apoya en el margen y <strong>todas las demás entran</strong> una medida fija. El resultado es una columna de texto a la izquierda —el elemento que se repite— y el resto sangrado. <strong>Cuándo:</strong> bibliografías y referencias, glosarios y definiciones, listas numeradas, índices y cualquier listado donde el primer dato deba destacar y alinearse. En el procesador de texto es «Sangría → Especial → Francesa».</p>
+    <div class="callout info">
+      <strong>Por qué se llama «francesa»</strong>
+      <p>Porque la tradición tipográfica francesa la usó de forma sistemática en diccionarios y bibliografías. No tiene nada que ver con el idioma del texto: una bibliografía en español puede llevar sangría francesa sin ningún problema.</p>
+    </div>
+  </section>
+  <section id="s4b">
+    <h3>4.3 · Otras sangrías que conviene reconocer</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Sangría</th><th>Qué hace</th><th>Dónde se usa</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Izquierda (de bloque)</strong></td><td>Desplaza todo el párrafo, no solo la primera línea.</td><td>Citas largas, textos destacados, resúmenes al margen.</td></tr>
+          <tr><td><strong>Derecha</strong></td><td>Desplaza el bloque desde el margen derecho.</td><td>Notas al margen, textos junto a una imagen.</td></tr>
+          <tr><td><strong>Negativa (saliente)</strong></td><td>Saca la primera línea fuera de la caja, hacia la izquierda.</td><td>Numeración de apartados, listas de preguntas de test.</td></tr>
+          <tr><td><strong>De línea</strong></td><td>Sube o baja la línea base respecto a la anterior.</td><td>Fórmulas, subíndices, notas en tipografía pequeña.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>La regla de oro: una sola señal</h3>
+    <p>Un párrafo puede separarse de tres maneras: con <strong>punto y aparte</strong> (obligatorio siempre), con <strong>sangría</strong> o con <strong>espacio</strong>. El punto y aparte no se negocia; las otras dos son alternativas, no sumandos. Poner sangría <em>y</em> espacio entre párrafos es la <strong>doble señal</strong>, el error de composición más común en materiales hechos con plantilla: el documento grita «empieza otro párrafo» dos veces en cada línea.</p>
+    <div class="dos">
+      <div>
+        <h4>Combinaciones correctas</h4>
+        <ul>
+          <li><strong>Sangría de primera línea, sin espacio</strong> → párrafo español. Impreso continuo.</li>
+          <li><strong>Sin sangría, con espacio</strong> → párrafo alemán. Digital, fichas, informes.</li>
+          <li><strong>Sin sangría y sin espacio</strong> solo si el texto es muy breve y cada párrafo va precedido de un título.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Combinaciones que fallan</h4>
+        <ul>
+          <li><strong>Sangría + espacio</strong>: doble señal, párrafos que parecen secciones.</li>
+          <li><strong>Espacio + línea en blanco</strong>: dos espacios distintos para lo mismo.</li>
+          <li><strong>Sangría distinta en cada párrafo</strong>: se ve sucio y delata el copia-pega.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout danger">
+      <strong>Cuatro errores de sangrado que se ven en casi todas las entregas</strong>
+      <p><strong>1.</strong> Sangrar con <strong>tabulador</strong> o con espacios: al cambiar el cuerpo de letra, la sangría se descuadra y el texto se desalinea. <strong>2.</strong> Dejar la sangría de 1,25 cm que trae el procesador por defecto y sumarle además espacio posterior. <strong>3.</strong> Sangrar la <strong>primera línea después de un título</strong>: ahí no hay párrafo que empiece, la señal sobra. <strong>4.</strong> Aplicar sangría a las listas con viñeta, que ya tienen su propia entrada.</p>
+    </div>
+  </section>
+  <section id="s5">
+    <div class="section-header"><span class="section-num">5</span><h2>Las líneas</h2></div>
+    <p>Una vez decididos el párrafo y el sangrado, queda el detalle que más delata un trabajo mal maquetado: <strong>cómo acaban las líneas</strong>. De los siete tipos del epígrafe, dos son normales (llena y sangrada) y cinco son defectos que hay que cazar antes de entregar.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Línea</th><th>Qué es</th><th>¿Defecto?</th><th>Cómo se corrige</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Llena</strong></td><td>Ocupa todo el ancho de la caja y llega al margen derecho.</td><td>No</td><td>Nada: es la línea normal del cuerpo.</td></tr>
+          <tr><td><strong>Sangrada</strong></td><td>Entra respecto al margen porque abre un párrafo.</td><td>No, si el estilo la prevé</td><td>Revisar que la sangría sea la misma en todo el documento.</td></tr>
+          <tr><td><strong>Corta</strong></td><td>Cierra el párrafo sin llegar al margen derecho.</td><td>Solo si es muy corta (menos de un cuarto del ancho)</td><td>Reescribir para equilibrarla o retocar el reparto de palabras.</td></tr>
+          <tr><td><strong>Ladrona</strong></td><td>Última línea del párrafo con una sola palabra, o con dos muy cortas.</td><td><strong>Sí</strong></td><td>Reescribir la frase anterior, ajustar el interletraje o forzar la partición.</td></tr>
+          <tr><td><strong>Viuda</strong></td><td>Última línea del párrafo que queda sola al principio de la página o de la columna.</td><td><strong>Sí</strong></td><td>Activar el control de viudas y huérfanas; ajustar el texto o el salto.</td></tr>
+          <tr><td><strong>Huérfana</strong></td><td>Primera línea del párrafo que queda sola al final de la página o de la columna.</td><td><strong>Sí</strong></td><td>Bajar el párrafo completo a la página siguiente.</td></tr>
+          <tr><td><strong>Perdida</strong></td><td>Línea suelta, separada de su párrafo por un salto manual o por un objeto.</td><td><strong>Sí</strong></td><td>Quitar el salto manual y usar «mantener con el siguiente».</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="lineas">
+      <div>
+        <div class="rot"><span>Línea llena</span><span class="tag t-ok">normal</span></div>
+        <div class="txt">El bloque de texto ocupa todo el ancho de la caja y todas las líneas alcanzan el margen derecho sin dejar huecos.</div>
+      </div>
+      <div>
+        <div class="rot"><span>Línea corta</span><span class="tag t-warn">a veces</span></div>
+        <div class="txt">Al cerrar el párrafo, la última línea se queda en poco más de un cuarto del ancho: no es un error, pero deja un hueco que se nota.</div>
+      </div>
+      <div>
+        <div class="rot"><span>Línea ladrona</span><span class="tag t-bad">defecto</span></div>
+        <div class="txt">La última línea del párrafo arrastra <span class="hot">una sola palabra</span> y deja el resto del renglón vacío.</div>
+      </div>
+      <div>
+        <div class="rot"><span>Línea perdida</span><span class="tag t-bad">defecto</span></div>
+        <div class="txt">Un renglón queda <span class="hot">descolgado</span> entre dos párrafos porque alguien pulsó Intro para «bajar» el texto.</div>
+      </div>
+    </div>
+  </section>
+  <section id="s5b">
+    <h3>Viuda y huérfana: la pareja que se confunde</h3>
+    <div class="lineas">
+      <div>
+        <div class="rot"><span>Huérfana</span><span class="tag t-bad">defecto</span></div>
+        <div class="pila"><i></i><i></i><i></i><i></i><i></i><i></i><i class="s x"></i></div>
+        <p class="small">La <strong>primera</strong> línea del párrafo se queda sola al final de la página: el lector ve abajo un renglón nuevo y tiene que girar la hoja para saber de qué hablaba.</p>
+      </div>
+      <div>
+        <div class="rot"><span>Viuda</span><span class="tag t-bad">defecto</span></div>
+        <div class="pila"><i class="s x"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="small">La <strong>última</strong> línea del párrafo aparece sola al principio de la página siguiente: se lee como un titular huérfano de su texto, sin principio ni contexto.</p>
+      </div>
+    </div>
+    <p>Memoria rápida: la <strong>huérfana</strong> es la que se queda sin su párrafo porque no le siguen las demás líneas; la <strong>viuda</strong> es la que llega sola a la página nueva, sin su familia. Y una advertencia: algunos manuales invierten los nombres. Si en tu convocatoria usan la otra convención, mantén la que te pidan, pero <strong>explica siempre el caso</strong> —primera línea al pie o última línea en cabeza— para que no haya duda.</p>
+    <h3>Cómo se activan los controles</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Herramienta</th><th>Dónde está</th><th>Qué activar</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Word</strong></td><td>Disposición → Configurar página → Líneas y saltos de página</td><td>«Control de viudas y huérfanas»; en Párrafo, «Conservar con el siguiente» y «No dividir el párrafo».</td></tr>
+          <tr><td><strong>LibreOffice Writer</strong></td><td>Formato → Párrafo → Flujo de texto</td><td>«Control de viudas y huérfanas» (2 líneas) y «Mantener párrafos juntos».</td></tr>
+          <tr><td><strong>InDesign</strong></td><td>Paragraph → Keep Options</td><td>Keep Lines Together, Keep with Next, Start Paragraph in Next Frame.</td></tr>
+          <tr><td><strong>CSS / HTML</strong></td><td>Reglas del bloque y del párrafo</td><td><code>orphans: 2; widows: 2</code> y <code>break-inside: avoid</code> en las tarjetas.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <strong>Ladrona: nunca se arregla a mano</strong>
+      <p>La tentación es pulsar Intro antes de la última palabra para «subirla». Eso convierte la ladrona en una <strong>línea perdida</strong> y añade un salto manual que se romperá en cuanto cambie el texto. Se corrige reescribiendo la frase anterior, ajustando el interletraje del párrafo o moviendo el punto de partición; en el peor de los casos, se cambia la medida de la columna.</p>
+    </div>
+  </section>
+  <section id="s6">
+    <div class="section-header"><span class="section-num">6</span><h2>Clasificación de los párrafos según su forma</h2></div>
+    <p>Este apartado no mira lo que el párrafo <em>dice</em>, sino <strong>cómo se señaliza en la página</strong>. Solo hay dos recursos —sangría y espacio— y de sus combinaciones salen las cuatro formas del epígrafe.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Forma</th><th>Señal que usa</th><th>Cómo se ve</th><th>Dónde encaja</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Ordinario</strong></td><td>Sangría de primera línea, sin espacio añadido.</td><td>Escalón al empezar; párrafos pegados entre sí.</td><td>Texto continuo de imprenta. En la práctica, el mismo caso que el español.</td></tr>
+          <tr><td><strong>Español</strong></td><td>Sangría de primera línea, sin espacio añadido.</td><td>Idéntico al anterior: es su nombre más extendido en artes gráficas.</td><td>Manuales, libros, informes de lectura seguida.</td></tr>
+          <tr><td><strong>Alemán</strong></td><td>Sin sangría, con espacio posterior (6–8 pt).</td><td>Bloques separados por aire, todos alineados al margen.</td><td>Documentos digitales, fichas, informes, webs, presentaciones.</td></tr>
+          <tr><td><strong>Francés</strong></td><td>Sangría francesa: primera línea al margen, resto sangrado.</td><td>Columna de entradas a la izquierda y texto colgando.</td><td>Bibliografías, glosarios, listas, índices.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="demo">
+      <span class="cap">Ordinario / español · sangría sin espacio</span>
+      <div class="ind-1">
+        <p>Ponemos la mano en la puerta y comprobamos que no hay nadie detrás antes de abrir. El protocolo es el mismo de siempre: llamar, esperar la respuesta, abrir despacio y anunciar la entrada.</p>
+        <p>Dentro, la luz se enciende por tramos y el proyector tarda en arrancar. Mientras calienta, conviene revisar que la sesión esté abierta y que el volumen no esté silenciado.</p>
+      </div>
+    </div>
+    <div class="demo">
+      <span class="cap">Alemán · sin sangría y con espacio</span>
+      <div class="ind-none">
+        <p style="margin-bottom:12px">Ponemos la mano en la puerta y comprobamos que no hay nadie detrás antes de abrir. El protocolo es el mismo de siempre: llamar, esperar la respuesta, abrir despacio y anunciar la entrada.</p>
+        <p>Dentro, la luz se enciende por tramos y el proyector tarda en arrancar. Mientras calienta, conviene revisar que la sesión esté abierta y que el volumen no esté silenciado.</p>
+      </div>
+    </div>
+    <div class="demo">
+      <span class="cap">Francés · sangría francesa</span>
+      <div class="ind-fr">
+        <p><span class="lbl">Real Decreto 659/2023</span> — Ordenación del Sistema de Formación Profesional. Publicado en el BOE de 22 de julio de 2023.</p>
+        <p><span class="lbl">RD 1697/2011</span> — Certificados de profesionalidad. Anexo IV, módulo MF1443_3.</p>
+      </div>
+    </div>
+    <div class="callout warn">
+      <strong>Ordinario y español: sinónimos en la práctica</strong>
+      <p>La mayoría de manuales de artes gráficas usan <strong>ordinario</strong> y <strong>español</strong> como sinónimos: sangría de primera línea y sin espacio entre párrafos. Algunos reservan «ordinario» para el párrafo que solo se distingue por el punto y aparte (sin sangría ni espacio), una variante que hoy apenas se usa. Si te piden los cuatro tipos, identifica las señales y añade la nota: <strong>lo que se evalúa es que reconozcas sangría, espacio y sangría francesa</strong>, no que memorices una etiqueta discutida. <strong>Aviso de nomenclatura:</strong> algunos materiales invierten los nombres y llaman «alemán» al párrafo con sangría de primera línea y «francés» al que solo lleva espacio. Aquí seguimos la convención de Martínez de Sousa: <strong>alemán</strong> es sin sangría y con espacio, y <strong>francés</strong>, con sangría francesa.</p>
+    </div>
+    <div class="callout danger">
+      <strong>No mezclar formas en el mismo documento</strong>
+      <p>Elegir una forma no es un detalle de estilo: es un <strong>contrato con el lector</strong>. Si el primer capítulo separa los párrafos con sangría y el segundo con espacio, el lector interpreta que algo distinto está pasando. Decide la forma en la plantilla, aplícala como <strong>estilo de párrafo</strong> y no la cambies a mitad del documento. La excepción legítima es el uso localizado: párrafo francés solo en la bibliografía.</p>
+    </div>
+  </section>
+  <section id="s7">
+    <div class="section-header"><span class="section-num">7</span><h2>Un párrafo modelo, comentado</h2></div>
+    <p>Todo lo anterior se ve mejor en un caso. El siguiente párrafo cumple las decisiones de los seis apartados; debajo, la justificación de cada una.</p>
+    <div class="ejemplo">
+      <span class="ejemplo-label">Párrafo modelo · 76 palabras, 5 líneas</span>
+      <p>Antes de enviar el material a imprenta, conviene hacer una última revisión en papel. La pantalla engaña: los párrafos parecen más cortos y las calles de la justificación pasan desapercibidas. Imprime una página a tamaño real, colócala a la distancia de lectura y recorre el texto con el dedo. Si encuentras tres párrafos de más de diez líneas, dos líneas ladronas y una viuda al pie, no estás ante un problema de imprenta: tienes un texto que todavía no está compuesto.</p>
+    </div>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Decisión</th><th>Qué se hizo</th><th>Por qué</th></tr></thead>
+        <tbody>
+          <tr><td>Longitud</td><td>5 líneas · 76 palabras</td><td>Párrafo medio: una idea, su justificación y una instrucción final.</td></tr>
+          <tr><td>Apertura</td><td>Oración temática en la primera línea</td><td>Quien abandona a mitad se queda con la idea principal.</td></tr>
+          <tr><td>Oraciones</td><td>Cuatro frases; la más larga, 24 palabras</td><td>Por debajo del umbral de relectura; ninguna con dos condiciones.</td></tr>
+          <tr><td>Tipo</td><td>Argumentativo con apoyo expositivo</td><td>Defiende una práctica («conviene») y la sostiene con una razón observable.</td></tr>
+          <tr><td>Alineación</td><td>Izquierda, sin justificar</td><td>Material que se leerá también en pantalla; cero riesgo de calles.</td></tr>
+          <tr><td>Forma</td><td>Sin sangría y con espacio: párrafo alemán</td><td>Documento digital y ficha de trabajo, no libro impreso.</td></tr>
+          <tr><td>Líneas</td><td>La última ocupa dos tercios del ancho</td><td>No hay línea ladrona ni palabra suelta al final.</td></tr>
+          <tr><td>Cierre</td><td>Consecuencia que reorienta el problema</td><td>«No es la imprenta, es la composición»: deja al lector con una tarea.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout ok">
+      <strong>Y ahora, al revés</strong>
+      <p>Coge ese mismo párrafo y estrópéalo a propósito: justifícalo en una columna estrecha, ponle sangría <em>y</em> espacio, estira las frases con subordinadas y deja una palabra sola en la última línea. Después pide a alguien que lo lea en voz alta. La diferencia entre los dos textos es, exactamente, el contenido de este epígrafe.</p>
+    </div>
+  </section>
+
+  <section id="s8">
+    <div class="section-header"><span class="section-num">8</span><h2>Errores frecuentes y checklist final</h2></div>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Error</th><th>Cómo se detecta</th><th>Corrección</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Párrafo-muro</strong></td><td>Más de diez líneas o dos ideas dentro.</td><td>Partir por el segundo «además», «por otro lado» o «en cambio».</td></tr>
+          <tr><td><strong>Párrafo-fragmento</strong></td><td>Una sola frase de tres palabras suelta entre dos párrafos.</td><td>Unirlo al anterior o convertirlo en lista si es una instrucción.</td></tr>
+          <tr><td><strong>Doble señal</strong></td><td>Sangría más espacio posterior en el mismo estilo.</td><td>Elegir una: sangría o espacio, nunca las dos.</td></tr>
+          <tr><td><strong>Sangría con tabulador</strong></td><td>Al cambiar el cuerpo de letra, la entrada se descuadra.</td><td>Aplicarla en el estilo de párrafo, no con tabulación ni espacios.</td></tr>
+          <tr><td><strong>Calles de justificación</strong></td><td>Líneas blancas verticales al entornar los ojos.</td><td>Partición de palabras activa, columnas más anchas o alineación izquierda.</td></tr>
+          <tr><td><strong>Línea ladrona</strong></td><td>Una sola palabra en la última línea.</td><td>Reescribir la frase anterior; nunca Intro ni guion forzado.</td></tr>
+          <tr><td><strong>Viuda o huérfana</strong></td><td>Una línea sola al pie o en cabeza de página.</td><td>Activar el control del procesador y revisar la página a tamaño real.</td></tr>
+          <tr><td><strong>Formas mezcladas</strong></td><td>Un capítulo con sangría y otro con espacio.</td><td>Aplicar una única forma desde la plantilla.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Checklist: diez comprobaciones antes de entregar</h3>
+    <ul class="checklist">
+      <li>¿Cada párrafo desarrolla <strong>una sola idea</strong>?</li>
+      <li>¿Todos están entre <strong>4 y 6 líneas</strong> (o justificados si son más largos)?</li>
+      <li>¿La <strong>oración temática</strong> está al principio del párrafo?</li>
+      <li>¿Ninguna frase pasa de <strong>30 palabras</strong> ni acumula dos condiciones?</li>
+      <li>¿La <strong>alineación</strong> es la misma en todo el cuerpo del texto?</li>
+      <li>¿Hay una <strong>sola señal</strong> de separación: sangría o espacio?</li>
+      <li>¿La <strong>sangría</strong> va aplicada al estilo y mide entre 5 y 8 mm?</li>
+      <li>¿La <strong>sangría francesa</strong> se usa solo en bibliografía, glosario y listas?</li>
+      <li>¿Has buscado <strong>ladronas, viudas, huérfanas y perdidas</strong> página a página?</li>
+      <li>¿Las <strong>cuatro formas</strong> están aplicadas sin mezclas y coinciden con el soporte?</li>
+    </ul>
+  </section>
+  <section id="s9">
+    <div class="section-header"><span class="section-num">9</span><h2>Autoevaluación: diez preguntas</h2></div>
+    <p>Diez preguntas de tipo test con cuatro opciones y una sola correcta. Marca tus respuestas y pulsa <strong>Corregir</strong>: verás la puntuación y la justificación de cada una. Si imprimes la página, las soluciones aparecen al pie de cada pregunta.</p>
+    <div class="btn-row">
+      <button class="btn" id="btnCheck" type="button">Corregir</button>
+      <button class="btn ghost" id="btnShow" type="button">Mostrar soluciones</button>
+      <button class="btn ghost" id="btnReset" type="button">Reiniciar</button>
+      <span class="score" id="score" role="status" aria-live="polite"></span>
+    </div>
+    <div class="test" id="test">
+      <div class="preg">
+        <p><span class="n">1</span>Según su definición, un párrafo es&hellip;</p>
+        <div class="opt" data-k="a"><span class="k">a</span><span>Un bloque de líneas que ocupa una parte fija de la página.</span></div>
+        <div class="opt" data-k="b" data-correct="1"><span class="k">b</span><span>Una división del escrito delimitada por punto y aparte cuyas oraciones desarrollan una idea concreta.</span></div>
+        <div class="opt" data-k="c"><span class="k">c</span><span>Una oración larga con varias subordinadas encadenadas.</span></div>
+        <div class="opt" data-k="d"><span class="k">d</span><span>Cualquier texto separado del siguiente por una línea en blanco.</span></div>
+        <div class="exp"><strong>Clave: b.</strong> Lo que define el párrafo es el punto y aparte y la unidad de sentido, no el número de líneas ni la separación visual. La opción a describe un bloque, la c una oración compleja y la d una simple apariencia.</div>
+      </div>
+      <div class="preg">
+        <p><span class="n">2</span>¿Qué diferencia esencial hay entre un párrafo expositivo y uno explicativo?</p>
+        <div class="opt" data-k="a"><span class="k">a</span><span>El expositivo es siempre más largo que el explicativo.</span></div>
+        <div class="opt" data-k="b"><span class="k">b</span><span>El explicativo solo se emplea en textos científicos.</span></div>
+        <div class="opt" data-k="c" data-correct="1"><span class="k">c</span><span>El expositivo presenta y ordena la información; el explicativo aclara por qué ocurre algo.</span></div>
+        <div class="opt" data-k="d"><span class="k">d</span><span>No hay diferencia: son dos nombres del mismo tipo.</span></div>
+        <div class="exp"><strong>Clave: c.</strong> El expositivo responde a <em>qué</em> hay (clasifica, define, enumera); el explicativo responde a <em>por qué</em> (causas, motivos). Un manual usa los dos: primero expone y después explica. La opción a confunde extensión con intención, la b restringe el tipo a un ámbito y la d ignora que responden a preguntas distintas.</div>
+      </div>
+      <div class="preg">
+        <p><span class="n">3</span>«Toda acción formativa exige evaluación. Este taller es una acción formativa. Por tanto, este taller exige evaluación.» ¿Qué tipo de párrafo es?</p>
+        <div class="opt" data-k="a" data-correct="1"><span class="k">a</span><span>Deductivo.</span></div>
+        <div class="opt" data-k="b"><span class="k">b</span><span>Inductivo.</span></div>
+        <div class="opt" data-k="c"><span class="k">c</span><span>Narrativo.</span></div>
+        <div class="opt" data-k="d"><span class="k">d</span><span>De cierre.</span></div>
+        <div class="exp"><strong>Clave: a.</strong> Va de la regla general (premisa mayor) al caso concreto (premisa menor) y concluye. El inductivo (b) haría el camino inverso: varios casos y, al final, la regla.</div>
+      </div>
+      <div class="preg">
+        <p><span class="n">4</span>Un párrafo de 60&ndash;80 palabras y cuatro a seis líneas se clasifica, por su longitud, como&hellip;</p>
+        <div class="opt" data-k="a"><span class="k">a</span><span>Corto.</span></div>
+        <div class="opt" data-k="b" data-correct="1"><span class="k">b</span><span>Medio.</span></div>
+        <div class="opt" data-k="c"><span class="k">c</span><span>Largo.</span></div>
+        <div class="opt" data-k="d"><span class="k">d</span><span>Complejo.</span></div>
+        <div class="exp"><strong>Clave: b.</strong> Es la medida de referencia del cuerpo de un manual didáctico: una idea, su desarrollo y un ejemplo o dato. «Complejo» (d) alude a la construcción de las oraciones, no a la extensión.</div>
+      </div>
+      <div class="preg">
+        <p><span class="n">5</span>¿Qué señal indica que un párrafo es <strong>complejo</strong> según sus oraciones?</p>
+        <div class="opt" data-k="a"><span class="k">a</span><span>Que todas sus frases tienen menos de quince palabras.</span></div>
+        <div class="opt" data-k="b"><span class="k">b</span><span>Que ocupa más de diez líneas.</span></div>
+        <div class="opt" data-k="c"><span class="k">c</span><span>Que lleva sangría francesa.</span></div>
+        <div class="opt" data-k="d" data-correct="1"><span class="k">d</span><span>Que encadena subordinadas e incisos y acumula condiciones en una misma frase.</span></div>
+        <div class="exp"><strong>Clave: d.</strong> La complejidad es sintáctica: subordinación en cadena, incisos, enumeraciones largas. La longitud (b) es otro eje de clasificación y la sangría (c) pertenece a la forma; la a describe justo lo contrario, un texto simple.</div>
+      </div>
+      <div class="preg">
+        <p><span class="n">6</span>Para el cuerpo de un manual que también se va a leer en pantalla, la alineación más recomendable es&hellip;</p>
+        <div class="opt" data-k="a"><span class="k">a</span><span>Justificada, con partición de palabras activada.</span></div>
+        <div class="opt" data-k="b"><span class="k">b</span><span>Centrada, para equilibrar la página.</span></div>
+        <div class="opt" data-k="c" data-correct="1"><span class="k">c</span><span>Izquierda o bandera.</span></div>
+        <div class="opt" data-k="d"><span class="k">d</span><span>Derecha, para descansar el ojo en el margen.</span></div>
+        <div class="exp"><strong>Clave: c.</strong> La alineación izquierda mantiene constante el espacio entre palabras y ofrece un punto de entrada fijo en cada línea. En pantalla, además, evita las calles que la justificación produce cuando la columna es estrecha.</div>
+      </div>
+      <div class="preg">
+        <p><span class="n">7</span>Justificas un texto sin partir palabras y aparecen huecos blancos verticales dentro del párrafo. Ese defecto se llama&hellip;</p>
+        <div class="opt" data-k="a"><span class="k">a</span><span>Línea ladrona.</span></div>
+        <div class="opt" data-k="b" data-correct="1"><span class="k">b</span><span>Calle o río.</span></div>
+        <div class="opt" data-k="c"><span class="k">c</span><span>Viuda.</span></div>
+        <div class="opt" data-k="d"><span class="k">d</span><span>Sangría francesa.</span></div>
+        <div class="exp"><strong>Clave: b.</strong> Las calles o ríos son el defecto propio de la justificación sin partición: el programa reparte el espacio sobrante entre pocas palabras y dibuja caminos blancos. Se corrigen partiendo palabras, reescribiendo o cambiando de alineación.</div>
+      </div>
+      <div class="preg">
+        <p><span class="n">8</span>La última línea de un párrafo contiene una sola palabra. Esa línea es&hellip;</p>
+        <div class="opt" data-k="a"><span class="k">a</span><span>Viuda.</span></div>
+        <div class="opt" data-k="b"><span class="k">b</span><span>Huérfana.</span></div>
+        <div class="opt" data-k="c" data-correct="1"><span class="k">c</span><span>Ladrona.</span></div>
+        <div class="opt" data-k="d"><span class="k">d</span><span>Llena.</span></div>
+        <div class="exp"><strong>Clave: c.</strong> La línea ladrona es la última del párrafo cuando queda con una palabra o con muy pocas: ocupa un renglón entero sin aportar lectura. Se corrige reescribiendo la frase anterior o ajustando el punto de partición, nunca con Intro.</div>
+      </div>
+      <div class="preg">
+        <p><span class="n">9</span>¿Cuál de estas descripciones corresponde a una <strong>huérfana</strong>?</p>
+        <div class="opt" data-k="a"><span class="k">a</span><span>La última línea del párrafo que aparece sola al inicio de la página siguiente.</span></div>
+        <div class="opt" data-k="b"><span class="k">b</span><span>Un renglón descolgado por un salto manual entre dos párrafos.</span></div>
+        <div class="opt" data-k="c"><span class="k">c</span><span>La línea que entra respecto al margen al abrir un párrafo.</span></div>
+        <div class="opt" data-k="d" data-correct="1"><span class="k">d</span><span>La primera línea del párrafo que se queda sola al final de la página.</span></div>
+        <div class="exp"><strong>Clave: d.</strong> La huérfana es la <em>primera</em> línea que queda al pie de la página; la <em>última</em> que sube sola a la página siguiente es la viuda (opción a). La b describe una línea perdida y la c una línea sangrada, que no son defectos en sí.</div>
+      </div>
+      <div class="preg">
+        <p><span class="n">10</span>El párrafo <strong>alemán</strong> se caracteriza por&hellip;</p>
+        <div class="opt" data-k="a"><span class="k">a</span><span>Llevar sangría de primera línea y no dejar espacio entre párrafos.</span></div>
+        <div class="opt" data-k="b"><span class="k">b</span><span>Llevar sangría francesa, con la primera línea al margen.</span></div>
+        <div class="opt" data-k="c" data-correct="1"><span class="k">c</span><span>No llevar sangría y separarse del siguiente con un espacio posterior.</span></div>
+        <div class="opt" data-k="d"><span class="k">d</span><span>Estar siempre justificado y con partición de palabras.</span></div>
+        <div class="exp"><strong>Clave: c.</strong> Es el párrafo del documento digital y de las fichas: bloques alineados al margen separados por aire. La opción a es el párrafo español (u ordinario) y la b el francés, propio de bibliografías y glosarios.</div>
+      </div>
+    </div>
+  </section>
+  <section id="glosario">
+    <div class="section-header"><span class="section-num">≡</span><h2>Glosario del epígrafe</h2></div>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Término</th><th>Definición</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Párrafo</strong></td><td>División del escrito delimitada por punto y aparte cuyas oraciones desarrollan una idea concreta.</td></tr>
+          <tr><td><strong>Oración temática</strong></td><td>La que anuncia la idea principal del párrafo; en material didáctico conviene que lo abra.</td></tr>
+          <tr><td><strong>Cohesión</strong></td><td>Recursos —conectores, pronombres, sinónimos— que cosen las oraciones entre sí.</td></tr>
+          <tr><td><strong>Bandera</strong></td><td>Alineación a la izquierda con borde derecho irregular.</td></tr>
+          <tr><td><strong>Calle o río</strong></td><td>Hueco blanco vertical que aparece al justificar sin partir palabras.</td></tr>
+          <tr><td><strong>Sangría</strong></td><td>Desplazamiento del bloque de texto respecto al margen; señal de inicio de párrafo.</td></tr>
+          <tr><td><strong>Sangría francesa</strong></td><td>Primera línea al margen y resto del párrafo sangrado; propia de bibliografías y glosarios.</td></tr>
+          <tr><td><strong>Línea llena</strong></td><td>La que alcanza el margen derecho; es la línea normal del cuerpo de texto.</td></tr>
+          <tr><td><strong>Línea corta</strong></td><td>La que cierra el párrafo sin llegar al margen; defecto solo si queda muy corta.</td></tr>
+          <tr><td><strong>Línea sangrada</strong></td><td>La que entra respecto al margen porque abre un párrafo con sangría.</td></tr>
+          <tr><td><strong>Línea ladrona</strong></td><td>Última línea del párrafo con una sola palabra, o con muy pocas.</td></tr>
+          <tr><td><strong>Viuda</strong></td><td>Última línea del párrafo que queda sola al principio de la página o columna.</td></tr>
+          <tr><td><strong>Huérfana</strong></td><td>Primera línea del párrafo que queda sola al final de la página o columna.</td></tr>
+          <tr><td><strong>Línea perdida</strong></td><td>Renglón suelto, separado de su párrafo por un salto manual o por un objeto.</td></tr>
+          <tr><td><strong>Párrafo alemán</strong></td><td>Sin sangría y con espacio posterior; la forma propia del documento digital.</td></tr>
+          <tr><td><strong>Silueteado</strong></td><td>Texto que adapta sus líneas al contorno de una imagen o forma.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="seguir">
+    <div class="section-header"><span class="section-num">→</span><h2>Para seguir</h2></div>
+    <ul>
+      <li><a href="../teoria_MF1443_3_UD1.html#s122">UD 1 · epígrafe 1.2.2 en la teoría de la unidad</a>: la versión breve, con las tablas de entrada y alineación.</li>
+      <li><a href="presentacion_MF1443_3_1.2.2_parrafo.html">Presentación del epígrafe</a>: 21 diapositivas con notas del orador y las diez preguntas de este test.</li>
+      <li><a href="../teoria_MF1443_3_UD1.html#s121">Epígrafe 1.2.1 · Tipografía</a>: cuerpo, interlineado y familias, el paso anterior a este tema.</li>
+      <li><a href="../teoria_MF1443_3_UD1.html#s123">Epígrafe 1.2.3 · La página</a>: márgenes, retícula y elementos fijos.</li>
+      <li><a href="../modulo_MF1443_3.html">Ficha del módulo</a> · <a href="../index.html">Inicio</a> · <a href="../modulos_SSCE0110.html">Índice de módulos</a> · <a href="../portfolio.html">Portfolio</a></li>
+    </ul>
+    <div class="callout warn">
+      <strong>Material de estudio propio</strong>
+      <p>Este desarrollo se organiza con el esquema del epígrafe 1.2.2 del MF1443_3 y no reproduce manuales comerciales ni documentos del centro. Las cifras de longitud y las recomendaciones de accesibilidad son criterios de composición, no normas legales: si la convocatoria de tu centro fija otros valores, prevalece la convocatoria.</p>
+    </div>
+    <p class="small">Fuentes de contraste: RD 1697/2011, anexo IV (MF1443_3), modificado por RD 625/2013; UNE 153101 EX (lectura fácil); WCAG 2.2 (W3C), criterio 1.4.8 de presentación visual; guías de estilo tipográfico para materiales didácticos. Última revisión: 10/12/2026 · Aj Fonts · Andalucía.</p>
+  </section>
+
+  <footer class="module-footer">
+    <a href="../teoria_MF1443_3_UD1.html#s122">← Epígrafe 1.2.2 en la UD 1</a>
+    <a href="presentacion_MF1443_3_1.2.2_parrafo.html">Presentación →</a>
+    <a href="../modulo_MF1443_3.html">Ficha del MF1443_3</a>
+    <a href="../index.html">Inicio</a>
+  </footer>
+</main>
+<script>
+(function () {
+  var test = document.getElementById('test');
+  var score = document.getElementById('score');
+  if (!test) return;
+  var preguntas = Array.prototype.slice.call(test.querySelectorAll('.preg'));
+  var todos = function (p) { return Array.prototype.slice.call(p.querySelectorAll('.opt')); };
+
+  test.addEventListener('click', function (e) {
+    var opt = e.target.closest ? e.target.closest('.opt') : null;
+    if (!opt) return;
+    var preg = opt.closest('.preg');
+    todos(preg).forEach(function (o) { o.classList.remove('sel'); });
+    opt.classList.add('sel');
+  });
+
+  document.getElementById('btnCheck').addEventListener('click', function () {
+    var ok = 0, contestadas = 0;
+    preguntas.forEach(function (p) {
+      var sel = p.querySelector('.opt.sel');
+      todos(p).forEach(function (o) {
+        o.classList.remove('good', 'dud');
+        if (o.hasAttribute('data-correct')) o.classList.add('good');
+      });
+      if (sel) {
+        contestadas++;
+        if (sel.hasAttribute('data-correct')) { ok++; } else { sel.classList.add('dud'); }
+      }
+    });
+    test.classList.add('revealed');
+    score.textContent = 'Aciertos: ' + ok + ' / ' + preguntas.length +
+      (contestadas < preguntas.length ? ' · sin contestar: ' + (preguntas.length - contestadas) : '');
+  });
+
+  document.getElementById('btnShow').addEventListener('click', function () {
+    test.classList.add('revealed');
+  });
+
+  document.getElementById('btnReset').addEventListener('click', function () {
+    preguntas.forEach(function (p) {
+      todos(p).forEach(function (o) { o.classList.remove('sel', 'good', 'dud'); });
+    });
+    test.classList.remove('revealed');
+    score.textContent = '';
+  });
+})();
+</script>
+</body>
+</html>

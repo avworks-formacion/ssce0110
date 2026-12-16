@@ -1,0 +1,1433 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<office:document xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0" xmlns:presentation="urn:oasis:names:tc:opendocument:xmlns:presentation:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:meta="urn:oasis:names:tc:opendocument:xmlns:meta:1.0" office:version="1.2" office:mimetype="application/vnd.oasis.opendocument.presentation">
+  <office:meta>
+    <dc:title>Planificación y utilización de medios y recursos gráficos · MF1443_3 · UD 2</dc:title>
+    <dc:creator>Aj Fonts · CEFI Formación (Almonte)</dc:creator>
+    <meta:initial-creator>Aj Fonts · CEFI Formación (Almonte)</meta:initial-creator>
+    <dc:subject>SSCE0110 · MF1443_3 · Unidad 2</dc:subject>
+    <dc:description>Diez diapositivas de la UD 2: tipos de medios y recursos gráficos, ubicación en el aula, recomendaciones de uso y guión de una sesión.</dc:description>
+    <meta:keyword>SSCE0110, MF1443_3, UD 2, medios gráficos, recursos didácticos, accesibilidad</meta:keyword>
+  </office:meta>
+  <office:font-face-decls>
+    <style:font-face style:name="Liberation Sans" svg:font-family="'Liberation Sans'" style:font-family-generic="swiss" style:font-pitch="variable"/>
+  </office:font-face-decls>
+  <office:styles>
+    <style:style style:name="frTop" style:family="graphic">
+      <style:graphic-properties draw:fill="none" draw:stroke="none" draw:textarea-vertical-align="top"/>
+    </style:style>
+    <style:style style:name="frMid" style:family="graphic">
+      <style:graphic-properties draw:fill="none" draw:stroke="none" draw:textarea-vertical-align="middle"/>
+    </style:style>
+    <style:style style:name="frBot" style:family="graphic">
+      <style:graphic-properties draw:fill="none" draw:stroke="none" draw:textarea-vertical-align="bottom"/>
+    </style:style>
+    <style:style style:name="Accent" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#3B34C7" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="Accent2" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#00958C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="Dark" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#16152B" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="Paper" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FBFAFF" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="CardBg" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#F6F5FB" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CardW" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FFFFFF" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CellBgW" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FFFFFF" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CellBgAlt" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#F6F5FB" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CellBgHead" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#16152B" draw:stroke="solid" draw:stroke-color="#16152B" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="PillIndigo" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#3B34C7" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="PillTeal" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#00958C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="PillMagenta" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#D6218C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="PillAmber" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#F2A20C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+  </office:styles>
+  <office:automatic-styles>
+    <style:page-layout style:name="pm1">
+      <style:page-layout-properties fo:page-width="33.867cm" fo:page-height="19.05cm" style:print-orientation="landscape" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:margin-left="0cm" fo:margin-right="0cm"/>
+      <style:drawing-page-properties draw:fill="solid" draw:fill-color="#FFFFFF"/>
+    </style:page-layout>
+    <text:list-style style:name="LB">
+      <text:list-level-style-bullet text:level="1" text:bullet-char="•">
+        <style:list-level-properties text:space-before="0.55cm" text:min-label-width="0.5cm" fo:text-align="left"/>
+        <style:text-properties fo:font-size="13pt" fo:color="#3B34C7"/>
+      </text:list-level-style-bullet>
+      <text:list-level-style-bullet text:level="2" text:bullet-char="–">
+        <style:list-level-properties text:space-before="1.1cm" text:min-label-width="0.5cm" fo:text-align="left"/>
+        <style:text-properties fo:font-size="12pt" fo:color="#3B34C7"/>
+      </text:list-level-style-bullet>
+    </text:list-style>
+    <style:style style:name="Kicker" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.2cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="10pt" fo:color="#00958C" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Title" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.15cm" fo:line-height="105%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="26pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="TitleBig" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.2cm" fo:line-height="105%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="33pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Subtitle" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="12.5pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="SubLight" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="12.5pt" fo:color="#C9C7DE" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="H2" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.12cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="15pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Body" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.14cm" fo:line-height="125%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="12pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BodyS" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.12cm" fo:line-height="125%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="11pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Small" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="10pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Tiny" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.05cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Footer" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardTitle" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.05cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="12pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardBody" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="125%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="10.5pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BigNum" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="26pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BigNumS" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="23pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="KpiLabel" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="10pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="PillText" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9.5pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellText" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="110%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="10pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellTextB" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="110%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="10pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellHeadText" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9.5pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellSm" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="105%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9.5pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellSmHead" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="9.5pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="AccentSpan" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="11pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="TealSpan" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="11pt" fo:color="#00958C" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="WhiteSpan" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="12pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BigWhite" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="33pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="ArrowSpan" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="18pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+  </office:automatic-styles>
+  <office:master-styles>
+    <style:master-page style:name="Default" style:page-layout-name="pm1"/>
+  </office:master-styles>
+  <office:body>
+    <office:presentation>
+      <draw:page draw:name="Portada" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Dark" draw:name="fondo" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="Accent" draw:name="r2" svg:x="0cm" svg:y="0cm" svg:width="0.55cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="Accent2" draw:name="r3" svg:x="0.55cm" svg:y="0cm" svg:width="0.18cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r4" svg:x="24.6cm" svg:y="1.75cm" svg:width="7.1cm" svg:height="1.15cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t5" svg:x="24.95cm" svg:y="1.97cm" svg:width="6.4cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="PillText">UD 2 · 15 H</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t6" svg:x="2.3cm" svg:y="3.2cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">SSCE0110 · MF1443_3 · UNIDAD 2</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.3cm" svg:y="3.85cm" svg:width="28.6cm" svg:height="6.2cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleBig">Planificación y utilización de medios y recursos gráficos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.3cm" svg:y="10.6cm" svg:width="27.0cm" svg:height="2.2cm">
+          <draw:text-box>
+            <text:p text:style-name="SubLight">Diez diapositivas: tipos de medios, ubicación en el aula, uso y guión de una sesión.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.3cm" svg:y="15.4cm" svg:width="27.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="SubLight">CEFI Formación (Almonte) · 09/12/2026 → 23/12/2026</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t10" svg:x="2.3cm" svg:y="16.3cm" svg:width="28.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Small">Material propio · RD 1697/2011 (anexo IV), modificado por RD 625/2013</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Portada de la unidad 2. Duración orientativa: 15 horas del módulo.</text:p>
+              <text:p text:style-name="Body">Presenta la unidad como un cambio de sitio del material: en la UD 1 se llevaba en la mano; aquí se queda en la pared.</text:p>
+              <text:p text:style-name="Body">Avisa de que las diez láminas son el índice y que el desarrollo completo está en la teoría publicada.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Objetivos" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.7cm" svg:width="29.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">00 · OBJETIVOS</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.3cm" svg:width="29.6cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Al terminar la unidad sabrás…</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="4.9cm" svg:width="28.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Seis resultados observables; la teoría de la UD 2 los desarrolla uno a uno.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r5" svg:x="2.0cm" svg:y="6.2cm" svg:width="9.6cm" svg:height="4.2cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r6" svg:x="2.0cm" svg:y="6.2cm" svg:width="0.14cm" svg:height="4.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.45cm" svg:y="6.5cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Mirar y decidir</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.45cm" svg:y="7.35cm" svg:width="8.65cm" svg:height="2.85cm">
+          <draw:text-box>
+            <text:list text:style-name="LB">
+              <text:list-item>
+                <text:p text:style-name="CardBody">Distinguir los tipos de medios y su función.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Elegir el medio por objetivo, grupo y espacio.</text:p>
+              </text:list-item>
+            </text:list>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r9" svg:x="12.1cm" svg:y="6.2cm" svg:width="9.6cm" svg:height="4.2cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r10" svg:x="12.1cm" svg:y="6.2cm" svg:width="0.14cm" svg:height="4.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="12.549999999999999cm" svg:y="6.5cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Colocar y usar</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="12.549999999999999cm" svg:y="7.35cm" svg:width="8.65cm" svg:height="2.85cm">
+          <draw:text-box>
+            <text:list text:style-name="LB">
+              <text:list-item>
+                <text:p text:style-name="CardBody">Ubicarlo con criterios de visibilidad y luz.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Diseñar un guión de uso con evidencias.</text:p>
+              </text:list-item>
+            </text:list>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r13" svg:x="22.2cm" svg:y="6.2cm" svg:width="9.6cm" svg:height="4.2cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r14" svg:x="22.2cm" svg:y="6.2cm" svg:width="0.14cm" svg:height="4.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t15" svg:x="22.65cm" svg:y="6.5cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Anticipar y cumplir</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="22.65cm" svg:y="7.35cm" svg:width="8.65cm" svg:height="2.85cm">
+          <draw:text-box>
+            <text:list text:style-name="LB">
+              <text:list-item>
+                <text:p text:style-name="CardBody">Resolver imprevistos sin depender de la tecnología.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Integrar PRL y accesibilidad en el uso diario.</text:p>
+              </text:list-item>
+            </text:list>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="banda-idea" svg:x="2.0cm" svg:y="11.7cm" svg:width="29.8cm" svg:height="2.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t18" svg:x="2.4cm" svg:y="11.85cm" svg:width="29.0cm" svg:height="2.3cm">
+          <draw:text-box>
+            <text:p text:style-name="H2">La idea que ordena la unidad</text:p>
+            <text:p text:style-name="Small">Un medio gráfico no apoya la explicación: <text:span text:style-name="AccentSpan">ocupa el sitio de la explicación durante unos segundos</text:span>. Si en ese tiempo no muestra, ordena o provoca algo que la voz sola no consigue, el medio sobra. Y si el grupo no lo ve, no existe.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · UD 2 · Medios y recursos gráficos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">2</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Lee los seis resultados y conecta cada uno con una lámina posterior.</text:p>
+              <text:p text:style-name="Body">La idea de la banda inferior es el criterio de todas las decisiones: el medio ocupa un tiempo y un espacio; si no aporta, resta.</text:p>
+              <text:p text:style-name="Body">Pregunta al grupo por un medio que hayan visto usar sin función: suele salir el Power Point leído de principio a fin.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Concepto" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.7cm" svg:width="29.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">01 · CONCEPTO</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.3cm" svg:width="29.6cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Qué convierte un objeto en medio gráfico</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="4.9cm" svg:width="28.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Tres rasgos que lo separan del material impreso (UD 1) y del multimedia (UD 3).</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r5" svg:x="2.0cm" svg:y="6.1cm" svg:width="9.6cm" svg:height="3.6cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r6" svg:x="2.0cm" svg:y="6.1cm" svg:width="0.14cm" svg:height="3.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.45cm" svg:y="6.3999999999999995cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Estático</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.45cm" svg:y="7.25cm" svg:width="8.65cm" svg:height="2.25cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">La información no avanza sola: el ritmo lo marca quien explica.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r9" svg:x="12.1cm" svg:y="6.1cm" svg:width="9.6cm" svg:height="3.6cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r10" svg:x="12.1cm" svg:y="6.1cm" svg:width="0.14cm" svg:height="3.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="12.549999999999999cm" svg:y="6.3999999999999995cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">En el espacio</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="12.549999999999999cm" svg:y="7.25cm" svg:width="8.65cm" svg:height="2.25cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Se consulta a la vez que se habla y comparte aula con el grupo.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r13" svg:x="22.2cm" svg:y="6.1cm" svg:width="9.6cm" svg:height="3.6cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r14" svg:x="22.2cm" svg:y="6.1cm" svg:width="0.14cm" svg:height="3.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t15" svg:x="22.65cm" svg:y="6.3999999999999995cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Visible para todos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="22.65cm" svg:y="7.25cm" svg:width="8.65cm" svg:height="2.25cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Su éxito depende de la distancia, la altura y la luz, no solo del diseño.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="funciones-c0-0" svg:x="2.0cm" svg:y="10.3cm" svg:width="6.6cm" svg:height="0.8cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="funciones-t0-0" svg:x="2.16cm" svg:y="10.430000000000001cm" svg:width="6.279999999999999cm" svg:height="0.6000000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Función</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="funciones-c0-1" svg:x="8.6cm" svg:y="10.3cm" svg:width="23.2cm" svg:height="0.8cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="funciones-t0-1" svg:x="8.76cm" svg:y="10.430000000000001cm" svg:width="22.88cm" svg:height="0.6000000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Qué hace y cuándo se nota</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="funciones-c1-0" svg:x="2.0cm" svg:y="11.100000000000001cm" svg:width="6.6cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="funciones-t1-0" svg:x="2.16cm" svg:y="11.230000000000002cm" svg:width="6.279999999999999cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Mostrar</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="funciones-c1-1" svg:x="8.6cm" svg:y="11.100000000000001cm" svg:width="23.2cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="funciones-t1-1" svg:x="8.76cm" svg:y="11.230000000000002cm" svg:width="22.88cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Trae al aula lo que no está: un lugar, un objeto, un rostro. Se nota cuando el grupo reconoce algo que antes solo imaginaba.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="funciones-c2-0" svg:x="2.0cm" svg:y="12.020000000000001cm" svg:width="6.6cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="funciones-t2-0" svg:x="2.16cm" svg:y="12.150000000000002cm" svg:width="6.279999999999999cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Ordenar</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="funciones-c2-1" svg:x="8.6cm" svg:y="12.020000000000001cm" svg:width="23.2cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="funciones-t2-1" svg:x="8.76cm" svg:y="12.150000000000002cm" svg:width="22.88cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Hace visible una estructura: pasos, causas, partes. Se nota cuando alguien puede resumir el esquema con sus palabras.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="funciones-c3-0" svg:x="2.0cm" svg:y="12.940000000000001cm" svg:width="6.6cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="funciones-t3-0" svg:x="2.16cm" svg:y="13.070000000000002cm" svg:width="6.279999999999999cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Señalar</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="funciones-c3-1" svg:x="8.6cm" svg:y="12.940000000000001cm" svg:width="23.2cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="funciones-t3-1" svg:x="8.76cm" svg:y="13.070000000000002cm" svg:width="22.88cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Fija la atención en un detalle concreto. Se nota cuando las preguntas se dirigen al punto marcado.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="funciones-c4-0" svg:x="2.0cm" svg:y="13.860000000000001cm" svg:width="6.6cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="funciones-t4-0" svg:x="2.16cm" svg:y="13.990000000000002cm" svg:width="6.279999999999999cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Provocar</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="funciones-c4-1" svg:x="8.6cm" svg:y="13.860000000000001cm" svg:width="23.2cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="funciones-t4-1" svg:x="8.76cm" svg:y="13.990000000000002cm" svg:width="22.88cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Plantea un contraste, un error o un caso que obliga a tomar postura. Se nota cuando aparece discusión.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="funciones-c5-0" svg:x="2.0cm" svg:y="14.780000000000001cm" svg:width="6.6cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="funciones-t5-0" svg:x="2.16cm" svg:y="14.910000000000002cm" svg:width="6.279999999999999cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Fijar</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="funciones-c5-1" svg:x="8.6cm" svg:y="14.780000000000001cm" svg:width="23.2cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="funciones-t5-1" svg:x="8.76cm" svg:y="14.910000000000002cm" svg:width="22.88cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Deja a la vista lo esencial para consultarlo durante la práctica. Se nota cuando el grupo deja de preguntar lo que ya está escrito.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · UD 2 · Medios y recursos gráficos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">3</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Los tres rasgos separan el medio gráfico del impreso y del multimedia; sirven para justificar por qué un cartel no es un documento.</text:p>
+              <text:p text:style-name="Body">Recorre la tabla con un ejemplo por función y pide al grupo que proponga otro. La columna «se nota cuando» es la que convierte la función en evidencia observable.</text:p>
+              <text:p text:style-name="Body">Cierra con la advertencia de la teoría: el efecto novedad no demuestra aprendizaje; si el medio solo entretiene, no evalúa.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Tipos 1" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.7cm" svg:width="29.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">02 · TIPOS (1 DE 2)</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.3cm" svg:width="29.6cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Pizarra y rotafolio: el medio se construye delante del grupo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="4.9cm" svg:width="28.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Dos medios baratos que fallan por la misma razón: se usan como decorado.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r5" svg:x="2.0cm" svg:y="6.0cm" svg:width="14.3cm" svg:height="4.8cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r6" svg:x="2.0cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="4.8cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.45cm" svg:y="6.3cm" svg:width="13.4cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Pizarra tradicional y pizarra blanca</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.45cm" svg:y="7.15cm" svg:width="13.350000000000001cm" svg:height="3.4499999999999997cm">
+          <draw:text-box>
+            <text:list text:style-name="LB">
+              <text:list-item>
+                <text:p text:style-name="CardBody"><text:span text:style-name="AccentSpan">Para qué: </text:span>ordenar pasos, fijar vocabulario y resolver dudas en el momento.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody"><text:span text:style-name="AccentSpan">Cómo: </text:span>escribe de pie, deja lo esencial y borra el resto al terminar la idea.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody"><text:span text:style-name="AccentSpan">Límite: </text:span>no se fotografía; si importa, pásalo a un cartel o a la guía.</text:p>
+              </text:list-item>
+            </text:list>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r9" svg:x="17.5cm" svg:y="6.0cm" svg:width="14.3cm" svg:height="4.8cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r10" svg:x="17.5cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="4.8cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="17.95cm" svg:y="6.3cm" svg:width="13.4cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Rotafolio o papelógrafo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="17.95cm" svg:y="7.15cm" svg:width="13.350000000000001cm" svg:height="3.4499999999999997cm">
+          <draw:text-box>
+            <text:list text:style-name="LB">
+              <text:list-item>
+                <text:p text:style-name="CardBody"><text:span text:style-name="TealSpan">Para qué: </text:span>dejar una idea fija mientras el grupo trabaja.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody"><text:span text:style-name="TealSpan">Cómo: </text:span>una hoja por idea, letra gruesa y esquina doblada para volver.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody"><text:span text:style-name="TealSpan">Límite: </text:span>compite con la pizarra; tapa lo que ya no toca.</text:p>
+              </text:list-item>
+            </text:list>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="banda-regla" svg:x="2.0cm" svg:y="12.3cm" svg:width="29.8cm" svg:height="2.1cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t14" svg:x="2.4cm" svg:y="12.45cm" svg:width="29.0cm" svg:height="1.8cm">
+          <draw:text-box>
+            <text:p text:style-name="H2">Regla práctica</text:p>
+            <text:p text:style-name="Small">La pizarra se construye con el grupo, no se lee: si lo escribes todo antes, el grupo llega tarde a la explicación y tú acabas de espaldas.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · UD 2 · Medios y recursos gráficos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">4</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">La pizarra es el único medio que se construye en directo: su valor está en el orden en que aparecen las ideas.</text:p>
+              <text:p text:style-name="Body">Demuestra la diferencia: escribe tres pasos con el grupo y luego borra el intermedio; se ve al instante por qué el orden importa.</text:p>
+              <text:p text:style-name="Body">El rotafolio sirve para lo que debe quedarse fijo; si se llena de hojas, deja de ser un apoyo y pasa a ser un archivo.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Tipos 2" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.7cm" svg:width="29.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">03 · TIPOS (2 DE 2)</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.3cm" svg:width="29.6cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Cartel, mural, mapas, objetos y tarjetas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="4.9cm" svg:width="28.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Cada medio tiene un verbo: mostrar, ordenar, señalar o provocar.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r5" svg:x="2.0cm" svg:y="6.0cm" svg:width="14.3cm" svg:height="3.4cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r6" svg:x="2.0cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="3.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.45cm" svg:y="6.3cm" svg:width="13.4cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Cartel y mural</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.45cm" svg:y="7.15cm" svg:width="13.350000000000001cm" svg:height="2.05cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Una sola idea, legible a cinco metros: titular, imagen y poco más. El mural añade la ventaja de construirse entre todos.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r9" svg:x="17.5cm" svg:y="6.0cm" svg:width="14.3cm" svg:height="3.4cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r10" svg:x="17.5cm" svg:y="6.0cm" svg:width="0.14cm" svg:height="3.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="17.95cm" svg:y="6.3cm" svg:width="13.4cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Mapas, planos y esquemas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="17.95cm" svg:y="7.15cm" svg:width="13.350000000000001cm" svg:height="2.05cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Ordenan el territorio o el proceso. Se usan señalando con el dedo el punto exacto, no describiéndolos de memoria.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r13" svg:x="2.0cm" svg:y="10.4cm" svg:width="14.3cm" svg:height="3.4cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r14" svg:x="2.0cm" svg:y="10.4cm" svg:width="0.14cm" svg:height="3.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t15" svg:x="2.45cm" svg:y="10.700000000000001cm" svg:width="13.4cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Imágenes y objetos reales</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="2.45cm" svg:y="11.55cm" svg:width="13.350000000000001cm" svg:height="2.05cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Acercan lo que no está en el aula. Cuida la escala, la licencia y el texto alternativo de cada imagen.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r17" svg:x="17.5cm" svg:y="10.4cm" svg:width="14.3cm" svg:height="3.4cm"/>
+        <draw:rect draw:style-name="PillAmber" draw:name="r18" svg:x="17.5cm" svg:y="10.4cm" svg:width="0.14cm" svg:height="3.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t19" svg:x="17.95cm" svg:y="10.700000000000001cm" svg:width="13.4cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Tarjetas y organizadores</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t20" svg:x="17.95cm" svg:y="11.55cm" svg:width="13.350000000000001cm" svg:height="2.05cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Clasifican, comparan y obligan a decidir. Se manipulan, se reordenan y dejan ver el razonamiento del grupo.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · UD 2 · Medios y recursos gráficos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">5</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Cuatro familias con cuatro verbos distintos. Pide un ejemplo de cada una en el contexto del certificado que estén trabajando.</text:p>
+              <text:p text:style-name="Body">En imágenes y objetos, recuerda las tres comprobaciones: escala, licencia y texto alternativo. Es el puente con el entregable de licencias.</text:p>
+              <text:p text:style-name="Body">Las tarjetas son el medio más participativo y el más fácil de convertir en evidencia: se recogen al final y se fotografía el resultado.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Ubicacion" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.7cm" svg:width="29.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">04 · ESPACIO</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.3cm" svg:width="29.6cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Si no se ve, no existe</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="4.9cm" svg:width="28.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Altura, distancia, ángulo y luz: cuatro números resuelven casi todos los problemas.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r5" svg:x="2.0cm" svg:y="6.1cm" svg:width="7.3cm" svg:height="2.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t6" svg:x="2.4cm" svg:y="6.449999999999999cm" svg:width="6.5cm" svg:height="1.4cm">
+          <draw:text-box>
+            <text:p text:style-name="BigNum">90 cm</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.4cm" svg:y="7.949999999999999cm" svg:width="6.5cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="KpiLabel">borde inferior del soporte</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r8" svg:x="9.8cm" svg:y="6.1cm" svg:width="7.3cm" svg:height="2.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="10.200000000000001cm" svg:y="6.449999999999999cm" svg:width="6.5cm" svg:height="1.4cm">
+          <draw:text-box>
+            <text:p text:style-name="BigNum">1 cm</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t10" svg:x="10.200000000000001cm" svg:y="7.949999999999999cm" svg:width="6.5cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="KpiLabel">de letra por cada 2,5–3 m</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r11" svg:x="17.6cm" svg:y="6.1cm" svg:width="7.3cm" svg:height="2.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="18.0cm" svg:y="6.449999999999999cm" svg:width="6.5cm" svg:height="1.4cm">
+          <draw:text-box>
+            <text:p text:style-name="BigNum">60°</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t13" svg:x="18.0cm" svg:y="7.949999999999999cm" svg:width="6.5cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="KpiLabel">cono de visión cómodo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r14" svg:x="25.4cm" svg:y="6.1cm" svg:width="7.3cm" svg:height="2.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t15" svg:x="25.799999999999997cm" svg:y="6.449999999999999cm" svg:width="6.5cm" svg:height="1.4cm">
+          <draw:text-box>
+            <text:p text:style-name="BigNum">300–500</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="25.799999999999997cm" svg:y="7.949999999999999cm" svg:width="6.5cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="KpiLabel">lux sobre la superficie</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="distancias-c0-0" svg:x="2.0cm" svg:y="9.7cm" svg:width="8.0cm" svg:height="0.8cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="distancias-t0-0" svg:x="2.16cm" svg:y="9.83cm" svg:width="7.68cm" svg:height="0.6000000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Distancia</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="distancias-c0-1" svg:x="10.0cm" svg:y="9.7cm" svg:width="8.0cm" svg:height="0.8cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="distancias-t0-1" svg:x="10.16cm" svg:y="9.83cm" svg:width="7.68cm" svg:height="0.6000000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Altura de letra</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="distancias-c0-2" svg:x="18.0cm" svg:y="9.7cm" svg:width="13.8cm" svg:height="0.8cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="distancias-t0-2" svg:x="18.16cm" svg:y="9.83cm" svg:width="13.48cm" svg:height="0.6000000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Dónde se usa</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="distancias-c1-0" svg:x="2.0cm" svg:y="10.5cm" svg:width="8.0cm" svg:height="0.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="distancias-t1-0" svg:x="2.16cm" svg:y="10.63cm" svg:width="7.68cm" svg:height="0.7cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">3 m</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="distancias-c1-1" svg:x="10.0cm" svg:y="10.5cm" svg:width="8.0cm" svg:height="0.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="distancias-t1-1" svg:x="10.16cm" svg:y="10.63cm" svg:width="7.68cm" svg:height="0.7cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">1,2 cm</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="distancias-c1-2" svg:x="18.0cm" svg:y="10.5cm" svg:width="13.8cm" svg:height="0.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="distancias-t1-2" svg:x="18.16cm" svg:y="10.63cm" svg:width="13.48cm" svg:height="0.7cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Aula pequeña o sala de reuniones</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="distancias-c2-0" svg:x="2.0cm" svg:y="11.4cm" svg:width="8.0cm" svg:height="0.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="distancias-t2-0" svg:x="2.16cm" svg:y="11.530000000000001cm" svg:width="7.68cm" svg:height="0.7cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">8 m</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="distancias-c2-1" svg:x="10.0cm" svg:y="11.4cm" svg:width="8.0cm" svg:height="0.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="distancias-t2-1" svg:x="10.16cm" svg:y="11.530000000000001cm" svg:width="7.68cm" svg:height="0.7cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">3,2 cm</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="distancias-c2-2" svg:x="18.0cm" svg:y="11.4cm" svg:width="13.8cm" svg:height="0.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="distancias-t2-2" svg:x="18.16cm" svg:y="11.530000000000001cm" svg:width="13.48cm" svg:height="0.7cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Aula estándar de formación</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="distancias-c3-0" svg:x="2.0cm" svg:y="12.3cm" svg:width="8.0cm" svg:height="0.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="distancias-t3-0" svg:x="2.16cm" svg:y="12.430000000000001cm" svg:width="7.68cm" svg:height="0.7cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">12 m</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="distancias-c3-1" svg:x="10.0cm" svg:y="12.3cm" svg:width="8.0cm" svg:height="0.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="distancias-t3-1" svg:x="10.16cm" svg:y="12.430000000000001cm" svg:width="7.68cm" svg:height="0.7cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">4,3 cm</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="distancias-c3-2" svg:x="18.0cm" svg:y="12.3cm" svg:width="13.8cm" svg:height="0.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="distancias-t3-2" svg:x="18.16cm" svg:y="12.430000000000001cm" svg:width="13.48cm" svg:height="0.7cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Salón de actos o patio</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="banda-luz" svg:x="2.0cm" svg:y="13.9cm" svg:width="29.8cm" svg:height="2.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t42" svg:x="2.4cm" svg:y="14.05cm" svg:width="29.0cm" svg:height="1.9cm">
+          <draw:text-box>
+            <text:p text:style-name="H2">La luz decide más que el diseño</text:p>
+            <text:p text:style-name="Small">Nunca proyectes sobre la pizarra: el reflejo borra la mitad del texto. Si hay ventana detrás, baja la persiana o cambia el soporte de sitio.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · UD 2 · Medios y recursos gráficos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">6</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Los cuatro números son la parte más práctica de la unidad: 90 cm, 1 cm por cada 2,5–3 m, 60 grados y 300–500 lux.</text:p>
+              <text:p text:style-name="Body">Mide en el aula con el grupo: altura real del borde inferior y distancia desde la última fila. Suele aparecer el problema del proyector sobre la pizarra.</text:p>
+              <text:p text:style-name="Body">Recuerda que la tabla de distancias es una referencia de letra mínima, no una receta: si hay duda, siempre más grande.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Uso" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.7cm" svg:width="29.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">05 · USO</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.3cm" svg:width="29.6cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Antes, durante y después: la regla de los 15 minutos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="4.9cm" svg:width="28.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">El medio entra cuando aporta y sale cuando ya no aporta; si no, ocupa el sitio del grupo.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r5" svg:x="2.0cm" svg:y="6.1cm" svg:width="9.6cm" svg:height="4.3cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r6" svg:x="2.0cm" svg:y="6.1cm" svg:width="0.14cm" svg:height="4.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.45cm" svg:y="6.3999999999999995cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Antes</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.45cm" svg:y="7.25cm" svg:width="8.65cm" svg:height="2.9499999999999997cm">
+          <draw:text-box>
+            <text:list text:style-name="LB">
+              <text:list-item>
+                <text:p text:style-name="CardBody">Comprueba que se ve desde la última fila.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Ten el archivo local y una alternativa.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Prepara la pregunta que abre el medio.</text:p>
+              </text:list-item>
+            </text:list>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r9" svg:x="12.1cm" svg:y="6.1cm" svg:width="9.6cm" svg:height="4.3cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r10" svg:x="12.1cm" svg:y="6.1cm" svg:width="0.14cm" svg:height="4.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="12.549999999999999cm" svg:y="6.3999999999999995cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Durante</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="12.549999999999999cm" svg:y="7.25cm" svg:width="8.65cm" svg:height="2.9499999999999997cm">
+          <draw:text-box>
+            <text:list text:style-name="LB">
+              <text:list-item>
+                <text:p text:style-name="CardBody">Señala el punto exacto; no leas.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Da quince segundos de silencio para mirar.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Retira o tapa lo que ya no toca.</text:p>
+              </text:list-item>
+            </text:list>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r13" svg:x="22.2cm" svg:y="6.1cm" svg:width="9.6cm" svg:height="4.3cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r14" svg:x="22.2cm" svg:y="6.1cm" svg:width="0.14cm" svg:height="4.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t15" svg:x="22.65cm" svg:y="6.3999999999999995cm" svg:width="8.7cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Después</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="22.65cm" svg:y="7.25cm" svg:width="8.65cm" svg:height="2.9499999999999997cm">
+          <draw:text-box>
+            <text:list text:style-name="LB">
+              <text:list-item>
+                <text:p text:style-name="CardBody">Pide al grupo que resuma lo visto.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Recoge la evidencia en una frase.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Guarda el material con su licencia.</text:p>
+              </text:list-item>
+            </text:list>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="banda-reglas" svg:x="2.0cm" svg:y="11.6cm" svg:width="29.8cm" svg:height="2.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t18" svg:x="2.4cm" svg:y="11.75cm" svg:width="29.0cm" svg:height="2.1cm">
+          <draw:text-box>
+            <text:p text:style-name="H2">Tres reglas que valen para todos los medios</text:p>
+            <text:p text:style-name="Small">Una idea por soporte.  ·  <text:span text:style-name="AccentSpan">Si el grupo no lo ve, no existe.</text:span>  ·  Lo que no se usa, se retira.</text:p>
+            <text:p text:style-name="Small">Regla de los 15 minutos: si en ese tiempo el medio no muestra, ordena ni provoca nada, sobra.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · UD 2 · Medios y recursos gráficos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">7</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">El antes, durante y después convierte el medio en una secuencia, no en un objeto.</text:p>
+              <text:p text:style-name="Body">La regla de los 15 minutos es un criterio de decisión: pasado ese tiempo, o cambia lo que se muestra o se retira.</text:p>
+              <text:p text:style-name="Body">Insiste en la alternativa sin tecnología: archivo local, versión impresa o actividad oral. Es el plan B del screencast y de la sesión en vivo.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Errores" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.7cm" svg:width="29.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">06 · ERRORES</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.3cm" svg:width="29.6cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Siete fallos que se ven desde la última fila</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="4.9cm" svg:width="28.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Todos se detectan antes de la sesión con una prueba de tres minutos.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="errores-c0-0" svg:x="2.0cm" svg:y="6.0cm" svg:width="8.6cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t0-0" svg:x="2.16cm" svg:y="6.13cm" svg:width="8.28cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Fallo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="errores-c0-1" svg:x="10.6cm" svg:y="6.0cm" svg:width="11.2cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t0-1" svg:x="10.76cm" svg:y="6.13cm" svg:width="10.879999999999999cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Qué provoca</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="errores-c0-2" svg:x="21.799999999999997cm" svg:y="6.0cm" svg:width="10.0cm" svg:height="0.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t0-2" svg:x="21.959999999999997cm" svg:y="6.13cm" svg:width="9.68cm" svg:height="0.6499999999999999cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Corrección</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="errores-c1-0" svg:x="2.0cm" svg:y="6.85cm" svg:width="8.6cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t1-0" svg:x="2.16cm" svg:y="6.9799999999999995cm" svg:width="8.28cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Letra pequeña</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="errores-c1-1" svg:x="10.6cm" svg:y="6.85cm" svg:width="11.2cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t1-1" svg:x="10.76cm" svg:y="6.9799999999999995cm" svg:width="10.879999999999999cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Nadie lee desde el fondo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="errores-c1-2" svg:x="21.799999999999997cm" svg:y="6.85cm" svg:width="10.0cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t1-2" svg:x="21.959999999999997cm" svg:y="6.9799999999999995cm" svg:width="9.68cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Regla 1 cm / 2,5–3 m</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="errores-c2-0" svg:x="2.0cm" svg:y="7.77cm" svg:width="8.6cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t2-0" svg:x="2.16cm" svg:y="7.8999999999999995cm" svg:width="8.28cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Pizarra llena</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="errores-c2-1" svg:x="10.6cm" svg:y="7.77cm" svg:width="11.2cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t2-1" svg:x="10.76cm" svg:y="7.8999999999999995cm" svg:width="10.879999999999999cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Se pierde el foco</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="errores-c2-2" svg:x="21.799999999999997cm" svg:y="7.77cm" svg:width="10.0cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t2-2" svg:x="21.959999999999997cm" svg:y="7.8999999999999995cm" svg:width="9.68cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Borra o tapa lo anterior</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="errores-c3-0" svg:x="2.0cm" svg:y="8.69cm" svg:width="8.6cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t3-0" svg:x="2.16cm" svg:y="8.82cm" svg:width="8.28cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Leer la diapositiva</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="errores-c3-1" svg:x="10.6cm" svg:y="8.69cm" svg:width="11.2cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t3-1" svg:x="10.76cm" svg:y="8.82cm" svg:width="10.879999999999999cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">El grupo desconecta</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="errores-c3-2" svg:x="21.799999999999997cm" svg:y="8.69cm" svg:width="10.0cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t3-2" svg:x="21.959999999999997cm" svg:y="8.82cm" svg:width="9.68cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Señala y calla</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="errores-c4-0" svg:x="2.0cm" svg:y="9.61cm" svg:width="8.6cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t4-0" svg:x="2.16cm" svg:y="9.74cm" svg:width="8.28cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Medio sin función</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="errores-c4-1" svg:x="10.6cm" svg:y="9.61cm" svg:width="11.2cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t4-1" svg:x="10.76cm" svg:y="9.74cm" svg:width="10.879999999999999cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Ruido visual</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="errores-c4-2" svg:x="21.799999999999997cm" svg:y="9.61cm" svg:width="10.0cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t4-2" svg:x="21.959999999999997cm" svg:y="9.74cm" svg:width="9.68cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Declara para qué entra</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="errores-c5-0" svg:x="2.0cm" svg:y="10.53cm" svg:width="8.6cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t5-0" svg:x="2.16cm" svg:y="10.66cm" svg:width="8.28cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Proyector sobre la pizarra</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="errores-c5-1" svg:x="10.6cm" svg:y="10.53cm" svg:width="11.2cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t5-1" svg:x="10.76cm" svg:y="10.66cm" svg:width="10.879999999999999cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Reflejo y texto borroso</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="errores-c5-2" svg:x="21.799999999999997cm" svg:y="10.53cm" svg:width="10.0cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t5-2" svg:x="21.959999999999997cm" svg:y="10.66cm" svg:width="9.68cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Cambia el soporte de sitio</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="errores-c6-0" svg:x="2.0cm" svg:y="11.45cm" svg:width="8.6cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t6-0" svg:x="2.16cm" svg:y="11.58cm" svg:width="8.28cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">Texto sobre imagen</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="errores-c6-1" svg:x="10.6cm" svg:y="11.45cm" svg:width="11.2cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t6-1" svg:x="10.76cm" svg:y="11.58cm" svg:width="10.879999999999999cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Ilegible</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="errores-c6-2" svg:x="21.799999999999997cm" svg:y="11.45cm" svg:width="10.0cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t6-2" svg:x="21.959999999999997cm" svg:y="11.58cm" svg:width="9.68cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Banda de color o fondo limpio</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="errores-c7-0" svg:x="2.0cm" svg:y="12.37cm" svg:width="8.6cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t7-0" svg:x="2.16cm" svg:y="12.5cm" svg:width="8.28cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">No retirar lo usado</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="errores-c7-1" svg:x="10.6cm" svg:y="12.37cm" svg:width="11.2cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t7-1" svg:x="10.76cm" svg:y="12.5cm" svg:width="10.879999999999999cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Compite con lo nuevo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="errores-c7-2" svg:x="21.799999999999997cm" svg:y="12.37cm" svg:width="10.0cm" svg:height="0.92cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="errores-t7-2" svg:x="21.959999999999997cm" svg:y="12.5cm" svg:width="9.68cm" svg:height="0.72cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Retira al terminar</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="banda-prueba" svg:x="2.0cm" svg:y="13.8cm" svg:width="29.8cm" svg:height="2.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t54" svg:x="2.4cm" svg:y="13.95cm" svg:width="29.0cm" svg:height="2.0cm">
+          <draw:text-box>
+            <text:p text:style-name="H2">La prueba de tres minutos</text:p>
+            <text:p text:style-name="Small">Uno: ve a la última fila y lee el texto más pequeño. Dos: mira el soporte con la luz real de la sesión. Tres: cronometra quince segundos; si no se entiende, se cambia.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · UD 2 · Medios y recursos gráficos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">8</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Los siete fallos se detectan con la prueba de los tres minutos: ponerse en la última fila y mirar.</text:p>
+              <text:p text:style-name="Body">El más frecuente es leer la diapositiva; el más caro, no retirar lo usado, porque el grupo sigue mirando el cartel anterior.</text:p>
+              <text:p text:style-name="Body">Pide al grupo que añada un octavo fallo visto en alguna formación: se queda en la pizarra como compromiso de la sesión.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Guion" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.7cm" svg:width="29.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">07 · GUIÓN DE USO</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.3cm" svg:width="29.6cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Cinco columnas y un ejemplo de 90 minutos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="4.9cm" svg:width="28.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">El guión didáctico (UD 1) dice qué material; el guión de uso dice cuándo entra y qué se comprueba.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="guion-c0-0" svg:x="2.0cm" svg:y="6.0cm" svg:width="3.8cm" svg:height="0.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t0-0" svg:x="2.16cm" svg:y="6.13cm" svg:width="3.48cm" svg:height="0.7cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Minuto</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="guion-c0-1" svg:x="5.8cm" svg:y="6.0cm" svg:width="8.2cm" svg:height="0.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t0-1" svg:x="5.96cm" svg:y="6.13cm" svg:width="7.879999999999999cm" svg:height="0.7cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Qué se muestra</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="guion-c0-2" svg:x="14.0cm" svg:y="6.0cm" svg:width="8.2cm" svg:height="0.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t0-2" svg:x="14.16cm" svg:y="6.13cm" svg:width="7.879999999999999cm" svg:height="0.7cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Qué haces tú</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="guion-c0-3" svg:x="22.2cm" svg:y="6.0cm" svg:width="5.8cm" svg:height="0.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t0-3" svg:x="22.36cm" svg:y="6.13cm" svg:width="5.4799999999999995cm" svg:height="0.7cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Qué hace el grupo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="guion-c0-4" svg:x="28.0cm" svg:y="6.0cm" svg:width="3.8cm" svg:height="0.9cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t0-4" svg:x="28.16cm" svg:y="6.13cm" svg:width="3.48cm" svg:height="0.7cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Evidencia</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="guion-c1-0" svg:x="2.0cm" svg:y="6.9cm" svg:width="3.8cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t1-0" svg:x="2.16cm" svg:y="7.03cm" svg:width="3.48cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">0–10</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="guion-c1-1" svg:x="5.8cm" svg:y="6.9cm" svg:width="8.2cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t1-1" svg:x="5.96cm" svg:y="7.03cm" svg:width="7.879999999999999cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Pizarra: pregunta inicial</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="guion-c1-2" svg:x="14.0cm" svg:y="6.9cm" svg:width="8.2cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t1-2" svg:x="14.16cm" svg:y="7.03cm" svg:width="7.879999999999999cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Escribes las respuestas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="guion-c1-3" svg:x="22.2cm" svg:y="6.9cm" svg:width="5.8cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t1-3" svg:x="22.36cm" svg:y="7.03cm" svg:width="5.4799999999999995cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Responde y compara</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="guion-c1-4" svg:x="28.0cm" svg:y="6.9cm" svg:width="3.8cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t1-4" svg:x="28.16cm" svg:y="7.03cm" svg:width="3.48cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Lista de ideas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="guion-c2-0" svg:x="2.0cm" svg:y="7.9cm" svg:width="3.8cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t2-0" svg:x="2.16cm" svg:y="8.030000000000001cm" svg:width="3.48cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">10–30</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="guion-c2-1" svg:x="5.8cm" svg:y="7.9cm" svg:width="8.2cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t2-1" svg:x="5.96cm" svg:y="8.030000000000001cm" svg:width="7.879999999999999cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Rotafolio: tres criterios</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="guion-c2-2" svg:x="14.0cm" svg:y="7.9cm" svg:width="8.2cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t2-2" svg:x="14.16cm" svg:y="8.030000000000001cm" svg:width="7.879999999999999cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Explicas y señalas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="guion-c2-3" svg:x="22.2cm" svg:y="7.9cm" svg:width="5.8cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t2-3" svg:x="22.36cm" svg:y="8.030000000000001cm" svg:width="5.4799999999999995cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Toma notas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="guion-c2-4" svg:x="28.0cm" svg:y="7.9cm" svg:width="3.8cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t2-4" svg:x="28.16cm" svg:y="8.030000000000001cm" svg:width="3.48cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Criterios copiados</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="guion-c3-0" svg:x="2.0cm" svg:y="8.9cm" svg:width="3.8cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t3-0" svg:x="2.16cm" svg:y="9.030000000000001cm" svg:width="3.48cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">30–55</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="guion-c3-1" svg:x="5.8cm" svg:y="8.9cm" svg:width="8.2cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t3-1" svg:x="5.96cm" svg:y="9.030000000000001cm" svg:width="7.879999999999999cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Cartel: caso real</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="guion-c3-2" svg:x="14.0cm" svg:y="8.9cm" svg:width="8.2cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t3-2" svg:x="14.16cm" svg:y="9.030000000000001cm" svg:width="7.879999999999999cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Guías la observación</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="guion-c3-3" svg:x="22.2cm" svg:y="8.9cm" svg:width="5.8cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t3-3" svg:x="22.36cm" svg:y="9.030000000000001cm" svg:width="5.4799999999999995cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Analiza por parejas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="guion-c3-4" svg:x="28.0cm" svg:y="8.9cm" svg:width="3.8cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t3-4" svg:x="28.16cm" svg:y="9.030000000000001cm" svg:width="3.48cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Ficha de análisis</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="guion-c4-0" svg:x="2.0cm" svg:y="9.9cm" svg:width="3.8cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t4-0" svg:x="2.16cm" svg:y="10.030000000000001cm" svg:width="3.48cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">55–80</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="guion-c4-1" svg:x="5.8cm" svg:y="9.9cm" svg:width="8.2cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t4-1" svg:x="5.96cm" svg:y="10.030000000000001cm" svg:width="7.879999999999999cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Tarjetas: práctica</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="guion-c4-2" svg:x="14.0cm" svg:y="9.9cm" svg:width="8.2cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t4-2" svg:x="14.16cm" svg:y="10.030000000000001cm" svg:width="7.879999999999999cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Repartes y corriges</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="guion-c4-3" svg:x="22.2cm" svg:y="9.9cm" svg:width="5.8cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t4-3" svg:x="22.36cm" svg:y="10.030000000000001cm" svg:width="5.4799999999999995cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Clasifica</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="guion-c4-4" svg:x="28.0cm" svg:y="9.9cm" svg:width="3.8cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t4-4" svg:x="28.16cm" svg:y="10.030000000000001cm" svg:width="3.48cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Tarjetas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="guion-c5-0" svg:x="2.0cm" svg:y="10.9cm" svg:width="3.8cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t5-0" svg:x="2.16cm" svg:y="11.030000000000001cm" svg:width="3.48cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellTextB">80–90</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="guion-c5-1" svg:x="5.8cm" svg:y="10.9cm" svg:width="8.2cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t5-1" svg:x="5.96cm" svg:y="11.030000000000001cm" svg:width="7.879999999999999cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Pizarra: cierre</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="guion-c5-2" svg:x="14.0cm" svg:y="10.9cm" svg:width="8.2cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t5-2" svg:x="14.16cm" svg:y="11.030000000000001cm" svg:width="7.879999999999999cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Recoges ideas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="guion-c5-3" svg:x="22.2cm" svg:y="10.9cm" svg:width="5.8cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t5-3" svg:x="22.36cm" svg:y="11.030000000000001cm" svg:width="5.4799999999999995cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Resume</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="guion-c5-4" svg:x="28.0cm" svg:y="10.9cm" svg:width="3.8cm" svg:height="1.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="guion-t5-4" svg:x="28.16cm" svg:y="11.030000000000001cm" svg:width="3.48cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Mapa final</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="banda-oro" svg:x="2.0cm" svg:y="12.6cm" svg:width="29.8cm" svg:height="2.0cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t66" svg:x="2.4cm" svg:y="12.75cm" svg:width="29.0cm" svg:height="1.7cm">
+          <draw:text-box>
+            <text:p text:style-name="H2">Regla de oro</text:p>
+            <text:p text:style-name="Small">Cada medio entra con una pregunta y sale con una evidencia. <text:span text:style-name="AccentSpan">Si no hay evidencia, el medio era decoración.</text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · UD 2 · Medios y recursos gráficos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">9</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">El guión de uso es la herramienta que convierte la lista de materiales en una sesión: cinco columnas y una fila por tramo.</text:p>
+              <text:p text:style-name="Body">Recorre el ejemplo de 90 minutos y muestra que cada medio tiene una evidencia asociada; sin ella, no se puede evaluar.</text:p>
+              <text:p text:style-name="Body">Este guión es la plantilla del entregable de la unidad: se entrega relleno con el certificado que cada grupo esté trabajando.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Cierre" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.7cm" svg:width="29.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">08 · CIERRE</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.3cm" svg:width="29.6cm" svg:height="2.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Cinco ideas para llevarte</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="4.9cm" svg:width="28.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Si recuerdas esto, la unidad ha servido.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r5" svg:x="2.0cm" svg:y="6.1cm" svg:width="17.0cm" svg:height="5.6cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r6" svg:x="2.0cm" svg:y="6.1cm" svg:width="0.14cm" svg:height="5.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.45cm" svg:y="6.3999999999999995cm" svg:width="16.1cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Ideas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.45cm" svg:y="7.25cm" svg:width="16.05cm" svg:height="4.25cm">
+          <draw:text-box>
+            <text:list text:style-name="LB">
+              <text:list-item>
+                <text:p text:style-name="CardBody">El medio se elige por función, no por gusto.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">Si no se ve desde la última fila, no existe.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">La regla de los 15 minutos decide si sobra.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">El guión de uso convierte el medio en actividad.</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">PRL y accesibilidad son parte del uso, no un extra.</text:p>
+              </text:list-item>
+            </text:list>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r9" svg:x="19.6cm" svg:y="6.1cm" svg:width="12.2cm" svg:height="5.6cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r10" svg:x="19.6cm" svg:y="6.1cm" svg:width="0.14cm" svg:height="5.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="20.05cm" svg:y="6.3999999999999995cm" svg:width="11.299999999999999cm" svg:height="0.8cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Checklist rápido</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="20.05cm" svg:y="7.25cm" svg:width="11.25cm" svg:height="4.25cm">
+          <draw:text-box>
+            <text:list text:style-name="LB">
+              <text:list-item>
+                <text:p text:style-name="CardBody">¿Se ve desde el fondo?</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">¿Tiene una función declarada?</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">¿Hay alternativa sin tecnología?</text:p>
+              </text:list-item>
+              <text:list-item>
+                <text:p text:style-name="CardBody">¿Está registrada la licencia?</text:p>
+              </text:list-item>
+            </text:list>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="banda-siguiente" svg:x="2.0cm" svg:y="12.5cm" svg:width="29.8cm" svg:height="1.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t14" svg:x="2.4cm" svg:y="12.65cm" svg:width="29.0cm" svg:height="1.0cm">
+          <draw:text-box>
+            <text:p text:style-name="Small"><text:span text:style-name="AccentSpan">Siguiente · UD 3: </text:span>materiales y presentaciones multimedia. La UD 2 deja el aula preparada; la UD 3 añade el medio que se reproduce solo.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · UD 2 · Medios y recursos gráficos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">10</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Cierra con las cinco ideas y deja la checklist como autoevaluación antes de montar la sesión.</text:p>
+              <text:p text:style-name="Body">Anuncia la UD 3: el multimedia añade reproducción autónoma, pero hereda todas las reglas de esta unidad.</text:p>
+              <text:p text:style-name="Body">Recuerda dónde está la teoría publicada y el guión descargable; el alumnado debe poder consultarlos sin la presentación.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+    </office:presentation>
+  </office:body>
+</office:document>

@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Actividad práctica 2 · UA 1 y UA 2 · MF1443_3</title>
+<meta name="description" content="Solución de la actividad práctica 2 del MF1443_3 (UA 1 y UA 2): mapa conceptual de la UD 2 sobre medios y recursos gráficos, elección justificada del medio didáctico para presentarlo y detección de los errores del material impreso de Ana.">
+<meta name="author" content="Aj Fonts">
+<meta name="theme-color" content="#2563eb">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M6 13l10-4.2L26 13l-10 4.2z' fill='%23fff'/%3E%3Cpath d='M10.6 16v4.4c0 1.8 2.4 3 5.4 3s5.4-1.2 5.4-3V16' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #fafbfc;
+    --surface: #ffffff;
+    --surface-2: #f4f6f8;
+    --border: #e4e8ec;
+    --text: #1a2332;
+    --text-soft: #5a6676;
+    --text-muted: #8a94a3;
+    --accent: #2563eb;
+    --accent-soft: #dbeafe;
+    --success: #059669;
+    --success-soft: #d1fae5;
+    --warning: #d97706;
+    --warning-soft: #fef3c7;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --radius: 12px;
+    --radius-sm: 6px;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: "SF Mono", Monaco, Consolas, "Courier New", monospace;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+  body { margin: 0; font-family: var(--font); font-size: 16px; line-height: 1.65; color: var(--text); background: var(--bg); -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent); }
+  code { font-family: var(--mono); font-size: 0.88em; background: var(--surface-2); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 34px 22px 20px; }
+  .hero { background: linear-gradient(135deg, #eff6ff 0%, #fafbfc 100%); border: 1px solid var(--border); border-radius: 14px; padding: 30px 32px; margin-bottom: 24px; }
+  .tag { display: inline-block; background: var(--accent-soft); color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; padding: 4px 10px; border-radius: 99px; margin: 0 0 12px; }
+  h1 { font-size: 30px; line-height: 1.18; letter-spacing: -.3px; margin: 0 0 10px; }
+  .lead { font-size: 16.5px; color: var(--text-soft); max-width: 76ch; margin: 0; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 18px 0 0; padding: 0; }
+  .meta li { font-size: 12.5px; background: var(--surface); border: 1px solid var(--border); border-radius: 99px; padding: 4px 12px; color: var(--text-soft); }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .toc a { font-size: 13px; font-weight: 600; text-decoration: none; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 7px 11px; color: var(--accent); }
+  .toc a:hover { background: var(--accent-soft); }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px 28px; margin-bottom: 22px; box-shadow: var(--shadow-sm); }
+  .card h2 { display: flex; gap: 10px; align-items: baseline; font-size: 22px; line-height: 1.25; margin: 0 0 10px; }
+  .num { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 8px; background: var(--accent); color: #fff; font-size: 14px; font-weight: 700; line-height: 1; }
+  h3 { font-size: 17px; line-height: 1.3; margin: 24px 0 8px; }
+  h4 { font-size: 15px; line-height: 1.3; margin: 18px 0 6px; }
+  p { margin: 0 0 12px; }
+  ul, ol { margin: 0 0 12px; padding-left: 22px; }
+  li { margin-bottom: 4px; }
+  .small { font-size: 13.5px; color: var(--text-soft); }
+  .figura { margin: 16px 0 10px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px; overflow-x: auto; }
+  .figura svg { display: block; width: 100%; height: auto; min-width: 960px; }
+  figcaption { font-size: 12.5px; color: var(--text-soft); margin-top: 8px; padding: 0 4px; }
+  .alternativa { margin: 14px 0 4px; background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 18px; }
+  .alternativa h3 { margin: 0 0 8px; font-size: 15px; }
+  .alternativa ol { margin-bottom: 0; }
+  .tabla-wrap { overflow-x: auto; margin: 10px 0 16px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; line-height: 1.5; }
+  .tabla-wrap table { min-width: 740px; }
+  th, td { border: 1px solid var(--border); padding: 9px 10px; vertical-align: top; text-align: left; }
+  th { background: var(--surface-2); font-size: 13px; }
+  tbody tr:nth-child(even) { background: #fafbfc; }
+  .callout { background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 12px 16px; margin: 12px 0; }
+  .callout.warn { background: var(--warning-soft); border-color: var(--warning); }
+  .callout.ok { background: var(--success-soft); border-color: var(--success); }
+  .callout p:last-child { margin-bottom: 0; }
+  blockquote.pregunta { margin: 0 0 14px; padding: 14px 18px; background: var(--surface-2); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; font-size: 17px; font-weight: 600; }
+  .transcripcion { background: #fffdf5; border: 2px solid #1a2332; border-radius: 4px; padding: 14px 16px; margin: 0 0 10px; font-size: 14px; line-height: 1.6; }
+  .transcripcion .item { display: block; text-align: right; }
+  .transcripcion .fuente { display: block; text-align: right; font-weight: 700; margin-top: 10px; }
+  .err { background: var(--danger-soft); text-decoration: underline wavy var(--danger); text-underline-offset: 3px; padding: 0 1px; }
+  .corregido { background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 18px 20px; }
+  .corregido h4 { margin-top: 0; }
+  .corregido .ficha { font-size: 12.5px; color: var(--text-soft); border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 12px; }
+  .corregido .cita { font-size: 13px; color: var(--text-soft); margin-top: 12px; border-top: 1px solid var(--border); padding-top: 10px; }
+  .checklist { list-style: none; padding-left: 0; }
+  .checklist li { padding-left: 26px; position: relative; margin-bottom: 6px; }
+  .checklist li::before { content: "☐"; position: absolute; left: 0; color: var(--accent); font-size: 17px; line-height: 1.35; }
+  footer.pie { max-width: 1080px; margin: 0 auto; padding: 0 22px 42px; font-size: 13px; color: var(--text-soft); }
+  footer.pie p { margin-bottom: 6px; }
+  /* Mapa conceptual (SVG) */
+  .mapa { font-family: Arial, Helvetica, sans-serif; }
+  .mapa .conn { fill: none; stroke: #64748b; stroke-width: 2.2; stroke-linecap: round; }
+  .mapa .box { fill: #ffffff; stroke-width: 2; }
+  .mapa .hdr-t { fill: #ffffff; font-size: 16px; font-weight: 700; }
+  .mapa .body-t { fill: #1a2332; font-size: 15px; }
+  .mapa .center { fill: #1a2332; stroke: #1d4ed8; stroke-width: 3; }
+  .mapa .center-t { fill: #ffffff; font-size: 22px; font-weight: 700; }
+  .mapa .center-s { fill: #dbeafe; font-size: 13.5px; }
+  .mapa .foot-t { fill: #5a6676; font-size: 12px; }
+  @media (max-width: 700px) {
+    .wrap { padding: 18px 14px 40px; }
+    .hero { padding: 20px 18px; }
+    .card { padding: 18px 16px; }
+    h1 { font-size: 24px; }
+    .meta li { font-size: 11.5px; }
+  }
+  @media print {
+    @page { size: A4 landscape; margin: 12mm; }
+    body { background: #fff; font-size: 10.5pt; line-height: 1.45; }
+    .wrap { max-width: none; padding: 0; }
+    .hero { border: 1px solid #ccc; background: #fff; padding: 12px 14px; margin-bottom: 12px; }
+    .toc, .no-print { display: none !important; }
+    .card { box-shadow: none; border: 1px solid #ccc; padding: 12px 14px; margin-bottom: 12px; break-inside: auto; }
+    .figura { overflow: visible; break-inside: avoid; }
+    .figura svg { min-width: 0; width: 100%; }
+    /* El mapa ocupa una lámina propia, centrado y a escala legible en A4 horizontal */
+    #organizador .figura { break-before: page; page-break-before: always; break-after: page; page-break-after: always; border: 0; padding: 0; margin: 0; }
+    #organizador .figura svg { width: auto; height: 165mm; max-width: 100%; margin: 0 auto; }
+    #organizador .figura figcaption { margin-top: 6mm; text-align: center; font-size: 9pt; }
+    table { font-size: 8.8pt; }
+    .tabla-wrap { overflow: visible; margin: 6px 0 10px; }
+    .tabla-wrap table { min-width: 0; }
+    thead { display: table-header-group; }
+    tr { page-break-inside: avoid; break-inside: avoid; }
+    th, td { padding: 5px 6px; }
+    h2 { font-size: 14pt; }
+    h2, h3, h4 { page-break-after: avoid; break-after: avoid; }
+    a { color: inherit; text-decoration: none; }
+    .alternativa { break-inside: avoid; }
+    .checklist li { margin-bottom: 1px; }
+    .corregido { padding: 12px 14px; }
+    p { margin-bottom: 8px; }
+    h3 { font-size: 12pt; margin: 12px 0 6px; }
+    h4 { margin: 10px 0 4px; }
+    ul, ol { margin-bottom: 8px; }
+    footer.pie { padding: 0; margin-top: 6px; font-size: 9pt; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <p class="tag">MF1443_3 · Actividad práctica 2 · UA 1 y UA 2</p>
+  <h1>Planificación y utilización de medios y recursos gráficos</h1>
+  <p class="lead">Resolución de la actividad práctica 2: mapa conceptual de la UD 2, elección justificada del medio didáctico para presentarlo en el aula y análisis de los errores del material impreso elaborado por Ana.</p>
+  <ul class="meta">
+    <li>Alumno: Aj Fonts</li>
+    <li>CEFI Formación · Almonte</li>
+    <li>Módulo: MF1443_3</li>
+    <li>Fecha: 15/12/2026</li>
+  </ul>
+  <nav class="toc" aria-label="Contenido de la solución">
+    <a href="#organizador">1 · Mapa conceptual</a>
+    <a href="#medio">2 · Medio didáctico</a>
+    <a href="#errores">3 · Errores de Ana</a>
+    <a href="#correccion">4 · Versión corregida</a>
+  </nav>
+</header>
+
+<main>
+<section class="card" id="organizador">
+  <h2><span class="num">1</span> Organizador gráfico: mapa conceptual de la UD 2</h2>
+  <p>El organizador elegido es un <strong>mapa conceptual</strong>. Resume la unidad 2, «Planificación y utilización de medios y recursos gráficos», en un nodo central y siete bloques, dentro del límite de 7 ± 2 nodos que la propia unidad recomienda para mapas y esquemas. Se lee de dentro hacia fuera y de arriba abajo: el concepto, sus funciones, los tipos, dónde se coloca, cómo se usa, el guión de uso y los riesgos y barreras.</p>
+  <p>El mapa está dibujado como SVG con texto real (no es una imagen capturada) y lleva alternativa textual debajo, de modo que no depende del color ni de la imagen para entenderse.</p>
+  <h3>Cómo se lee el mapa</h3>
+  <ul>
+    <li>Se entra por el <strong>nodo central</strong>, «Medios y recursos gráficos», que fija el tema y la idea que ordena todo lo demás.</li>
+    <li>Los <strong>siete bloques van numerados</strong> del 1 al 7; el número y el título permiten identificarlos sin depender del color. Se leen de arriba abajo y en el sentido de las agujas del reloj: primero qué son y para qué sirven, después los tipos, y luego cómo se ubican, se usan, se guionizan y se aseguran.</li>
+    <li>Cada bloque es una <strong>idea completa con su límite</strong> («si no se ve desde la última fila, no existe»; «el esquema no lleva párrafos»), no una lista de palabras sueltas.</li>
+    <li>El <strong>recorrido es único</strong>: no hay flechas que obliguen a saltar entre nodos ni una segunda dirección de lectura. Lo que no cabe en un bloque va en la explicación oral o en la ficha de apoyo.</li>
+  </ul>
+  <p class="small"><strong>Criterios de diseño del propio organizador:</strong> un único nodo central; siete bloques (el límite que la unidad fija en 7 ± 2); títulos con número para que el color no sea el único canal de identificación; frases breves en lugar de párrafos; tipografía sans serif y contraste alto; y una sola dirección de lectura.</p>
+  <figure class="figura">
+    <svg class="mapa" viewBox="0 0 1240 900" role="img" aria-labelledby="tituloMapa descMapa" xmlns="http://www.w3.org/2000/svg">
+      <title id="tituloMapa">Mapa conceptual de la UD 2: planificación y utilización de medios y recursos gráficos</title>
+      <desc id="descMapa">Nodo central «medios y recursos gráficos» rodeado por siete bloques: qué son, funciones, tipos, ubicación y visibilidad, uso en el aula, guión de uso e imprevistos, prevención y accesibilidad.</desc>
+
+      <!-- Nodo central -->
+      <rect class="center" x="445" y="375" width="350" height="120" rx="20"/>
+      <text class="center-t" x="620" y="417" text-anchor="middle">MEDIOS Y RECURSOS</text>
+      <text class="center-t" x="620" y="444" text-anchor="middle">GRÁFICOS</text>
+      <text class="center-s" x="620" y="472" text-anchor="middle">soportes visuales que se usan en el aula</text>
+
+      <!-- Bloque 1: QUÉ SON -->
+      <rect class="box" x="40" y="25" width="330" height="180" rx="12" stroke="#1d4ed8"/>
+      <path d="M 52 25 H 358 A 12 12 0 0 1 370 37 V 59 H 40 V 37 A 12 12 0 0 1 52 25 Z" fill="#1d4ed8"/>
+      <text class="hdr-t" x="56" y="48">1 · QUÉ SON</text>
+      <text class="body-t" x="56" y="81"><tspan x="56" dy="0">Estáticos, en el espacio y visibles</tspan><tspan x="56" dy="20">para todos a la vez.</tspan><tspan x="56" dy="20">«Gráfico» no significa impreso:</tspan><tspan x="56" dy="20">se usan para mostrar en el aula.</tspan><tspan x="56" dy="20">Límite: si no se ve desde la última</tspan><tspan x="56" dy="20">fila, no existe.</tspan></text>
+
+      <!-- Bloque 2: FUNCIONES -->
+      <rect class="box" x="455" y="25" width="330" height="180" rx="12" stroke="#6d28d9"/>
+      <path d="M 467 25 H 773 A 12 12 0 0 1 785 37 V 59 H 455 V 37 A 12 12 0 0 1 467 25 Z" fill="#6d28d9"/>
+      <text class="hdr-t" x="471" y="48">2 · FUNCIONES</text>
+      <text class="body-t" x="471" y="81"><tspan x="471" dy="0">Mostrar · ordenar · señalar ·</tspan><tspan x="471" dy="20">provocar · fijar.</tspan><tspan x="471" dy="20">La función manda: un medio,</tspan><tspan x="471" dy="20">una función.</tspan><tspan x="471" dy="20">Efecto novedad: se evalúa por lo</tspan><tspan x="471" dy="20">que el grupo hace después sin él.</tspan></text>
+
+      <!-- Bloque 3: TIPOS -->
+      <rect class="box" x="870" y="25" width="330" height="180" rx="12" stroke="#0e7490"/>
+      <path d="M 882 25 H 1188 A 12 12 0 0 1 1200 37 V 59 H 870 V 37 A 12 12 0 0 1 882 25 Z" fill="#0e7490"/>
+      <text class="hdr-t" x="886" y="48">3 · TIPOS</text>
+      <text class="body-t" x="886" y="81"><tspan x="886" dy="0">Pizarra · rotafolio · cartel y mural</tspan><tspan x="886" dy="20">Mapas, planos y esquemas</tspan><tspan x="886" dy="20">Imagen y objeto real</tspan><tspan x="886" dy="20">Tarjetas manipulables</tspan><tspan x="886" dy="20">Cada uno tiene un límite:</tspan><tspan x="886" dy="20">el esquema no lleva párrafos.</tspan></text>
+
+      <!-- Conectores -->
+      <path class="conn" d="M 515 375 C 430 330, 285 285, 205 205"/>
+      <path class="conn" d="M 620 375 L 620 205"/>
+      <path class="conn" d="M 725 375 C 825 325, 950 285, 1035 205"/>
+      <path class="conn" d="M 795 432 C 828 432, 852 414, 885 405"/>
+      <path class="conn" d="M 795 470 C 880 545, 960 565, 1010 645"/>
+      <path class="conn" d="M 610 495 C 610 545, 606 600, 605 645"/>
+      <path class="conn" d="M 445 432 C 415 432, 398 414, 370 405"/>
+
+      <!-- Bloque 4: UBICACIÓN Y VISIBILIDAD -->
+      <rect class="box" x="885" y="280" width="315" height="250" rx="12" stroke="#047857"/>
+      <path d="M 897 280 H 1188 A 12 12 0 0 1 1200 292 V 314 H 885 V 292 A 12 12 0 0 1 897 280 Z" fill="#047857"/>
+      <text class="hdr-t" x="901" y="303">4 · UBICACIÓN Y VISIBILIDAD</text>
+      <text class="body-t" x="901" y="336"><tspan x="901" dy="0">Altura: centro a la altura de los</tspan><tspan x="901" dy="18">ojos; borde inferior a 90 cm;</tspan><tspan x="901" dy="18">zona útil entre 90 y 180 cm.</tspan><tspan x="901" dy="18">Distancia: 1 cm de letra por cada</tspan><tspan x="901" dy="18">2,5-3 m (a 8 m, ≥ 2,7 cm).</tspan><tspan x="901" dy="18">Cono de visión: 60°; lo esencial,</tspan><tspan x="901" dy="18">en el tercio central.</tspan><tspan x="901" dy="18">Luz lateral, 300-500 lux, sin</tspan><tspan x="901" dy="18">reflejos; comprobar desde la</tspan><tspan x="901" dy="18">última fila.</tspan></text>
+
+      <!-- Bloque 7: IMPREVISTOS, PRL Y ACCESO -->
+      <rect class="box" x="40" y="280" width="330" height="250" rx="12" stroke="#334155"/>
+      <path d="M 52 280 H 358 A 12 12 0 0 1 370 292 V 314 H 40 V 292 A 12 12 0 0 1 52 280 Z" fill="#334155"/>
+      <text class="hdr-t" x="56" y="303">7 · IMPREVISTOS, PRL Y ACCESO</text>
+      <text class="body-t" x="56" y="336"><tspan x="56" dy="0">Plan B siempre: rotulador, cinta,</tspan><tspan x="56" dy="19">pared, corte de luz o proyector.</tspan><tspan x="56" dy="19">PRL: evitar sobreesfuerzo,</tspan><tspan x="56" dy="19">posturas forzadas, caídas y</tspan><tspan x="56" dy="19">químicos (Ley 31/1995).</tspan><tspan x="56" dy="19">Accesibilidad: contraste 4,5:1;</tspan><tspan x="56" dy="19">color + símbolo; letra grande;</tspan><tspan x="56" dy="19">ubicación accesible; describir</tspan><tspan x="56" dy="19">en voz alta lo esencial.</tspan></text>
+
+      <!-- Bloque 5: USO EN EL AULA -->
+      <rect class="box" x="820" y="645" width="380" height="215" rx="12" stroke="#b45309"/>
+      <path d="M 832 645 H 1188 A 12 12 0 0 1 1200 657 V 679 H 820 V 657 A 12 12 0 0 1 832 645 Z" fill="#b45309"/>
+      <text class="hdr-t" x="836" y="668">5 · USO EN EL AULA</text>
+      <text class="body-t" x="836" y="701"><tspan x="836" dy="0">Antes: comprobar, preparar,</tspan><tspan x="836" dy="18">ensayar y mirar desde la última fila.</tspan><tspan x="836" dy="18">Durante: no leer; señalar; hablar al</tspan><tspan x="836" dy="18">grupo; dejar silencio; retirar lo que</tspan><tspan x="836" dy="18">sobra; regla de los 15 minutos.</tspan><tspan x="836" dy="18">Después: fotografiar, archivar,</tspan><tspan x="836" dy="18">limpiar y anotar qué funcionó.</tspan><tspan x="836" dy="18">Seis reglas: un medio, una función;</tspan><tspan x="836" dy="18">todo medio tiene plan B.</tspan></text>
+
+      <!-- Bloque 6: GUIÓN DE USO -->
+      <rect class="box" x="420" y="645" width="370" height="215" rx="12" stroke="#b91c1c"/>
+      <path d="M 432 645 H 778 A 12 12 0 0 1 790 657 V 679 H 420 V 657 A 12 12 0 0 1 432 645 Z" fill="#b91c1c"/>
+      <text class="hdr-t" x="436" y="668">6 · GUIÓN DE USO</text>
+      <text class="body-t" x="436" y="701"><tspan x="436" dy="0">Cinco columnas: momento y tiempo,</tspan><tspan x="436" dy="18">medio, qué se muestra, qué hace</tspan><tspan x="436" dy="18">el grupo y evidencia.</tspan><tspan x="436" dy="18">Un medio por fase; transiciones del</tspan><tspan x="436" dy="18">10-15 %; nada decorativo; plan B</tspan><tspan x="436" dy="18">en la misma hoja.</tspan><tspan x="436" dy="18">No es un libreto: cabe en una cara</tspan><tspan x="436" dy="18">y se lee de pie.</tspan><tspan x="436" dy="18">Se escribe antes de la sesión.</tspan></text>
+
+      <text class="foot-t" x="40" y="884">Elaboración propia a partir de la UD 2 del MF1443_3 · 7 bloques (límite 7 ± 2) · una sola dirección de lectura</text>
+
+    </svg>
+    <figcaption>Figura 1. Mapa conceptual de la UD 2. Elaboración propia a partir de los contenidos de la unidad (material de estudio del MF1443_3).</figcaption>
+  </figure>
+  <div class="alternativa">
+    <h3>Alternativa textual del mapa</h3>
+    <p class="small">Misma información que la figura, en formato lineal, para lectores de pantalla, impresión en blanco y negro o copia reducida.</p>
+    <ol>
+      <li><strong>Qué son.</strong> Medios gráficos son soportes estáticos, situados en el espacio y visibles para todos a la vez. «Gráfico» no significa impreso: se usan para mostrar en el aula (pizarra, cartel, mapa proyectado…). Límite: si no se ve desde la última fila, no existe.</li>
+      <li><strong>Funciones.</strong> Mostrar, ordenar, señalar, provocar y fijar. La función manda: un medio, una función. El efecto novedad se evalúa por lo que el grupo hace después sin el medio.</li>
+      <li><strong>Tipos.</strong> Pizarra, rotafolio, cartel y mural, mapas, planos y esquemas, imagen y objeto real, tarjetas manipulables. Cada uno tiene un límite; el esquema no lleva párrafos.</li>
+      <li><strong>Ubicación y visibilidad.</strong> Centro a la altura de los ojos; borde inferior a 90 cm y zona útil entre 90 y 180 cm. Distancia: 1 cm de letra por cada 2,5-3 m (a 8 m, ≥ 2,7 cm). Cono de visión de 60°; lo esencial, en el tercio central. Luz lateral de 300-500 lux, sin reflejos; comprobar desde la última fila.</li>
+      <li><strong>Uso en el aula.</strong> Antes: comprobar, preparar, ensayar y mirar desde la última fila. Durante: no leer; señalar; hablar al grupo; dejar silencio; retirar lo que sobra; regla de los 15 minutos. Después: fotografiar, archivar, limpiar y anotar qué funcionó. Seis reglas: un medio y una función; no escribir lo que vas a decir; si no se lee desde el último asiento, no está terminado; retirar al dejar de usarlo; hablar al grupo, no al soporte; todo medio tiene plan B.</li>
+      <li><strong>Guión de uso.</strong> Cinco columnas: momento y tiempo, medio, qué se muestra, qué hace el grupo y evidencia. Un medio por fase; transiciones del 10-15 %; nada decorativo y plan B en la misma hoja. No es un libreto: cabe en una cara, se lee de pie y se escribe antes de la sesión.</li>
+      <li><strong>Imprevistos, PRL y acceso.</strong> Plan B ante rotulador seco, falta de cinta o de pared, grupo mayor, corte de luz o avería del proyector. PRL: sobreesfuerzo, posturas forzadas, caídas, productos químicos e incendio (Ley 31/1995). Accesibilidad: contraste 4,5:1, color más símbolo, letra grande, ubicación accesible y descripción oral de lo esencial.</li>
+    </ol>
+  </div>
+
+</section>
+
+<section class="card" id="medio">
+  <h2><span class="num">2</span> Medio didáctico para presentar el organizador</h2>
+  <blockquote class="pregunta">¿Qué medio didáctico utilizarías para presentar tu organizador gráfico en el aula? Justifica tu respuesta.</blockquote>
+  <div class="callout ok">
+    <p><strong>Mi elección: un mapa proyectado.</strong> Presentaría el mapa conceptual como un <strong>esquema estático proyectado</strong> —una diapositiva sin animaciones, con el SVG del organizador— sobre pantalla o pared blanca, y llevaría una <strong>ficha A4 impresa</strong> como apoyo y plan B. Si no pudiera garantizar la visibilidad desde la última fila, cambiaría el medio principal al esquema impreso en gran formato y dejaría la proyección como complemento.</p>
+  </div>
+  <p>La unidad 2 incluye expresamente el «mapa proyectado» entre los medios gráficos: lo que lo sitúa en este bloque no es el soporte, sino que es una imagen fija que se usa para mostrar y ordenar mientras se explica. No es un medio multimedia de la UD 3: no hay vídeo, audio ni interacción, solo un esquema estático con texto real y alternativa textual.</p>
+  <h3>Por qué este medio cumple mejor la función</h3>
+  <div class="tabla-wrap">
+    <table>
+      <thead><tr><th style="width:22%">Criterio</th><th>Decisión y justificación</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Función didáctica</strong></td><td>Mostrar y ordenar las relaciones de toda la unidad en un único golpe de vista. El mapa completo permanece visible mientras se explica y se vuelve a él tantas veces como haga falta; la pizarra obliga a borrar y el rotafolio se ve mal desde atrás.</td></tr>
+        <tr><td><strong>Objetivo de aprendizaje</strong></td><td>Que el grupo no solo mire el mapa, sino que lo reconstruya y lo use para planificar una sesión. Por eso el medio se retira después y se pasa a una tarea con tarjetas o ficha: el efecto novedad no sostiene el aprendizaje sin esa fase.</td></tr>
+        <tr><td><strong>Grupo y espacio</strong></td><td>24 personas en un aula de 7 × 9 m, con la última fila a unos 8 m. Con la regla de 1 cm de letra por cada 2,5-3 m, a 8 m la letra esencial no debe bajar de 2,7-3,2 cm. En una pantalla de 2 m de ancho y una diapositiva 16:9 (33,9 cm), la escala es 200 / 33,9 ≈ 5,9: un texto de 16 pt en la diapositiva llega a unos 3,3 cm en pantalla y uno de 28 pt a unos 5,8 cm. Los títulos de los siete bloques y las palabras clave se maquetan a 20-28 pt; el detalle va en la ficha A4. Lo esencial ocupa el tercio central, el contraste supera 4,5:1 y se controla la luz lateral y los reflejos.</td></tr>
+        <tr><td><strong>Uso en la sesión</strong></td><td>Tres fases con un solo medio por fase: <strong>presentar</strong> (5 min, sin leer, señalando bloques y preguntando), <strong>reconstruir</strong> (10-15 min, el grupo ordena tarjetas o completa la ficha) y <strong>cerrar</strong> (5 min, comparación con el mapa). Se respeta la regla de los 15 minutos con el mismo soporte y se retira al terminar.</td></tr>
+        <tr><td><strong>Plan B e imprevistos</strong></td><td>Archivo local en PDF y SVG (sin depender de internet), copias A4/A3 impresas en una mesa accesible, pizarra y rotuladores por si falla el proyector. Si se va la luz, la explicación continúa con las copias. Antes de la sesión: comprobar proyector, cable, enchufe y legibilidad desde la última fila.</td></tr>
+        <tr><td><strong>Accesibilidad</strong></td><td>Texto real y alternativa textual; color más número en cada bloque; contraste alto; sin animaciones ni destellos; descripción oral de lo esencial; ficha impresa a 90-120 cm de altura y con posibilidad de aumentar el cuerpo de letra.</td></tr>
+        <tr><td><strong>Propiedad intelectual</strong></td><td>Mapa, iconos y diseño de elaboración propia; tipos del sistema con licencia; si se añadieran imágenes ajenas, se comprobaría la licencia y se aplicaría la fórmula TASL en una ficha de atribuciones.</td></tr>
+        <tr><td><strong>Límites y descarte</strong></td><td>El mapa proyectado depende de proyector, luz y pantalla. Si el grupo supera 30-35 personas, la última fila pasa de 12 m (letra ≥ 4 cm) o no hay pantalla suficiente, el medio principal debe ser el impreso en gran formato. Y el mapa no explica solo: es apoyo, no sustituto de la explicación.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout">
+    <p><strong>Cálculo de visibilidad.</strong> Regla de la UD 2: 1 cm de altura de letra por cada 2,5-3 m. A 8 m: 8 / 3 = 2,7 cm y 8 / 2,5 = 3,2 cm, así que la letra esencial debe medir al menos 2,7 cm. Escala de proyección: 200 cm de pantalla / 33,9 cm de diapositiva = 5,9; 16 pt (0,56 cm) × 5,9 ≈ 3,3 cm; 28 pt (0,99 cm) × 5,9 ≈ 5,8 cm. Se comprueba físicamente desde la última fila.</p>
+  </div>
+  <h3>Por qué no elijo los otros medios</h3>
+  <ul>
+    <li><strong>Pizarra:</strong> exige escribir en directo, se borra y no deja el mapa completo a la vista; además admite solo 6-8 líneas y letra de 5 cm.</li>
+    <li><strong>Rotafolio:</strong> se ve mal a partir de 20-25 personas y cada hoja admite 6-7 líneas; un mapa de siete bloques no cabe con la letra necesaria.</li>
+    <li><strong>Cartel:</strong> está pensado para una sola idea y 6-10 palabras; no para una estructura completa.</li>
+    <li><strong>Mural:</strong> se satura, está pensado para construirlo con el grupo y cuesta cambiarlo; funciona mejor como producción colectiva que como presentación previa.</li>
+    <li><strong>Impresa en A4 para todo el grupo:</strong> sirve de apoyo, pero no es un medio de presentación para 24 personas a 8 m.</li>
+    <li><strong>Vídeo o presentación multimedia:</strong> sería contenido de la UD 3; aquí no aporta y añade dependencias técnicas.</li>
+  </ul>
+</section>
+
+<section class="card" id="errores">
+  <h2><span class="num">3</span> Localización y corrección de los errores del material de Ana</h2>
+  <p>El fragmento que se ha mostrado es la captura de una «PÁGINA DE INFORMACIÓN» del material de Ana. Debajo se transcribe literalmente, conservando los errores; se resaltan los que se comentan en las tablas. Las cuatro subsecciones siguen el orden de los criterios de evaluación: fuentes, diseño del guion gráfico, propiedad intelectual y ortografía.</p>
+  <div class="transcripcion" aria-label="Transcripción literal del fragmento de Ana, con los errores conservados">
+    <p>Existen numerosos <span class="err" title="Afirmación sin fuente">estudios de investigaciones</span> con bases científicas que apoyan el uso de los organizadores gráficos en el aprendizaje para favorecer el aprendizaje en el alumnado. Las ideas básicas de estos estudios se expresan en las siguientes ideas principales:</p>
+    <p><span class="item">a) Mejora del vocabulario.</span><span class="item">b) Mejora de la comprensión del texto.</span><span class="item">c) Mejora del pensamiento crítico.</span><span class="item">d) Mejora de la resolución de problemas.</span></p>
+    <p><span class="err" title="Resto de llamada o errata">9</span>Según EDUTEKA: el Aprendizaje Visual se define como un método de enseñanza/aprendizaje que utiliza un conjunto de Organizadores Gráficos (métodos visuales para ordenar información), con el objetivo <span class="err" title="Falta un espacio">deayudar</span> a los estudiantes, mediante el trabajo con ideas y conceptos, a pensar y a aprender más <span class="err" title="Separación indebida">efectiva mente</span>.</p>
+    <p>Además, estos permiten identificar ideas erróneas y visualizar patrones e interrelaciones en la información, factores necesarios para la comprensión y interiorización profunda de conceptos.</p>
+    <p>Ejemplos de estos Organizadores son: Mapas conceptuales, Diagramas Causa-Efecto y Líneas de tiempo, entre otros.</p>
+    <p class="fuente">Fuente: <span class="err" title="Nombre propio y fuente no fiable">wikispaces</span></p>
+  </div>
+  <p class="small">Observación de partida: lo que se ve es una captura del editor, no una página compuesta. Se ven las marcas rojas del corrector ortográfico y subrayados azules de hipervínculo; la imagen mide 727 × 676 px (unos 108 ppp), así que el texto no es seleccionable ni legible para un lector de pantalla. Todo eso se traslada al papel si no se corrige antes de exportar.</p>
+
+  <h3 id="err-fuentes">3.1 · Selección de fuentes y recursos que fundamenten los contenidos</h3>
+  <p>El criterio exige fuentes fiables, actualizadas, verificables y adecuadas al objetivo. El fragmento falla en la base: no hay una sola referencia completa que permita comprobar lo que afirma.</p>
+  <div class="tabla-wrap">
+    <table>
+      <thead><tr><th style="width:30%">Evidencia en el fragmento</th><th style="width:32%">Error detectado</th><th>Corrección propuesta</th></tr></thead>
+      <tbody>
+        <tr><td>«Existen numerosos estudios de investigaciones con bases científicas…»</td><td>Afirmación genérica sin autor, título, año ni publicación: no es comprobable y no se distingue la evidencia de una opinión.</td><td>Identificar los estudios (autoría, año, título, DOI o URL) o citar la revisión que los recoge; si no se localiza ninguno, no afirmar «numerosos estudios».</td></tr>
+        <tr><td>«Las ideas básicas de estos estudios se expresan en las siguientes ideas principales»; «estudios de investigaciones»</td><td>Redundancia y circularidad; «estudios de investigaciones» repite el mismo concepto y «con bases científicas» debe ser «con base científica».</td><td>Reescribir: «Los estudios revisados coinciden en cuatro beneficios…»; una idea por frase, sin repetir el mismo sustantivo.</td></tr>
+        <tr><td>«Según EDUTEKA…» y «Fuente: wikispaces»</td><td>Dos atribuciones distintas e incompatibles: EDUTEKA es un portal, no un artículo; Wikispaces es una plataforma de wikis. Falta la referencia original y no se sabe qué texto se está citando.</td><td>Unificar en una sola fuente: un artículo concreto de Eduteka o, preferiblemente, la investigación primaria; con autoría, título, fecha, URL y fecha de consulta.</td></tr>
+        <tr><td>«Fuente: wikispaces»</td><td>Fuente no fiable ni estable: un wiki lo edita cualquiera, no tiene control editorial y Wikispaces cerró en 2018; el enlace ya no es consultable.</td><td>Descartar la wiki, localizar la fuente original y verificarla. Si solo se conserva una copia, documentar URL y fecha y no presentarla como fuente académica.</td></tr>
+        <tr><td>Ausencia de fecha, versión y bibliografía</td><td>No se puede comprobar la vigencia ni actualizar el material; la afirmación sobre «numerosos estudios» puede estar obsoleta.</td><td>Añadir fecha de publicación y de consulta, versión y bibliografía final; programar una revisión periódica.</td></tr>
+        <tr><td>«el Aprendizaje Visual se define como un método de enseñanza/aprendizaje que utiliza… Organizadores Gráficos»</td><td>Confusión de conceptos: se presenta el aprendizaje visual como si fuera la definición de organizador gráfico. El organizador es una representación visual, no un método de enseñanza.</td><td>Separar y definir los dos conceptos con fuentes: aprendizaje visual (enfoque) y organizador gráfico (representación); no encadenar definiciones ajenas sin revisarlas.</td></tr>
+        <tr><td>Lista a)-d) de beneficios y resto de afirmaciones sin atribución</td><td>Los contenidos no se vinculan con cada fuente y no se aplican los filtros de fiabilidad, vigencia, adecuación y licencia que pide la unidad.</td><td>Hacer una ficha de selección de fuentes: por qué se elige, para qué objetivo, a qué grupo se adapta y qué licencia tiene; citar junto a cada bloque.</td></tr>
+        <tr><td>Una única fuente (y débil) para todo el texto</td><td>No hay contraste ni triangulación: un solo texto no permite confirmar los datos ni detectar sesgos.</td><td>Contrastar al menos dos fuentes independientes y recoger en la ficha qué aporta cada una y si coinciden.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h3 id="err-diseno">3.2 · Diseño del guion gráfico: tipografía, párrafo y otros elementos</h3>
+  <p>El guion gráfico pide jerarquía, una idea por párrafo, líneas cómodas y una tipografía al servicio de la lectura. En el fragmento hay problemas de maqueta y de edición que se suman a los de contenido.</p>
+  <div class="tabla-wrap">
+    <table>
+      <thead><tr><th style="width:30%">Evidencia en el fragmento</th><th style="width:32%">Error detectado</th><th>Corrección propuesta</th></tr></thead>
+      <tbody>
+        <tr><td>«PÁGINA DE INFORMACIÓN» como único encabezado, sin título propio ni datos del material</td><td>La etiqueta genérica no dice de qué trata el contenido ni permite citarlo; no se ve autoría, fecha, versión ni módulo.</td><td>Título descriptivo (por ejemplo, «Organizadores gráficos y aprendizaje visual»), subtítulo y línea de identificación: MF1443_3 · UD 2 · autora · fecha · versión; usar la plantilla o guion gráfico del módulo.</td></tr>
+        <tr><td>Primer párrafo centrado; lista a)-d) alineada a la derecha</td><td>Un párrafo largo centrado obliga a buscar el inicio de cada línea; la lista a la derecha deja un gran hueco a la izquierda y rompe el orden natural de lectura.</td><td>Párrafos a la izquierda en bandera (o justificados con partición) y lista a la izquierda con sangría francesa y letras o viñetas alineadas.</td></tr>
+        <tr><td>Bloque «9Según EDUTEKA…» justificado, con huecos visibles entre palabras y 6-7 líneas seguidas</td><td>Justificación forzada sin partición de palabras: aparecen ríos y espacios desiguales. Además, el bloque mezcla definición, finalidad y ejemplo en un solo párrafo.</td><td>Ajustar en bandera o activar la partición y el control de viudas y huérfanas; separar en dos o tres párrafos de 3-6 líneas, una idea por párrafo.</td></tr>
+        <tr><td>Cuerpo uniforme de 11-12 pt, sin niveles; solo «EDUTEKA», «Aprendizaje Visual» y «Fuente» en negrita</td><td>Falta jerarquía tipográfica: título, definición, lista y fuente pesan igual; el énfasis se reparte sin un criterio estable y la fuente, que es información secundaria, destaca más que el contenido.</td><td>Dos o tres niveles como máximo; cuerpo de 10-12 pt con interlineado 1,15-1,5; negrita solo para conceptos clave y cursiva para obras o extranjerismos; la fuente en cuerpo menor y sin negrita.</td></tr>
+        <tr><td>Líneas de unos 90-100 caracteres y texto casi tocando el borde del recuadro</td><td>Línea demasiado larga y márgenes interiores mínimos: el ojo pierde el retorno de línea y la mancha queda saturada.</td><td>Columna de 45-75 caracteres (o dos columnas), retícula de una o dos columnas, márgenes de 2-3 cm y más aire interno en el recuadro.</td></tr>
+        <tr><td>Mayúsculas en «Aprendizaje Visual», «Organizadores Gráficos», «Mapas conceptuales», «Diagramas Causa-Efecto» y «Líneas de tiempo»</td><td>Mayúsculas indebidas en nombres comunes: en español solo se escribe mayúscula al inicio de enunciado y en nombres propios.</td><td>«el aprendizaje visual», «organizadores gráficos», «mapas conceptuales», «diagramas causa-efecto» y «líneas de tiempo»; capitalizar solo el título y los nombres propios.</td></tr>
+        <tr><td>Subrayados azules en «trabajo» y «y»; marcas rojas del corrector en «estudios», «métodos», «deayudar», «trabajo», «y», «wikispaces»</td><td>Se imprimen restos de edición: enlaces y marcas del corrector ortográfico (que además está en otro idioma). El subrayado parece un hipervínculo, no se entiende en papel y no es un recurso de énfasis.</td><td>Fijar el idioma de revisión a español, corregir el texto, quitar los enlaces y comprobar antes de exportar; no subrayar para enfatizar (usar negrita o cursiva con criterio).</td></tr>
+        <tr><td>Captura de pantalla de 727 × 676 px (~108 ppp) insertada como imagen</td><td>El texto no es editable, no se puede buscar ni adaptar, no tiene alternativa textual y la resolución es insuficiente para imprenta (300 ppp); un lector de pantalla no puede leerlo.</td><td>Redactar en el editor y exportar a PDF con texto real. Si debe ser imagen, 300 ppp, texto alternativo y pie; revisar el texto antes de capturar.</td></tr>
+        <tr><td>Lista a)-d) muy espaciada, sin eje común con el párrafo; bloque «Fuente» aislado al pie derecho; sin folio ni pie visible</td><td>No hay retícula: los bloques no comparten margen, el espacio en blanco no guía la lectura y el material no se puede citar, ordenar ni actualizar.</td><td>Alinear todo a un eje izquierdo común, reducir el espacio entre ítems y agrupar la lista con su párrafo; pie con título breve, folio, fecha y versión, y ficha de atribuciones y de cambios.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h3 id="err-pi">3.3 · Elaboración del material respetando la normativa de propiedad intelectual</h3>
+  <p>El material se presenta como propio, pero reproduce un texto ajeno sin marcas de cita y con una atribución incompleta. El artículo 32 del TRLPI permite citar o ilustrar con fragmentos de obras ajenas en la enseñanza, con fines no comerciales e indicando autoría y fuente, siempre «en la medida justificada por el fin»; no ampara copiar un bloque entero ni hacerlo pasar por elaboración propia.</p>
+  <div class="tabla-wrap">
+    <table>
+      <thead><tr><th style="width:30%">Evidencia en el fragmento</th><th style="width:32%">Error detectado</th><th>Corrección propuesta</th></tr></thead>
+      <tbody>
+        <tr><td>«Según EDUTEKA: el Aprendizaje Visual se define como…» reproducido literalmente, sin comillas ni extensión delimitada</td><td>Apropiación de un texto ajeno presentado como propio. El límite de cita ampara fragmentos breves e imprescindibles, no la copia sin marcar del bloque completo.</td><td>Reescribir con palabras propias o citar entre comillas un fragmento breve, con autoría, título, fuente y finalidad educativa no comercial; indicar si hay adaptación.</td></tr>
+        <tr><td>«Fuente: wikispaces»</td><td>Atribución incompleta: faltan título, autoría, URL, fecha y licencia. No cumple la fórmula TASL (Título, Autoría, Fuente, Licencia y mención de cambios).</td><td>Aplicar TASL: «Título del artículo, de Autoría (año), disponible en URL, licencia CC BY…; consultado el dd/mm/aaaa. Adaptado: …».</td></tr>
+        <tr><td>No consta licencia</td><td>No se sabe si la licencia permite copiar, adaptar o publicar; «con fines educativos» no es una licencia ni equivale a dominio público.</td><td>Elegir fuentes con licencia clara (CC BY, CC BY-SA, dominio público o equivalente) o pedir autorización; guardar captura de la licencia y la fecha de consulta.</td></tr>
+        <tr><td>«Según EDUTEKA» frente a «Fuente: wikispaces»</td><td>Se atribuye a un portal y a una wiki sin autoría: riesgo de vulnerar el derecho moral de paternidad (art. 14 TRLPI) y falta de trazabilidad para corregir o citar.</td><td>Identificar autoría y obra original; no confundir el portal con el autor ni usar un wiki como fuente de autoría.</td></tr>
+        <tr><td>«Fuente: wikispaces»</td><td>Wikispaces cerró en 2018: la plataforma no es estable ni verificable y el enlace del material queda muerto.</td><td>No citar wikis extinguidas; usar la fuente original o un archivo verificable con URL y fecha de consulta; si no existe, no usar el texto.</td></tr>
+        <tr><td>No hay ficha de licencias ni indicación de modificaciones (ni de imágenes o iconos)</td><td>Falta el registro de atribuciones del material; si se recorta, adapta o combina una obra, debe indicarse.</td><td>Ficha de atribuciones al final (autoría, título, URL, licencia, cambios y fecha) y licencia del material propio si se decide publicar (por ejemplo, CC BY-SA 4.0).</td></tr>
+        <tr><td>Texto copiado sin adaptar al grupo ni al objetivo</td><td>La reproducción literal no aporta elaboración propia y no se ajusta al nivel, la duración de la sesión ni el grupo destinatario.</td><td>Redactar una definición propia a partir de dos o tres fuentes, con vocabulario adecuado y referencia; usar el texto ajeno como apoyo, no como sustituto.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout warn">
+    <p><strong>Regla práctica para Ana:</strong> antes de pegar un párrafo, parafrasearlo; si hay que conservarlo literal, ponerlo entre comillas, reducir su extensión y añadir la cita con TASL. Si no se puede identificar autoría y licencia, no se publica: se busca otra fuente. Las ideas y los datos se citan; las palabras de otro, también.</p>
+  </div>
+  <h3 id="err-orto">3.4 · Realización de correcciones ortográficas</h3>
+  <p>Aquí se reúnen los errores de ortografía, de espaciado y de estilo, además de los restos de edición que delatan que no hubo una revisión final.</p>
+  <div class="tabla-wrap">
+    <table>
+      <thead><tr><th style="width:30%">Evidencia en el fragmento</th><th style="width:32%">Error detectado</th><th>Corrección propuesta</th></tr></thead>
+      <tbody>
+        <tr><td>«9Según EDUTEKA»</td><td>Sobra el «9» pegado a «Según» (resto de llamada, de nota o errata) y no hay espacio entre ambos.</td><td>«Según EDUTEKA…», sin el 9; si era una llamada a nota, sustituirla por la cita completa; si era un ordinal o un residuo de copia, eliminarlo.</td></tr>
+        <tr><td>«deayudar»</td><td>Unión de dos palabras: falta el espacio entre la preposición y el verbo.</td><td>«de ayudar».</td></tr>
+        <tr><td>«más efectiva mente»</td><td>Separación indebida de un adverbio en -mente: no existe la forma «efectiva mente».</td><td>«más efectivamente» (o «de manera más efectiva»).</td></tr>
+        <tr><td>«el Aprendizaje Visual», «Organizadores Gráficos», «Mapas conceptuales», «Diagramas Causa-Efecto», «Líneas de tiempo»</td><td>Mayúsculas indebidas en nombres comunes: en español solo se escribe mayúscula al inicio de enunciado y en nombres propios.</td><td>«el aprendizaje visual», «organizadores gráficos», «mapas conceptuales», «diagramas causa-efecto» y «líneas de tiempo».</td></tr>
+        <tr><td>«EDUTEKA»</td><td>Grafía de marca: la forma recomendada es «Eduteka»; además es un portal, no el autor del texto que se cita.</td><td>«Eduteka» (inicial mayúscula y resto en minúscula) y citar el artículo con su autoría.</td></tr>
+        <tr><td>«Fuente: wikispaces»</td><td>Nombre propio sin mayúscula inicial: la plataforma se llamaba «Wikispaces»; el corrector lo marca en rojo.</td><td>«Fuente: Wikispaces» (y, mejor aún, sustituirla por la fuente original bien citada).</td></tr>
+        <tr><td>«con bases científicas», «estudios de investigaciones», «Las ideas básicas… ideas principales», «en el aprendizaje para favorecer el aprendizaje»</td><td>Falta de corrección de estilo: «con bases científicas» debe ser «con base científica»; redundancias («estudios de investigaciones», «ideas… ideas»); repetición de «aprendizaje».</td><td>«Diversos estudios e investigaciones con base científica…»; «Las conclusiones de esos estudios son…»; «…que favorecen el aprendizaje del alumnado».</td></tr>
+        <tr><td>«método de enseñanza/aprendizaje», «Diagramas Causa-Efecto»</td><td>Ortotipografía: la barra y el guion se usan sin criterio en un texto formal; «Causa-Efecto» con mayúsculas es incorrecto.</td><td>«método de enseñanza-aprendizaje» (o «de enseñanza y aprendizaje»); «diagrama causa-efecto» en minúscula.</td></tr>
+        <tr><td>Subrayados y marcas en palabras correctas («estudios», «métodos», «trabajo», «y»)</td><td>El corrector ortográfico está configurado en otro idioma y quedan enlaces y marcas activos; además no sustituye a la revisión humana: no detectó «efectiva mente».</td><td>Configurar el idioma de revisión en español (España), pasar el corrector, leer en voz alta y revisar de nuevo tras los cambios; no imprimir capturas con marcas.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout ok">
+    <p><strong>Lo que sí está bien:</strong> no se detectan faltas de tilde en las palabras visibles y la puntuación básica es correcta. El problema no es de acentuación, sino de espaciado, mayúsculas, restos de edición y falta de revisión final. Aun así, al reescribir conviene comprobar las tildes diacríticas que aparezcan en la nueva redacción.</p>
+  </div>
+
+
+
+
+</section>
+
+<section class="card" id="correccion">
+  <h2><span class="num">4</span> Versión corregida y lista de comprobación</h2>
+  <p>Aplicando lo anterior, esta es una propuesta de página corregida. Respeta la idea original de Ana, pero cambia el contenido, la atribución y la maqueta. No inventa fuentes: donde falta una referencia verificable, lo indica para que se complete o se retire la afirmación.</p>
+  <div class="corregido">
+    <p class="ficha">MF1443_3 · UD 2 · Organizadores gráficos y aprendizaje visual · Aj Fonts · v1.0 · 15/12/2026</p>
+    <h4>Organizadores gráficos y aprendizaje visual</h4>
+    <p>Los organizadores gráficos son representaciones visuales que ordenan la información y muestran las relaciones entre ideas y conceptos. Se usan para mostrar en el aula y cumplen cinco funciones: mostrar, ordenar, señalar, provocar y fijar.</p>
+    <p>Diversos estudios con base científica (identificados en la bibliografía) señalan cuatro beneficios principales en el alumnado:</p>
+    <ul>
+      <li>Mejora del vocabulario.</li>
+      <li>Mejora de la comprensión del texto.</li>
+      <li>Mejora del pensamiento crítico.</li>
+      <li>Mejora de la resolución de problemas.</li>
+    </ul>
+    <p><strong>Aprendizaje visual y organizadores gráficos.</strong> El aprendizaje visual es un enfoque que se apoya en representaciones visuales; los organizadores gráficos son esas representaciones: esquemas que ordenan información y muestran relaciones. Permiten detectar ideas erróneas y visualizar patrones e interrelaciones, factores necesarios para comprender e interiorizar los conceptos. Son ejemplos: mapas conceptuales, diagramas causa-efecto y líneas de tiempo.</p>
+    <p class="cita"><strong>Fuente (modelo TASL, a completar antes de publicar):</strong> Título del artículo · Autoría · Eduteka · URL exacta del artículo · licencia que indique la fuente · consultado el 15/12/2026. Texto adaptado: se ha parafraseado y ajustado al grupo. No se usa Wikispaces: la plataforma cerró en 2018 y no permite verificar la fuente.</p>
+  </div>
+  <div class="callout warn">
+    <p><strong>Qué falta para que la versión sea publicable:</strong> (1) sustituir «diversos estudios» por la referencia real de la fuente consultada (autoría, año, título, DOI o URL) y comprobar que respalda los cuatro beneficios; (2) completar la URL y la licencia del artículo; (3) si no se puede verificar, eliminar la afirmación sobre «numerosos estudios» y dejar solo lo que la fuente seleccionada sostenga; (4) confirmar que no queda ninguna marca de corrector, enlace ni subrayado. Lo que no se pueda verificar, se retira.</p>
+  </div>
+  <h3>Lista de comprobación para cualquier material</h3>
+  <ul class="checklist">
+    <li>¿Tiene título descriptivo, autoría, fecha, versión y módulo?</li>
+    <li>¿Cada afirmación relevante se apoya en una fuente completa y verificable?</li>
+    <li>¿Las fuentes son fiables, actuales, adecuadas al grupo y con licencia clara?</li>
+    <li>¿El texto ajeno está parafraseado o citado entre comillas, con TASL y mención de cambios?</li>
+    <li>¿Hay una idea por párrafo, líneas de 45-75 caracteres e interlineado de 1,15-1,5?</li>
+    <li>¿La alineación es a la izquierda, la lista comparte eje y los márgenes interiores son suficientes?</li>
+    <li>¿Hay dos o tres niveles tipográficos, con negrita y cursiva usadas con un criterio estable?</li>
+    <li>¿El corrector está en español y no quedan marcas, enlaces ni subrayados antes de exportar?</li>
+    <li>¿El texto es real (no una captura), con alternativa textual y resolución de 300 ppp si hay imágenes?</li>
+    <li>¿Se ha comprobado la visibilidad desde la última fila y existe un plan B?</li>
+  </ul>
+  <p class="small">Las tablas de la sección 3 se han ordenado según los cuatro criterios de evaluación de la actividad: fuentes y recursos (3.1), diseño del guion gráfico (3.2), propiedad intelectual (3.3) y corrección ortográfica (3.4). Cada error se acompaña de su corrección para que Ana pueda aplicar la revisión sin volver a interpretar el diagnóstico.</p>
+</section>
+
+</main>
+</div>
+
+<footer class="pie">
+  <p><strong>Fuentes de contraste:</strong> <a href="../teoria_MF1443_3_UD1.html">Teoría de la UD 1 del MF1443_3</a> y <a href="../teoria_MF1443_3_UD2.html">Teoría de la UD 2 del MF1443_3</a> (material de estudio del curso); Real Decreto Legislativo 1/1996 (TRLPI, arts. 14 y 32); Ley 31/1995 de Prevención de Riesgos Laborales; WCAG 2.2 (W3C); RD 1697/2011, anexo IV (MF1443_3), modificado por RD 625/2013.</p>
+  <p>Elaboración propia · Aj Fonts · CEFI Formación · 15/12/2026.</p>
+</footer>
+
+</body>
+</html>

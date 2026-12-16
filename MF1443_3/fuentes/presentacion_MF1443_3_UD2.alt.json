@@ -1,0 +1,190 @@
+{
+ "slides": [
+  {
+   "name": "Portada",
+   "shapes": {
+    "fondo": "",
+    "r2": "",
+    "r3": "",
+    "r4": ""
+   }
+  },
+  {
+   "name": "Objetivos",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "banda-idea": ""
+   }
+  },
+  {
+   "name": "Concepto",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "funciones-c0-0": "",
+    "funciones-c0-1": "",
+    "funciones-c1-0": "",
+    "funciones-c1-1": "",
+    "funciones-c2-0": "",
+    "funciones-c2-1": "",
+    "funciones-c3-0": "",
+    "funciones-c3-1": "",
+    "funciones-c4-0": "",
+    "funciones-c4-1": "",
+    "funciones-c5-0": "",
+    "funciones-c5-1": ""
+   }
+  },
+  {
+   "name": "Tipos 1",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "banda-regla": ""
+   }
+  },
+  {
+   "name": "Tipos 2",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": "",
+    "r18": ""
+   }
+  },
+  {
+   "name": "Ubicacion",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r8": "",
+    "r11": "",
+    "r14": "",
+    "distancias-c0-0": "",
+    "distancias-c0-1": "",
+    "distancias-c0-2": "",
+    "distancias-c1-0": "",
+    "distancias-c1-1": "",
+    "distancias-c1-2": "",
+    "distancias-c2-0": "",
+    "distancias-c2-1": "",
+    "distancias-c2-2": "",
+    "distancias-c3-0": "",
+    "distancias-c3-1": "",
+    "distancias-c3-2": "",
+    "banda-luz": ""
+   }
+  },
+  {
+   "name": "Uso",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "banda-reglas": ""
+   }
+  },
+  {
+   "name": "Errores",
+   "shapes": {
+    "barra-lateral": "",
+    "errores-c0-0": "",
+    "errores-c0-1": "",
+    "errores-c0-2": "",
+    "errores-c1-0": "",
+    "errores-c1-1": "",
+    "errores-c1-2": "",
+    "errores-c2-0": "",
+    "errores-c2-1": "",
+    "errores-c2-2": "",
+    "errores-c3-0": "",
+    "errores-c3-1": "",
+    "errores-c3-2": "",
+    "errores-c4-0": "",
+    "errores-c4-1": "",
+    "errores-c4-2": "",
+    "errores-c5-0": "",
+    "errores-c5-1": "",
+    "errores-c5-2": "",
+    "errores-c6-0": "",
+    "errores-c6-1": "",
+    "errores-c6-2": "",
+    "errores-c7-0": "",
+    "errores-c7-1": "",
+    "errores-c7-2": "",
+    "banda-prueba": ""
+   }
+  },
+  {
+   "name": "Guion",
+   "shapes": {
+    "barra-lateral": "",
+    "guion-c0-0": "",
+    "guion-c0-1": "",
+    "guion-c0-2": "",
+    "guion-c0-3": "",
+    "guion-c0-4": "",
+    "guion-c1-0": "",
+    "guion-c1-1": "",
+    "guion-c1-2": "",
+    "guion-c1-3": "",
+    "guion-c1-4": "",
+    "guion-c2-0": "",
+    "guion-c2-1": "",
+    "guion-c2-2": "",
+    "guion-c2-3": "",
+    "guion-c2-4": "",
+    "guion-c3-0": "",
+    "guion-c3-1": "",
+    "guion-c3-2": "",
+    "guion-c3-3": "",
+    "guion-c3-4": "",
+    "guion-c4-0": "",
+    "guion-c4-1": "",
+    "guion-c4-2": "",
+    "guion-c4-3": "",
+    "guion-c4-4": "",
+    "guion-c5-0": "",
+    "guion-c5-1": "",
+    "guion-c5-2": "",
+    "guion-c5-3": "",
+    "guion-c5-4": "",
+    "banda-oro": ""
+   }
+  },
+  {
+   "name": "Cierre",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "banda-siguiente": ""
+   }
+  }
+ ]
+}
