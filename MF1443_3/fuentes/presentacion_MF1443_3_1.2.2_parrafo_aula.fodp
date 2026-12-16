@@ -1,0 +1,1273 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<office:document xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0" xmlns:presentation="urn:oasis:names:tc:opendocument:xmlns:presentation:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:meta="urn:oasis:names:tc:opendocument:xmlns:meta:1.0" office:version="1.2" office:mimetype="application/vnd.oasis.opendocument.presentation">
+  <office:meta>
+    <dc:title>El párrafo · deck de proyección · MF1443_3 · 1.2.2</dc:title>
+    <dc:creator>Aj Fonts · CEFI Formación (Almonte)</dc:creator>
+    <meta:initial-creator>Aj Fonts · CEFI Formación (Almonte)</meta:initial-creator>
+    <dc:subject>SSCE0110 · MF1443_3 · Unidad 1 · epígrafe 1.2.2 · proyección en aula</dc:subject>
+    <dc:description>Trece láminas para proyectar en clase: párrafo, propiedades, anatomía, doce tipos por intención, longitud y oraciones, alineación, sangrado, líneas y formas. Cuerpo de 24–28 pt; el material de lectura está en el deck de estudio de 23 láminas.</dc:description>
+    <meta:keyword>SSCE0110, MF1443_3, 1.2.2, párrafo, aula, proyección, tipología, sangría</meta:keyword>
+  </office:meta>
+  <office:font-face-decls>
+    <style:font-face style:name="Liberation Sans" svg:font-family="'Liberation Sans'" style:font-family-generic="swiss" style:font-pitch="variable"/>
+  </office:font-face-decls>
+  <office:styles>
+    <style:style style:name="frTop" style:family="graphic">
+      <style:graphic-properties draw:fill="none" draw:stroke="none" draw:textarea-vertical-align="top"/>
+    </style:style>
+    <style:style style:name="frMid" style:family="graphic">
+      <style:graphic-properties draw:fill="none" draw:stroke="none" draw:textarea-vertical-align="middle"/>
+    </style:style>
+    <style:style style:name="frBot" style:family="graphic">
+      <style:graphic-properties draw:fill="none" draw:stroke="none" draw:textarea-vertical-align="bottom"/>
+    </style:style>
+    <style:style style:name="Accent" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#3B34C7" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="Accent2" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#00958C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="Dark" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#16152B" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="Paper" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FBFAFF" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="CardBg" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#F6F5FB" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CardW" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FFFFFF" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CellBgW" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FFFFFF" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CellBgAlt" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#F6F5FB" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CellBgHead" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#16152B" draw:stroke="solid" draw:stroke-color="#16152B" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="PillIndigo" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#3B34C7" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="PillTeal" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#00958C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="PillMagenta" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#D6218C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="PillAmber" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#F2A20C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+  </office:styles>
+  <office:automatic-styles>
+    <style:page-layout style:name="pm1">
+      <style:page-layout-properties fo:page-width="33.867cm" fo:page-height="19.05cm" style:print-orientation="landscape" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:margin-left="0cm" fo:margin-right="0cm"/>
+      <style:drawing-page-properties draw:fill="solid" draw:fill-color="#FFFFFF"/>
+    </style:page-layout>
+    <text:list-style style:name="LB">
+      <text:list-level-style-bullet text:level="1" text:bullet-char="•">
+        <style:list-level-properties text:space-before="0.55cm" text:min-label-width="0.5cm" fo:text-align="left"/>
+        <style:text-properties fo:font-size="24pt" fo:color="#3B34C7"/>
+      </text:list-level-style-bullet>
+      <text:list-level-style-bullet text:level="2" text:bullet-char="–">
+        <style:list-level-properties text:space-before="1.1cm" text:min-label-width="0.5cm" fo:text-align="left"/>
+        <style:text-properties fo:font-size="22pt" fo:color="#3B34C7"/>
+      </text:list-level-style-bullet>
+    </text:list-style>
+    <style:style style:name="Kicker" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.2cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="18pt" fo:color="#00958C" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Title" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="100%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="36pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="TitleBig" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.2cm" fo:line-height="100%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="60pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Subtitle" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="SubLight" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="26pt" fo:color="#C9C7DE" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Body" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.16cm" fo:line-height="118%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="26pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BodyS" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.14cm" fo:line-height="118%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Small" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="115%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="22pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Footer" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="12pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardTitle" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.06cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="28pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardBody" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="115%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardNote" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.05cm" fo:line-height="112%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="20pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BigNum" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="48pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BigNumS" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="40pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellBig" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="110%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellText" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="110%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellTextB" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="110%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellSm" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="108%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="22pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellHeadText" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="22pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="PillText" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="18pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="AccentSpan" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="TealSpan" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#00958C" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="WhiteSpan" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BigWhite" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="60pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+  </office:automatic-styles>
+  <office:master-styles>
+    <style:master-page style:name="Default" style:page-layout-name="pm1"/>
+  </office:master-styles>
+  <office:body>
+    <office:presentation>
+      <draw:page draw:name="Portada" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Dark" draw:name="fondo" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="Accent" draw:name="r2" svg:x="0cm" svg:y="0cm" svg:width="0.55cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="Accent2" draw:name="r3" svg:x="0.55cm" svg:y="0cm" svg:width="0.18cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r4" svg:x="23.4cm" svg:y="1.7cm" svg:width="8.6cm" svg:height="1.35cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t5" svg:x="23.95cm" svg:y="1.98cm" svg:width="7.6cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="PillText">13 LÁMINAS · 1.2.2</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t6" svg:x="2.3cm" svg:y="3.2cm" svg:width="22.0cm" svg:height="1.1cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">MF1443_3 · UNIDAD 1 · EPÍGRAFE 1.2.2</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.3cm" svg:y="3.95cm" svg:width="28.6cm" svg:height="3.6cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleBig">El párrafo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.3cm" svg:y="7.6cm" svg:width="27.4cm" svg:height="2.4cm">
+          <draw:text-box>
+            <text:p text:style-name="SubLight">Tipología, estructura y composición</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.3cm" svg:y="10.6cm" svg:width="27.0cm" svg:height="1.3cm">
+          <draw:text-box>
+            <text:p text:style-name="SubLight">Diseño y elaboración de material didáctico impreso</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t10" svg:x="2.3cm" svg:y="16.1cm" svg:width="28.0cm" svg:height="1.1cm">
+          <draw:text-box>
+            <text:p text:style-name="Small">SSCE0110 · Aj Fonts · CEFI Formación (Almonte)</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: esta sesión desarrolla el epígrafe 1.2.2 completo en trece láminas.</text:p>
+              <text:p text:style-name="Body">No es una lista de nombres: es aprender a decidir cómo se compone un párrafo y a justificarlo por quien lee.</text:p>
+              <text:p text:style-name="Body">El detalle y el test de diez preguntas están en el deck de estudio, que se comparte como material.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Definicion" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.2cm" svg:width="29.0cm" svg:height="1.2cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">BLOQUE 1 · DEFINICIÓN</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.05cm" svg:width="30.0cm" svg:height="3.5cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Un párrafo es una idea</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="5.65cm" svg:width="29.4cm" svg:height="1.3cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Lo delimita el punto y aparte; lo define la unidad de sentido.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r5" svg:x="2.0cm" svg:y="7.0cm" svg:width="9.6cm" svg:height="4.926333333333333cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r6" svg:x="2.0cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="4.926333333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.45cm" svg:y="7.24cm" svg:width="8.7cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Lo delimita</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.45cm" svg:y="8.625333333333334cm" svg:width="8.65cm" svg:height="3.1409999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">El punto y aparte.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r9" svg:x="12.1cm" svg:y="7.0cm" svg:width="9.6cm" svg:height="4.926333333333333cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r10" svg:x="12.1cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="4.926333333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="12.549999999999999cm" svg:y="7.24cm" svg:width="8.7cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Lo define</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="12.549999999999999cm" svg:y="8.625333333333334cm" svg:width="8.65cm" svg:height="3.1409999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Una sola idea. Si dentro caben dos, hay dos párrafos.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r13" svg:x="22.2cm" svg:y="7.0cm" svg:width="9.6cm" svg:height="4.926333333333333cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r14" svg:x="22.2cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="4.926333333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t15" svg:x="22.65cm" svg:y="7.24cm" svg:width="8.7cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Se compone</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="22.65cm" svg:y="8.625333333333334cm" svg:width="8.65cm" svg:height="3.1409999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Alineación, sangría, longitud e interlineado.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r17" svg:x="2.0cm" svg:y="12.426333333333332cm" svg:width="29.8cm" svg:height="2.638133333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t18" svg:x="2.45cm" svg:y="12.666333333333332cm" svg:width="28.900000000000002cm" svg:height="2.2781333333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyS">Cuatro a seis líneas y 60–80 palabras es la referencia. <text:span text:style-name="AccentSpan">Doce líneas es un párrafo que aún no se ha dividido.</text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · El párrafo · aula</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">2</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: la definición no menciona líneas. Pide que alguien lea un párrafo del manual y lo resuma en cinco palabras: si necesita dos frases, había dos párrafos.</text:p>
+              <text:p text:style-name="Body">La tarjeta de la derecha sirve para enlazar con la parte de diseño: el párrafo también es una pieza que se compone.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Propiedades" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.2cm" svg:width="29.0cm" svg:height="1.2cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">BLOQUE 1 · PROPIEDADES</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.05cm" svg:width="30.0cm" svg:height="3.5cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Cinco propiedades</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="5.65cm" svg:width="29.4cm" svg:height="1.3cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Si falla una, el párrafo se lee pero no se entiende.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="propiedades-c0-0" svg:x="2.0cm" svg:y="7.0cm" svg:width="8.6cm" svg:height="1.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="propiedades-t0-0" svg:x="2.16cm" svg:y="7.13cm" svg:width="8.28cm" svg:height="1.1cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Propiedad</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="propiedades-c0-1" svg:x="10.6cm" svg:y="7.0cm" svg:width="21.2cm" svg:height="1.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="propiedades-t0-1" svg:x="10.76cm" svg:y="7.13cm" svg:width="20.88cm" svg:height="1.1cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadText">Qué exige</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="propiedades-c1-0" svg:x="2.0cm" svg:y="8.3cm" svg:width="8.6cm" svg:height="1.72cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="propiedades-t1-0" svg:x="2.16cm" svg:y="8.430000000000001cm" svg:width="8.28cm" svg:height="1.52cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Unidad</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="propiedades-c1-1" svg:x="10.6cm" svg:y="8.3cm" svg:width="21.2cm" svg:height="1.72cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="propiedades-t1-1" svg:x="10.76cm" svg:y="8.430000000000001cm" svg:width="20.88cm" svg:height="1.52cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Una idea principal; el resto la explica o la cierra.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="propiedades-c2-0" svg:x="2.0cm" svg:y="10.020000000000001cm" svg:width="8.6cm" svg:height="1.72cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="propiedades-t2-0" svg:x="2.16cm" svg:y="10.150000000000002cm" svg:width="8.28cm" svg:height="1.52cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Coherencia</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="propiedades-c2-1" svg:x="10.6cm" svg:y="10.020000000000001cm" svg:width="21.2cm" svg:height="1.72cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="propiedades-t2-1" svg:x="10.76cm" svg:y="10.150000000000002cm" svg:width="20.88cm" svg:height="1.52cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Orden lógico y sin contradicciones.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="propiedades-c3-0" svg:x="2.0cm" svg:y="11.740000000000002cm" svg:width="8.6cm" svg:height="1.72cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="propiedades-t3-0" svg:x="2.16cm" svg:y="11.870000000000003cm" svg:width="8.28cm" svg:height="1.52cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Cohesión</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="propiedades-c3-1" svg:x="10.6cm" svg:y="11.740000000000002cm" svg:width="21.2cm" svg:height="1.72cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="propiedades-t3-1" svg:x="10.76cm" svg:y="11.870000000000003cm" svg:width="20.88cm" svg:height="1.52cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Conectores y pronombres que cosen las frases.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="propiedades-c4-0" svg:x="2.0cm" svg:y="13.460000000000003cm" svg:width="8.6cm" svg:height="1.72cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="propiedades-t4-0" svg:x="2.16cm" svg:y="13.590000000000003cm" svg:width="8.28cm" svg:height="1.52cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Progresión</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="propiedades-c4-1" svg:x="10.6cm" svg:y="13.460000000000003cm" svg:width="21.2cm" svg:height="1.72cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="propiedades-t4-1" svg:x="10.76cm" svg:y="13.590000000000003cm" svg:width="20.88cm" svg:height="1.52cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Cada oración añade información nueva.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="propiedades-c5-0" svg:x="2.0cm" svg:y="15.180000000000003cm" svg:width="8.6cm" svg:height="1.72cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="propiedades-t5-0" svg:x="2.16cm" svg:y="15.310000000000004cm" svg:width="8.28cm" svg:height="1.52cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Adecuación</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="propiedades-c5-1" svg:x="10.6cm" svg:y="15.180000000000003cm" svg:width="21.2cm" svg:height="1.72cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="propiedades-t5-1" svg:x="10.76cm" svg:y="15.310000000000004cm" svg:width="20.88cm" svg:height="1.52cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">Registro y nivel técnico ajustados al lector.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · El párrafo · aula</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">3</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: recorre la tabla en veinte segundos y detente en la cohesión, que es la que más se olvida.</text:p>
+              <text:p text:style-name="Body">Pon un ejemplo de cohesión rota: dos frases correctas que no se cosen y obligan a releer.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Anatomia" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.2cm" svg:width="29.0cm" svg:height="1.2cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">BLOQUE 1 · ANATOMÍA</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.05cm" svg:width="30.0cm" svg:height="3.5cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Tres piezas dentro del párrafo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="5.65cm" svg:width="29.4cm" svg:height="1.3cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Frase temática, desarrollo y cierre: en ese orden.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r5" svg:x="2.0cm" svg:y="7.0cm" svg:width="9.6cm" svg:height="5.8999999999999995cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r6" svg:x="2.0cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="5.8999999999999995cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.45cm" svg:y="7.24cm" svg:width="8.7cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Abre</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.45cm" svg:y="8.625333333333334cm" svg:width="8.65cm" svg:height="4.114666666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Frase temática: anuncia la idea. En un manual, va al principio.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r9" svg:x="12.1cm" svg:y="7.0cm" svg:width="9.6cm" svg:height="5.8999999999999995cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r10" svg:x="12.1cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="5.8999999999999995cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="12.549999999999999cm" svg:y="7.24cm" svg:width="8.7cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Explica</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="12.549999999999999cm" svg:y="8.625333333333334cm" svg:width="8.65cm" svg:height="4.114666666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Desarrollo: ejemplifica, cuantifica, compara o justifica.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r13" svg:x="22.2cm" svg:y="7.0cm" svg:width="9.6cm" svg:height="5.8999999999999995cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r14" svg:x="22.2cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="5.8999999999999995cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t15" svg:x="22.65cm" svg:y="7.24cm" svg:width="8.7cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Remata</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="22.65cm" svg:y="8.625333333333334cm" svg:width="8.65cm" svg:height="4.114666666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Cierre: sintetiza o deja una tarea al lector.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r17" svg:x="2.0cm" svg:y="13.399999999999999cm" svg:width="29.8cm" svg:height="2.638133333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t18" svg:x="2.45cm" svg:y="13.639999999999999cm" svg:width="28.900000000000002cm" svg:height="2.2781333333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyS">Si quien lee abandona a mitad, se queda con la idea anunciada: <text:span text:style-name="AccentSpan">por eso la idea va primero.</text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · El párrafo · aula</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">4</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: lee un párrafo del manual señalando las tres piezas: frase temática, dos frases de desarrollo con dato y cierre con consecuencia.</text:p>
+              <text:p text:style-name="Body">Ese mismo esquema sirve para cualquier epígrafe del módulo.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="DoceTipos" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.2cm" svg:width="29.0cm" svg:height="1.2cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">BLOQUE 2 · TIPOLOGÍA</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.05cm" svg:width="30.0cm" svg:height="3.5cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Doce tipos de párrafo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="5.65cm" svg:width="29.4cm" svg:height="1.3cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">La pregunta no es cómo es, sino qué pretende el autor con él.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="tipos-c0-0" svg:x="2.0cm" svg:y="7.0cm" svg:width="7.45cm" svg:height="2.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tipos-t0-0" svg:x="2.16cm" svg:y="7.13cm" svg:width="7.13cm" svg:height="2.0999999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Expositivo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="tipos-c0-1" svg:x="9.45cm" svg:y="7.0cm" svg:width="7.45cm" svg:height="2.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tipos-t0-1" svg:x="9.61cm" svg:y="7.13cm" svg:width="7.13cm" svg:height="2.0999999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Explicativo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="tipos-c0-2" svg:x="16.9cm" svg:y="7.0cm" svg:width="7.45cm" svg:height="2.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tipos-t0-2" svg:x="17.06cm" svg:y="7.13cm" svg:width="7.13cm" svg:height="2.0999999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Descriptivo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="tipos-c0-3" svg:x="24.349999999999998cm" svg:y="7.0cm" svg:width="7.45cm" svg:height="2.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tipos-t0-3" svg:x="24.509999999999998cm" svg:y="7.13cm" svg:width="7.13cm" svg:height="2.0999999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Narrativo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="tipos-c1-0" svg:x="2.0cm" svg:y="9.3cm" svg:width="7.45cm" svg:height="2.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tipos-t1-0" svg:x="2.16cm" svg:y="9.430000000000001cm" svg:width="7.13cm" svg:height="2.0999999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Comparativo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="tipos-c1-1" svg:x="9.45cm" svg:y="9.3cm" svg:width="7.45cm" svg:height="2.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tipos-t1-1" svg:x="9.61cm" svg:y="9.430000000000001cm" svg:width="7.13cm" svg:height="2.0999999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Causa-efecto</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="tipos-c1-2" svg:x="16.9cm" svg:y="9.3cm" svg:width="7.45cm" svg:height="2.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tipos-t1-2" svg:x="17.06cm" svg:y="9.430000000000001cm" svg:width="7.13cm" svg:height="2.0999999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Cronológico</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="tipos-c1-3" svg:x="24.349999999999998cm" svg:y="9.3cm" svg:width="7.45cm" svg:height="2.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tipos-t1-3" svg:x="24.509999999999998cm" svg:y="9.430000000000001cm" svg:width="7.13cm" svg:height="2.0999999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Argumentativo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="tipos-c2-0" svg:x="2.0cm" svg:y="11.600000000000001cm" svg:width="7.45cm" svg:height="2.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tipos-t2-0" svg:x="2.16cm" svg:y="11.730000000000002cm" svg:width="7.13cm" svg:height="2.0999999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Deductivo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="tipos-c2-1" svg:x="9.45cm" svg:y="11.600000000000001cm" svg:width="7.45cm" svg:height="2.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tipos-t2-1" svg:x="9.61cm" svg:y="11.730000000000002cm" svg:width="7.13cm" svg:height="2.0999999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Inductivo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="tipos-c2-2" svg:x="16.9cm" svg:y="11.600000000000001cm" svg:width="7.45cm" svg:height="2.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tipos-t2-2" svg:x="17.06cm" svg:y="11.730000000000002cm" svg:width="7.13cm" svg:height="2.0999999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">De conclusión</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="tipos-c2-3" svg:x="24.349999999999998cm" svg:y="11.600000000000001cm" svg:width="7.45cm" svg:height="2.3cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="tipos-t2-3" svg:x="24.509999999999998cm" svg:y="11.730000000000002cm" svg:width="7.13cm" svg:height="2.0999999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">De cierre</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r29" svg:x="2.0cm" svg:y="14.400000000000002cm" svg:width="29.8cm" svg:height="2.638133333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t30" svg:x="2.45cm" svg:y="14.640000000000002cm" svg:width="28.900000000000002cm" svg:height="2.2781333333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyS">Se mezclan tres criterios: qué relación predomina, cómo se razona y en qué lugar del texto está.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · El párrafo · aula</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">5</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: no leas las doce casillas en voz alta: agrupa. Cuatro presentan, cuatro hacen comprender, tres razonan y dos cierran.</text:p>
+              <text:p text:style-name="Body">Avisa de la trampa: la lista mezcla criterios y lo que se evalúa es la señal lingüística dominante.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Grupos" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.2cm" svg:width="29.0cm" svg:height="1.2cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">BLOQUE 2 · EN GRUPOS</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.05cm" svg:width="30.0cm" svg:height="3.5cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Cuatro familias</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="5.65cm" svg:width="29.4cm" svg:height="1.3cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Presentan, hacen comprender, razonan y cierran.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r5" svg:x="2.0cm" svg:y="7.0cm" svg:width="14.3cm" svg:height="3.9526666666666666cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r6" svg:x="2.0cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="3.9526666666666666cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.45cm" svg:y="7.24cm" svg:width="13.4cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Presentan</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.45cm" svg:y="8.625333333333334cm" svg:width="13.350000000000001cm" svg:height="2.167333333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Expositivo · descriptivo · narrativo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r9" svg:x="17.5cm" svg:y="7.0cm" svg:width="14.3cm" svg:height="3.9526666666666666cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r10" svg:x="17.5cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="3.9526666666666666cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="17.95cm" svg:y="7.24cm" svg:width="13.4cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Hacen comprender</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="17.95cm" svg:y="8.625333333333334cm" svg:width="13.350000000000001cm" svg:height="2.167333333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Explicativo · comparativo · causa-efecto · cronológico</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r13" svg:x="2.0cm" svg:y="11.452666666666666cm" svg:width="14.3cm" svg:height="3.9526666666666666cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r14" svg:x="2.0cm" svg:y="11.452666666666666cm" svg:width="0.14cm" svg:height="3.9526666666666666cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t15" svg:x="2.45cm" svg:y="11.692666666666666cm" svg:width="13.4cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Razonan</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="2.45cm" svg:y="13.078cm" svg:width="13.350000000000001cm" svg:height="2.167333333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Argumentativo · deductivo · inductivo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r17" svg:x="17.5cm" svg:y="11.452666666666666cm" svg:width="14.3cm" svg:height="3.9526666666666666cm"/>
+        <draw:rect draw:style-name="PillAmber" draw:name="r18" svg:x="17.5cm" svg:y="11.452666666666666cm" svg:width="0.14cm" svg:height="3.9526666666666666cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t19" svg:x="17.95cm" svg:y="11.692666666666666cm" svg:width="13.4cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Cierran</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t20" svg:x="17.95cm" svg:y="13.078cm" svg:width="13.350000000000001cm" svg:height="2.167333333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">De conclusión · de cierre</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · El párrafo · aula</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">6</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: esta lámina es el mapa del bloque 2; úsala como repaso antes del test.</text:p>
+              <text:p text:style-name="Body">Pregunta al grupo en qué familia pondrían un párrafo que empieza por «en resumen»: es de cierre, y muchas veces se contesta cronológico.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Longitud" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.2cm" svg:width="29.0cm" svg:height="1.2cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">BLOQUE 3 · LONGITUD</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.05cm" svg:width="30.0cm" svg:height="3.5cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Corto, medio y largo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="5.65cm" svg:width="29.4cm" svg:height="1.3cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">La extensión se elige por el lector y el soporte.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r5" svg:x="2.0cm" svg:y="7.0cm" svg:width="9.6cm" svg:height="4.926333333333333cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r6" svg:x="2.0cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="4.926333333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.45cm" svg:y="7.24cm" svg:width="8.7cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Corto</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.45cm" svg:y="8.625333333333334cm" svg:width="8.65cm" svg:height="3.1409999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">1–3 líneas · hasta 35 palabras. Transiciones y pies.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r9" svg:x="12.1cm" svg:y="7.0cm" svg:width="9.6cm" svg:height="4.926333333333333cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r10" svg:x="12.1cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="4.926333333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="12.549999999999999cm" svg:y="7.24cm" svg:width="8.7cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Medio</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="12.549999999999999cm" svg:y="8.625333333333334cm" svg:width="8.65cm" svg:height="3.1409999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">4–6 líneas · 60–80 palabras. El cuerpo del manual.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r13" svg:x="22.2cm" svg:y="7.0cm" svg:width="9.6cm" svg:height="4.926333333333333cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r14" svg:x="22.2cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="4.926333333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t15" svg:x="22.65cm" svg:y="7.24cm" svg:width="8.7cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Largo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="22.65cm" svg:y="8.625333333333334cm" svg:width="8.65cm" svg:height="3.1409999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">7–12 líneas · 120–200 palabras. Informes y argumentación.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r17" svg:x="2.0cm" svg:y="12.426333333333332cm" svg:width="29.8cm" svg:height="2.638133333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t18" svg:x="2.45cm" svg:y="12.666333333333332cm" svg:width="28.900000000000002cm" svg:height="2.2781333333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyS">Una línea bien compuesta tiene 60–75 caracteres: <text:span text:style-name="AccentSpan">12–14 palabras. Seis líneas son 72 palabras.</text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · El párrafo · aula</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">7</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: haz la cuenta en voz alta: 60 caracteres por línea, 12 palabras, seis líneas, 72 palabras.</text:p>
+              <text:p text:style-name="Body">Después pide que cuenten líneas en tres párrafos de un manual al azar: casi siempre sale uno de más de diez.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Oraciones" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.2cm" svg:width="29.0cm" svg:height="1.2cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">BLOQUE 4 · ORACIONES</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.05cm" svg:width="30.0cm" svg:height="3.5cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Simple y complejo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="5.65cm" svg:width="29.4cm" svg:height="1.3cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">La complejidad está en la frase, no en el número de líneas.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r5" svg:x="2.0cm" svg:y="7.0cm" svg:width="14.3cm" svg:height="4.926333333333333cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r6" svg:x="2.0cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="4.926333333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.45cm" svg:y="7.24cm" svg:width="13.4cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Simple</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.45cm" svg:y="8.625333333333334cm" svg:width="13.350000000000001cm" svg:height="3.1409999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Una principal por frase. Hasta 25 palabras. Se memoriza y se traslada a guion o diapositiva.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r9" svg:x="17.5cm" svg:y="7.0cm" svg:width="14.3cm" svg:height="4.926333333333333cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r10" svg:x="17.5cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="4.926333333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="17.95cm" svg:y="7.24cm" svg:width="13.4cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Complejo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="17.95cm" svg:y="8.625333333333334cm" svg:width="13.350000000000001cm" svg:height="3.1409999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Subordinadas en cadena. Con más de 30 palabras o dos condiciones, se parte.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r13" svg:x="2.0cm" svg:y="12.426333333333332cm" svg:width="29.8cm" svg:height="1.6390666666666667cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t14" svg:x="2.45cm" svg:y="12.666333333333332cm" svg:width="28.900000000000002cm" svg:height="1.2790666666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyS">Una idea por párrafo y <text:span text:style-name="AccentSpan">una condición por frase</text:span>.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r15" svg:x="2.0cm" svg:y="14.515399999999998cm" svg:width="29.8cm" svg:height="2.638133333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="2.45cm" svg:y="14.755399999999998cm" svg:width="28.900000000000002cm" svg:height="2.2781333333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyS">Con dos condiciones encadenadas, el alumno cumplirá una y olvidará la otra.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · El párrafo · aula</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">8</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: lee una frase larga de un tirón y luego su versión en cuatro frases; pregunta qué requisito se perdió al escuchar la primera.</text:p>
+              <text:p text:style-name="Body">Cierra con las operaciones de oficio: partir, sacar el inciso, poner el sujeto delante y quitar la pasiva.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Alineacion" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.2cm" svg:width="29.0cm" svg:height="1.2cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">BLOQUE 5 · ALINEACIÓN</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.05cm" svg:width="30.0cm" svg:height="3.5cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Cinco alineaciones</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="5.65cm" svg:width="29.4cm" svg:height="1.3cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Mismo texto, cinco opciones; solo dos sirven al cuerpo de texto.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="alineaciones-c0-0" svg:x="2.0cm" svg:y="7.4cm" svg:width="5.94cm" svg:height="2.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="alineaciones-t0-0" svg:x="2.16cm" svg:y="7.53cm" svg:width="5.62cm" svg:height="2.4cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Izquierda</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="alineaciones-c0-1" svg:x="7.94cm" svg:y="7.4cm" svg:width="5.94cm" svg:height="2.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="alineaciones-t0-1" svg:x="8.1cm" svg:y="7.53cm" svg:width="5.62cm" svg:height="2.4cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Justificada</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="alineaciones-c0-2" svg:x="13.88cm" svg:y="7.4cm" svg:width="5.94cm" svg:height="2.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="alineaciones-t0-2" svg:x="14.040000000000001cm" svg:y="7.53cm" svg:width="5.62cm" svg:height="2.4cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Centrada</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="alineaciones-c0-3" svg:x="19.82cm" svg:y="7.4cm" svg:width="5.94cm" svg:height="2.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="alineaciones-t0-3" svg:x="19.98cm" svg:y="7.53cm" svg:width="5.62cm" svg:height="2.4cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Derecha</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="alineaciones-c0-4" svg:x="25.76cm" svg:y="7.4cm" svg:width="5.94cm" svg:height="2.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="alineaciones-t0-4" svg:x="25.92cm" svg:y="7.53cm" svg:width="5.62cm" svg:height="2.4cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">En curva</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="alineaciones-c1-0" svg:x="2.0cm" svg:y="10.0cm" svg:width="5.94cm" svg:height="2.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="alineaciones-t1-0" svg:x="2.16cm" svg:y="10.13cm" svg:width="5.62cm" svg:height="2.4cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">cuerpo de texto</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="alineaciones-c1-1" svg:x="7.94cm" svg:y="10.0cm" svg:width="5.94cm" svg:height="2.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="alineaciones-t1-1" svg:x="8.1cm" svg:y="10.13cm" svg:width="5.62cm" svg:height="2.4cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">columnas anchas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="alineaciones-c1-2" svg:x="13.88cm" svg:y="10.0cm" svg:width="5.94cm" svg:height="2.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="alineaciones-t1-2" svg:x="14.040000000000001cm" svg:y="10.13cm" svg:width="5.62cm" svg:height="2.4cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">títulos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="alineaciones-c1-3" svg:x="19.82cm" svg:y="10.0cm" svg:width="5.94cm" svg:height="2.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="alineaciones-t1-3" svg:x="19.98cm" svg:y="10.13cm" svg:width="5.62cm" svg:height="2.4cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">firmas y cifras</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="alineaciones-c1-4" svg:x="25.76cm" svg:y="10.0cm" svg:width="5.94cm" svg:height="2.6cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="alineaciones-t1-4" svg:x="25.92cm" svg:y="10.13cm" svg:width="5.62cm" svg:height="2.4cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSm">portadas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r25" svg:x="2.0cm" svg:y="13.1cm" svg:width="29.8cm" svg:height="2.638133333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t26" svg:x="2.45cm" svg:y="13.34cm" svg:width="28.900000000000002cm" svg:height="2.2781333333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyS">La justificada sin partir palabras deja calles. <text:span text:style-name="AccentSpan">Si se lee en pantalla o con alumnado diverso, izquierda sin justificar (WCAG 2.2).</text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · El párrafo · aula</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">9</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: proyecta la izquierda y la justificada con el mismo texto y pide que lean cada una en voz alta: la justificada se lee más despacio porque el hueco cambia en cada línea.</text:p>
+              <text:p text:style-name="Body">Aclara que centrar y alinear a la derecha son recursos de composición, no de lectura.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Sangrado" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.2cm" svg:width="29.0cm" svg:height="1.2cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">BLOQUE 6 · SANGRADO</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.05cm" svg:width="30.0cm" svg:height="3.5cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Dos sangrías, dos funciones</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="5.65cm" svg:width="29.4cm" svg:height="1.3cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">La sangría señala dónde empieza el párrafo sin gastar una línea en blanco.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r5" svg:x="2.0cm" svg:y="7.0cm" svg:width="14.3cm" svg:height="4.926333333333333cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r6" svg:x="2.0cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="4.926333333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.45cm" svg:y="7.24cm" svg:width="13.4cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Primera línea · 5–8 mm</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.45cm" svg:y="8.625333333333334cm" svg:width="13.350000000000001cm" svg:height="3.1409999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Entra la primera línea y el resto se apoya en el margen. Libro impreso.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r9" svg:x="17.5cm" svg:y="7.0cm" svg:width="14.3cm" svg:height="4.926333333333333cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r10" svg:x="17.5cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="4.926333333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="17.95cm" svg:y="7.24cm" svg:width="13.4cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Francesa</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="17.95cm" svg:y="8.625333333333334cm" svg:width="13.350000000000001cm" svg:height="3.1409999999999996cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">La primera línea al margen y el resto sangrado. Listas, glosario, bibliografía.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r13" svg:x="2.0cm" svg:y="12.426333333333332cm" svg:width="29.8cm" svg:height="1.6390666666666667cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t14" svg:x="2.45cm" svg:y="12.666333333333332cm" svg:width="28.900000000000002cm" svg:height="1.2790666666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyS">Una sola señal: <text:span text:style-name="AccentSpan">sangría o espacio, nunca las dos</text:span>.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r15" svg:x="2.0cm" svg:y="14.515399999999998cm" svg:width="29.8cm" svg:height="1.6390666666666667cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="2.45cm" svg:y="14.755399999999998cm" svg:width="28.900000000000002cm" svg:height="1.2790666666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyS">La sangría se aplica al estilo de párrafo, nunca con tabulador.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · El párrafo · aula</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">10</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: «francesa» no alude al idioma: es tradición tipográfica de diccionarios y bibliografías.</text:p>
+              <text:p text:style-name="Body">Muestra la diferencia entre aplicar la sangría al estilo y hacerlo con el tabulador: cambia el cuerpo de letra y la hecha a mano se rompe.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Lineas" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.2cm" svg:width="29.0cm" svg:height="1.2cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">BLOQUE 7 · LAS LÍNEAS</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.05cm" svg:width="30.0cm" svg:height="3.5cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Siete tipos de línea</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="5.65cm" svg:width="29.4cm" svg:height="1.3cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Dos son estructurales y cinco son defectos que hay que cazar.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="lineas-c0-0" svg:x="2.0cm" svg:y="7.0cm" svg:width="7.45cm" svg:height="2.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="lineas-t0-0" svg:x="2.16cm" svg:y="7.13cm" svg:width="7.13cm" svg:height="2.1999999999999997cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Llena</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="lineas-c0-1" svg:x="9.45cm" svg:y="7.0cm" svg:width="7.45cm" svg:height="2.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="lineas-t0-1" svg:x="9.61cm" svg:y="7.13cm" svg:width="7.13cm" svg:height="2.1999999999999997cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Corta</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="lineas-c0-2" svg:x="16.9cm" svg:y="7.0cm" svg:width="7.45cm" svg:height="2.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="lineas-t0-2" svg:x="17.06cm" svg:y="7.13cm" svg:width="7.13cm" svg:height="2.1999999999999997cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Sangrada</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="lineas-c0-3" svg:x="24.349999999999998cm" svg:y="7.0cm" svg:width="7.45cm" svg:height="2.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="lineas-t0-3" svg:x="24.509999999999998cm" svg:y="7.13cm" svg:width="7.13cm" svg:height="2.1999999999999997cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Ladrona</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="lineas-c1-0" svg:x="2.0cm" svg:y="9.4cm" svg:width="7.45cm" svg:height="2.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="lineas-t1-0" svg:x="2.16cm" svg:y="9.530000000000001cm" svg:width="7.13cm" svg:height="2.1999999999999997cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Viuda</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="lineas-c1-1" svg:x="9.45cm" svg:y="9.4cm" svg:width="7.45cm" svg:height="2.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="lineas-t1-1" svg:x="9.61cm" svg:y="9.530000000000001cm" svg:width="7.13cm" svg:height="2.1999999999999997cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Huérfana</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="lineas-c1-2" svg:x="16.9cm" svg:y="9.4cm" svg:width="7.45cm" svg:height="2.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="lineas-t1-2" svg:x="17.06cm" svg:y="9.530000000000001cm" svg:width="7.13cm" svg:height="2.1999999999999997cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig">Perdida</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="lineas-c1-3" svg:x="24.349999999999998cm" svg:y="9.4cm" svg:width="7.45cm" svg:height="2.4cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="lineas-t1-3" svg:x="24.509999999999998cm" svg:y="9.530000000000001cm" svg:width="7.13cm" svg:height="2.1999999999999997cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBig"></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r21" svg:x="2.0cm" svg:y="12.3cm" svg:width="29.8cm" svg:height="2.638133333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t22" svg:x="2.45cm" svg:y="12.540000000000001cm" svg:width="28.900000000000002cm" svg:height="2.2781333333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyS">La huérfana se queda sin su párrafo al pie; <text:span text:style-name="AccentSpan">la viuda llega sola a la página nueva</text:span>.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r23" svg:x="2.0cm" svg:y="15.388133333333332cm" svg:width="29.8cm" svg:height="1.6390666666666667cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t24" svg:x="2.45cm" svg:y="15.628133333333333cm" svg:width="28.900000000000002cm" svg:height="1.2790666666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyS">La corta solo es defecto si baja de un cuarto del ancho.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · El párrafo · aula</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">11</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: regala la memoria rápida: la huérfana se queda al pie y la viuda sube sola a la página nueva.</text:p>
+              <text:p text:style-name="Body">Avisa de que algunos manuales invierten los nombres: si en la convocatoria usan la otra convención, mantén la que te pidan y explica el caso concreto.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Formas" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.2cm" svg:width="29.0cm" svg:height="1.2cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">BLOQUE 8 · FORMA</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.05cm" svg:width="30.0cm" svg:height="3.5cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Ordinario, alemán y francés</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="5.65cm" svg:width="29.4cm" svg:height="1.3cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Solo hay dos recursos —sangría y espacio— y de ahí salen las formas.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r5" svg:x="2.0cm" svg:y="7.0cm" svg:width="9.6cm" svg:height="5.8999999999999995cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r6" svg:x="2.0cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="5.8999999999999995cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t7" svg:x="2.45cm" svg:y="7.24cm" svg:width="8.7cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Ordinario</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.45cm" svg:y="8.625333333333334cm" svg:width="8.65cm" svg:height="4.114666666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Sangría de primera línea y sin espacio. Español en la práctica. Libro impreso.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r9" svg:x="12.1cm" svg:y="7.0cm" svg:width="9.6cm" svg:height="5.8999999999999995cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r10" svg:x="12.1cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="5.8999999999999995cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="12.549999999999999cm" svg:y="7.24cm" svg:width="8.7cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Alemán</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="12.549999999999999cm" svg:y="8.625333333333334cm" svg:width="8.65cm" svg:height="4.114666666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Sin sangría y con espacio posterior. El documento digital.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r13" svg:x="22.2cm" svg:y="7.0cm" svg:width="9.6cm" svg:height="5.8999999999999995cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r14" svg:x="22.2cm" svg:y="7.0cm" svg:width="0.14cm" svg:height="5.8999999999999995cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t15" svg:x="22.65cm" svg:y="7.24cm" svg:width="8.7cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Francés</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="22.65cm" svg:y="8.625333333333334cm" svg:width="8.65cm" svg:height="4.114666666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Sangría francesa. Bibliografía, glosario, listas e índices.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r17" svg:x="2.0cm" svg:y="13.399999999999999cm" svg:width="29.8cm" svg:height="1.6390666666666667cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t18" svg:x="2.45cm" svg:y="13.639999999999999cm" svg:width="28.900000000000002cm" svg:height="1.2790666666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyS">Lo que se evalúa es reconocer <text:span text:style-name="AccentSpan">sangría, espacio y sangría francesa</text:span>.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r19" svg:x="2.0cm" svg:y="15.489066666666664cm" svg:width="29.8cm" svg:height="1.6390666666666667cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t20" svg:x="2.45cm" svg:y="15.729066666666665cm" svg:width="28.900000000000002cm" svg:height="1.2790666666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyS">La forma se elige en la plantilla y no se cambia a mitad del documento.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · El párrafo · aula</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">12</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: la demo de las tres formas con el mismo texto es lo que hace entender el apartado.</text:p>
+              <text:p text:style-name="Body">Aprovecha para advertir del error de la doble señal: sangría más espacio es la suma de español y alemán, y es la que más se cuela en las entregas.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Cierre" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Accent" draw:name="barra-lateral" svg:x="0cm" svg:y="0cm" svg:width="0.45cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t2" svg:x="2.0cm" svg:y="1.2cm" svg:width="29.0cm" svg:height="1.2cm">
+          <draw:text-box>
+            <text:p text:style-name="Kicker">CIERRE</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t3" svg:x="2.0cm" svg:y="2.05cm" svg:width="30.0cm" svg:height="3.5cm">
+          <draw:text-box>
+            <text:p text:style-name="Title">Tres decisiones, una justificación</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t4" svg:x="2.0cm" svg:y="5.65cm" svg:width="29.4cm" svg:height="1.3cm">
+          <draw:text-box>
+            <text:p text:style-name="Subtitle">Componer un párrafo es decidir y poder justificarlo.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardBg" draw:name="r5" svg:x="2.0cm" svg:y="7.0cm" svg:width="29.8cm" svg:height="2.638133333333333cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t6" svg:x="2.45cm" svg:y="7.24cm" svg:width="28.900000000000002cm" svg:height="2.2781333333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyS">Todo lo demás es vocabulario: <text:span text:style-name="AccentSpan">lo que se evalúa es la decisión, no la etiqueta.</text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r7" svg:x="2.0cm" svg:y="10.338133333333332cm" svg:width="9.6cm" svg:height="3.9526666666666666cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r8" svg:x="2.0cm" svg:y="10.338133333333332cm" svg:width="0.14cm" svg:height="3.9526666666666666cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.45cm" svg:y="10.578133333333332cm" svg:width="8.7cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Cuánto dice</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t10" svg:x="2.45cm" svg:y="11.963466666666665cm" svg:width="8.65cm" svg:height="2.167333333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Longitud y oraciones.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r11" svg:x="12.1cm" svg:y="10.338133333333332cm" svg:width="9.6cm" svg:height="3.9526666666666666cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r12" svg:x="12.1cm" svg:y="10.338133333333332cm" svg:width="0.14cm" svg:height="3.9526666666666666cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t13" svg:x="12.549999999999999cm" svg:y="10.578133333333332cm" svg:width="8.7cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Cómo lo dice</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t14" svg:x="12.549999999999999cm" svg:y="11.963466666666665cm" svg:width="8.65cm" svg:height="2.167333333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Tipología y forma.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CardW" draw:name="r15" svg:x="22.2cm" svg:y="10.338133333333332cm" svg:width="9.6cm" svg:height="3.9526666666666666cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r16" svg:x="22.2cm" svg:y="10.338133333333332cm" svg:width="0.14cm" svg:height="3.9526666666666666cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t17" svg:x="22.65cm" svg:y="10.578133333333332cm" svg:width="8.7cm" svg:height="1.3453333333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitle">Cómo se ve</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t18" svg:x="22.65cm" svg:y="11.963466666666665cm" svg:width="8.65cm" svg:height="2.167333333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBody">Alineación, sangrado y líneas.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t19" svg:x="2.3cm" svg:y="15.190799999999998cm" svg:width="29.2cm" svg:height="1.5cm">
+          <draw:text-box>
+            <text:p text:style-name="Small">El test de diez preguntas con clave está en el deck de estudio (23 láminas).</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · El párrafo · aula</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">13</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Cierre: repasa las tres decisiones y remite al deck de estudio para el test de diez preguntas.</text:p>
+              <text:p text:style-name="Body">Pide a cada persona que elija un párrafo propio y justifique una sola decisión: con eso se cierra el epígrafe.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+    </office:presentation>
+  </office:body>
+</office:document>

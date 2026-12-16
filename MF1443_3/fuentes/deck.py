@@ -62,7 +62,13 @@ def el(parent, pre, tag, **attrs):
 
 
 class Deck:
-    def __init__(self):
+    def __init__(self, list_sizes=(13, 12)):
+        """`list_sizes` es el cuerpo de la viñeta de nivel 1 y 2.
+
+        Los 13/12 pt por defecto son los del tema de estudio. El tema de
+        proyección (`theme_aula.py`) sube la viñeta a la escala del cuerpo para
+        que no quede un punto diminuto al lado de un texto de 24 pt.
+        """
         self.root = etree.Element(q('office', 'document'), nsmap=NS)
         self.root.set(q('office', 'version'), '1.2')
         self.root.set(q('office', 'mimetype'), 'application/vnd.oasis.opendocument.presentation')
@@ -85,6 +91,7 @@ class Deck:
         el(pl, 'style', 'drawing-page-properties', draw__fill='solid',
            draw__fill_color='#FFFFFF')
         self.para_styles = {}
+        self.text_styles = {}
         self.graphic_styles = {}
         self.cell_styles = {}
         ls = el(self.auto, 'text', 'list-style', style__name='LB')
@@ -95,7 +102,7 @@ class Deck:
                text__space_before='%scm' % (0.55 if lvl == 1 else 1.1),
                text__min_label_width='0.5cm',
                fo__text_align='left')
-            el(b, 'style', 'text-properties', fo__font_size='%spt' % (13 if lvl == 1 else 12),
+            el(b, 'style', 'text-properties', fo__font_size='%spt' % list_sizes[lvl - 1],
                fo__color='#3B34C7')
         body = el(self.root, 'office', 'body')
         ms = etree.Element(q('office', 'master-styles'))
@@ -159,6 +166,7 @@ class Deck:
             props.set(q('style', 'text-underline-style'), 'solid')
             props.set(q('style', 'text-underline-width'), 'auto')
             props.set(q('style', 'text-underline-color'), 'font-color')
+        self.text_styles[name] = s
         return name
 
     def cell(self, name, bg=None, border=LINE, bold=False, size=10.5, color=INK, align='start'):
@@ -331,9 +339,12 @@ class Slide:
                 text, pstyle = cell[0], cell[1] if len(cell) > 1 else 'CellText'
                 w = col_w[ci]
                 self.rect(bg, xx, yy, w, h, name='%s-c%d-%d' % (name, ri, ci), desc='')
+                # Una casilla sin texto es decorativa: se declara para que la
+                # auditoría no la cuente como forma sin texto alternativo.
                 self.text(xx + pad, yy + 0.13, w - 2 * pad, h - 0.2,
                           [{'s': pstyle, 'r': [(text, None)]}],
-                          name='%s-t%d-%d' % (name, ri, ci))
+                          name='%s-t%d-%d' % (name, ri, ci),
+                          desc='' if not text else None)
                 xx += w
             yy += h
         return yy

@@ -1,0 +1,188 @@
+{
+ "slides": [
+  {
+   "name": "Portada",
+   "shapes": {
+    "fondo": "",
+    "r2": "",
+    "r3": "",
+    "r4": ""
+   }
+  },
+  {
+   "name": "Definicion",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": ""
+   }
+  },
+  {
+   "name": "Propiedades",
+   "shapes": {
+    "barra-lateral": "",
+    "propiedades-c0-0": "",
+    "propiedades-c0-1": "",
+    "propiedades-c1-0": "",
+    "propiedades-c1-1": "",
+    "propiedades-c2-0": "",
+    "propiedades-c2-1": "",
+    "propiedades-c3-0": "",
+    "propiedades-c3-1": "",
+    "propiedades-c4-0": "",
+    "propiedades-c4-1": "",
+    "propiedades-c5-0": "",
+    "propiedades-c5-1": ""
+   }
+  },
+  {
+   "name": "Anatomia",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": ""
+   }
+  },
+  {
+   "name": "DoceTipos",
+   "shapes": {
+    "barra-lateral": "",
+    "tipos-c0-0": "",
+    "tipos-c0-1": "",
+    "tipos-c0-2": "",
+    "tipos-c0-3": "",
+    "tipos-c1-0": "",
+    "tipos-c1-1": "",
+    "tipos-c1-2": "",
+    "tipos-c1-3": "",
+    "tipos-c2-0": "",
+    "tipos-c2-1": "",
+    "tipos-c2-2": "",
+    "tipos-c2-3": "",
+    "r29": ""
+   }
+  },
+  {
+   "name": "Grupos",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": "",
+    "r18": ""
+   }
+  },
+  {
+   "name": "Longitud",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": ""
+   }
+  },
+  {
+   "name": "Oraciones",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r15": ""
+   }
+  },
+  {
+   "name": "Alineacion",
+   "shapes": {
+    "barra-lateral": "",
+    "alineaciones-c0-0": "",
+    "alineaciones-c0-1": "",
+    "alineaciones-c0-2": "",
+    "alineaciones-c0-3": "",
+    "alineaciones-c0-4": "",
+    "alineaciones-c1-0": "",
+    "alineaciones-c1-1": "",
+    "alineaciones-c1-2": "",
+    "alineaciones-c1-3": "",
+    "alineaciones-c1-4": "",
+    "r25": ""
+   }
+  },
+  {
+   "name": "Sangrado",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r15": ""
+   }
+  },
+  {
+   "name": "Lineas",
+   "shapes": {
+    "barra-lateral": "",
+    "lineas-c0-0": "",
+    "lineas-c0-1": "",
+    "lineas-c0-2": "",
+    "lineas-c0-3": "",
+    "lineas-c1-0": "",
+    "lineas-c1-1": "",
+    "lineas-c1-2": "",
+    "lineas-c1-3": "",
+    "lineas-t1-3": "",
+    "r21": "",
+    "r23": ""
+   }
+  },
+  {
+   "name": "Formas",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": "",
+    "r19": ""
+   }
+  },
+  {
+   "name": "Cierre",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r7": "",
+    "r8": "",
+    "r11": "",
+    "r12": "",
+    "r15": "",
+    "r16": ""
+   }
+  }
+ ]
+}

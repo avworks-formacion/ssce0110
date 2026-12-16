@@ -12,6 +12,7 @@ LibreOffice) desde Python y se convierte con `soffice --headless`.
 | `lxml` | auditar y posprocesar el `.pptx` | `python3 -c "import lxml"` |
 | LibreOffice 7+ | convertir `.fodp` → `.pptx` / `.pdf` | `command -v soffice` |
 | `poppler-utils` | revisar el PDF como imagen (`pdftoppm`, `pdfinfo`) | `command -v pdftoppm` |
+| `Pillow` + `fonts-liberation` | medir el texto y ajustar la altura de tarjetas y bandas (`theme_aula.py`) | `python3 -c "from PIL import ImageFont; import os; os.path.exists('/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf')"` |
 
 ## Generar
 
@@ -104,12 +105,47 @@ párrafo cuando aún no hay hijos, y el resultado para los casos anteriores es e
 mismo. Si añades contenido nuevo, compila con `python3 -m py_compile` y vuelve a
 pasar `check_deck.py --strict` antes de dar la lámina por buena.
 
-## Archivos
+## Epígrafe 1.2.2 · deck de aula para proyectar (13 láminas)
 
+El mismo contenido del deck de estudio, en la escala que pide el epígrafe 3.2.5
+de la UD 3: cuerpo de 24–28 pt y seis líneas por lámina como máximo. El de 23
+láminas se queda como material de lectura; este es el que se proyecta en clase y
+el que se sube a Drive para abrirlo con Google Slides.
+
+```bash
+python3 generar_presentacion_112_aula.py
+soffice --headless --convert-to pptx --outdir .. presentacion_MF1443_3_1.2.2_parrafo_aula.fodp
+soffice --headless --convert-to pdf  --outdir .. presentacion_MF1443_3_1.2.2_parrafo_aula.fodp
+python3 postprocess_pptx.py ../presentacion_MF1443_3_1.2.2_parrafo_aula.pptx \
+        --alt presentacion_MF1443_3_1.2.2_parrafo_aula.alt.json
+python3 check_deck.py ../presentacion_MF1443_3_1.2.2_parrafo_aula.pptx --strict
+```
+
+Salida esperada: 13 diapositivas, 13 con notas, 119 decorativas marcadas, una
+sola tipografía (Arial) y 12 pt como tamaño mínimo (el pie; el cuerpo mínimo es
+22 pt en las casillas y 24 pt en párrafos y tarjetas).
+
+| Archivo | Qué hace |
+|---|---|
+| `generar_presentacion_112_aula.py` | Contenido de las 13 láminas de aula y sus notas |
+| `theme_aula.py` | Escala de proyección: mismos estilos y componentes que `theme.py`, con `cards()`, `band()` y altura calculada |
+| `presentacion_MF1443_3_1.2.2_parrafo_aula.fodp` | Origen generado del deck de aula |
+| `presentacion_MF1443_3_1.2.2_parrafo_aula.alt.json` | Mapa `lámina + forma → alt text` del deck de aula |
+
+`card()` y `band()` de `theme_aula.py` **miden el texto** con Liberation Sans
+(métrica idéntica a Arial) y calculan su altura: a 24 pt una tarjeta pasa de dos
+a cuatro líneas según lo que mida el texto, y a ojo siempre queda corta o larga.
+`cards()` reparte una fila con la misma altura para todas. Las funciones
+devuelven su borde inferior, así que el generador encadena bloques sin coordenadas
+a mano, y `check_space()` avisa si algo baja del límite del pie (17,2 cm).
+
+## Archivos
 | Archivo | Qué hace |
 |---|---|
 | `deck.py` | Motor XML: escribe el `.fodp` (`Deck`, `Slide`) y el mapa de alt text. Sin dependencias externas. |
 | `theme.py` | Paleta, estilos de párrafo, formas, `head()`, `card()` y `kpi()`. Tocar aquí cambia las diez láminas a la vez. |
+| `theme_aula.py` | La misma paleta y los mismos componentes en escala de proyección (cuerpo 24–28 pt), con altura de tarjeta y banda medida con PIL. |
+| `generar_presentacion_112_aula.py` | Contenido de las trece láminas que se proyectan en clase (epígrafe 1.2.2). |
 | `generar_presentacion_ud2.py` | Contenido de las diez diapositivas, notas del orador y nombres accesibles. |
 | `generar_presentacion_ud3.py` | Contenido de las trece láminas de la UD 3, con sus bandas, tarjetas y notas. |
 | `presentacion_MF1443_3_UD2.fodp` | Origen generado: XML plano de LibreOffice. No se edita a mano. |
