@@ -1,0 +1,141 @@
+{
+ "slides": [
+  {
+   "name": "Portada",
+   "shapes": {
+    "fondo": "",
+    "r2": "",
+    "r3": "",
+    "r4": "",
+    "r8": "",
+    "r10": "",
+    "r12": "",
+    "gif-portada": "Animación en bucle de tres diapositivas de ejemplo: portada, una idea con imagen y una gráfica sencilla."
+   }
+  },
+  {
+   "name": "QueEs",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "poster-video": "Vista de la página de inicio de Google Slides con un botón de reproducción: abre el vídeo de práctica de 34 segundos.",
+    "r12": "",
+    "r13": ""
+   }
+  },
+  {
+   "name": "Crear",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "cap-en-blanco": "Captura de la ventana Crear una presentación con las opciones Presentación en blanco y Planificación lectiva.",
+    "r10": "",
+    "cap-plantillas": "Captura de la Galería de plantillas con varios diseños listos para usar.",
+    "r14": "",
+    "r15": ""
+   }
+  },
+  {
+   "name": "ImagenTexto",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "cap-editor": "Captura del editor de Google Slides con tres marcas numeradas: el menú Insertar, la herramienta Texto y el lienzo de la diapositiva.",
+    "r7": "",
+    "r9": "",
+    "r12": "",
+    "r15": "",
+    "r18": "",
+    "r19": ""
+   }
+  },
+  {
+   "name": "Menus",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "r10": "",
+    "r11": "",
+    "r14": "",
+    "r15": "",
+    "r18": "",
+    "r19": "",
+    "r22": "",
+    "r23": ""
+   }
+  },
+  {
+   "name": "Guardar",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "r10": "",
+    "r11": "",
+    "r14": "",
+    "r15": "",
+    "r18": "",
+    "r19": "",
+    "r22": "",
+    "r23": "",
+    "r26": "",
+    "r27": "",
+    "r30": "",
+    "r31": "",
+    "r34": "",
+    "r35": ""
+   }
+  },
+  {
+   "name": "Ventajas",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "r10": "",
+    "r11": "",
+    "r14": "",
+    "r15": ""
+   }
+  },
+  {
+   "name": "Practica",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "r11": "",
+    "r12": "",
+    "r16": "",
+    "r17": "",
+    "r21": "",
+    "r22": "",
+    "r26": "",
+    "r27": "",
+    "r31": "",
+    "r32": "",
+    "r34": ""
+   }
+  },
+  {
+   "name": "Cierre",
+   "shapes": {
+    "fondo": "",
+    "r2": "",
+    "r3": "",
+    "r4": "",
+    "r8": "",
+    "r10": "",
+    "r12": ""
+   }
+  }
+ ]
+}

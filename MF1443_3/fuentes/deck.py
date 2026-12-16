@@ -23,6 +23,7 @@ Uso mínimo:
     d.save('presentacion.fodp')
     d.save_alt('presentacion.alt.json')
 """
+import base64
 import json
 
 from lxml import etree
@@ -290,6 +291,27 @@ class Slide:
                     p.text = (p.text or '') + text
                 else:
                     p[-1].tail = (p[-1].tail or '') + text
+
+    # ---------- imágenes ----------
+    def image(self, path, x, y, w, h, name=None, desc=None):
+        """Imagen incrustada en el .fodp (PNG, JPEG o GIF animado).
+
+        `soffice` la exporta a `ppt/media/` al convertir a .pptx, así que no
+        depende de que el archivo original siga estando en la misma ruta.
+        `desc=''` la declara decorativa; `desc='…'` le pone texto alternativo.
+        """
+        name = self._name('img', name)
+        fr = el(self.page, 'draw', 'frame', draw__style_name='frTop',
+                draw__name=name, svg__x='%scm' % x, svg__y='%scm' % y,
+                svg__width='%scm' % w, svg__height='%scm' % h)
+        img = el(fr, 'draw', 'image', xlink__type='simple',
+                 xlink__show='embed', xlink__actuate='onLoad', xlink__href='')
+        with open(path, 'rb') as fh:
+            data = base64.b64encode(fh.read()).decode('ascii')
+        bd = el(img, 'office', 'binary-data')
+        bd.text = data
+        self._alt(name, desc)
+        return name
 
     # ---------- notas del orador ----------
     def notes(self, text):
