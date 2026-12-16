@@ -80,6 +80,7 @@ sin instalación ni servidor, que guarda tu progreso en el navegador y lo export
 | [`portfolio.html`](portfolio.html) | Portfolio y seguimiento (single-file) | Calendario, temario con estados, entregables, evidencias, notas y exportación MD/JSON/ICS |
 | [`guia_arranque_SSCE0110.html`](guia_arranque_SSCE0110.html) | Guía de arranque + bitácora | Checklist del día 1, planificador, microclase, glosario, test y bitácora |
 | [`autoguia_formador_SSCE0110.html`](autoguia_formador_SSCE0110.html) | Autoguía del formador | El índice de *El formador 5.0* convertido en plan propio: 5 etapas, 15 capítulos atados a módulos, fechas, entregables, plantillas y 15 preguntas de cierre |
+| [`ESCALABILIDAD_SSCE0110.html`](ESCALABILIDAD_SSCE0110.html) | Estado y plan del aula Moodle | Qué está hecho y verificado en el servidor, el método del `.mbz`, la escalera de uno a cinco módulos, los siguientes pasos con criterio de aceptación, las puertas de fase y las decisiones abiertas |
 | [`modulo_MF1442_3.html`](modulo_MF1442_3.html) | Ficha del MF1442_3 | Capacidades, criterios, contenidos, ideas clave, autoevaluación oficial de cada unidad con guardado en el navegador, constructor de programación, examen final simulado con preguntas al azar, impresión e informe PDF con las 40 respuestas y la nota, y exportación de copia autónoma y respaldo de datos |
 | [`modulos_SSCE0110.html`](modulos_SSCE0110.html) | Índice de fichas | Acceso a los resúmenes de los seis módulos y a sus ventanas de estudio |
 | [`teoria_MF1442_3_UD1.html`](teoria_MF1442_3_UD1.html) | Teoría desarrollada de la UD 1 | Sistema de cualificaciones, FP del sistema educativo, FP para el Empleo (oferta y demanda), programas formativos y formación en alternancia, con tabla de vigencia frente al manual |
@@ -88,6 +89,13 @@ sin instalación ni servidor, que guarda tu progreso en el navegador y lo export
 | [`teoria_MF1442_3_UD4.html`](teoria_MF1442_3_UD4.html) | Teoría desarrollada de la UD 4 | Temporalización de la sesión formativa: método de importancia y reparto del 10 % de imprevistos con ejemplo resuelto, estructura de la sesión, guion y guía para la formación en línea |
 | [`teoria_MF1443_3_UD1.html`](teoria_MF1443_3_UD1.html) | Teoría desarrollada de la UD 1 del MF1443_3 | Diseño y elaboración de material impreso: finalidad y criterios de selección, tipografía, párrafo, página, color, guion didáctico, propiedad intelectual y prevención de riesgos, con ejemplos, checklist y errores típicos |
 | [`teoria_MF1443_3_UD2.html`](teoria_MF1443_3_UD2.html) | Teoría desarrollada de la UD 2 del MF1443_3 | Medios y recursos gráficos: características y finalidad, tipos, ubicación y visibilidad en el aula, recomendaciones de uso, guión de una sesión, imprevistos, PRL y accesibilidad |
+| [`teoria_MF1443_3_UD3.html`](teoria_MF1443_3_UD3.html) | Teoría desarrollada de la UD 3 del MF1443_3 | Materiales y presentaciones multimedia: el proyector multimedia (características, finalidad, recomendaciones de uso y ubicación), el diseño y la secuenciación de diapositivas, la propiedad intelectual y las licencias, las aplicaciones informáticas, la prevención de riesgos y el impacto ambiental, con los artículos del BOE enlazados |
+| [`MF1443_3/presentacion_MF1443_3_UD3.pptx`](MF1443_3/presentacion_MF1443_3_UD3.pptx) | Presentación de la UD 3 (13 láminas) | Deck 16:9 generado desde `MF1443_3/fuentes/generar_presentacion_ud3.py`, con notas del orador en todas las láminas y siete enlaces al texto consolidado del BOE; su `.pdf` de vista previa va al lado |
+| [`MF1443_3/teoria_MF1443_3_1.2.2_parrafo.html`](MF1443_3/teoria_MF1443_3_1.2.2_parrafo.html) | Teoría ampliada del epígrafe 1.2.2 | El párrafo: definición y propiedades, doce tipos por intención comunicativa, longitud y oraciones, cinco alineaciones, sangrado, siete tipos de línea, cuatro formas de párrafo, párrafo modelo comentado, checklist y diez preguntas de autoevaluación con clave |
+| [`MF1443_3/presentacion_MF1443_3_1.2.2_parrafo.html`](MF1443_3/presentacion_MF1443_3_1.2.2_parrafo.html) | Presentación de 1.2.2 (23 láminas) | Deck 16:9 de 1280 × 720 con notas del orador, tests interactivos y clave final; pensado para exponer en clase y para imprimir en PDF una lámina por página |
+| [`MF1443_3/presentacion_MF1443_3_1.2.2_parrafo.pptx`](MF1443_3/presentacion_MF1443_3_1.2.2_parrafo.pptx) | Versión PowerPoint del deck 1.2.2 | Las mismas 23 láminas en 16:9, con Arial, notas del orador en todas, 285 formas declaradas decorativas y metadatos completos; se genera desde `MF1443_3/fuentes/generar_presentacion_112.py` y lleva su `.pdf` de vista previa al lado |
+| [`MF1443_3/actividad_practica_2_UA1_UA2.html`](MF1443_3/actividad_practica_2_UA1_UA2.html) | Actividad práctica 2 (UA 1 y UA 2) del MF1443_3 | Mapa conceptual en SVG de la UD 2 con alternativa textual, elección justificada del medio didáctico (mapa proyectado) con cálculo de visibilidad, análisis de los errores del material de Ana en cuatro bloques (fuentes, diseño del guion, propiedad intelectual y ortografía) y versión corregida con lista de comprobación; vista previa en A4 horizontal junto al HTML |
+| [`MF1443_3/actividad_practica_2_UA1_UA2_resumen.html`](MF1443_3/actividad_practica_2_UA1_UA2_resumen.html) | Versión corta de la actividad práctica 2 | Resumen directo de 2 páginas A4 vertical: el mismo mapa con lectura en siete líneas, medio elegido con cálculo de visibilidad, tabla de errores de Ana en cuatro filas y versión corregida con checklist de seis preguntas; enlaza a la versión extendida |
 | [`resumen_MF1442_3.html`](resumen_MF1442_3.html) | Resumen del MF1442_3 en una página | Diccionario de siglas, esquema espejo y las UD 1–4 alineadas con la ficha oficial y la LO 3/2022, con cierre y trazabilidad |
 | [`certificado_SSCE0110.html`](certificado_SSCE0110.html) | Resumen del certificado | BOE (RD 625/2013 y anexo del RD 1697/2011): competencia general, 5 unidades de competencia, módulos y 380 h, prescripciones de formadores y espacios, y vías de obtención |
 | [`modulo_MF1443_3.html`](modulo_MF1443_3.html) | Ficha del MF1443_3 | Materiales, medios, recursos, Moodle, accesibilidad y test |
@@ -352,9 +360,11 @@ mp0353: añade diario de la primera observación
 
 **En curso**
 
-- [ ] **MF1443_3** (09/12 → 23/12): materiales, Moodle, screencast y SCORM. Teoría de las UD 1 y 2 publicada
-  ([`teoria_MF1443_3_UD1.html`](teoria_MF1443_3_UD1.html) y [`teoria_MF1443_3_UD2.html`](teoria_MF1443_3_UD2.html));
-  faltan las unidades 3–6 y los entregables.
+- [ ] **MF1443_3** (09/12 → 23/12): materiales, Moodle, screencast y SCORM. Teoría de las UD 1, 2 y 3 publicada
+  ([`teoria_MF1443_3_UD1.html`](teoria_MF1443_3_UD1.html), [`teoria_MF1443_3_UD2.html`](teoria_MF1443_3_UD2.html)
+  y [`teoria_MF1443_3_UD3.html`](teoria_MF1443_3_UD3.html), con la presentación
+  [`presentacion_MF1443_3_UD3.pptx`](MF1443_3/presentacion_MF1443_3_UD3.pptx) de 13 láminas);
+  faltan las unidades 4–6 y los entregables.
 - [ ] **MF1442_3** (24/11 → 04/12): programación didáctica, matriz de alineación y ficha del grupo.
 - [ ] Completar el temario del MF1442_3 en el portfolio (12 temas, 3 por unidad).
 - [ ] Cerrar los 7 entregables del MF1442_3 y enlazarlos en *Entregables*.

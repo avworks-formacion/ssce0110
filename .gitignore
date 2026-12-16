@@ -54,6 +54,8 @@ book-attachment-*.pdf
 # a la evaluación para que quede claro por qué esta carpeta no se publica.
 /MF1443_3/Evaluacion_MF1443_3.pdf
 /MF1443_3/*muestra*.pdf
+# Enunciado de la actividad práctica tal y como lo entrega el centro.
+/MF1443_3/Ejercicio práctico UD. 1 y 2.pdf
 
 # Fichas de sesión ajenas usadas solo como modelo de formato: las cita
 # MF1442_3/ficha_sesion_salvaguardas.md («formato tomado de…»).

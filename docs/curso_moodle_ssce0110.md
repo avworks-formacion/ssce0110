@@ -97,6 +97,7 @@ estructura del curso. Los módulos sin teoría propia se quedan en una sección 
 | **0 · Presentación** | Página con la ficha | `modulo_MF1443_3.html` |
 | **UD 1** | Página + carpeta con el epígrafe ampliado y su presentación | `teoria_MF1443_3_UD1.html`, `MF1443_3/teoria_MF1443_3_1.2.2_parrafo.html`, `MF1443_3/presentacion_MF1443_3_1.2.2_parrafo.pptx`, `.pdf` |
 | **UD 2** | Página | `teoria_MF1443_3_UD2.html` |
+| **UD 3** | Página + carpeta con la presentación | `teoria_MF1443_3_UD3.html`, `MF1443_3/presentacion_MF1443_3_UD3.pptx`, `.pdf` |
 | **Evaluación** | Tarea «Guía didáctica» + Tarea «Screencast» | Pendientes de material |
 
 ### MF1444_3, MF1445_3 y MF1446_3

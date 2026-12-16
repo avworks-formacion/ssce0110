@@ -1,0 +1,285 @@
+{
+ "slides": [
+  {
+   "name": "Portada",
+   "shapes": {
+    "fondo": "",
+    "r2": "",
+    "r3": "",
+    "r4": ""
+   }
+  },
+  {
+   "name": "Recorrido",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": "",
+    "r18": "",
+    "r21": "",
+    "r22": "",
+    "r25": "",
+    "r26": "",
+    "r29": "",
+    "r30": "",
+    "r33": "",
+    "r34": "",
+    "r37": "",
+    "r38": "",
+    "r41": "",
+    "r42": "",
+    "r45": "",
+    "r46": "",
+    "r49": "",
+    "r50": "",
+    "r53": "",
+    "r55": ""
+   }
+  },
+  {
+   "name": "Objetivos",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": "",
+    "r19": ""
+   }
+  },
+  {
+   "name": "Proyector",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "tecnologias-c0-0": "",
+    "tecnologias-c0-1": "",
+    "tecnologias-c0-2": "",
+    "tecnologias-c1-0": "",
+    "tecnologias-c1-1": "",
+    "tecnologias-c1-2": "",
+    "tecnologias-c2-0": "",
+    "tecnologias-c2-1": "",
+    "tecnologias-c2-2": "",
+    "tecnologias-c3-0": "",
+    "tecnologias-c3-1": "",
+    "tecnologias-c3-2": "",
+    "tecnologias-c4-0": "",
+    "tecnologias-c4-1": "",
+    "tecnologias-c4-2": "",
+    "r43": ""
+   }
+  },
+  {
+   "name": "Uso",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r8": "",
+    "r11": "",
+    "r14": "",
+    "r17": "",
+    "r18": "",
+    "r21": "",
+    "r22": "",
+    "r25": "",
+    "r27": ""
+   }
+  },
+  {
+   "name": "Diseno",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": "",
+    "r18": "",
+    "r21": "",
+    "r22": "",
+    "r25": "",
+    "r26": "",
+    "r29": "",
+    "r31": ""
+   }
+  },
+  {
+   "name": "Estructura",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r14": "",
+    "r17": "",
+    "r20": "",
+    "r23": "",
+    "r26": ""
+   }
+  },
+  {
+   "name": "Secuenciacion",
+   "shapes": {
+    "barra-lateral": "",
+    "secuencia-c0-0": "",
+    "secuencia-c0-1": "",
+    "secuencia-c0-2": "",
+    "secuencia-c0-3": "",
+    "secuencia-c1-0": "",
+    "secuencia-c1-1": "",
+    "secuencia-c1-2": "",
+    "secuencia-c1-3": "",
+    "secuencia-c2-0": "",
+    "secuencia-c2-1": "",
+    "secuencia-c2-2": "",
+    "secuencia-c2-3": "",
+    "secuencia-c3-0": "",
+    "secuencia-c3-1": "",
+    "secuencia-c3-2": "",
+    "secuencia-c3-3": "",
+    "secuencia-c4-0": "",
+    "secuencia-c4-1": "",
+    "secuencia-c4-2": "",
+    "secuencia-c4-3": "",
+    "secuencia-c5-0": "",
+    "secuencia-c5-1": "",
+    "secuencia-c5-2": "",
+    "secuencia-c5-3": "",
+    "secuencia-c6-0": "",
+    "secuencia-c6-1": "",
+    "secuencia-c6-2": "",
+    "secuencia-c6-3": "",
+    "r61": "",
+    "r63": ""
+   }
+  },
+  {
+   "name": "Licencias",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r15": "",
+    "r17": ""
+   }
+  },
+  {
+   "name": "Aplicaciones",
+   "shapes": {
+    "barra-lateral": "",
+    "familias-c0-0": "",
+    "familias-c0-1": "",
+    "familias-c0-2": "",
+    "familias-c1-0": "",
+    "familias-c1-1": "",
+    "familias-c1-2": "",
+    "familias-c2-0": "",
+    "familias-c2-1": "",
+    "familias-c2-2": "",
+    "familias-c3-0": "",
+    "familias-c3-1": "",
+    "familias-c3-2": "",
+    "familias-c4-0": "",
+    "familias-c4-1": "",
+    "familias-c4-2": "",
+    "r35": "",
+    "r36": "",
+    "r39": "",
+    "r40": "",
+    "r43": ""
+   }
+  },
+  {
+   "name": "PRL",
+   "shapes": {
+    "barra-lateral": "",
+    "riesgos-c0-0": "",
+    "riesgos-c0-1": "",
+    "riesgos-c0-2": "",
+    "riesgos-c1-0": "",
+    "riesgos-c1-1": "",
+    "riesgos-c1-2": "",
+    "riesgos-c2-0": "",
+    "riesgos-c2-1": "",
+    "riesgos-c2-2": "",
+    "riesgos-c3-0": "",
+    "riesgos-c3-1": "",
+    "riesgos-c3-2": "",
+    "riesgos-c4-0": "",
+    "riesgos-c4-1": "",
+    "riesgos-c4-2": "",
+    "riesgos-c5-0": "",
+    "riesgos-c5-1": "",
+    "riesgos-c5-2": "",
+    "riesgos-c6-0": "",
+    "riesgos-c6-1": "",
+    "riesgos-c6-2": "",
+    "r47": "",
+    "r49": ""
+   }
+  },
+  {
+   "name": "Errores",
+   "shapes": {
+    "barra-lateral": "",
+    "errores-c0-0": "",
+    "errores-c0-1": "",
+    "errores-c0-2": "",
+    "errores-c1-0": "",
+    "errores-c1-1": "",
+    "errores-c1-2": "",
+    "errores-c2-0": "",
+    "errores-c2-1": "",
+    "errores-c2-2": "",
+    "errores-c3-0": "",
+    "errores-c3-1": "",
+    "errores-c3-2": "",
+    "errores-c4-0": "",
+    "errores-c4-1": "",
+    "errores-c4-2": "",
+    "errores-c5-0": "",
+    "errores-c5-1": "",
+    "errores-c5-2": "",
+    "errores-c6-0": "",
+    "errores-c6-1": "",
+    "errores-c6-2": "",
+    "errores-c7-0": "",
+    "errores-c7-1": "",
+    "errores-c7-2": "",
+    "r53": "",
+    "r55": ""
+   }
+  },
+  {
+   "name": "Cierre",
+   "shapes": {
+    "barra-lateral": "",
+    "r5": "",
+    "r6": "",
+    "r9": "",
+    "r10": "",
+    "r13": "",
+    "r15": ""
+   }
+  }
+ ]
+}

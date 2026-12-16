@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UD 3 · Diseño y elaboración de materiales y presentaciones multimedia · MF1443_3</title>
+<meta name="description" content="Teoría desarrollada de la Unidad Didáctica 3 del MF1443_3: el proyector multimedia y su ubicación, diseño y secuenciación de diapositivas, propiedad intelectual y licencias, aplicaciones informáticas y prevención de riesgos y del medio ambiente.">
+<meta name="author" content="Aj Fonts">
+<meta name="theme-color" content="#2563eb">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M6 13l10-4.2L26 13l-10 4.2z' fill='%23fff'/%3E%3Cpath d='M10.6 16v4.4c0 1.8 2.4 3 5.4 3s5.4-1.2 5.4-3V16' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #fafbfc;
+    --surface: #ffffff;
+    --surface-2: #f4f6f8;
+    --border: #e4e8ec;
+    --text: #1a2332;
+    --text-soft: #5a6676;
+    --text-muted: #8a94a3;
+    --accent: #2563eb;
+    --accent-soft: #dbeafe;
+    --accent-hover: #1d4ed8;
+    --success: #059669;
+    --success-soft: #d1fae5;
+    --warning: #d97706;
+    --warning-soft: #fef3c7;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: "SF Mono", Monaco, Consolas, "Courier New", monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+
+  body {
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+  code {
+    font-family: var(--mono);
+    font-size: 0.88em;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1px 5px;
+  }
+
+  /* ---------- NAV LATERAL ---------- */
+  .nav {
+    position: fixed;
+    top: 0; left: 0;
+    width: 260px;
+    height: 100vh;
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    padding: 22px 16px;
+    overflow-y: auto;
+    z-index: 100;
+  }
+
+  .nav-brand {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .nav-title { font-size: 17px; font-weight: 700; line-height: 1.3; margin-bottom: 6px; }
+  .nav-hours { font-size: 12px; color: var(--text-muted); margin-bottom: 18px; }
+  .nav-list { list-style: none; }
+
+  .nav-list a {
+    display: flex;
+    gap: 9px;
+    padding: 7px 9px;
+    color: var(--text-soft);
+    text-decoration: none;
+    font-size: 13px;
+    line-height: 1.4;
+    border-radius: var(--radius-sm);
+    transition: background 0.15s, color 0.15s;
+    margin-bottom: 2px;
+  }
+
+  .nav-list a:hover { background: var(--surface-2); color: var(--text); }
+  .nav-list a .num { font-family: var(--mono); font-size: 11px; color: var(--text-muted); min-width: 26px; }
+  .nav-list a.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .nav-list a.active .num { color: var(--accent); }
+  .nav-sep { margin: 14px 0 10px; border-top: 1px solid var(--border); }
+
+  /* ---------- MAIN ---------- */
+  .main { margin-left: 260px; padding: 42px 48px 64px; max-width: 1080px; }
+
+  .mobile-bar { display: none; }
+
+  .hero {
+    background: linear-gradient(135deg, #eff6ff 0%, #fafbfc 100%);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 34px;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 99px;
+    margin-bottom: 12px;
+  }
+
+  .hero h1 { font-size: 28px; line-height: 1.2; margin-bottom: 10px; letter-spacing: -0.3px; }
+  .hero .lead { font-size: 16px; color: var(--text-soft); max-width: 72ch; }
+  .hero-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+
+  .hero-meta span {
+    font-size: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 4px 10px;
+    color: var(--text-soft);
+  }
+
+  section { margin-bottom: 44px; scroll-margin-top: 20px; }
+
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border);
+    margin-bottom: 16px;
+  }
+
+  .section-num { font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--accent); }
+  h2 { font-size: 21px; line-height: 1.3; }
+  h3 { font-size: 16px; font-weight: 700; margin: 22px 0 8px; }
+
+  p { margin-bottom: 12px; color: var(--text-soft); }
+  p strong, li strong { color: var(--text); }
+  ul, ol { margin: 8px 0 14px 22px; color: var(--text-soft); }
+  li { margin-bottom: 6px; }
+
+  /* ---------- TABLAS ---------- */
+  .tabla-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); margin: 14px 0 18px; background: var(--surface); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+
+  th, td { padding: 10px 13px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+  th { background: var(--surface-2); font-size: 11px; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; color: var(--text-muted); }
+  tbody tr:last-child td { border-bottom: none; }
+  td code { font-size: 12px; }
+
+  /* ---------- AVISOS ---------- */
+  .callout {
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    background: var(--surface);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    margin: 16px 0;
+  }
+
+  .callout > strong { display: block; margin-bottom: 4px; }
+  .callout p { margin: 0; font-size: 14px; }
+  .callout p + p { margin-top: 8px; }
+  .callout.info { border-left-color: var(--accent); background: var(--accent-soft); }
+  .callout.ok { border-left-color: var(--success); background: var(--success-soft); }
+  .callout.warn { border-left-color: var(--warning); background: var(--warning-soft); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-soft); }
+
+  /* ---------- CAJAS DE EJEMPLO ---------- */
+  .ejemplo {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 16px 0;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .ejemplo-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--success);
+    background: var(--success-soft);
+    border-radius: 99px;
+    padding: 3px 9px;
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+
+  .ejemplo p { margin-bottom: 8px; font-size: 14px; }
+  .ejemplo p:last-child { margin-bottom: 0; }
+  .ejemplo .mal, .ejemplo .bien { display: block; font-size: 14px; margin: 6px 0; }
+  .ejemplo .mal { color: var(--danger); }
+  .ejemplo .bien { color: var(--success); }
+
+  /* ---------- DOS COLUMNAS ---------- */
+  .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 14px 0; }
+  .dos > div { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; }
+  .dos h4 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted); margin-bottom: 8px; }
+  .dos ul { margin: 0 0 0 18px; font-size: 14px; }
+
+  /* ---------- CHECKLIST ---------- */
+  .checklist { list-style: none; margin: 12px 0 0; }
+  .checklist li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 10px 14px;
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+
+  .checklist li::before {
+    content: "✓";
+    color: var(--success);
+    font-weight: 700;
+    flex: none;
+  }
+
+  /* ---------- PIE ---------- */
+  .module-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--border);
+    padding: 22px 0 8px;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+
+  .module-footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .module-footer a:hover { text-decoration: underline; }
+  .small { font-size: 13px; color: var(--text-muted); }
+
+  @media (max-width: 980px) {
+    .nav {
+      position: static;
+      width: auto;
+      height: auto;
+      border-right: none;
+      border-bottom: 1px solid var(--border);
+      padding: 16px 18px;
+    }
+    .nav-list { display: flex; flex-wrap: wrap; gap: 4px; }
+    .nav-list a { padding: 6px 10px; background: var(--surface-2); font-size: 12px; }
+    .nav-sep { display: none; }
+    .main { margin-left: 0; padding: 26px 18px 48px; }
+    .dos { grid-template-columns: 1fr; }
+    .hero { padding: 24px 22px; }
+    .hero h1 { font-size: 23px; }
+  }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Índice de la unidad">
+  <div class="nav-brand">MF1443_3 · Unidad 3</div>
+  <div class="nav-title">Presentaciones multimedia</div>
+  <div class="nav-hours">15 h orientativas · capacidades C3 y C4</div>
+  <ul class="nav-list">
+    <li><a href="#objetivos"><span class="num">00</span>Qué vas a saber hacer</a></li>
+    <li><a href="#s31"><span class="num">3.1</span>El proyector multimedia</a></li>
+    <li><a href="#s311"><span class="num">3.1.1</span>Características y finalidad</a></li>
+    <li><a href="#s312"><span class="num">3.1.2</span>Recomendaciones de uso</a></li>
+    <li><a href="#s313"><span class="num">3.1.3</span>Ubicación en el espacio</a></li>
+    <li><a href="#s32"><span class="num">3.2</span>La presentación multimedia</a></li>
+    <li><a href="#s321"><span class="num">3.2.1</span>Diseño de diapositivas</a></li>
+    <li><a href="#s322"><span class="num">3.2.2</span>Estructura</a></li>
+    <li><a href="#s323"><span class="num">3.2.3</span>Secuenciación</a></li>
+    <li><a href="#s324"><span class="num">3.2.4</span>Propiedad intelectual</a></li>
+    <li><a href="#s325"><span class="num">3.2.5</span>Aplicaciones informáticas</a></li>
+    <li><a href="#s33"><span class="num">3.3</span>PRL y medio ambiente</a></li>
+    <li class="nav-sep" aria-hidden="true"></li>
+    <li><a href="#resumen"><span class="num">≡</span>Resumen</a></li>
+    <li><a href="#checklist"><span class="num">✓</span>Checklist</a></li>
+    <li><a href="#seguir"><span class="num">→</span>Para seguir</a></li>
+    <li><a href="modulo_MF1443_3.html"><span class="num">↗</span>Ficha del módulo</a></li>
+  </ul>
+</nav>
+
+<main class="main">
+  <div class="hero">
+    <span class="hero-tag">UD 3 · Teoría desarrollada</span>
+    <h1>Diseño y elaboración de materiales y presentaciones multimedia</h1>
+    <p class="lead">En la UD 2 el material se quedaba en la pared; en esta entra el medio que se reproduce solo. El proyector, las diapositivas, el audio y el vídeo comparten una misma regla: no sustituyen la explicación, la hacen visible. Aquí aprenderás a elegir el equipo, colocarlo donde el grupo lo vea, montar láminas que se lean de una vez, secuenciarlas con un guion, citar lo ajeno sin saltarte la ley y prever los riesgos y los residuos que genera todo esto.</p>
+    <div class="hero-meta">
+      <span>15 h orientativas</span>
+      <span>Epígrafes 3.1 → 3.3</span>
+      <span>Capacidades C3 y C4</span>
+      <span>Material de estudio propio</span>
+    </div>
+  </div>
+
+  <section id="objetivos">
+    <div class="section-header"><span class="section-num">00</span><h2>Qué vas a saber hacer al terminar</h2></div>
+    <ul>
+      <li><strong>Elegir el proyector</strong> por lúmenes, resolución, contraste y conexión, sin mirar la etiqueta del precio.</li>
+      <li><strong>Colocarlo</strong> donde todos lo vean, sin reflejos, sin sombras y sin cables en la zona de paso.</li>
+      <li><strong>Componer diapositivas</strong> con una idea por lámina, seis líneas como techo y contraste suficiente.</li>
+      <li><strong>Estructurar y secuenciar</strong> una presentación en introducción, desarrollo y cierre, con tiempos y pausas.</li>
+      <li><strong>Citar autoría y licencia</strong> de cada recurso que se pega en una lámina y documentarlo en una ficha.</li>
+      <li><strong>Prever los riesgos</strong> del trabajo con pantallas y los residuos que genera el equipo, con medida preventiva y gesto ambiental.</li>
+    </ul>
+    <div class="callout info">
+      <strong>La idea que ordena la unidad</strong>
+      <p>Una presentación multimedia no es un documento proyectado: es <strong>lo que el grupo entiende mientras la explicas</strong>. Si la lámina lo dice todo, tu voz sobra; si no dice nada, el grupo se pierde entre la pantalla y tú.</p>
+    </div>
+    <div class="callout">
+      <strong>Del programa: capacidades C3 y C4</strong>
+      <p><strong>C3</strong>: identificar las posibilidades didácticas del audio, el vídeo y la presentación; seleccionar o adaptar el recurso; elaborar un guion con introducción, desarrollo y cierre. <strong>C4</strong>: ubicar los recursos, comprobar que se ven y se oyen, y prever una alternativa si fallan.</p>
+    </div>
+  </section>
+
+  <section id="s31">
+    <div class="section-header"><span class="section-num">3.1</span><h2>El proyector multimedia</h2></div>
+    <p>El <strong>proyector</strong> —también llamado cañón o videoproyector— amplía en una pantalla la señal de un ordenador o de un reproductor de vídeo. Es el medio que cierra el salto de la UD 2: allí el soporte se preparaba a mano y se quedaba fijo; aquí la imagen la genera un equipo y cambia tantas veces como haga falta.</p>
+    <p>Comparte suelo con la pizarra y con el cartel —el grupo mira hacia un punto mientras tú explicas—, pero añade tres rasgos propios: es <strong>dinámico</strong> (la imagen cambia), es <strong>dependiente</strong> (necesita electricidad, señal y superficie) y es <strong>frágil</strong> (lámpara, cable, enchufe y configuración pueden fallar el día de la sesión).</p>
+    <div class="callout warn">
+      <strong>Un proyector no mejora la explicación: la hace visible</strong>
+      <p>Si la explicación no se sostiene con la pizarra, tampoco se sostiene con veinte diapositivas animadas. Y si el grupo mira el portátil en vez de la pantalla, el problema es de ubicación, no del equipo.</p>
+    </div>
+
+    <h3>Tecnologías del proyector</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Tecnología</th><th>Cómo forma la imagen</th><th>Cuándo conviene</th></tr></thead>
+        <tbody>
+          <tr><td><strong>LCD</strong></td><td>Tres paneles de cristal líquido y lámpara o LED</td><td>Color fiable y precio medio: aula y sala de reuniones</td></tr>
+          <tr><td><strong>DLP</strong></td><td>Microespejos y rueda de color; contraste alto</td><td>Aulas con algo de luz; vigila el efecto arcoíris</td></tr>
+          <tr><td><strong>LED / láser</strong></td><td>Fuente de estado sólido, sin lámpara que cambiar</td><td>Uso intensivo: arranque rápido y más vida útil</td></tr>
+          <tr><td><strong>Ultra corto tiro</strong></td><td>Pegado a la pared, proyecta hacia arriba</td><td>Aulas pequeñas: sin sombras y sin cables en el paso</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>La elección no depende de la tecnología más cara, sino del <strong>aula</strong>: metros de pared libre, luz de la ventana, distancia desde la última fila y horas de uso al día.</p>
+  </section>
+
+  <section id="s311">
+    <div class="section-header"><span class="section-num">3.1.1</span><h2>Características y finalidad</h2></div>
+    <p>La <strong>finalidad</strong> del proyector en una acción formativa es doble: mostrar lo que no se puede llevar al aula (un plano, un proceso, una captura de pantalla) y <strong>compartir</strong> con el grupo lo que se está haciendo en un solo ordenador. No es un sustituto de la pizarra: es el soporte donde se ven el esquema y el ejemplo mientras la pizarra se queda para lo que surge.</p>
+    <p>Antes de comprar o de pedir prestado un equipo, estas son las cifras que hay que mirar:</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Característica</th><th>Qué significa</th><th>Referencia práctica para el aula</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Luminosidad</strong> (lúmenes ANSI)</td><td>Cantidad de luz que emite</td><td>2.500-3.000 lm con persiana; 3.500-4.500 lm con luz diurna</td></tr>
+          <tr><td><strong>Resolución</strong> nativa</td><td>Píxeles reales de la matriz</td><td>XGA (1.024×768) aceptable; Full HD (1.920×1.080) para texto pequeño</td></tr>
+          <tr><td><strong>Contraste</strong></td><td>Diferencia entre negro y blanco</td><td>Solo como orientación: se compara mal entre marcas</td></tr>
+          <tr><td><strong>Relación de aspecto</strong></td><td>Proporción de la imagen</td><td>16:9 en equipos nuevos; si es 4:3, adapta las láminas o quedarán bandas</td></tr>
+          <tr><td><strong>Tiro y zoom</strong></td><td>Distancia necesaria para el tamaño de pantalla</td><td>Calcula con la distancia real de la sala antes de decidir</td></tr>
+          <tr><td><strong>Conectividad</strong></td><td>Entradas de vídeo y datos</td><td>HDMI + VGA + USB; Wi-Fi/Miracast solo si la red del aula lo permite</td></tr>
+          <tr><td><strong>Lámpara o fuente</strong></td><td>Horas de vida y coste de reposición</td><td>Anota las horas y lleva el modo eco; el recambio se presupuesta</td></tr>
+          <tr><td><strong>Ruido y peso</strong></td><td>dB del ventilador y kilos del equipo</td><td>Importan si el proyector va en techo o si se traslada entre aulas</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout info">
+      <strong>Dos reglas de compra</strong>
+      <p><strong>1.</strong> La resolución nativa no se negocia: un equipo «compatible con Full HD» que no es Full HD suaviza el texto y en una diapositiva con letra pequeña se nota.<br><strong>2.</strong> La luminosidad se elige por la <em>peor</em> condición de la sala, no por la mejor: si hay una hora con el sol entrando, esa es la cifra que vale.</p>
+    </div>
+  </section>
+
+  <section id="s312">
+    <div class="section-header"><span class="section-num">3.1.2</span><h2>Recomendaciones de uso</h2></div>
+    <p>Un proyector dura lo que dura su mantenimiento. Estas pautas evitan las tres averías más frecuentes —lámpara fundida, filtro saturado y puerto de vídeo dañado— y son también normas de seguridad:</p>
+    <ul>
+      <li><strong>Respeta el ciclo de arranque y apagado.</strong> Enciende y espera a que la señal estabilice; al terminar, apaga y deja que el ventilador enfríe por completo antes de desenchufar o de moverlo.</li>
+      <li><strong>No lo muevas en caliente</strong> ni lo guardes en la funda si la carcasa quema: la lámpara se deforma y agrieta.</li>
+      <li><strong>No tapes las rejillas</strong> ni lo coloques sobre alfombras o papeles: el calor se queda dentro.</li>
+      <li><strong>Limpia el filtro</strong> según el manual (aire comprimido o aspirado suave), nunca con agua ni disolventes sobre la óptica.</li>
+      <li><strong>Usa el modo eco</strong> y el temporizador de apagado automático en sesiones largas.</li>
+      <li><strong>Protege la óptica</strong>: tapa el objetivo al transportar y evita apuntar al proyector cuando está encendido.</li>
+      <li><strong>Revisa el cableado</strong> antes de cada sesión: conectores sin forzar, cables sin tensión ni pisadas.</li>
+      <li><strong>Comprueba la señal</strong> con la fuente real (tu ordenador y tu presentación) cinco minutos antes de empezar, no a la hora de empezar.</li>
+    </ul>
+    <div class="callout warn">
+      <strong>El plan B no es opcional</strong>
+      <p>Lleva la presentación exportada a PDF y a un pendrive, y ten la copia en el aula virtual. Si el ordenador del aula no arranca, si no hay HDMI o si el portátil no reconoce la resolución, la sesión continúa con el PDF y la pizarra.</p>
+    </div>
+  </section>
+
+  <section id="s313">
+    <div class="section-header"><span class="section-num">3.1.3</span><h2>Ubicación en el espacio</h2></div>
+    <p>El sitio donde se coloca el proyector decide dos cosas a la vez: si la imagen se ve y si tú puedes moverte sin taparla. Antes de la primera sesión conviene recorrer el aula con la mirada de la última fila.</p>
+    <ol>
+      <li><strong>Empieza por la pantalla.</strong> Zona de pared plana, mate y clara, sin ventana detrás ni cuadros con relieve. Si hay pizarra blanca, úsala como pantalla.</li>
+      <li><strong>Calcula la distancia.</strong> La imagen debe caber en la pared y verse completa desde la última fila: un texto de 18 pt se lee a unos 6 m; de 24 pt, a unos 8 m.</li>
+      <li><strong>Coloca el equipo</strong> en techo si es fijo, o en una mesa estable y fuera del paso si es portátil. Nunca colgado de un cable.</li>
+      <li><strong>Evita tu sombra.</strong> Si estás entre el proyector y la pantalla, tu cuerpo tapa la imagen: el haz debe pasar por encima del ponente.</li>
+      <li><strong>Controla la luz.</strong> Persiana o estorbo en la ventana lateral; nunca luz directa sobre la pantalla ni foco que dé al objetivo.</li>
+      <li><strong>Ordena el cableado.</strong> Canaleta, cinta o suelo técnico; nada de cables cruzando la zona de paso, y menos con el grupo entrando.</li>
+      <li><strong>Corrige la geometría</strong> con la nivelación y el ajuste trapezoidal del equipo, no con la vista: un rectángulo torcido se nota y deforma el texto.</li>
+      <li><strong>Comprueba el sonido</strong> si hay audio: altavoces del aula o del proyector, volumen probado desde el fondo.</li>
+    </ol>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Situación</th><th>Qué hacer</th></tr></thead>
+        <tbody>
+          <tr><td>Sol entra por la ventana</td><td>Persiana o estorbo; baja la luz artificial más cercana a la pantalla</td></tr>
+          <tr><td>Pantalla muy alta</td><td>Baja la imagen o inclina el equipo; el cuello no debe torcerse media hora</td></tr>
+          <tr><td>Proyector en techo desalineado</td><td>Pide el ajuste al servicio de mantenimiento, no lo aprietes tú</td></tr>
+          <tr><td>No hay pared libre</td><td>Pantalla portátil enrollable; elige el aula o cambia el orden de la sesión</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout info">
+      <strong>Prueba de los diez segundos</strong>
+      <p>Antes de empezar: siéntate en la última fila, mira la lámina con más texto y comprueba tres cosas —la letra se lee, no hay reflejo y el cable no está en el paso. Si falla una, se arregla antes de proyectar, no durante.</p>
+    </div>
+  </section>
+
+  <section id="s32">
+    <div class="section-header"><span class="section-num">3.2</span><h2>La presentación multimedia</h2></div>
+    <p>Una <strong>presentación multimedia</strong> es un conjunto de diapositivas que se proyecta mientras se explica, y que puede sumar audio, vídeo, animación y enlaces. Su valor no está en la cantidad de medios, sino en que cada medio <strong>haga algo</strong>: mostrar un proceso, comparar un antes y un después, reproducir una llamada real, simular un caso.</p>
+    <p>Como la idea que ordena la unidad es «lo que el grupo entiende», el criterio para admitir un recurso en una lámina es sencillo:</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Medio</th><th>Para qué sirve de verdad</th><th>Cuándo estorba</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Texto</strong></td><td>Datos exactos, nombres de leyes, pasos de un procedimiento</td><td>Cuando repite lo que vas a decir palabra por palabra</td></tr>
+          <tr><td><strong>Imagen</strong></td><td>Mostrar lo que se ve: un cartel, un equipo, una captura</td><td>Como adorno o de fondo tras el texto</td></tr>
+          <tr><td><strong>Gráfico / tabla</strong></td><td>Comparar cifras o clasificar de un golpe de vista</td><td>Con demasiadas filas o columnas que nadie leerá</td></tr>
+          <tr><td><strong>Audio</strong></td><td>Una locución, un tono de alarma, un ruido del que se habla</td><td>Si obliga a cortar la explicación y no aporta ejemplo</td></tr>
+          <tr><td><strong>Vídeo</strong></td><td>Procedimientos en movimiento: cómo se hace</td><td>Fragmentos largos sin parada ni pregunta después</td></tr>
+          <tr><td><strong>Animación</strong></td><td>Secuencia, jerarquía, orden de un proceso</td><td>Efectos de tránsito entre diapositivas sin función</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <strong>El vídeo no descansa</strong>
+      <p>Un vídeo de más de tres minutos en una sesión presencial compite con la conversación. Córtalo, proyéctalo en el momento justo y ten preparada la pregunta que se lanza al terminar.</p>
+    </div>
+  </section>
+
+  <section id="s321">
+    <div class="section-header"><span class="section-num">3.2.1</span><h2>Diseño de diapositivas</h2></div>
+    <p>El programa del módulo nombra seis elementos del diseño de diapositivas. Se estudian por separado, pero se deciden a la vez: es la misma lámina mirada desde seis sitios.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Elemento</th><th>Qué se decide</th><th>Regla de bolsillo</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Composición</strong></td><td>Retícula, jerarquía y aire</td><td>Lo esencial en el tercio central; márgenes sin adornos</td></tr>
+          <tr><td><strong>Texto</strong></td><td>Cuánto se escribe y de qué tamaño</td><td>Cuerpo 24-28 pt; seis palabras por línea y seis líneas como techo</td></tr>
+          <tr><td><strong>Color</strong></td><td>Paleta y contraste</td><td>Tres colores: fondo, texto y acento; contraste 4,5:1; el color nunca es el único código</td></tr>
+          <tr><td><strong>Imagen fija y en movimiento</strong></td><td>Qué se muestra y con qué calidad</td><td>Resolución suficiente, sin deformar, con la fuente al lado; el vídeo, corto, subtitulado y en local</td></tr>
+          <tr><td><strong>Animación</strong></td><td>Qué aparece y en qué orden</td><td>Solo si marca un orden o un foco; transición discreta</td></tr>
+          <tr><td><strong>Sonido</strong></td><td>Si se oye y para qué</td><td>Volumen probado en el aula, con guion y subtítulos; nada que tape la voz</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout info">
+      <strong>La regla 6×6 es un techo, no una meta</strong>
+      <p>Seis palabras por línea y seis líneas por lámina es el máximo que se lee de un golpe de vista. Si la idea no cabe, no es que la letra sea pequeña: <strong>son dos láminas</strong>.</p>
+    </div>
+    <div class="callout">
+      <strong>Qué va en la lámina y qué va en tu voz</strong>
+      <p>La lámina dice <em>qué</em>; tu explicación dice <em>por qué</em>, <em>cómo</em> y <em>qué pasa si</em>. Lo que se proyecta tiene que entenderse en diez segundos con tu explicación al lado. Los detalles largos, a las notas del orador.</p>
+    </div>
+    <h3>Cómo se juzga una lámina en cinco segundos</h3>
+    <ul>
+      <li><strong>Se lee de una vez:</strong> hay un titular con la idea, no un encabezado con el tema.</li>
+      <li><strong>Tiene un foco:</strong> se sabe dónde mirar primero, porque el tamaño y el color lo dicen.</li>
+      <li><strong>No engaña:</strong> los gráficos empiezan en cero, las cifras llevan unidad y la fuente está a la vista.</li>
+      <li><strong>Resiste sin ti:</strong> si el ordenador se apaga, la lámina impresa todavía se entiende.</li>
+    </ul>
+  </section>
+
+  <section id="s322">
+    <div class="section-header"><span class="section-num">3.2.2</span><h2>Estructura de la presentación</h2></div>
+    <p>Toda presentación que funciona tiene tres partes: <strong>introducción</strong>, <strong>desarrollo</strong> y <strong>conclusión</strong>. El reparto de tiempo orientativo —10 %, 80 % y 10 %— no es una norma: es un aviso de por qué las presentaciones largas se caen siempre por el medio.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Parte</th><th>Qué contiene</th><th>Extensión y tiempo</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Introducción</strong></td><td>Qué se va a ver y por qué importa; una pregunta o un dato; se anuncia la estructura («tres ideas y un ejercicio»)</td><td>Una o dos láminas · 10 %</td></tr>
+          <tr><td><strong>Desarrollo</strong></td><td>De tres a cinco ideas clave, una por lámina, cada una con un ejemplo o una actividad; se avisa del avance</td><td>El grueso · 80 %</td></tr>
+          <tr><td><strong>Conclusión</strong></td><td>Se recapitula, se responde la pregunta inicial y se lanza una acción; nada de contenido nuevo</td><td>Una o dos láminas · 10 %</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <strong>Tres errores de estructura</strong>
+      <p>Empezar por «hola, hoy vengo a hablar de…»; encadenar definiciones sin un ejemplo; y terminar con «¿preguntas?» sin haber resumido. La conclusión se prepara <strong>antes</strong> que el desarrollo: es lo que el grupo recuerda al salir.</p>
+    </div>
+    <p>Consejo de guion: escribe primero el titular de cada lámina. Si los titulares, leídos seguidos, cuentan la historia completa, la estructura ya funciona; si no, faltan o sobran láminas.</p>
+  </section>
+
+  <section id="s323">
+    <div class="section-header"><span class="section-num">3.2.3</span><h2>Secuenciación de la presentación</h2></div>
+    <p>Secuenciar es decidir <strong>orden</strong>, <strong>ritmo</strong> y <strong>pausa</strong>. Es el guion didáctico de la UD 1 pasado a láminas: cada tramo dice qué se ve, qué haces tú y qué hace el grupo. La cuarta columna —lo que hace el grupo— es la que se olvida y la que convierte la proyección en sesión.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Tramo</th><th>Qué se ve</th><th>Qué haces tú</th><th>Qué hace el grupo</th></tr></thead>
+        <tbody>
+          <tr><td><strong>1-2 · Abrir</strong></td><td>Pregunta y objetivo en una frase</td><td>Preguntas, escuchas y anotas</td><td>Responde y apunta dudas</td></tr>
+          <tr><td><strong>3-5 · Idea 1</strong></td><td>Qué es, ejemplo y límite</td><td>Explicas señalando, no leyendo</td><td>Toma notas y pregunta</td></tr>
+          <tr><td><strong>6-7 · Idea 2</strong></td><td>Caso real que contradice</td><td>Guías la comparación</td><td>Compara y toma postura</td></tr>
+          <tr><td><strong>8 · Idea 3</strong></td><td>Esquema de síntesis</td><td>Lo construyes con el grupo</td><td>Completa el esquema</td></tr>
+          <tr><td><strong>9 · Práctica</strong></td><td>Tarea y criterios</td><td>Repartes, cronometras y corriges</td><td>Trabaja en parejas</td></tr>
+          <tr><td><strong>10 · Cierre</strong></td><td>Tres ideas y el puente a la UD 4</td><td>Recoges y devuelves la pregunta</td><td>Resume en una frase</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Ese ejemplo enseña diez láminas en 90 minutos. En general, el ritmo útil es <strong>una idea cada minuto y medio</strong> y una pausa o una pregunta cada tres o cuatro láminas: la pausa no es tiempo perdido, es donde se aprende.</p>
+    <div class="callout info">
+      <strong>Dos reglas de secuencia</strong>
+      <p><strong>1.</strong> Primero el problema, después el método, luego la práctica y al final la síntesis. <strong>2.</strong> Si una lámina no ocupa un tramo del guion, sobra. Y las transiciones se dicen en voz alta («vamos con la parte difícil»), no se confían a un efecto de animación.</p>
+    </div>
+  </section>
+
+  <section id="s324">
+    <div class="section-header"><span class="section-num">3.2.4</span><h2>Propiedad intelectual</h2></div>
+    <p>Todo lo que se pega en una lámina —una foto, una captura, un esquema, un vídeo, un texto— tiene autor, y la ley no distingue si la presentación es para clase o para una empresa. Las referencias de este epígrafe son dos:</p>
+    <ul>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930" target="_blank" rel="noopener">Real Decreto Legislativo 1/1996, de 12 de abril, por el que se aprueba el texto refundido de la Ley de Propiedad Intelectual (TRLPI)</a>.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1982-11196" target="_blank" rel="noopener">Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen</a>: la foto de una persona identificable exige su consentimiento.</li>
+    </ul>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Qué puedo usar</th><th>Condición</th></tr></thead>
+        <tbody>
+          <tr><td>Dominio público y CC0</td><td>Uso libre, incluso comercial; conviene citar la fuente igualmente</td></tr>
+          <tr><td>CC BY y CC BY-SA</td><td>Atribución; BY-SA obliga a compartir igual lo que derives</td></tr>
+          <tr><td>CC BY-NC y CC BY-ND</td><td>Sin uso comercial o sin obras derivadas, según la licencia</td></tr>
+          <tr><td>Todos los derechos reservados</td><td>Solo con permiso del titular: pídelo por escrito</td></tr>
+          <tr><td>Plantillas y bancos de imágenes</td><td>Lee la letra pequeña: la licencia puede excluir el uso en formación</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout info">
+      <strong>Fórmula TASL para acreditar</strong>
+      <p><strong>T</strong>ítulo · <strong>A</strong>utoría · <strong>F</strong>uente con enlace · <strong>L</strong>icencia y versión, más si se ha modificado. Ejemplo: «Esquema propio a partir de <em>Estructuras didácticas</em> (2024), CC BY-SA 4.0; adaptado al módulo».</p>
+    </div>
+    <div class="callout warn">
+      <strong>La excepción docente no es barra libre</strong>
+      <p>El <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930" target="_blank" rel="noopener">artículo 32 del TRLPI</a> permite citar fragmentos de obras divulgadas para ilustrar la enseñanza, con autor y fuente; no ampara copiar el manual entero ni publicar en abierto lo ajeno. Si usas IA para texto o imágenes, declara la herramienta y comprueba que no reproduce material protegido.</p>
+    </div>
+    <p><strong>Ficha de licencias.</strong> Un registro por presentación: recurso, autor, fuente, licencia y fecha. Es la prueba de haberlo hecho bien; si no puedes acreditarlo, no lo publiques.</p>
+  </section>
+
+  <section id="s325">
+    <div class="section-header"><span class="section-num">3.2.5</span><h2>Aplicaciones informáticas para el diseño de presentaciones</h2></div>
+    <p>No se trata de dominar una herramienta, sino de <strong>elegirla</strong>. Todas proyectan lo mismo; cambian la licencia que exigen, la conexión que necesitan y lo que dejan exportar.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Familia</th><th>Ejemplos</th><th>Cuándo conviene</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Escritorio</strong></td><td>PowerPoint, Impress, Keynote</td><td>Sin internet, control fino y exportación a .pptx y .pdf</td></tr>
+          <tr><td><strong>En la nube</strong></td><td>Google Slides, Canva, Genially</td><td>Colaborar y partir de plantillas; revisa su licencia y la conexión</td></tr>
+          <tr><td><strong>Interactiva</strong></td><td>H5P, Genially, PowerPoint con hipervínculos</td><td>Ramas, preguntas y autoavance; pruébala también sin conexión</td></tr>
+          <tr><td><strong>Vídeo y demo</strong></td><td>OBS Studio y la captura de pantalla del sistema</td><td><em>Screencast</em> para lo que exige ver el movimiento</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Criterios para elegir</h3>
+    <ul>
+      <li>¿Funciona <strong>sin internet</strong> el día de la sesión?</li>
+      <li>¿Exporta a <strong>.pptx y .pdf</strong> sin romper el formato?</li>
+      <li>¿Tiene <strong>notas del orador</strong>, modo presentador y texto alternativo?</li>
+      <li>¿Las <strong>plantillas y fuentes</strong> permiten tu uso?</li>
+    </ul>
+    <div class="callout info">
+      <strong>La IA como apoyo</strong>
+      <p>Un cuaderno de IA (Gemini Notebook) sirve para subir tus fuentes —manual, real decreto, apuntes— y pedir un resumen o un guion. Pide siempre <strong>de qué página sale cada idea</strong> y compruébalo: puede inventar. Si genera texto o imágenes, declara la herramienta y revisa la licencia.</p>
+    </div>
+    <div class="callout warn">
+      <strong>Exporta siempre a PDF</strong>
+      <p>El .pptx es el editable; el .pdf es la copia que no se mueve de sitio. Proyecta desde el disco, no desde la nube, y lleva los dos en el pendrive.</p>
+    </div>
+  </section>
+
+  <section id="s33">
+    <div class="section-header"><span class="section-num">3.3</span><h2>Prevención de riesgos laborales y protección medioambiental</h2></div>
+    <p>Preparar y proyectar también es trabajar: hay pantalla, cable, maletín y residuo. La prevención se estudia aquí con la misma lógica de la UD 1 —riesgo, dónde aparece, medida preventiva— aplicada al puesto multimedia.</p>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Riesgo</th><th>Dónde aparece</th><th>Medida preventiva</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Fatiga visual</strong></td><td>Horas editando y proyectando con luz alta</td><td>500 lux sin reflejos, pausas y regla 20-20-20</td></tr>
+          <tr><td><strong>Musculoesquelético</strong></td><td>Portátil, ratón y postura mantenida</td><td>Silla regulable, pantalla a la altura de los ojos, cambios de postura</td></tr>
+          <tr><td><strong>Riesgo eléctrico</strong></td><td>Regletas encadenadas, alargador por el paso</td><td>Cables canalizados, no encadenar regletas, revisar enchufes</td></tr>
+          <tr><td><strong>Caídas y golpes</strong></td><td>Cable que cruza el aula, trípode, proyector en mesa</td><td>Cinta de cables, soporte estable, nada en la zona de paso</td></tr>
+          <tr><td><strong>Sobreesfuerzo</strong></td><td>Maletín, proyector y altavoz de un lado a otro</td><td>Carro, reducir la carga y pedir ayuda; levantar con las piernas</td></tr>
+          <tr><td><strong>Calor y ventilación</strong></td><td>Proyector y portátil en un rincón cerrado</td><td>Dejar respirar el equipo, no tapar rejillas, apagar al terminar</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Marco normativo</h3>
+    <ul>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292" target="_blank" rel="noopener">Ley 31/1995, de 8 de noviembre, de prevención de riesgos laborales</a>.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1997-8671" target="_blank" rel="noopener">Real Decreto 488/1997, de 14 de abril</a>, sobre disposiciones mínimas de seguridad y salud relativas al trabajo con equipos que incluyen pantallas de visualización.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1997-17824" target="_blank" rel="noopener">Real Decreto 1215/1997, de 18 de julio</a>, por el que se establecen las disposiciones mínimas de seguridad y salud para la utilización por los trabajadores de los equipos de trabajo.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1997-8668" target="_blank" rel="noopener">Real Decreto 485/1997, de 14 de abril</a>, sobre disposiciones mínimas en materia de señalización de seguridad y salud en el trabajo.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1997-8670" target="_blank" rel="noopener">Real Decreto 487/1997, de 14 de abril</a>, sobre manipulación manual de cargas (maletines, proyectores y altavoces).</li>
+    </ul>
+    <h3>Protección medioambiental: cuatro gestos</h3>
+    <ul>
+      <li><strong>Apaga</strong> proyector y portátil al terminar; usa el modo eco y el apagado automático.</li>
+      <li><strong>Proyecta en color solo si aporta</strong>; la escala de grises consume menos tóner si hay que imprimir.</li>
+      <li><strong>Comparte el PDF</strong> en el aula virtual en vez de imprimir una copia por persona.</li>
+      <li><strong>Reutiliza plantillas</strong>, borra las versiones que no usas y lleva lámparas, pilas y equipos al punto limpio: son <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-1762" target="_blank" rel="noopener">residuos de aparatos eléctricos y electrónicos (RAEE, RD 110/2015)</a>.</li>
+    </ul>
+    <div class="callout ok">
+      <strong>Cuenta las copias</strong>
+      <p>Un cálculo que se hace en clase: si un grupo de 20 personas imprime una media de 4 láminas por sesión y 12 sesiones, son 960 hojas. Sustituir la impresión por el PDF en el aula virtual deja el consumo en cero.</p>
+    </div>
+  </section>
+
+  <section id="resumen">
+    <div class="section-header"><span class="section-num">≡</span><h2>Resumen de la unidad</h2></div>
+    <p>Si solo te llevas ocho ideas, que sean estas:</p>
+    <ol>
+      <li><strong>El proyector no mejora la explicación: la hace visible.</strong> Si la explicación no se sostiene en la pizarra, tampoco con veinte láminas.</li>
+      <li><strong>Se elige por la peor condición de la sala</strong>: resolución nativa y lúmenes para el día de más luz, no para el mejor.</li>
+      <li><strong>Se coloca para que se vea desde la última fila</strong>, sin tu sombra, sin reflejo y sin cables en la zona de paso.</li>
+      <li><strong>Una idea por lámina</strong>, seis palabras por línea y seis líneas como techo; el resto va en tu voz y en las notas.</li>
+      <li><strong>La estructura se nota</strong>: diez por ciento para abrir, ochenta para demostrar, diez para cerrar sin contenido nuevo.</li>
+      <li><strong>Secuenciar es decidir orden, ritmo y pausa</strong>: si una lámina no ocupa un tramo del guion, sobra.</li>
+      <li><strong>Cada recurso tiene autor y licencia</strong>: se acredita con la fórmula TASL y se registra en una ficha; la excepción docente es citar, no copiar.</li>
+      <li><strong>Cada equipo tiene riesgo y residuo</strong>: pantalla, cable, carga y calor, con medida preventiva y gesto ambiental.</li>
+    </ol>
+
+    <h3>Siete fallos que se detectan antes de proyectar</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Fallo</th><th>Qué provoca</th><th>Corrección</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Leer la diapositiva</strong></td><td>La voz se apaga: el grupo desconecta</td><td>Señala lo que no se ve y explica</td></tr>
+          <tr><td><strong>Lámina documento</strong></td><td>Nadie lee sesenta palabras</td><td>Regla 6×6 y a otra lámina</td></tr>
+          <tr><td><strong>Texto sobre imagen</strong></td><td>Sin contraste, ilegible</td><td>Banda opaca o fondo limpio</td></tr>
+          <tr><td><strong>Animación por adornar</strong></td><td>Retrasa la idea que importa</td><td>Solo si marca un orden o un foco</td></tr>
+          <tr><td><strong>Vídeo sin subtítulos</strong></td><td>Deja fuera a parte del grupo</td><td>Subtítulos y duración avisada</td></tr>
+          <tr><td><strong>Imágenes sin licencia</strong></td><td>Riesgo legal y pérdida de autoridad</td><td>Ficha de licencias y créditos</td></tr>
+          <tr><td><strong>Proyector sin probar</strong></td><td>Veinte minutos perdidos</td><td>Cables, foco y archivo local, comprobados</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout ok">
+      <strong>La frase que resume la unidad</strong>
+      <p>Una presentación multimedia no es lo que proyectas: es <strong>lo que el grupo entiende mientras la explicas</strong>. Si no se lee de la última fila, si no funciona sin internet o si no puedes acreditar lo que has pegado, todavía no está lista.</p>
+    </div>
+  </section>
+
+  <section id="checklist">
+    <div class="section-header"><span class="section-num">✓</span><h2>Checklist de la unidad</h2></div>
+    <p>Deberías poder explicar cada punto en dos frases, sin leer:</p>
+    <ul class="checklist">
+      <li>Qué tres rasgos distinguen al proyector de la pizarra y del cartel.</li>
+      <li>Qué significa luminosidad, resolución nativa y relación de aspecto, con una cifra de referencia de cada una.</li>
+      <li>Por qué la resolución nativa no se negocia y por qué los lúmenes se eligen por la peor condición de la sala.</li>
+      <li>Cómo se apaga y se transporta un proyector sin dañar la lámpara.</li>
+      <li>Dónde se coloca el proyector y por qué el haz debe pasar por encima del ponente.</li>
+      <li>Los seis elementos del diseño de diapositivas, con una regla de bolsillo de cada uno.</li>
+      <li>Qué dice la regla 6×6 y por qué es un techo y no una meta.</li>
+      <li>Las tres partes de la estructura y el reparto de tiempo orientativo.</li>
+      <li>Qué cuatro columnas tiene un guion de secuencia y cuál es la que se olvida.</li>
+      <li>Qué permite el artículo 32 del TRLPI y qué no ampara; qué exige la LO 1/1982 con la imagen de las personas.</li>
+      <li>Cómo se acredita un recurso con la fórmula TASL y qué cinco datos lleva la ficha de licencias.</li>
+      <li>Qué dos preguntas deciden la herramienta de autoría y por qué se exporta siempre a PDF.</li>
+      <li>Seis riesgos del puesto multimedia con su medida preventiva.</li>
+      <li>Qué norma regula las pantallas de visualización y cuál los residuos de aparatos eléctricos y electrónicos.</li>
+    </ul>
+  </section>
+
+  <section id="seguir">
+    <div class="section-header"><span class="section-num">→</span><h2>Para seguir</h2></div>
+    <ul>
+      <li><a href="MF1443_3/presentacion_MF1443_3_UD3.pdf">Diapositivas de la UD 3</a> (13 láminas, vista previa) y su versión editable <a href="MF1443_3/presentacion_MF1443_3_UD3.pptx">.pptx</a>: el mismo contenido, listo para proyectar. Los nombres de normas de las láminas 9 y 11 son enlaces al texto consolidado del BOE.</li>
+      <li><a href="teoria_MF1443_3_UD2.html">UD 2 · Diseño y elaboración de materiales gráficos</a>: los soportes que esta unidad da por supuestos.</li>
+      <li><a href="teoria_MF1443_3_UD1.html">UD 1 · Diseño y elaboración de material didáctico impreso</a>: el guion didáctico que aquí se pasa a láminas.</li>
+      <li><a href="modulo_MF1443_3.html">Ficha del módulo</a>: capacidades, entregables, errores típicos y plan de estudio.</li>
+      <li><a href="modulos_SSCE0110.html">Índice de módulos</a>: situación del MF1443_3 dentro del certificado.</li>
+      <li><a href="portfolio.html">Portfolio</a>: calendario, seguimiento de entregables y evidencias.</li>
+      <li><a href="certificado_SSCE0110.html">El certificado SSCE0110</a>: unidades de competencia y módulos asociados.</li>
+    </ul>
+    <div class="callout warn">
+      <strong>Material de estudio propio</strong>
+      <p>Esta página se organiza con el índice oficial de la unidad, pero no reproduce el manual del centro ni documentos comerciales. Las referencias normativas se enlazan al texto consolidado del BOE; si hay discrepancia con la convocatoria de tu centro, prevalece la convocatoria.</p>
+    </div>
+    <p class="small">Fuentes de contraste: RD 1697/2011, anexo IV (MF1443_3), modificado por RD 625/2013; RD 86/2026 (certificado SSC_C_017_5B); Real Decreto Legislativo 1/1996 (propiedad intelectual); LO 1/1982 (derecho a la propia imagen); Ley 31/1995 de Prevención de Riesgos Laborales; RD 485/1997 (señalización); RD 487/1997 (manipulación manual de cargas); RD 488/1997 (pantallas de visualización); RD 1215/1997 (equipos de trabajo); RD 110/2015 (residuos de aparatos eléctricos y electrónicos); WCAG 2.2 (W3C) para el contraste y los subtítulos. Última revisión: 16/12/2026 · Aj Fonts · Andalucía.</p>
+  </section>
+
+  <footer class="module-footer">
+    <a href="teoria_MF1443_3_UD2.html">← UD 2</a>
+    <a href="modulo_MF1443_3.html">Ficha del MF1443_3</a>
+    <a href="modulos_SSCE0110.html">Índice de módulos</a>
+    <a href="index.html">Inicio</a>
+  </footer>
+</main>
+</body>
+</html>
+
