@@ -3,13 +3,14 @@
   {
    "name": "Portada",
    "shapes": {
-    "fondo": "",
-    "r2": "",
-    "r3": "",
-    "r4": "",
-    "r8": "",
-    "r10": "",
-    "r12": "",
+    "mancha-sol": "",
+    "mancha-rosa": "",
+    "mancha-menta": "",
+    "barra-superior": "",
+    "r5": "",
+    "r9": "",
+    "r11": "",
+    "r13": "",
     "gif-portada": "Animación en bucle de tres diapositivas de ejemplo: portada, una idea con imagen y una gráfica sencilla."
    }
   },
@@ -128,13 +129,14 @@
   {
    "name": "Cierre",
    "shapes": {
-    "fondo": "",
-    "r2": "",
-    "r3": "",
-    "r4": "",
-    "r8": "",
-    "r10": "",
-    "r12": ""
+    "mancha-sol": "",
+    "mancha-rosa": "",
+    "mancha-menta": "",
+    "barra-superior": "",
+    "r5": "",
+    "r9": "",
+    "r11": "",
+    "r13": ""
    }
   }
  ]

@@ -1,0 +1,1296 @@
+<!doctype html>
+<html lang="es" data-view="tarjetas" data-density="comodo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ficha de sesión · 2 h · Salvaguardas en el equipo de trabajo · MF0486_3 · UA4</title>
+<meta name="description" content="Ficha de sesión formativa de 2 h (105 min netos + 15 de descanso). Objetivo general en una frase y objetivos y contenidos conceptuales, procedimentales y actitudinales condensados. MF0486_3 · UA4 · nivel básico.">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ============================================================
+   PALETA · blue team / aula clara
+   ============================================================ */
+:root{
+  --ink:#0A1830; --ink-2:#17294A; --muted:#5B6C88; --muted-2:#7C8BA3;
+  --paper:#F6F4EF; --surface:#FFFFFF; --surface-2:#FBFAF7; --surface-3:#F1F4FA;
+  --line:#E6E1D6; --line-cool:#DDE4F0; --scrim:rgba(10,24,48,.55);
+
+  --cobalt:#1D4ED8; --azure:#2F6BFF; --cyan:#06B6D4; --teal:#0D9488;
+  --green:#16A34A; --amber:#E08700; --red:#E11D48; --magenta:#C026D3; --violet:#7C3AED;
+
+  --c-conceptual:#1D4ED8; --c-procedimental:#0D9488; --c-actitudinal:#C026D3;
+  --c-b1:#2F6BFF; --c-b2:#1D4ED8; --c-b3:#7C3AED; --c-b4:#0D9488; --c-b5:#16A34A; --c-b6:#C026D3; --c-break:#E08700;
+
+  --nav-h:66px; --scale:1; --gap:22px; --pad:26px;
+  --r-lg:20px; --r-md:14px; --r-sm:10px;
+  --shadow-s:0 1px 2px rgba(10,24,48,.05), 0 8px 20px -16px rgba(10,24,48,.35);
+  --shadow-m:0 2px 6px rgba(10,24,48,.06), 0 24px 48px -30px rgba(10,24,48,.45);
+  --sans:'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --display:'Space Grotesk', 'Inter', system-ui, 'Segoe UI', sans-serif;
+  --mono:'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+html[data-density="compacto"]{ --scale:.93; --gap:14px; --pad:18px; }
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:var(--sans); font-size:calc(15.5px * var(--scale)); line-height:1.55;
+  font-feature-settings:"cv05","ss01"; overflow-x:hidden; position:relative;
+}
+body::before{
+  content:""; position:fixed; inset:-15%; z-index:-2; pointer-events:none;
+  background:
+    radial-gradient(48% 42% at 10% 2%, rgba(47,107,255,.20), transparent 62%),
+    radial-gradient(40% 36% at 92% 6%, rgba(6,182,212,.18), transparent 62%),
+    radial-gradient(46% 40% at 78% 88%, rgba(192,38,211,.13), transparent 62%),
+    radial-gradient(42% 38% at 18% 78%, rgba(22,163,74,.11), transparent 62%),
+    radial-gradient(38% 34% at 50% 45%, rgba(224,135,0,.07), transparent 65%);
+  animation:drift 46s ease-in-out infinite alternate;
+}
+body::after{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; opacity:.55;
+  background-image:
+    linear-gradient(to right, rgba(10,24,48,.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10,24,48,.045) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E");
+  background-size:64px 64px, 64px 64px, 140px 140px;
+  mask-image:radial-gradient(120% 90% at 50% 0%, #000 30%, transparent 88%);
+}
+@keyframes drift{ 0%{transform:translate3d(0,0,0) scale(1)} 100%{transform:translate3d(-3%,2%,0) scale(1.08)} }
+
+/* scrollbar propio */
+*{scrollbar-width:thin; scrollbar-color:#B9C6DE #EDEAE2}
+*::-webkit-scrollbar{width:11px; height:11px}
+*::-webkit-scrollbar-track{background:#EDEAE2; border-radius:99px}
+*::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#9FB4D8,#7E93BE); border-radius:99px; border:3px solid #EDEAE2}
+*::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--azure),var(--cobalt))}
+
+/* ============================================================
+   NAV
+   ============================================================ */
+.nav{
+  position:fixed; inset:0 0 auto 0; z-index:60; height:var(--nav-h);
+  display:flex; align-items:center; gap:14px; padding:0 clamp(14px,3vw,34px);
+  background:rgba(255,255,255,.86); backdrop-filter:blur(14px) saturate(1.35);
+  border-bottom:1px solid var(--line-cool);
+}
+.nav .progress{position:absolute; left:0; bottom:-1px; height:2px; width:0;
+  background:linear-gradient(90deg,var(--azure),var(--cyan) 42%,var(--teal) 68%,var(--magenta)); transition:width .12s linear}
+.brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); flex:0 0 auto}
+.brand .mark{width:32px; height:32px; border-radius:9px; display:grid; place-items:center; color:#fff;
+  background:linear-gradient(140deg,var(--azure),var(--cobalt) 55%,var(--violet)); box-shadow:0 6px 16px -8px var(--cobalt)}
+.brand .mark svg{width:18px; height:18px}
+.brand b{font-family:var(--display); font-size:calc(14.5px*var(--scale)); letter-spacing:-.2px; display:block; line-height:1.15}
+.brand span{font-size:calc(10.5px*var(--scale)); color:var(--muted); font-family:var(--mono); letter-spacing:.02em}
+.navlinks{display:flex; gap:4px; margin-left:auto; overflow-x:auto; scrollbar-width:none; padding:4px}
+.navlinks::-webkit-scrollbar{height:0}
+.navlinks a{
+  flex:0 0 auto; text-decoration:none; color:var(--muted); font-weight:600; font-size:calc(12.8px*var(--scale));
+  padding:7px 12px; border-radius:99px; border:1px solid transparent; white-space:nowrap; transition:.18s;
+}
+.navlinks a:hover{color:var(--cobalt); background:#EEF3FF; border-color:#D8E3FF}
+.navlinks a.active{color:#fff; background:linear-gradient(135deg,var(--azure),var(--cobalt)); box-shadow:0 8px 18px -12px var(--cobalt)}
+.navtools{display:flex; gap:8px; align-items:center; flex:0 0 auto}
+
+/* botones */
+.btn{
+  font:inherit; font-weight:600; font-size:calc(12.8px*var(--scale)); cursor:pointer;
+  display:inline-flex; align-items:center; gap:7px; padding:8px 14px; border-radius:99px;
+  border:1px solid var(--line-cool); background:var(--surface); color:var(--ink-2); transition:.18s; white-space:nowrap;
+}
+.btn svg{width:15px; height:15px}
+.btn:hover{border-color:#B9CCF3; background:#F4F8FF; transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn.primary{background:linear-gradient(135deg,var(--azure),var(--cobalt)); color:#fff; border-color:transparent; box-shadow:0 10px 22px -14px var(--cobalt)}
+.btn.primary:hover{filter:brightness(1.07); background:linear-gradient(135deg,var(--azure),var(--cobalt))}
+.btn.ghost{background:transparent}
+.btn.sm{padding:5px 10px; font-size:calc(11.6px*var(--scale))}
+.btn[aria-pressed="true"]{background:#EAF1FF; border-color:#B9CCF3; color:var(--cobalt)}
+:focus-visible{outline:2.5px solid var(--azure); outline-offset:2px; border-radius:6px}
+
+/* ============================================================
+   LAYOUT
+   ============================================================ */
+main{max-width:1220px; margin:0 auto; padding:calc(var(--nav-h) + 30px) clamp(14px,3vw,34px) 40px}
+section{scroll-margin-top:calc(var(--nav-h) + 20px); margin-bottom:clamp(38px,6vw,70px)}
+.sec-head{display:flex; align-items:flex-end; gap:14px; margin-bottom:var(--gap); flex-wrap:wrap}
+.sec-head .num{font-family:var(--mono); font-size:calc(11.5px*var(--scale)); color:#fff; background:var(--ink);
+  padding:3px 8px; border-radius:6px; letter-spacing:.06em}
+.sec-head h2{font-family:var(--display); font-size:calc(clamp(21px,2.7vw,30px)*var(--scale)); margin:0; letter-spacing:-.5px; line-height:1.1}
+.sec-head .rule{flex:1; height:1px; min-width:30px; background:linear-gradient(90deg,var(--line-cool),transparent); margin-bottom:8px}
+.sec-head p{margin:0; color:var(--muted); font-size:calc(13px*var(--scale)); max-width:46ch}
+
+.card{background:var(--surface); border:1px solid var(--line-cool); border-radius:var(--r-lg); box-shadow:var(--shadow-s); padding:var(--pad); position:relative}
+.grid{display:grid; gap:var(--gap)}
+
+.js .reveal{opacity:0; transform:translateY(16px); transition:opacity .6s cubic-bezier(.2,.7,.3,1), transform .6s cubic-bezier(.2,.7,.3,1)}
+.js .reveal.in{opacity:1; transform:none}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{display:grid; grid-template-columns:minmax(0,1.32fr) minmax(0,1fr); gap:clamp(18px,2.4vw,32px); align-items:start}
+.eyebrow{display:inline-flex; align-items:center; gap:9px; font-family:var(--mono); font-size:calc(11.4px*var(--scale));
+  color:var(--cobalt); background:#EAF1FF; border:1px solid #D3E1FF; padding:5px 11px; border-radius:99px; letter-spacing:.03em}
+.eyebrow .dot{width:7px; height:7px; border-radius:50%; background:var(--green); box-shadow:0 0 0 3px rgba(22,163,74,.18)}
+h1{font-family:var(--display); font-size:calc(clamp(30px,4.7vw,52px)*var(--scale)); line-height:1.03; letter-spacing:-1.6px; margin:16px 0 10px}
+h1 .thin{display:block; font-weight:500; color:var(--muted); font-size:.52em; letter-spacing:-.4px; margin-top:10px}
+.objetivo{
+  margin-top:20px; padding:clamp(20px,2.4vw,28px); border-radius:var(--r-lg); position:relative; overflow:hidden;
+  background:linear-gradient(150deg,#FFFFFF 0%,#F7FAFF 58%,#F3F7FF 100%);
+  border:1px solid #D6E2FA; box-shadow:var(--shadow-m);
+}
+.objetivo::before{content:""; position:absolute; inset:0 auto 0 0; width:5px;
+  background:linear-gradient(180deg,var(--azure),var(--teal) 55%,var(--magenta))}
+.objetivo::after{content:""; position:absolute; width:280px; height:280px; right:-90px; top:-130px; border-radius:50%;
+  background:radial-gradient(circle,rgba(6,182,212,.18),transparent 70%); pointer-events:none}
+.objetivo .lbl{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-family:var(--mono); font-size:calc(11px*var(--scale));
+  letter-spacing:.14em; color:var(--cobalt); text-transform:uppercase; margin-bottom:12px}
+.objetivo .lbl .tag{background:#fff; border:1px solid #D6E2FA; border-radius:99px; padding:2px 9px; letter-spacing:.02em; color:var(--muted); text-transform:none}
+#texto-objetivo{font-family:var(--display); font-weight:600; font-size:calc(clamp(19px,2.35vw,29px)*var(--scale)); line-height:1.28; letter-spacing:-.6px; margin:0; position:relative}
+.mk{padding:0 3px; border-radius:3px; white-space:nowrap}
+.mk.a{background:linear-gradient(transparent 62%, rgba(47,107,255,.26) 0)}
+.mk.b{background:linear-gradient(transparent 62%, rgba(13,148,136,.26) 0)}
+.mk.c{background:linear-gradient(transparent 62%, rgba(192,38,211,.24) 0)}
+.objetivo .foot{display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:18px; padding-top:14px; border-top:1px dashed #CFDDF7}
+.hint{font-size:calc(12px*var(--scale)); color:var(--muted)}
+
+.meta{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px}
+.tile{background:var(--surface); border:1px solid var(--line-cool); border-radius:var(--r-md); padding:12px 14px; box-shadow:var(--shadow-s)}
+.tile .k{font-family:var(--mono); font-size:calc(10.2px*var(--scale)); letter-spacing:.1em; color:var(--muted-2); text-transform:uppercase}
+.tile .v{font-family:var(--display); font-weight:600; font-size:calc(19px*var(--scale)); letter-spacing:-.4px; margin-top:2px}
+.tile .v small{font-size:.6em; font-weight:500; color:var(--muted); letter-spacing:0}
+.tile.hl{background:linear-gradient(140deg,#0A1830,#1D4ED8); border-color:transparent; color:#fff}
+.tile.hl .k{color:#A9C4FF} .tile.hl .v small{color:#C9DAFF}
+
+.medidas{margin-top:var(--gap); display:grid; gap:9px}
+.medida{display:flex; gap:12px; align-items:center; background:var(--surface); border:1px solid var(--line-cool);
+  border-left:4px solid var(--mc); border-radius:var(--r-md); padding:11px 14px; box-shadow:var(--shadow-s); transition:.2s}
+.medida:hover{transform:translateX(3px); box-shadow:var(--shadow-m); border-color:var(--mc); border-left-color:var(--mc)}
+.medida .ic{width:32px; height:32px; border-radius:9px; display:grid; place-items:center; color:#fff; background:var(--mc); flex:0 0 auto}
+.medida .ic svg{width:17px; height:17px}
+.medida b{display:block; font-size:calc(13.6px*var(--scale)); font-family:var(--display); letter-spacing:-.2px}
+.medida span{font-size:calc(11.8px*var(--scale)); color:var(--muted)}
+.medida .n{margin-left:auto; font-family:var(--mono); font-size:calc(11px*var(--scale)); color:var(--muted-2)}
+
+/* ============================================================
+   SABERES · tarjetas / tabla
+   ============================================================ */
+.viewbar{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:var(--gap)}
+.seg{display:inline-flex; background:var(--surface-3); border:1px solid var(--line-cool); border-radius:99px; padding:3px}
+.seg button{font:inherit; font-weight:600; font-size:calc(12.6px*var(--scale)); border:0; background:transparent; color:var(--muted);
+  padding:7px 15px; border-radius:99px; cursor:pointer; display:inline-flex; gap:7px; align-items:center; transition:.18s}
+.seg button svg{width:14px; height:14px}
+.seg button[aria-pressed="true"]{background:var(--surface); color:var(--cobalt); box-shadow:var(--shadow-s)}
+
+.saberes{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--gap)}
+.saber{--sc:var(--cobalt); background:var(--surface); border:1px solid var(--line-cool); border-radius:var(--r-lg);
+  box-shadow:var(--shadow-s); overflow:hidden; display:flex; flex-direction:column; transition:.24s; position:relative}
+.saber::before{content:""; display:block; height:5px; background:linear-gradient(90deg,var(--sc),var(--sc2))}
+.saber:hover{transform:translateY(-4px); box-shadow:0 3px 8px rgba(10,24,48,.06), 0 30px 50px -34px var(--sc)}
+.saber .top{padding:16px var(--pad) 12px; display:flex; gap:12px; align-items:flex-start; border-bottom:1px dashed var(--line-cool)}
+.saber .ic{width:38px; height:38px; border-radius:11px; display:grid; place-items:center; flex:0 0 auto; color:#fff;
+  background:linear-gradient(140deg,var(--sc),var(--sc2)); box-shadow:0 10px 20px -12px var(--sc)}
+.saber .ic svg{width:20px; height:20px}
+.saber h3{margin:0; font-family:var(--display); font-size:calc(17.5px*var(--scale)); letter-spacing:-.4px}
+.saber .sub{font-family:var(--mono); font-size:calc(10.6px*var(--scale)); color:var(--sc); letter-spacing:.08em; text-transform:uppercase}
+.saber .body{padding:14px var(--pad) 6px; flex:1}
+.blk-t{display:flex; align-items:center; gap:8px; font-family:var(--mono); font-size:calc(10.4px*var(--scale));
+  letter-spacing:.13em; text-transform:uppercase; color:var(--muted-2); margin:0 0 9px}
+.blk-t::after{content:""; flex:1; height:1px; background:var(--line-cool)}
+ul.tight{list-style:none; margin:0 0 16px; padding:0; display:grid; gap:7px}
+ul.tight li{position:relative; padding-left:20px; font-size:calc(13.4px*var(--scale)); line-height:1.42}
+ul.tight li::before{content:""; position:absolute; left:2px; top:.52em; width:7px; height:7px; border-radius:2px;
+  background:var(--sc); transform:rotate(45deg)}
+ul.tight.obj li::before{border-radius:50%; transform:none; background:transparent; border:2px solid var(--sc); width:8px; height:8px; top:.42em}
+ul.tight li b{font-weight:600}
+.bloom{font-family:var(--mono); font-size:calc(10.2px*var(--scale)); color:var(--sc); background:color-mix(in srgb, var(--sc) 9%, #fff);
+  border:1px solid color-mix(in srgb, var(--sc) 26%, #fff); border-radius:5px; padding:0 5px; margin-left:4px; white-space:nowrap}
+.saber .foot{margin-top:auto; padding:12px var(--pad) 14px; background:var(--surface-2); border-top:1px solid var(--line-cool); display:grid; gap:6px}
+.saber .foot div{display:flex; gap:8px; font-size:calc(12.2px*var(--scale)); color:var(--ink-2)}
+.saber .foot .lab{font-family:var(--mono); font-size:calc(10.2px*var(--scale)); color:var(--muted-2); text-transform:uppercase; letter-spacing:.08em; min-width:74px; padding-top:2px}
+
+.tabla-wrap{overflow-x:auto; border:1px solid var(--line-cool); border-radius:var(--r-lg); background:var(--surface); box-shadow:var(--shadow-s)}
+table.t381{border-collapse:collapse; width:100%; min-width:940px; font-size:calc(12.4px*var(--scale))}
+table.t381 caption{caption-side:top; text-align:left; padding:14px var(--pad); font-family:var(--mono);
+  font-size:calc(11px*var(--scale)); color:var(--muted); letter-spacing:.06em; border-bottom:1px solid var(--line-cool); background:var(--surface-2)}
+table.t381 th{background:var(--ink); color:#fff; font-family:var(--display); font-weight:600; font-size:calc(11.6px*var(--scale));
+  text-align:left; padding:10px 12px; letter-spacing:-.1px; position:sticky; top:0}
+table.t381 th small{display:block; font-family:var(--mono); font-weight:400; font-size:9.6px; color:#9FB6E4; letter-spacing:.04em}
+table.t381 td{padding:12px; border-bottom:1px solid var(--line-cool); border-right:1px dashed var(--line-cool); vertical-align:top; line-height:1.45}
+table.t381 td:last-child{border-right:0}
+table.t381 tr:last-child td{border-bottom:0}
+table.t381 tbody tr{--sc:var(--cobalt)}
+table.t381 tbody tr:hover{background:#FAFCFF}
+table.t381 td.tipo{border-left:4px solid var(--sc); font-family:var(--display); font-weight:600; font-size:calc(13.4px*var(--scale)); white-space:nowrap}
+table.t381 td.tipo span{display:block; font-family:var(--mono); font-weight:400; font-size:calc(10px*var(--scale)); color:var(--sc); letter-spacing:.06em; text-transform:uppercase}
+table.t381 td.tiempo{font-family:var(--mono); font-size:calc(11.6px*var(--scale)); white-space:nowrap; color:var(--ink-2)}
+table.t381 ul{margin:0; padding-left:15px; display:grid; gap:4px}
+table.t381 li::marker{color:var(--sc)}
+html[data-view="tarjetas"] .tabla-wrap{display:none}
+html[data-view="tabla"] .saberes{display:none}
+.nota-tabla{margin-top:12px; font-size:calc(12px*var(--scale)); color:var(--muted); display:flex; gap:8px; align-items:flex-start}
+.nota-tabla svg{width:15px; height:15px; flex:0 0 auto; color:var(--cyan); margin-top:2px}
+
+/* ============================================================
+   SECUENCIA / TIMELINE
+   ============================================================ */
+.timeline-card{padding:var(--pad) var(--pad) calc(var(--pad) - 4px)}
+.tl{display:flex; gap:4px; height:74px; margin:6px 0 8px}
+.tl button{
+  flex:var(--w) 1 0; min-width:0; border:0; cursor:pointer; border-radius:11px; color:#fff; position:relative; overflow:hidden;
+  background:linear-gradient(160deg, color-mix(in srgb,var(--bc) 88%, #fff), var(--bc));
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; padding:6px 2px;
+  font-family:var(--display); transition:.2s; box-shadow:0 8px 18px -14px var(--bc);
+}
+.tl button .code{font-size:calc(14px*var(--scale)); font-weight:700; letter-spacing:-.3px}
+.tl button .min{font-family:var(--mono); font-size:calc(10.4px*var(--scale)); opacity:.92}
+.tl button:hover{transform:translateY(-3px); filter:brightness(1.06)}
+.tl button[aria-selected="true"]{box-shadow:0 0 0 3px var(--surface), 0 0 0 5px var(--bc), 0 14px 24px -14px var(--bc); transform:translateY(-3px)}
+.tl button[aria-selected="true"]::after{content:""; position:absolute; inset:auto 0 0 0; height:4px; background:rgba(255,255,255,.85)}
+.tl button.brk{background:repeating-linear-gradient(135deg,#FFF6E6 0 8px,#FDEBC8 8px 16px); color:#8A5300; border:1px dashed var(--amber); box-shadow:none}
+.tl button.brk[aria-selected="true"]{box-shadow:0 0 0 3px var(--surface), 0 0 0 5px var(--amber)}
+.ruler{display:flex; justify-content:space-between; font-family:var(--mono); font-size:calc(10.4px*var(--scale)); color:var(--muted-2); border-top:1px solid var(--line-cool); padding-top:6px}
+.calc{display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-top:14px; padding-top:14px; border-top:1px dashed var(--line-cool)}
+.chip{display:inline-flex; align-items:center; gap:6px; font-family:var(--mono); font-size:calc(11.2px*var(--scale));
+  background:var(--surface-3); border:1px solid var(--line-cool); border-radius:99px; padding:4px 11px; color:var(--ink-2)}
+.chip.ok{background:#EAF8EF; border-color:#BFE6CB; color:#14663A}
+.chip.warn{background:#FFF6E6; border-color:#F3DFB4; color:#8A5300}
+.chip svg{width:13px; height:13px}
+
+.panel{display:none; margin-top:var(--gap); animation:fade .32s cubic-bezier(.2,.7,.3,1)}
+.panel.on{display:block}
+@keyframes fade{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none}}
+.panel .phead{display:flex; gap:14px; align-items:center; flex-wrap:wrap; padding-bottom:14px; border-bottom:1px solid var(--line-cool); margin-bottom:14px}
+.panel .badge{font-family:var(--display); font-weight:700; font-size:calc(15px*var(--scale)); color:#fff; background:var(--bc);
+  border-radius:10px; padding:6px 12px; box-shadow:0 10px 20px -14px var(--bc)}
+.panel h3{margin:0; font-family:var(--display); font-size:calc(19px*var(--scale)); letter-spacing:-.4px; flex:1; min-width:180px}
+.panel .time{font-family:var(--mono); font-size:calc(12.4px*var(--scale)); color:var(--muted)}
+.panel .time b{color:var(--ink); font-size:calc(15px*var(--scale))}
+.pcols{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--gap)}
+.pbox{background:var(--surface-2); border:1px solid var(--line-cool); border-radius:var(--r-md); padding:14px 16px}
+.pbox h4{margin:0 0 7px; font-family:var(--mono); font-size:calc(10.4px*var(--scale)); letter-spacing:.13em; text-transform:uppercase; color:var(--muted-2); display:flex; gap:7px; align-items:center}
+.pbox h4 svg{width:14px; height:14px; color:var(--bc)}
+.pbox p{margin:0; font-size:calc(13.2px*var(--scale)); line-height:1.5}
+.pbox.ev{background:linear-gradient(140deg,#F3FAF5,#EFF8F2); border-color:#CBE7D5}
+.pbox.ev h4{color:#14663A} .pbox.ev h4 svg{color:var(--green)}
+.pnav{display:flex; gap:8px; margin-top:14px; align-items:center; flex-wrap:wrap}
+
+/* ============================================================
+   EVALUACIÓN
+   ============================================================ */
+.eval-grid{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:var(--gap); align-items:start}
+.tipos{display:grid; gap:10px}
+.tipo-ev{display:flex; gap:12px; align-items:flex-start; border:1px solid var(--line-cool); border-left:4px solid var(--ec);
+  border-radius:var(--r-md); padding:12px 14px; background:var(--surface)}
+.tipo-ev .n{font-family:var(--mono); font-size:calc(10.4px*var(--scale)); color:#fff; background:var(--ec); border-radius:6px; padding:2px 7px; margin-top:2px}
+.tipo-ev b{font-family:var(--display); font-size:calc(14px*var(--scale)); letter-spacing:-.2px}
+.tipo-ev p{margin:2px 0 0; font-size:calc(12.6px*var(--scale)); color:var(--muted)}
+.weights{display:flex; height:46px; gap:3px; margin:4px 0 12px}
+.weights div{flex:var(--w) 1 0; border-radius:9px; color:#fff; display:flex; flex-direction:column; justify-content:center; padding:0 10px;
+  background:var(--wc); font-size:calc(11.4px*var(--scale)); font-weight:600; min-width:0; overflow:hidden}
+.weights div span{font-family:var(--mono); font-size:calc(10.4px*var(--scale)); opacity:.9; font-weight:400}
+.weights div.pat{background-image:repeating-linear-gradient(135deg, rgba(255,255,255,.16) 0 6px, transparent 6px 12px)}
+table.mini{width:100%; border-collapse:collapse; font-size:calc(12.6px*var(--scale))}
+table.mini th{text-align:left; font-family:var(--mono); font-size:calc(10.2px*var(--scale)); letter-spacing:.1em; text-transform:uppercase;
+  color:var(--muted-2); padding:0 10px 8px 0; border-bottom:1px solid var(--line-cool)}
+table.mini td{padding:9px 10px 9px 0; border-bottom:1px dashed var(--line-cool); vertical-align:top}
+table.mini tr:last-child td{border-bottom:0}
+table.mini td.p{font-family:var(--mono); font-weight:600; color:var(--ink)}
+table.mini .sw{display:inline-block; width:9px; height:9px; border-radius:3px; margin-right:7px; background:var(--wc)}
+.alerta{display:flex; gap:11px; align-items:flex-start; margin-top:14px; padding:12px 14px; border-radius:var(--r-md);
+  background:linear-gradient(140deg,#FFF1F4,#FFF6F7); border:1px solid #F6CFDA}
+.alerta svg{width:18px; height:18px; color:var(--red); flex:0 0 auto; margin-top:1px}
+.alerta b{color:#9F1239} .alerta p{margin:2px 0 0; font-size:calc(12.6px*var(--scale)); color:#7A2540}
+
+/* anexo test */
+details.anexo{margin-top:var(--gap); border:1px solid var(--line-cool); border-radius:var(--r-lg); background:var(--surface); box-shadow:var(--shadow-s); overflow:hidden}
+details.anexo>summary{list-style:none; cursor:pointer; padding:16px var(--pad); display:flex; gap:12px; align-items:center; font-family:var(--display); font-weight:600; font-size:calc(15px*var(--scale))}
+details.anexo>summary::-webkit-details-marker{display:none}
+details.anexo>summary .caret{margin-left:auto; transition:.24s; color:var(--muted)}
+details.anexo[open]>summary .caret{transform:rotate(180deg)}
+details.anexo>summary:hover{background:var(--surface-2)}
+details.anexo>summary .pill{font-family:var(--mono); font-size:calc(10.4px*var(--scale)); font-weight:400; color:var(--violet);
+  background:#F7EEFD; border:1px solid #E7D2F7; border-radius:99px; padding:3px 9px}
+.anexo-body{padding:0 var(--pad) var(--pad); animation:fade .3s}
+.testbar{display:flex; gap:12px; align-items:center; flex-wrap:wrap; padding:12px 14px; border-radius:var(--r-md);
+  background:var(--surface-3); border:1px solid var(--line-cool); margin-bottom:16px}
+.score{font-family:var(--display); font-weight:700; font-size:calc(17px*var(--scale)); letter-spacing:-.4px}
+.score small{font-family:var(--mono); font-weight:400; font-size:calc(11px*var(--scale)); color:var(--muted); display:block; letter-spacing:.04em}
+.sbar{flex:1; min-width:120px; height:9px; border-radius:99px; background:#E2E8F3; overflow:hidden}
+.sbar i{display:block; height:100%; width:0; border-radius:99px; background:linear-gradient(90deg,var(--azure),var(--teal),var(--green)); transition:width .4s cubic-bezier(.2,.7,.3,1)}
+.veredicto{font-family:var(--mono); font-size:calc(11.4px*var(--scale)); padding:4px 10px; border-radius:99px; border:1px solid var(--line-cool); background:#fff; color:var(--muted)}
+.veredicto.ok{background:#EAF8EF; border-color:#BFE6CB; color:#14663A}
+.veredicto.no{background:#FFF6E6; border-color:#F3DFB4; color:#8A5300}
+ol.test{list-style:none; counter-reset:q; margin:0; padding:0; display:grid; gap:12px}
+ol.test>li{counter-increment:q; border:1px solid var(--line-cool); border-radius:var(--r-md); padding:14px 16px; background:var(--surface-2)}
+ol.test .qt{display:flex; gap:10px; font-weight:600; font-size:calc(13.6px*var(--scale)); margin-bottom:10px}
+ol.test .qt::before{content:counter(q); font-family:var(--mono); font-size:calc(11px*var(--scale)); color:#fff; background:var(--ink);
+  width:22px; height:22px; border-radius:6px; display:grid; place-items:center; flex:0 0 auto; margin-top:1px}
+ol.test .qt .cat{margin-left:auto; font-family:var(--mono); font-size:calc(9.8px*var(--scale)); font-weight:400; letter-spacing:.06em;
+  text-transform:uppercase; color:var(--muted-2); border:1px solid var(--line-cool); border-radius:99px; padding:1px 8px; background:#fff; white-space:nowrap}
+.opts{display:grid; gap:6px}
+.opt{font:inherit; font-size:calc(12.8px*var(--scale)); text-align:left; cursor:pointer; display:flex; gap:9px; align-items:flex-start;
+  padding:8px 12px; border-radius:9px; border:1px solid var(--line-cool); background:#fff; color:var(--ink-2); transition:.16s}
+.opt .let{font-family:var(--mono); font-size:calc(11px*var(--scale)); color:var(--muted-2); border:1px solid var(--line-cool); border-radius:5px; width:19px; height:19px; display:grid; place-items:center; flex:0 0 auto}
+.opt:hover:not(:disabled){border-color:#B9CCF3; background:#F5F9FF; transform:translateX(2px)}
+.opt:disabled{cursor:default}
+.opt.key{border-color:#9FD9B2; background:#EDF9F1; color:#14663A; font-weight:600}
+.opt.key .let{border-color:#9FD9B2; color:#14663A; background:#fff}
+.opt.bad{border-color:#F3B7C6; background:#FDF0F3; color:#9F1239}
+.opt.bad .let{border-color:#F3B7C6; color:#9F1239; background:#fff}
+.exp{margin:9px 0 0; font-size:calc(12.2px*var(--scale)); color:#14663A; background:#EDF9F1; border-left:3px solid var(--green);
+  padding:7px 11px; border-radius:0 8px 8px 0; display:none}
+li.done .exp{display:block}
+
+/* ============================================================
+   MATERIAL
+   ============================================================ */
+.mat-grid{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:var(--gap); align-items:start}
+.chk-head{display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:14px}
+.chk-head h3{margin:0; font-family:var(--display); font-size:calc(17px*var(--scale)); letter-spacing:-.3px; flex:1; min-width:150px}
+.chk-count{font-family:var(--mono); font-size:calc(12px*var(--scale)); color:var(--teal); background:#E9F7F5; border:1px solid #BFE3DE; border-radius:99px; padding:3px 10px}
+ul.chk{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+ul.chk li{margin:0}
+ul.chk label{display:flex; gap:11px; align-items:flex-start; cursor:pointer; padding:10px 13px; border-radius:var(--r-md);
+  border:1px solid var(--line-cool); background:var(--surface-2); font-size:calc(13.2px*var(--scale)); transition:.16s}
+ul.chk label:hover{border-color:#9FD4CD; background:#F4FBFA}
+ul.chk input{appearance:none; width:19px; height:19px; border:2px solid #B7C4D8; border-radius:6px; flex:0 0 auto; margin:1px 0 0; cursor:pointer; transition:.16s; background:#fff}
+ul.chk input:checked{background:var(--teal); border-color:var(--teal);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+  background-size:13px; background-position:center; background-repeat:no-repeat}
+ul.chk input:checked+span{color:var(--muted); text-decoration:line-through; text-decoration-color:rgba(13,148,136,.5)}
+ul.chk .n{font-family:var(--mono); font-size:calc(10.6px*var(--scale)); color:var(--muted-2); margin-right:2px}
+.mejoras{margin-top:14px; padding-top:14px; border-top:1px dashed var(--line-cool); display:grid; gap:9px}
+.mejoras .lab{font-family:var(--mono); font-size:calc(10.4px*var(--scale)); letter-spacing:.12em; text-transform:uppercase; color:var(--muted-2)}
+.mejoras input{font:inherit; font-size:calc(13px*var(--scale)); padding:9px 12px; border-radius:10px; border:1px solid var(--line-cool); background:var(--surface-2); color:var(--ink); width:100%}
+.mejoras input:focus{outline:none; border-color:var(--teal); background:#fff; box-shadow:0 0 0 3px rgba(13,148,136,.13)}
+.saved{font-family:var(--mono); font-size:calc(10.6px*var(--scale)); color:var(--green); opacity:0; transition:.3s}
+.saved.on{opacity:1}
+ul.rec{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+ul.rec li{display:flex; gap:10px; align-items:flex-start; font-size:calc(13px*var(--scale))}
+ul.rec svg{width:16px; height:16px; color:var(--cobalt); flex:0 0 auto; margin-top:2px}
+.alcance{display:grid; gap:10px; margin-top:16px; padding-top:16px; border-top:1px dashed var(--line-cool)}
+.tags{display:flex; flex-wrap:wrap; gap:6px}
+.tag2{font-size:calc(11.8px*var(--scale)); border-radius:99px; padding:4px 11px; border:1px solid #BFE3DE; background:#E9F7F5; color:#0B5F58}
+.tag2.off{border-color:var(--line); background:#F3F1EA; color:var(--muted-2); text-decoration:line-through; text-decoration-color:rgba(124,139,163,.6)}
+
+/* footer + toasts */
+footer{border-top:1px solid var(--line-cool); background:rgba(255,255,255,.7); backdrop-filter:blur(8px)}
+.fin{max-width:1220px; margin:0 auto; padding:26px clamp(14px,3vw,34px) 40px; display:flex; gap:18px; flex-wrap:wrap; align-items:flex-start}
+.fin p{margin:0; font-size:calc(12px*var(--scale)); color:var(--muted); max-width:62ch}
+.fin .sig{font-family:var(--mono); font-size:calc(10.6px*var(--scale)); color:var(--muted-2); letter-spacing:.05em; margin-left:auto; text-align:right}
+.toasts{position:fixed; right:18px; bottom:18px; z-index:90; display:grid; gap:9px; justify-items:end}
+.toast{display:flex; gap:10px; align-items:center; background:var(--ink); color:#fff; border-radius:12px; padding:11px 16px;
+  font-size:13px; font-weight:500; box-shadow:0 20px 40px -20px rgba(10,24,48,.8); animation:tin .3s cubic-bezier(.2,.7,.3,1); max-width:min(90vw,360px)}
+.toast svg{width:16px; height:16px; color:#6EE7B7; flex:0 0 auto}
+.toast.out{animation:tout .3s forwards}
+@keyframes tin{from{opacity:0; transform:translateY(14px) scale(.96)} to{opacity:1; transform:none}}
+@keyframes tout{to{opacity:0; transform:translateY(10px) scale(.97)}}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width:1080px){
+  .hero{grid-template-columns:1fr}
+  .saberes{grid-template-columns:1fr}
+  .eval-grid,.mat-grid,.pcols{grid-template-columns:1fr}
+  .medidas{grid-template-columns:repeat(3,minmax(0,1fr)); display:grid}
+}
+@media (max-width:860px){
+  :root{--nav-h:106px}
+  .nav{flex-wrap:wrap; height:var(--nav-h); align-content:center; padding-top:8px; gap:8px}
+  .brand{order:1} .navtools{order:2; margin-left:auto}
+  .navlinks{order:3; width:100%; margin-left:0; padding-bottom:6px; border-top:1px solid var(--line-cool); padding-top:6px}
+  .navlinks a{font-size:12.4px; padding:6px 11px}
+  .medidas{grid-template-columns:1fr}
+  .tl{height:64px} .tl button .min{display:none}
+  .weights{height:auto; flex-direction:column}
+  .weights div{padding:8px 12px; flex:none}
+  h1{letter-spacing:-1px}
+}
+@media (max-width:520px){
+  .meta{grid-template-columns:1fr 1fr}
+  .tl button .code{font-size:12px}
+  .sec-head p{display:none}
+  .brand span{display:none}
+  .navtools .lbl{display:none}
+  .btn{padding:8px 11px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important}
+  .js .reveal{opacity:1; transform:none}
+}
+
+/* ============================================================
+   IMPRESIÓN · A4
+   ============================================================ */
+@page{size:A4 portrait; margin:13mm}
+@media print{
+  :root{--scale:.86; --gap:9px; --pad:11px; --nav-h:0px}
+  html,body{background:#fff !important}
+  body::before,body::after{display:none !important}
+  body{font-size:9.4pt; color:#000}
+  .nav,.toasts,.no-print,.pnav,.viewbar,.testbar,.saved{display:none !important}
+  main{max-width:none; padding:0; margin:0}
+  section{margin-bottom:9mm; break-inside:auto}
+  .js .reveal{opacity:1 !important; transform:none !important}
+  .card,.saber,.tile,.pbox,.objetivo,details.anexo,.tabla-wrap{box-shadow:none !important; break-inside:avoid}
+  .hero{grid-template-columns:1.25fr 1fr; gap:6mm}
+  h1{font-size:21pt; margin:6px 0 4px} h1 .thin{font-size:10pt; margin-top:4px}
+  #texto-objetivo{font-size:13pt}
+  .objetivo{background:#fff !important; border:1px solid #bbb; padding:10px}
+  .objetivo::after{display:none}
+  .tile.hl{background:#fff !important; color:#000 !important; border:1px solid #bbb}
+  .tile.hl .k{color:#555 !important} .tile.hl .v small{color:#555 !important}
+  .medidas{grid-template-columns:repeat(3,1fr); display:grid; gap:4px; margin-top:5px}
+  .medida{padding:6px 8px} .medida .ic{width:20px;height:20px} .medida .ic svg{width:12px;height:12px}
+  .saberes{grid-template-columns:repeat(3,1fr) !important; gap:4mm}
+  .saber .top{padding:8px 10px} .saber .body{padding:8px 10px 2px} .saber .foot{padding:7px 10px; background:#fff}
+  ul.tight{gap:3px; margin-bottom:8px} ul.tight li{font-size:8.6pt; padding-left:14px}
+  .saber h3{font-size:11.5pt} .saber .ic{width:24px;height:24px;border-radius:7px} .saber .ic svg{width:14px;height:14px}
+  table.t381{min-width:0; font-size:7.9pt} table.t381 th{background:#0A1830 !important; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+  table.t381 td{padding:5px 6px} .tabla-wrap{overflow:visible}
+  .tl{height:34px} .tl button{border-radius:5px; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+  .tl button .min{display:block; font-size:6.6pt} .tl button .code{font-size:8.4pt}
+  .panel{display:block !important; margin-top:6px; animation:none; break-inside:avoid; border-top:1px solid #ccc; padding-top:6px}
+  .panel .phead{padding-bottom:5px; margin-bottom:5px} .panel h3{font-size:11pt} .panel .badge{padding:2px 7px; font-size:9pt}
+  .pcols{grid-template-columns:1fr 1fr; gap:5px} .pbox{padding:6px 8px; background:#fff !important}
+  .pbox p{font-size:8.6pt} .eval-grid,.mat-grid{grid-template-columns:1fr 1fr; gap:5mm}
+  #evaluacion{break-before:page}
+  .weights{height:26px} .weights div{-webkit-print-color-adjust:exact; print-color-adjust:exact; font-size:7.6pt}
+  ol.test>li{background:#fff; padding:7px 9px; gap:4px} .opt{padding:3px 7px; font-size:8.6pt; border-color:#ddd}
+  .exp{display:none !important} li.showkey .exp{display:block !important}
+  ul.chk label{padding:5px 8px; background:#fff} ul.chk input{border:1.5px solid #666}
+  .mejoras input{border:0; border-bottom:1px solid #999; border-radius:0; background:#fff; padding:4px 0}
+  footer{background:#fff; border-top:1px solid #ccc} .fin{padding:8px 0}
+  a{text-decoration:none; color:#000}
+}
+</style>
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.3-8.3 2 2-2 2 2 2-3 3-2-2-2.3 2.3"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5Z"/><path d="M8 7h8M8 11h5"/></symbol>
+  <symbol id="i-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5l-9 9a2.8 2.8 0 0 1-4-4Z"/><path d="m6 6 3 3"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.3A4 4 0 0 1 12 8a4 4 0 0 1 7 2.7C19 15.6 12 20 12 20Z"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6Z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+  <symbol id="i-rows" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></symbol>
+  <symbol id="i-density" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 7 0 0 1 14 0"/><path d="M16 5a3.5 3.5 0 0 1 0 7M18 20a7 7 0 0 0-2-4.9"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5Z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4h11l-1.5 3.5L16 11H5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-screen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+</svg>
+
+<!-- ===================== NAV ===================== -->
+<header class="nav no-print">
+  <a class="brand" href="#objetivo">
+    <span class="mark"><svg><use href="#i-shield"/></svg></span>
+    <span><b>Ficha de sesión · UA4</b><span>MF0486_3 · 2 h · nivel básico</span></span>
+  </a>
+  <nav class="navlinks" aria-label="Secciones de la ficha">
+    <a href="#objetivo" class="active">Objetivo</a>
+    <a href="#saberes">Saberes</a>
+    <a href="#secuencia">Secuencia</a>
+    <a href="#evaluacion">Evaluación</a>
+    <a href="#material">Material</a>
+  </nav>
+  <div class="navtools">
+    <button class="btn sm" id="density" aria-pressed="false" title="Alternar densidad de lectura">
+      <svg><use href="#i-density"/></svg><span class="lbl" id="density-lbl">Compacto</span>
+    </button>
+    <button class="btn primary sm" id="print" title="Imprimir o guardar en PDF · se imprime la tabla 3.8.1 completa">
+      <svg><use href="#i-print"/></svg><span class="lbl">Imprimir</span>
+    </button>
+  </div>
+  <i class="progress" id="progress"></i>
+</header>
+
+<main>
+
+<!-- ===================== 01 · OBJETIVO ===================== -->
+<section id="objetivo" class="hero">
+  <div class="reveal">
+    <span class="eyebrow"><i class="dot"></i>MF0486_3 · Gestión de la seguridad informática · UA4 · Sesión 1</span>
+    <h1>Salvaguardas en el equipo de trabajo
+      <span class="thin">Ficha de sesión formativa · 2 h · nivel básico · 02/12/2026</span>
+    </h1>
+
+    <div class="objetivo">
+      <div class="lbl">Objetivo general <span class="tag" id="wc">1 frase</span> <span class="tag">verbo de desempeño: aplicar</span></div>
+      <p id="texto-objetivo">Aplicar tres salvaguardas básicas en el equipo de trabajo: <span class="mk a">contraseñas con doble factor</span>, <span class="mk b">bloqueo de pantalla</span> y <span class="mk c">actualizaciones</span>.</p>
+      <div class="foot">
+        <button class="btn sm no-print" id="copy-obj"><svg><use href="#i-copy"/></svg>Copiar objetivo</button>
+        <span class="hint">Al cierre, el alumnado deja su PC/portátil y móvil configurados y justifica las tres medidas.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="reveal">
+    <div class="meta">
+      <div class="tile hl"><div class="k">Duración</div><div class="v">2 h <small>120 min</small></div></div>
+      <div class="tile"><div class="k">Netos</div><div class="v">105 <small>min</small></div></div>
+      <div class="tile"><div class="k">Descanso</div><div class="v">15 <small>min · tras 45'</small></div></div>
+      <div class="tile"><div class="k">Agrupamiento</div><div class="v">3–4 <small>por grupo</small></div></div>
+    </div>
+
+    <div class="medidas">
+      <div class="medida" style="--mc:var(--cobalt)">
+        <span class="ic"><svg><use href="#i-key"/></svg></span>
+        <span><b>Contraseñas + doble factor</b><span>Cuenta corporativa propia</span></span><span class="n">01</span>
+      </div>
+      <div class="medida" style="--mc:var(--teal)">
+        <span class="ic"><svg><use href="#i-lock"/></svg></span>
+        <span><b>Bloqueo de pantalla</b><span>PC/portátil y móvil · ≤ 5 min</span></span><span class="n">02</span>
+      </div>
+      <div class="medida" style="--mc:var(--magenta)">
+        <span class="ic"><svg><use href="#i-refresh"/></svg></span>
+        <span><b>Actualizaciones + antivirus</b><span>Sistema y aplicaciones al día</span></span><span class="n">03</span>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:var(--gap); padding:14px 16px">
+      <div class="blk-t" style="--sc:var(--cobalt)">Espacio y recursos base</div>
+      <p style="margin:0; font-size:calc(12.8px*var(--scale)); color:var(--ink-2)">Aula con mesas agrupables, proyector y pizarra. Cada persona trabaja sobre <b>su propio PC/portátil y móvil corporativo</b>: no se necesita equipo adicional.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 02 · SABERES ===================== -->
+<section id="saberes">
+  <div class="sec-head reveal">
+    <span class="num">02</span>
+    <h2>Objetivos y contenidos por tipo de saber</h2>
+    <span class="rule"></span>
+    <p>Tres objetivos y cuatro contenidos por bloque. Sin desarrollo teórico: lo que se escribe aquí se ejecuta en el aula.</p>
+  </div>
+
+  <div class="viewbar no-print reveal">
+    <div class="seg" role="group" aria-label="Formato de visualización">
+      <button id="v-tarjetas" aria-pressed="true"><svg><use href="#i-grid"/></svg>Tarjetas</button>
+      <button id="v-tabla" aria-pressed="false"><svg><use href="#i-rows"/></svg>Tabla 3.8.1</button>
+    </div>
+    <span class="hint">La impresión y el PDF usan siempre la tabla 3.8.1 completa.</span>
+  </div>
+
+  <!-- --- vista tarjetas --- -->
+  <div class="saberes reveal">
+    <article class="saber" style="--sc:var(--c-conceptual); --sc2:var(--cyan)">
+      <div class="top">
+        <span class="ic"><svg><use href="#i-book"/></svg></span>
+        <div><div class="sub">Saber</div><h3>Conceptual</h3></div>
+      </div>
+      <div class="body">
+        <div class="blk-t">Objetivos</div>
+        <ul class="tight obj">
+          <li>Diferenciar amenaza, vulnerabilidad, impacto y salvaguarda.<span class="bloom">Bloom 4</span></li>
+          <li>Clasificar salvaguardas preventivas, detectivas y correctivas.<span class="bloom">Bloom 2</span></li>
+          <li>Reconocer los cuatro ámbitos de seguridad.<span class="bloom">Bloom 1</span></li>
+        </ul>
+        <div class="blk-t">Contenidos</div>
+        <ul class="tight">
+          <li>Amenaza, vulnerabilidad, impacto y salvaguarda.</li>
+          <li>Tipología: preventiva · detectiva · correctiva.</li>
+          <li>Ámbitos: recursos humanos, ambiental, físico y acceso lógico.</li>
+          <li>Activos: PC/portátil, móvil corporativo y datos.</li>
+        </ul>
+      </div>
+      <div class="foot">
+        <div><span class="lab">Método</span><span>Expositivo + interrogativo (B1–B2).</span></div>
+        <div><span class="lab">Actividad</span><span>2 incidentes + clasificación de 8 tarjetas.</span></div>
+        <div><span class="lab">Tiempo</span><span><b>30 min</b> · B1 10' + B2 15' + B6 5'.</span></div>
+      </div>
+    </article>
+
+    <article class="saber" style="--sc:var(--c-procedimental); --sc2:var(--green)">
+      <div class="top">
+        <span class="ic"><svg><use href="#i-tool"/></svg></span>
+        <div><div class="sub">Saber hacer</div><h3>Procedimental</h3></div>
+      </div>
+      <div class="body">
+        <div class="blk-t">Objetivos</div>
+        <ul class="tight obj">
+          <li>Configurar contraseña robusta y doble factor.<span class="bloom">Bloom 3</span></li>
+          <li>Activar el bloqueo automático de pantalla.<span class="bloom">Bloom 3</span></li>
+          <li>Verificar actualizaciones y antivirus activos.<span class="bloom">Bloom 3</span></li>
+        </ul>
+        <div class="blk-t">Contenidos</div>
+        <ul class="tight">
+          <li>Contraseña robusta y doble factor (MFA).</li>
+          <li>Bloqueo automático y tiempo de espera.</li>
+          <li>Actualizaciones del sistema y antivirus.</li>
+          <li>Uso seguro de USB y redes Wi-Fi.</li>
+        </ul>
+      </div>
+      <div class="foot">
+        <div><span class="lab">Método</span><span>Demostrativo + colaborativo + estudio de caso (B3–B5).</span></div>
+        <div><span class="lab">Actividad</span><span>Checklist de 6 puntos y 2 mejoras + caso breve.</span></div>
+        <div><span class="lab">Tiempo</span><span><b>75 min</b> · B3 20' + B4 30' + B5 20' + B6 5'.</span></div>
+      </div>
+    </article>
+
+    <article class="saber" style="--sc:var(--c-actitudinal); --sc2:var(--violet)">
+      <div class="top">
+        <span class="ic"><svg><use href="#i-heart"/></svg></span>
+        <div><div class="sub">Saber ser y estar</div><h3>Actitudinal</h3></div>
+      </div>
+      <div class="body">
+        <div class="blk-t">Objetivos</div>
+        <ul class="tight obj">
+          <li>Asumir la custodia del equipo y de la cuenta propia.<span class="bloom">Krathwohl 3</span></li>
+          <li>Colaborar en el grupo con roles y plazos.<span class="bloom">Krathwohl 2</span></li>
+          <li>Rechazar credenciales ajenas y equipos no autorizados.<span class="bloom">Krathwohl 5</span></li>
+        </ul>
+        <div class="blk-t">Contenidos</div>
+        <ul class="tight">
+          <li>Custodia del dispositivo y del puesto.</li>
+          <li>Confidencialidad: no compartir credenciales.</li>
+          <li>Cautela ante soportes y redes desconocidas.</li>
+          <li>Cooperación, roles y cumplimiento de plazos.</li>
+        </ul>
+      </div>
+      <div class="foot">
+        <div><span class="lab">Método</span><span>Colaborativo + estudio de caso · transversal.</span></div>
+        <div><span class="lab">Actividad</span><span>Contrato de equipo (3'), normas del caso (4'), compromiso (2').</span></div>
+        <div><span class="lab">Tiempo</span><span><b>15 min embebidos</b> en B1, B4, B5 y B6 · no suman.</span></div>
+      </div>
+    </article>
+  </div>
+
+  <!-- --- vista tabla 3.8.1 --- -->
+  <div class="tabla-wrap reveal">
+    <table class="t381">
+      <caption>Tabla 3.8.1 · Programación de la sesión · MF0486_3 · UA4 · 105 min netos + 15 min de descanso = 120 min</caption>
+      <thead>
+        <tr>
+          <th>Tipo de saber<small>¿qué saber?</small></th>
+          <th>Objetivos<small>¿para qué? verbo + Bloom</small></th>
+          <th>Contenidos<small>¿qué? sustantivos</small></th>
+          <th>Metodología<small>¿cómo?</small></th>
+          <th>Actividades<small>¿qué hace el alumnado?</small></th>
+          <th>Tiempo<small>¿cuándo? bloque y min</small></th>
+          <th>Recursos<small>¿con qué?</small></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="--sc:var(--c-conceptual)">
+          <td class="tipo">Conceptual<span>Saber</span></td>
+          <td><ul>
+            <li>Diferenciar amenaza, vulnerabilidad, impacto y salvaguarda (4).</li>
+            <li>Clasificar salvaguardas preventivas, detectivas y correctivas (2).</li>
+            <li>Reconocer los cuatro ámbitos de seguridad (1).</li>
+          </ul></td>
+          <td><ul>
+            <li>Amenaza, vulnerabilidad, impacto y salvaguarda.</li>
+            <li>Tipología de salvaguardas.</li>
+            <li>Ámbitos: RR. HH., ambiental, físico y acceso lógico.</li>
+            <li>Activos: PC, móvil y datos.</li>
+          </ul></td>
+          <td>Expositivo + interrogativo.<br>B1–B2: presenta, pregunta y reconduce.</td>
+          <td>Lluvia de ideas con 2 incidentes (robo del portátil, pérdida de un USB). Clasifica 8 tarjetas y justifica 2.</td>
+          <td class="tiempo">B1 · 10'<br>B2 · 15'<br>B6 · 5'<br><b>= 30'</b></td>
+          <td>Diapositivas, pizarra, juego de 8 tarjetas, guion de sesión.</td>
+        </tr>
+        <tr style="--sc:var(--c-procedimental)">
+          <td class="tipo">Procedimental<span>Saber hacer</span></td>
+          <td><ul>
+            <li>Configurar contraseña robusta y doble factor (3).</li>
+            <li>Activar el bloqueo automático de pantalla (3).</li>
+            <li>Verificar actualizaciones y antivirus (3).</li>
+          </ul></td>
+          <td><ul>
+            <li>Contraseña y MFA.</li>
+            <li>Bloqueo automático.</li>
+            <li>Actualizaciones y antivirus.</li>
+            <li>Uso seguro de USB y Wi-Fi.</li>
+          </ul></td>
+          <td>Demostrativo + colaborativo + estudio de caso.<br>B3–B5: modela, tutela y corrige.</td>
+          <td>Checklist de 6 puntos sobre su propio equipo y 2 mejoras. Caso «la becaria comparte la cuenta del administrador»: elige las 3 medidas.</td>
+          <td class="tiempo">B3 · 20'<br>B4 · 30'<br>B5 · 20'<br>B6 · 5'<br><b>= 75'</b></td>
+          <td>PC/portátil y móvil, checklist impresa, enunciado del caso, proyector.</td>
+        </tr>
+        <tr style="--sc:var(--c-actitudinal)">
+          <td class="tipo">Actitudinal<span>Saber ser</span></td>
+          <td><ul>
+            <li>Asumir la custodia del equipo y de la cuenta (valoración).</li>
+            <li>Colaborar con roles y plazos (respuesta).</li>
+            <li>Rechazar credenciales ajenas y equipos no autorizados (caracterización).</li>
+          </ul></td>
+          <td><ul>
+            <li>Custodia del dispositivo.</li>
+            <li>Confidencialidad de credenciales.</li>
+            <li>Cautela ante soportes y redes.</li>
+            <li>Cooperación y plazos.</li>
+          </ul></td>
+          <td>Colaborativo + estudio de caso.<br>Transversal, sin bloque propio.</td>
+          <td>Contrato de equipo y roles (3'). Normas de conducta en el caso (4'). Compromiso individual para mañana (2').</td>
+          <td class="tiempo">15' embebidos<br>B1 3' · B4 6'<br>B5 4' · B6 2'<br><b>no suman</b></td>
+          <td>Contrato de equipo, lista de control de observación, rúbrica.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="nota-tabla reveal">
+    <svg><use href="#i-info"/></svg>
+    <span><b>Reparto de los 105 min netos:</b> conceptual 30' + procedimental 75' = 105'. El bloque de cierre B6 (10') se reparte a partes iguales entre síntesis conceptual y comprobación procedimental. Lo actitudinal (15') va embebido en B1, B4, B5 y B6: no es tiempo extra.</span>
+  </div>
+</section>
+
+<!-- ===================== 03 · SECUENCIA ===================== -->
+<section id="secuencia">
+  <div class="sec-head reveal">
+    <span class="num">03</span>
+    <h2>Secuencia y temporalización</h2>
+    <span class="rule"></span>
+    <p>Selecciona un bloque para ver qué hacen formador y alumnado, con qué y qué evidencia deja.</p>
+  </div>
+
+  <div class="card timeline-card reveal">
+    <div class="tl" role="tablist" aria-label="Bloques de la sesión">
+      <button role="tab" id="tab-b1" aria-controls="p-b1" aria-selected="true"  style="--w:10; --bc:var(--c-b1)"><span class="code">B1</span><span class="min">10'</span></button>
+      <button role="tab" id="tab-b2" aria-controls="p-b2" aria-selected="false" style="--w:15; --bc:var(--c-b2)"><span class="code">B2</span><span class="min">15'</span></button>
+      <button role="tab" id="tab-b3" aria-controls="p-b3" aria-selected="false" style="--w:20; --bc:var(--c-b3)"><span class="code">B3</span><span class="min">20'</span></button>
+      <button role="tab" id="tab-d"  aria-controls="p-d"  aria-selected="false" style="--w:15" class="brk"><span class="code">☕</span><span class="min">15'</span></button>
+      <button role="tab" id="tab-b4" aria-controls="p-b4" aria-selected="false" style="--w:30; --bc:var(--c-b4)"><span class="code">B4</span><span class="min">30'</span></button>
+      <button role="tab" id="tab-b5" aria-controls="p-b5" aria-selected="false" style="--w:20; --bc:var(--c-b5)"><span class="code">B5</span><span class="min">20'</span></button>
+      <button role="tab" id="tab-b6" aria-controls="p-b6" aria-selected="false" style="--w:10; --bc:var(--c-b6)"><span class="code">B6</span><span class="min">10'</span></button>
+    </div>
+    <div class="ruler"><span>0'</span><span>30'</span><span>45' · descanso</span><span>90'</span><span>120'</span></div>
+    <div class="calc">
+      <span class="chip">Importancia 2·3·4·6·4·2 = <b>21</b></span>
+      <span class="chip">105 × importancia / 21</span>
+      <span class="chip">10·15·20·30·20·10 = 105'</span>
+      <span class="chip ok"><svg><use href="#i-check"/></svg>105 netos + 15 descanso = 120 min</span>
+    </div>
+  </div>
+
+  <!-- paneles -->
+  <div class="card panel on" id="p-b1" role="tabpanel" aria-labelledby="tab-b1" tabindex="0" style="--bc:var(--c-b1)">
+    <div class="phead"><span class="badge">B1</span><h3>Presentación y encuadre</h3><span class="time">0–10 min · <b>10'</b> · importancia 2</span></div>
+    <div class="pcols">
+      <div class="pbox"><h4><svg><use href="#i-user"/></svg>Formador</h4><p>Presenta el objetivo en una frase y las reglas del aula. Lanza dos incidentes: robo del portátil y pérdida de un USB con datos.</p></div>
+      <div class="pbox"><h4><svg><use href="#i-users"/></svg>Alumnado</h4><p>Aporta ideas previas y acuerda roles y plazos en el contrato de equipo (3 min embebidos).</p></div>
+      <div class="pbox"><h4><svg><use href="#i-box"/></svg>Recursos</h4><p>Diapositivas, pizarra, guion de sesión y contrato de equipo impreso.</p></div>
+      <div class="pbox ev"><h4><svg><use href="#i-flag"/></svg>Evidencia</h4><p>Evaluación diagnóstica: participation registrada en la lluvia de ideas; punto de partida del grupo.</p></div>
+    </div>
+    <div class="pnav no-print"><button class="btn sm" data-go="prev"><svg><use href="#i-left"/></svg>Anterior</button><button class="btn sm" data-go="next">Siguiente<svg><use href="#i-right"/></svg></button><span class="hint">Bloque 1 de 7</span></div>
+  </div>
+
+  <div class="card panel" id="p-b2" role="tabpanel" aria-labelledby="tab-b2" tabindex="0" style="--bc:var(--c-b2)">
+    <div class="phead"><span class="badge">B2</span><h3>Riesgo y salvaguarda</h3><span class="time">10–25 min · <b>15'</b> · importancia 3</span></div>
+    <div class="pcols">
+      <div class="pbox"><h4><svg><use href="#i-user"/></svg>Formador</h4><p>Explica con un ejemplo cada concepto (amenaza, vulnerabilidad, impacto, salvaguarda) y dirige la clasificación de tarjetas.</p></div>
+      <div class="pbox"><h4><svg><use href="#i-users"/></svg>Alumnado</h4><p>Clasifica 8 tarjetas en preventiva / detectiva / correctiva y justifica dos decisiones ante el grupo.</p></div>
+      <div class="pbox"><h4><svg><use href="#i-box"/></svg>Recursos</h4><p>Juego de 8 tarjetas impresas, pizarra y rotuladores de tres colores.</p></div>
+      <div class="pbox ev"><h4><svg><use href="#i-flag"/></svg>Evidencia</h4><p>Mínimo <b>6 de 8 tarjetas</b> correctas por grupo. Corrección inmediata en la pizarra.</p></div>
+    </div>
+    <div class="pnav no-print"><button class="btn sm" data-go="prev"><svg><use href="#i-left"/></svg>Anterior</button><button class="btn sm" data-go="next">Siguiente<svg><use href="#i-right"/></svg></button><span class="hint">Bloque 2 de 7</span></div>
+  </div>
+
+  <div class="card panel" id="p-b3" role="tabpanel" aria-labelledby="tab-b3" tabindex="0" style="--bc:var(--c-b3)">
+    <div class="phead"><span class="badge">B3</span><h3>Los cuatro ámbitos en el propio equipo</h3><span class="time">25–45 min · <b>20'</b> · importancia 4</span></div>
+    <div class="pcols">
+      <div class="pbox"><h4><svg><use href="#i-user"/></svg>Formador</h4><p>Modela el reconocimiento de los cuatro ámbitos sobre su propio portátil y móvil: dos ejemplos guiados, sin desarrollar la teoría.</p></div>
+      <div class="pbox"><h4><svg><use href="#i-users"/></svg>Alumnado</h4><p>Identifica un ejemplo de cada ámbito en su equipo: RR. HH., ambiental, físico y acceso lógico.</p></div>
+      <div class="pbox"><h4><svg><use href="#i-box"/></svg>Recursos</h4><p>Diapositivas, ficha de ámbitos y el propio dispositivo del alumnado.</p></div>
+      <div class="pbox ev"><h4><svg><use href="#i-flag"/></svg>Evidencia</h4><p>Cuatro ejemplos correctos, uno por ámbito. Comprobación intermedia antes del descanso.</p></div>
+    </div>
+    <div class="pnav no-print"><button class="btn sm" data-go="prev"><svg><use href="#i-left"/></svg>Anterior</button><button class="btn sm" data-go="next">Siguiente<svg><use href="#i-right"/></svg></button><span class="hint">Bloque 3 de 7</span></div>
+  </div>
+
+  <div class="card panel" id="p-d" role="tabpanel" aria-labelledby="tab-d" tabindex="0" style="--bc:var(--c-break)">
+    <div class="phead"><span class="badge">☕</span><h3>Descanso</h3><span class="time">45–60 min · <b>15'</b> · no computa</span></div>
+    <div class="pcols">
+      <div class="pbox"><h4><svg><use href="#i-clock"/></svg>Regla de temporalización</h4><p>Pausa de 15 min tras 45 min de clase (B1 10 + B2 15 + B3 20). Se descuenta del total: 120 − 15 = 105 min netos.</p></div>
+      <div class="pbox"><h4><svg><use href="#i-users"/></svg>Antes de salir</h4><p>Cada persona bloquea la sesión y guarda el material: la pauta de custodia se practica también en la pausa.</p></div>
+    </div>
+    <div class="pnav no-print"><button class="btn sm" data-go="prev"><svg><use href="#i-left"/></svg>Anterior</button><button class="btn sm" data-go="next">Siguiente<svg><use href="#i-right"/></svg></button><span class="hint">Pausa · bloque 4 de 7</span></div>
+  </div>
+
+  <div class="card panel" id="p-b4" role="tabpanel" aria-labelledby="tab-b4" tabindex="0" style="--bc:var(--c-b4)">
+    <div class="phead"><span class="badge">B4</span><h3>Práctica guiada · checklist del dispositivo</h3><span class="time">60–90 min · <b>30'</b> · importancia 6</span></div>
+    <div class="pcols">
+      <div class="pbox"><h4><svg><use href="#i-user"/></svg>Formador</h4><p>Demuestra los tres ajustes paso a paso, reparte roles y tutela mesa por mesa. Corrige en el momento el error de configuración.</p></div>
+      <div class="pbox"><h4><svg><use href="#i-users"/></svg>Alumnado</h4><p>Aplica la checklist de 6 puntos en su PC/portátil y móvil, con coevaluación por parejas (6 min de roles embebidos), y propone 2 mejoras.</p></div>
+      <div class="pbox"><h4><svg><use href="#i-box"/></svg>Recursos</h4><p>Checklist reducida impresa (6 puntos), dispositivo propio, proyector para la demostración.</p></div>
+      <div class="pbox ev"><h4><svg><use href="#i-flag"/></svg>Evidencia</h4><p><b>Prueba de ejecución (40 %)</b>: checklist entregada + 2 mejoras. Nota mínima 5/10, no compensable con el test.</p></div>
+    </div>
+    <div class="pnav no-print"><button class="btn sm" data-go="prev"><svg><use href="#i-left"/></svg>Anterior</button><button class="btn sm" data-go="next">Siguiente<svg><use href="#i-right"/></svg></button><span class="hint">Bloque 5 de 7 · el de mayor peso</span></div>
+  </div>
+
+  <div class="card panel" id="p-b5" role="tabpanel" aria-labelledby="tab-b5" tabindex="0" style="--bc:var(--c-b5)">
+    <div class="phead"><span class="badge">B5</span><h3>Caso breve · la cuenta compartida</h3><span class="time">90–110 min · <b>20'</b> · importancia 4</span></div>
+    <div class="pcols">
+      <div class="pbox"><h4><svg><use href="#i-user"/></svg>Formador</h4><p>Plantea el caso «la persona becaria comparte la cuenta del administrador», tutela el análisis y exige justificación de cada medida.</p></div>
+      <div class="pbox"><h4><svg><use href="#i-users"/></svg>Alumnado</h4><p>Analiza el riesgo, elige las 3 medidas prioritarias y acuerda las normas de conducta del grupo (4 min embebidos).</p></div>
+      <div class="pbox"><h4><svg><use href="#i-box"/></svg>Recursos</h4><p>Enunciado impreso del caso, rúbrica de decisión y pizarra para la puesta en común.</p></div>
+      <div class="pbox ev"><h4><svg><use href="#i-flag"/></svg>Evidencia</h4><p>Caso resuelto por grupo, valorado con <b>rúbrica</b>: calidad de la decisión y de las tres medidas elegidas.</p></div>
+    </div>
+    <div class="pnav no-print"><button class="btn sm" data-go="prev"><svg><use href="#i-left"/></svg>Anterior</button><button class="btn sm" data-go="next">Siguiente<svg><use href="#i-right"/></svg></button><span class="hint">Bloque 6 de 7</span></div>
+  </div>
+
+  <div class="card panel" id="p-b6" role="tabpanel" aria-labelledby="tab-b6" tabindex="0" style="--bc:var(--c-b6)">
+    <div class="phead"><span class="badge">B6</span><h3>Cierre, test y compromiso</h3><span class="time">110–120 min · <b>10'</b> · importancia 2</span></div>
+    <div class="pcols">
+      <div class="pbox"><h4><svg><use href="#i-user"/></svg>Formador</h4><p>Sintetiza en 2 min, aplica el test de 6 ítems (6 min) y recoge los compromisos individuales.</p></div>
+      <div class="pbox"><h4><svg><use href="#i-users"/></svg>Alumnado</h4><p>Responde el test y firma una medida aplicable mañana en su puesto (2 min embebidos). Autoevaluación del propio equipo.</p></div>
+      <div class="pbox"><h4><svg><use href="#i-box"/></svg>Recursos</h4><p>Test impreso de 6 ítems, lista de control de observación y hoja de compromiso.</p></div>
+      <div class="pbox ev"><h4><svg><use href="#i-flag"/></svg>Evidencia</h4><p><b>Test objetivo (30 %)</b>: mínimo 3 aciertos de 6 (5/10) + compromiso individual firmado.</p></div>
+    </div>
+    <div class="pnav no-print"><button class="btn sm" data-go="prev"><svg><use href="#i-left"/></svg>Anterior</button><button class="btn sm" data-go="next">Siguiente<svg><use href="#i-right"/></svg></button><span class="hint">Bloque 7 de 7</span></div>
+  </div>
+</section>
+
+<!-- ===================== 04 · EVALUACIÓN ===================== -->
+<section id="evaluacion">
+  <div class="sec-head reveal">
+    <span class="num">04</span>
+    <h2>Evaluación de la sesión</h2>
+    <span class="rule"></span>
+    <p>Tipos, instrumentos y ponderación comunicados al alumnado antes de empezar.</p>
+  </div>
+
+  <div class="eval-grid">
+    <div class="card reveal">
+      <div class="blk-t" style="--sc:var(--cobalt)">Tipos y momentos</div>
+      <div class="tipos">
+        <div class="tipo-ev" style="--ec:var(--cyan)"><span class="n">INI</span><div><b>Diagnóstica</b><p>B1–B2 · lluvia de ideas con 2 incidentes y clasificación de tarjetas. Sitúa el punto de partida.</p></div></div>
+        <div class="tipo-ev" style="--ec:var(--teal)"><span class="n">CONT</span><div><b>Formativa</b><p>B3–B4 · observación con lista de control y corrección durante la práctica guiada. Es la principal.</p></div></div>
+        <div class="tipo-ev" style="--ec:var(--magenta)"><span class="n">FIN</span><div><b>Sumativa</b><p>B4–B6 · checklist ejecutada, caso resuelto y test de cierre. Certifica el logro del objetivo.</p></div></div>
+      </div>
+      <div class="alcance">
+        <div class="blk-t" style="--sc:var(--cobalt)">Quién evalúa</div>
+        <div class="tags">
+          <span class="tag2">Heteroevaluación · formador</span>
+          <span class="tag2">Coevaluación · parejas en B4</span>
+          <span class="tag2">Autoevaluación · compromiso B6</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card reveal">
+      <div class="blk-t" style="--sc:var(--cobalt)">Instrumentos y ponderación</div>
+      <div class="weights" aria-hidden="true">
+        <div style="--w:30; --wc:var(--cobalt)">Test 30 %<span>6 ítems · B6</span></div>
+        <div style="--w:40; --wc:var(--teal)">Ejecución 40 %<span>checklist · B4</span></div>
+        <div style="--w:20; --wc:var(--amber)" class="pat">Lista 20 %<span>pasos · continuo</span></div>
+        <div style="--w:10; --wc:var(--magenta)">10 %<span>rúbrica</span></div>
+      </div>
+      <table class="mini">
+        <thead><tr><th>Instrumento</th><th>Peso</th><th>Mínimo</th></tr></thead>
+        <tbody>
+          <tr><td><i class="sw" style="--wc:var(--cobalt)"></i>Prueba objetiva · test de 6 ítems</td><td class="p">30 %</td><td>≥ 3/6 · 5/10</td></tr>
+          <tr><td><i class="sw" style="--wc:var(--teal)"></i>Prueba de ejecución · checklist B4</td><td class="p">40 %</td><td>≥ 5/10</td></tr>
+          <tr><td><i class="sw" style="--wc:var(--amber)"></i>Lista de comprobación · pasos</td><td class="p">20 %</td><td>—</td></tr>
+          <tr><td><i class="sw" style="--wc:var(--magenta)"></i>Escala + rúbrica · caso B5 y custodia</td><td class="p">10 %</td><td>—</td></tr>
+        </tbody>
+      </table>
+      <div class="alerta">
+        <svg><use href="#i-alert"/></svg>
+        <div><b>La práctica B4 no se compensa.</b><p>Sin 5/10 en la ejecución del dispositivo no se supera la sesión, aunque el test esté aprobado. Evidencia mínima global: 6/8 tarjetas + checklist + 2 mejoras.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <details class="anexo reveal" id="anexo-test">
+    <summary>
+      <svg style="width:18px;height:18px;color:var(--violet)"><use href="#i-doc"/></svg>
+      Anexo · test de cierre
+      <span class="pill">6 ítems · 6 min · B6</span>
+      <svg class="caret" style="width:18px;height:18px"><use href="#i-chev"/></svg>
+    </summary>
+    <div class="anexo-body">
+      <div class="testbar no-print">
+        <div class="score" id="score">0/6<small>acierto · nota 0,0</small></div>
+        <div class="sbar"><i id="sbar"></i></div>
+        <span class="veredicto" id="veredicto">sin responder</span>
+        <button class="btn sm" id="ver-clave"><svg><use href="#i-key"/></svg>Ver clave</button>
+        <button class="btn sm" id="reset-test"><svg><use href="#i-refresh"/></svg>Reiniciar</button>
+      </div>
+
+      <ol class="test" id="test">
+        <li data-answer="0">
+          <div class="qt">El robo del portátil es… <span class="cat">Conceptual</span></div>
+          <div class="opts">
+            <button class="opt" data-i="0"><span class="let">a</span>Una amenaza</button>
+            <button class="opt" data-i="1"><span class="let">b</span>Una vulnerabilidad</button>
+            <button class="opt" data-i="2"><span class="let">c</span>Una salvaguarda</button>
+          </div>
+          <p class="exp">Amenaza: algo que puede ocurrir y causar daño. La vulnerabilidad es la grieta que lo permite; el impacto, el coste.</p>
+        </li>
+        <li data-answer="1">
+          <div class="qt">No tener el sistema actualizado es… <span class="cat">Conceptual</span></div>
+          <div class="opts">
+            <button class="opt" data-i="0"><span class="let">a</span>Una amenaza</button>
+            <button class="opt" data-i="1"><span class="let">b</span>Una vulnerabilidad</button>
+            <button class="opt" data-i="2"><span class="let">c</span>Un impacto</button>
+          </div>
+          <p class="exp">Es una debilidad del equipo: la actualización es la salvaguarda que la cierra.</p>
+        </li>
+        <li data-answer="1">
+          <div class="qt">«La alarma avisa de una intrusión» es una salvaguarda… <span class="cat">Tipología</span></div>
+          <div class="opts">
+            <button class="opt" data-i="0"><span class="let">a</span>Preventiva</button>
+            <button class="opt" data-i="1"><span class="let">b</span>Detectiva</button>
+            <button class="opt" data-i="2"><span class="let">c</span>Correctiva</button>
+          </div>
+          <p class="exp">Detectiva: no evita el hecho, lo descubre y avisa para poder actuar.</p>
+        </li>
+        <li data-answer="2">
+          <div class="qt">«Formatear y reinstalar tras una infección» es una salvaguarda… <span class="cat">Tipología</span></div>
+          <div class="opts">
+            <button class="opt" data-i="0"><span class="let">a</span>Preventiva</button>
+            <button class="opt" data-i="1"><span class="let">b</span>Detectiva</button>
+            <button class="opt" data-i="2"><span class="let">c</span>Correctiva</button>
+          </div>
+          <p class="exp">Correctiva: actúa después del incidente para recuperar el estado seguro.</p>
+        </li>
+        <li data-answer="1">
+          <div class="qt">Ante una contraseña débil, la medida prioritaria es… <span class="cat">Procedimental</span></div>
+          <div class="opts">
+            <button class="opt" data-i="0"><span class="let">a</span>Compartirla con el equipo</button>
+            <button class="opt" data-i="1"><span class="let">b</span>Cambiarla y activar el doble factor</button>
+            <button class="opt" data-i="2"><span class="let">c</span>Anotarla en un papel junto al PC</button>
+          </div>
+          <p class="exp">Medida 01 de la sesión: contraseña robusta y única + MFA en la cuenta corporativa.</p>
+        </li>
+        <li data-answer="2">
+          <div class="qt">Un compañero te pide tu contraseña porque «tiene prisa». ¿Qué haces? <span class="cat">Actitudinal</span></div>
+          <div class="opts">
+            <button class="opt" data-i="0"><span class="let">a</span>Se la das</button>
+            <button class="opt" data-i="1"><span class="let">b</span>Le dejas tu sesión abierta</button>
+            <button class="opt" data-i="2"><span class="let">c</span>Te niegas y le ayudas a obtener la suya</button>
+          </div>
+          <p class="exp">Las credenciales son personales e intransferibles: compartir cuenta rompe la trazabilidad y la custodia.</p>
+        </li>
+      </ol>
+      <p class="hint" style="margin-top:14px">Conversión: aciertos × 10 / 6 = nota sobre 10. Se aprueba el test con 3 aciertos (5,0). La ponderación del 30 % se aplica sobre esa nota.</p>
+    </div>
+  </details>
+</section>
+
+<!-- ===================== 05 · MATERIAL ===================== -->
+<section id="material">
+  <div class="sec-head reveal">
+    <span class="num">05</span>
+    <h2>Material, instrumento y alcance</h2>
+    <span class="rule"></span>
+    <p>La checklist es a la vez actividad de B4 y prueba de ejecución: se marca sobre el equipo real.</p>
+  </div>
+
+  <div class="mat-grid">
+    <div class="card reveal">
+      <div class="chk-head">
+        <h3>Checklist del dispositivo · 6 puntos</h3>
+        <span class="chk-count" id="chk-count">0 / 6</span>
+        <button class="btn sm no-print" id="chk-reset"><svg><use href="#i-refresh"/></svg>Reiniciar</button>
+      </div>
+      <ul class="chk" id="chk">
+        <li><label><input type="checkbox"><span><span class="n">01</span>Contraseña robusta y única en la cuenta corporativa.</span></label></li>
+        <li><label><input type="checkbox"><span><span class="n">02</span>Doble factor (MFA) activado en esa cuenta.</span></label></li>
+        <li><label><input type="checkbox"><span><span class="n">03</span>Bloqueo automático de pantalla ≤ 5 min en PC y móvil.</span></label></li>
+        <li><label><input type="checkbox"><span><span class="n">04</span>Sistema y aplicaciones actualizados.</span></label></li>
+        <li><label><input type="checkbox"><span><span class="n">05</span>Antivirus activo y actualizado.</span></label></li>
+        <li><label><input type="checkbox"><span><span class="n">06</span>Sin USB desconocidos ni Wi-Fi pública para datos de la empresa.</span></label></li>
+      </ul>
+      <div class="mejoras">
+        <div class="lab">Dos mejoras propuestas por el alumnado <span class="saved" id="saved">guardado ✓</span></div>
+        <input type="text" id="mejora1" placeholder="Mejora 1 · p. ej. activar MFA también en el correo del móvil" aria-label="Mejora 1">
+        <input type="text" id="mejora2" placeholder="Mejora 2 · p. ej. bajar el bloqueo de pantalla a 2 minutos" aria-label="Mejora 2">
+      </div>
+    </div>
+
+    <div class="card reveal">
+      <div class="blk-t" style="--sc:var(--cobalt)">Recursos didácticos</div>
+      <ul class="rec">
+        <li><svg><use href="#i-screen"/></svg>Portátil del formador y proyector · diapositivas de apoyo.</li>
+        <li><svg><use href="#i-doc"/></svg>Guion de sesión y pizarra con rotuladores de tres colores.</li>
+        <li><svg><use href="#i-box"/></svg>Juego de 8 tarjetas de salvaguardas.</li>
+        <li><svg><use href="#i-check"/></svg>Checklist reducida impresa · 6 puntos.</li>
+        <li><svg><use href="#i-doc"/></svg>Enunciado impreso del caso y rúbrica de decisión.</li>
+        <li><svg><use href="#i-users"/></svg>Contrato de equipo y lista de control de observación.</li>
+        <li><svg><use href="#i-tool"/></svg>PC/portátil y móvil corporativo de cada persona.</li>
+      </ul>
+      <div class="alcance">
+        <div class="blk-t" style="--sc:var(--teal)">Entra en esta sesión</div>
+        <div class="tags">
+          <span class="tag2">Dispositivo propio</span><span class="tag2">3 medidas prioritarias</span>
+          <span class="tag2">4 ámbitos · solo reconocer</span><span class="tag2">USB y Wi-Fi seguras</span>
+        </div>
+        <div class="blk-t" style="--sc:var(--muted-2)">Aplazado a sesiones siguientes</div>
+        <div class="tags">
+          <span class="tag2 off">Cifrado · solo mención</span><span class="tag2 off">Copias 3-2-1</span>
+          <span class="tag2 off">Borrado seguro</span><span class="tag2 off">Altas y bajas</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="fin">
+    <p><b>MF0486_3 · UA4 · Salvaguardas y tecnologías de seguridad en el equipo de trabajo (2 h).</b> Versión condensada de la ficha de 5 h: objetivo general en una frase y tres objetivos y cuatro contenidos por tipo de saber. Referencias: tabla 3.8.1 (métodos y técnicas), apartado 3.11 (evaluación) y criterio de temporalización UD4.</p>
+    <div class="sig">Ficha elaborada como evidencia de<br>MF1442_3 · SSCE0110 · Programación didáctica<br>v2 · 105' netos + 15' descanso</div>
+  </div>
+</footer>
+
+<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+<script>
+(function(){
+  "use strict";
+  var $  = function(s,c){ return (c||document).querySelector(s); };
+  var $$ = function(s,c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
+  var html = document.documentElement;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- almacenamiento tolerante a fallos ---------- */
+  var store = {
+    get:function(k){ try{ return localStorage.getItem('ficha2h.'+k); }catch(e){ return null; } },
+    set:function(k,v){ try{ localStorage.setItem('ficha2h.'+k,v); }catch(e){} }
+  };
+
+  /* ---------- toasts ---------- */
+  var toasts = $('#toasts');
+  function toast(msg){
+    var t = document.createElement('div');
+    t.className = 'toast';
+    t.innerHTML = '<svg><use href="#i-check"/></svg><span></span>';
+    t.lastChild.textContent = msg;
+    toasts.appendChild(t);
+    setTimeout(function(){ t.classList.add('out'); setTimeout(function(){ t.remove(); }, 300); }, 2500);
+  }
+
+  /* ---------- nav: progreso + sección activa ---------- */
+  var links = $$('.navlinks a');
+  var sections = links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); }).filter(Boolean);
+  var progress = $('#progress');
+  var ticking = false;
+  function navH(){ return parseFloat(getComputedStyle(html).getPropertyValue('--nav-h')) || 66; }
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (max > 0 ? Math.min(100, (y/max)*100) : 0) + '%';
+    var line = y + navH() + 28, current = sections[0];
+    for(var i=0;i<sections.length;i++){
+      if(sections[i].getBoundingClientRect().top + y <= line) current = sections[i];
+    }
+    if(y + window.innerHeight >= document.documentElement.scrollHeight - 4) current = sections[sections.length-1];
+    links.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#'+current.id); });
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(onScroll); } }, {passive:true});
+  window.addEventListener('resize', onScroll);
+
+  /* ---------- reveal ---------- */
+  var reveals = $$('.reveal');
+  if('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:.08, rootMargin:'0px 0px -40px 0px'});
+    reveals.forEach(function(el,i){ el.style.transitionDelay = Math.min(i%3,2)*70 + 'ms'; io.observe(el); });
+  } else { reveals.forEach(function(el){ el.classList.add('in'); }); }
+
+  /* ---------- densidad ---------- */
+  var dBtn = $('#density'), dLbl = $('#density-lbl');
+  function setDensity(v, quiet){
+    html.dataset.density = v;
+    var compact = v === 'compacto';
+    dBtn.setAttribute('aria-pressed', compact ? 'true':'false');
+    dLbl.textContent = compact ? 'Cómodo' : 'Compacto';
+    store.set('density', v);
+    if(!quiet) toast(compact ? 'Densidad compacta activada' : 'Densidad cómoda activada');
+    onScroll();
+  }
+  dBtn.addEventListener('click', function(){ setDensity(html.dataset.density === 'compacto' ? 'comodo' : 'compacto'); });
+  setDensity(store.get('density') === 'compacto' ? 'compacto' : 'comodo', true);
+
+  /* ---------- vista tarjetas / tabla ---------- */
+  var vT = $('#v-tarjetas'), vB = $('#v-tabla');
+  function setView(v, quiet){
+    html.dataset.view = v;
+    vT.setAttribute('aria-pressed', v === 'tarjetas' ? 'true':'false');
+    vB.setAttribute('aria-pressed', v === 'tabla' ? 'true':'false');
+    store.set('view', v);
+    if(!quiet) toast(v === 'tabla' ? 'Vista tabla 3.8.1' : 'Vista tarjetas');
+    onScroll();
+  }
+  vT.addEventListener('click', function(){ setView('tarjetas'); });
+  vB.addEventListener('click', function(){ setView('tabla'); });
+  setView(store.get('view') === 'tabla' ? 'tabla' : 'tarjetas', true);
+
+  /* ---------- impresión ---------- */
+  var prevView = null;
+  function beforePrint(){
+    prevView = html.dataset.view;
+    html.dataset.view = 'tabla';
+    reveals.forEach(function(el){ el.classList.add('in'); });
+    $$('#test li').forEach(function(li){ if(li.dataset.revealed === '1') li.classList.add('showkey'); });
+  }
+  function afterPrint(){
+    if(prevView){ html.dataset.view = prevView; prevView = null; }
+    $$('#test li').forEach(function(li){ li.classList.remove('showkey'); });
+    onScroll();
+  }
+  window.addEventListener('beforeprint', beforePrint);
+  window.addEventListener('afterprint', afterPrint);
+  $('#print').addEventListener('click', function(){ window.print(); });
+
+  /* ---------- copiar objetivo ---------- */
+  var objText = $('#texto-objetivo').textContent.replace(/\s+/g,' ').trim();
+  $('#wc').textContent = objText.split(' ').length + ' palabras · 1 frase';
+  $('#copy-obj').addEventListener('click', function(){
+    function ok(){ toast('Objetivo general copiado'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(objText).then(ok, fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = objText; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); ok(); }catch(e){ toast('Selecciona el texto para copiarlo'); }
+      ta.remove();
+    }
+  });
+
+  /* ---------- timeline ---------- */
+  var tabs = $$('.tl [role="tab"]');
+  var panels = tabs.map(function(t){ return document.getElementById(t.getAttribute('aria-controls')); });
+  var idx = 0;
+  function select(i, focus){
+    idx = (i + tabs.length) % tabs.length;
+    tabs.forEach(function(t,k){ t.setAttribute('aria-selected', k === idx ? 'true':'false'); t.tabIndex = k === idx ? 0 : -1; });
+    panels.forEach(function(p,k){ p.classList.toggle('on', k === idx); });
+    if(focus) tabs[idx].focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click', function(){ select(i); });
+    t.addEventListener('keydown', function(e){
+      if(e.key === 'ArrowRight'){ e.preventDefault(); select(idx+1, true); }
+      else if(e.key === 'ArrowLeft'){ e.preventDefault(); select(idx-1, true); }
+      else if(e.key === 'Home'){ e.preventDefault(); select(0, true); }
+      else if(e.key === 'End'){ e.preventDefault(); select(tabs.length-1, true); }
+    });
+  });
+  $$('[data-go]').forEach(function(b){
+    b.addEventListener('click', function(){ select(idx + (b.dataset.go === 'next' ? 1 : -1)); });
+  });
+  select(0);
+
+  /* ---------- checklist B4 ---------- */
+  var boxes = $$('#chk input');
+  var count = $('#chk-count');
+  function refreshChk(silent){
+    var n = boxes.filter(function(b){ return b.checked; }).length;
+    count.textContent = n + ' / 6';
+    count.style.color = n === 6 ? 'var(--green)' : 'var(--teal)';
+    store.set('chk', boxes.map(function(b){ return b.checked ? '1':'0'; }).join(''));
+    if(n === 6 && !silent) toast('Checklist completa · evidencia de B4 lista');
+  }
+  var savedChk = store.get('chk');
+  if(savedChk && savedChk.length === 6){ boxes.forEach(function(b,i){ b.checked = savedChk[i] === '1'; }); }
+  boxes.forEach(function(b){ b.addEventListener('change', function(){ refreshChk(false); }); });
+  $('#chk-reset').addEventListener('click', function(){ boxes.forEach(function(b){ b.checked = false; }); refreshChk(true); toast('Checklist reiniciada'); });
+  refreshChk(true);
+
+  /* ---------- mejoras (persistidas) ---------- */
+  var savedTag = $('#saved'), tId = null;
+  ['mejora1','mejora2'].forEach(function(id){
+    var el = document.getElementById(id);
+    var v = store.get(id); if(v) el.value = v;
+    el.addEventListener('input', function(){
+      store.set(id, el.value);
+      savedTag.classList.add('on');
+      clearTimeout(tId); tId = setTimeout(function(){ savedTag.classList.remove('on'); }, 1400);
+    });
+  });
+
+  /* ---------- test interactivo ---------- */
+  var items = $$('#test > li');
+  var scoreEl = $('#score'), sbar = $('#sbar'), veredicto = $('#veredicto');
+  var correct = 0, answered = 0;
+  function paint(){
+    var nota = (correct * 10 / 6).toFixed(1).replace('.', ',');
+    scoreEl.innerHTML = '';
+    scoreEl.appendChild(document.createTextNode(correct + '/6'));
+    var small = document.createElement('small');
+    small.textContent = answered ? ('nota ' + nota + ' / 10 · respondidas ' + answered) : 'acierto · nota 0,0';
+    scoreEl.appendChild(small);
+    sbar.style.width = (correct/6*100) + '%';
+    veredicto.className = 'veredicto';
+    if(!answered){ veredicto.textContent = 'sin responder'; }
+    else if(correct >= 3){ veredicto.textContent = 'test superado'; veredicto.classList.add('ok'); }
+    else { veredicto.textContent = 'aún no supera'; veredicto.classList.add('no'); }
+  }
+  items.forEach(function(li){
+    var key = parseInt(li.dataset.answer, 10);
+    var opts = $$('.opt', li);
+    opts.forEach(function(o){
+      o.addEventListener('click', function(){
+        if(li.dataset.locked === '1') return;
+        li.dataset.locked = '1'; li.classList.add('done'); answered++;
+        var chosen = parseInt(o.dataset.i, 10);
+        opts.forEach(function(x){ x.disabled = true; });
+        opts[key].classList.add('key');
+        if(chosen === key){ correct++; }
+        else { o.classList.add('bad'); }
+        paint();
+      });
+    });
+  });
+  $('#ver-clave').addEventListener('click', function(){
+    items.forEach(function(li){
+      var key = parseInt(li.dataset.answer, 10);
+      var opts = $$('.opt', li);
+      opts[key].classList.add('key');
+      opts.forEach(function(x){ x.disabled = true; });
+      li.dataset.locked = '1'; li.classList.add('done'); li.dataset.revealed = '1';
+    });
+    toast('Clave mostrada · las respuestas reveladas no puntúan');
+  });
+  $('#reset-test').addEventListener('click', function(){
+    correct = 0; answered = 0;
+    items.forEach(function(li){
+      li.dataset.locked = ''; li.dataset.revealed = '';
+      li.classList.remove('done','showkey');
+      $$('.opt', li).forEach(function(o){ o.disabled = false; o.classList.remove('key','bad'); });
+    });
+    paint(); toast('Test reiniciado');
+  });
+  paint();
+
+  /* ---------- anexo: estado recordado ---------- */
+  var anexo = $('#anexo-test');
+  if(store.get('anexo') === '1') anexo.open = true;
+  anexo.addEventListener('toggle', function(){ store.set('anexo', anexo.open ? '1':'0'); onScroll(); });
+
+  onScroll();
+})();
+</script>
+</body>
+</html>

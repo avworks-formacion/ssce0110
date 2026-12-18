@@ -7,16 +7,27 @@ cuatro menús que se usan, cómo se guarda y se comparte, ventajas e
 inconvenientes, una práctica guiada y el cierre.
 
 Incluye dos elementos no estáticos: un GIF animado en la portada y un vídeo de
-práctica (34 s) que se inserta en la diapositiva 2 al subir el deck a Google
-Slides. El póster del vídeo queda visible en el .pptx como respaldo.
+práctica (34 s) incrustado en la diapositiva 2 —el postproceso mete el mp4 en
+el .pptx, sobre la imagen del póster, y lo deja en reproducción automática—;
+además de una transición nativa de «cortinilla» (`wipe` desde la izquierda,
+0,8 s) en las nueve láminas, que se añade en el postproceso porque Impress no
+la exporta.
 
 Uso:
     python3 generar_presentacion_sesion_google_slides.py
     soffice --headless --convert-to pptx --outdir .. presentacion_MF1443_3_sesion_google_slides.fodp
     soffice --headless --convert-to pdf  --outdir .. presentacion_MF1443_3_sesion_google_slides.fodp
     python3 postprocess_pptx.py ../presentacion_MF1443_3_sesion_google_slides.pptx \\
-            --alt presentacion_MF1443_3_sesion_google_slides.alt.json
+            --alt presentacion_MF1443_3_sesion_google_slides.alt.json \\
+            --transition 1-9=wipe:l:800 \\
+            --video 2:poster-video=presentacion_MF1443_3_sesion_google_slides/video_sesion_google_slides.mp4
     python3 check_deck.py ../presentacion_MF1443_3_sesion_google_slides.pptx --strict
+    python3 generar_guia_chuleta_sesion_google_slides.py
+
+Las notas del orador no se escriben aquí: las pone `guion.notas('clave')` a partir
+de guion_sesion_google_slides.py, que es la fuente única de los relojes y de la
+guía-chuleta, y que valida con `guion.check()` (antes de generar nada) que cada
+guion cabe en su tramo y que los totales suman 30:00 y 20:00.
 """
 import os
 import sys
@@ -30,9 +41,10 @@ from theme_ejercicio import (  # noqa: E402
     build, _badge, pro_item, con_item,
 )
 from theme_canva import (  # noqa: E402
-    head, cards, numcards, callout, chip, chips, dark_bg, footer_dark,
+    head, cards, numcards, callout, chip, chips, pastel_bg, PASTEL_BLOBS_CIERRE,
     block_h, card, tile,
 )
+import guion_sesion_google_slides as guion  # noqa: E402
 
 SRC = os.path.join(BASE, 'presentacion_MF1443_3_sesion_google_slides')
 ASSETS = SRC  # las imágenes y el vídeo viven en esta carpeta
@@ -50,6 +62,7 @@ class Slide(_Slide):
 
 
 d = build()
+guion.check()  # los relojes y los guiones cuadran, o no se genera nada
 d.meta(
     title='Presentación multimedia – Google Slides · sesión formativa · MF1443_3',
     author=AUTOR_FULL,
@@ -58,46 +71,41 @@ d.meta(
                  'Google Slides a nivel básico: qué es, cómo se crea, cómo se '
                  'insertan imágenes y texto, los menús, cómo se guarda y se '
                  'comparte, ventajas e inconvenientes y una práctica guiada. '
-                 'Incluye un GIF animado en la portada y un vídeo de práctica.'),
+                 'Incluye un GIF animado en la portada y un vídeo de práctica '
+                 'incrustado en la segunda lámina.'),
     keywords=('SSCE0110, MF1443_3, Google Slides, presentación multimedia, '
               'sesión formativa, ofimática básica, imágenes, vídeo'),
 )
 
 # ---------- 1 · PORTADA ----------
 s = Slide(d, 'Portada')
-dark_bg(s)
-chip(s, 2.3, 2.35, 'SESIÓN FORMATIVA · NIVEL BÁSICO', 'BtnTeal')
+pastel_bg(s)
+chip(s, 2.3, 2.35, 'SESIÓN FORMATIVA · NIVEL BÁSICO', 'ChipLTeal', 'ChipTextD')
 ty = 3.3
 tw = 19.0
 titulo = 'Presentación multimedia – Google Slides'
-th = block_h(s, [{'s': 'TitleD', 'r': [(titulo, None)]}], tw)
+th = block_h(s, [{'s': 'TitleP', 'r': [(titulo, None)]}], tw)
 s.text(2.3, ty, tw, th + 0.35,
-       [{'s': 'TitleD', 'r': [(titulo, None)]}], name='titulo')
+       [{'s': 'TitleP', 'r': [(titulo, None)]}], name='titulo')
 sy = ty + th + 0.35
 subtitulo = ('Aprende a crear, editar y presentar una presentación sencilla '
              'con texto, imágenes y algún elemento multimedia.')
-sh = block_h(s, [{'s': 'SubLD', 'r': [(subtitulo, None)]}], 18.8)
+sh = block_h(s, [{'s': 'SubG', 'r': [(subtitulo, None)]}], 18.8)
 s.text(2.3, sy, 18.8, sh + 0.3,
-       [{'s': 'SubLD', 'r': [(subtitulo, None)]}], name='subtitulo')
+       [{'s': 'SubG', 'r': [(subtitulo, None)]}], name='subtitulo')
 cy = sy + sh + 0.45
-chips(s, 2.3, cy, [('20–30 MIN', 'BtnMagenta'),
-                   ('PRÁCTICA GUIADA', 'BtnAmber'),
-                   ('0 INSTALACIONES', 'BtnTeal')])
+chips(s, 2.3, cy, [('20–30 MIN', 'ChipLMagenta'),
+                   ('PRÁCTICA GUIADA', 'ChipLAmber'),
+                   ('0 INSTALACIONES', 'ChipLTeal')], style='ChipTextD')
 s.text(2.3, cy + 1.2, 18.8, 0.9,
-       [{'s': 'BodySLight', 'r': [('Imparten: ', None), (AUTOR, 'WhiteSpanG')]}],
+       [{'s': 'BodySG', 'r': [('Imparten: ', None), (AUTOR, 'AccentSpanG')]}],
        name='autoria')
 s.image(os.path.join(ASSETS, 'portada_animada.gif'), 23.1, 3.1, 8.4, 12.775,
         name='gif-portada',
         desc=('Animación en bucle de tres diapositivas de ejemplo: portada, '
               'una idea con imagen y una gráfica sencilla.'))
-footer_dark(s, 'SSCE0110 · ' + AUTOR_FULL + ' · 16/12/2026',
-            '%d / %d' % (s.n, TOTAL))
-s.notes('Tiempo: 1 minuto. Presentación del equipo y del objetivo de la sesión.\n'
-        'Qué decir: en 20–30 minutos vamos a ver qué es Google Slides, cómo se '
-        'crea una presentación y cómo se insertan texto e imagen.\n'
-        'La animación de la derecha es un ejemplo de presentación multimedia: '
-        'tres diapositivas que se mueven en bucle.\n'
-        'No hace falta instalar nada: solo una cuenta de Google y un navegador.')
+s.footer('SSCE0110 · ' + AUTOR_FULL + ' · 16/12/2026', None)
+s.notes(guion.notas('portada'))
 
 
 # ---------- 2 · QUÉ ES Y VÍDEO ----------
@@ -130,13 +138,7 @@ b = callout(s, b + 0.3, 'info',
             [{'s': 'BodySG', 'r': [('Si es tu primera vez, mira el vídeo y repite los mismos clics.', None)]}])
 check_space(b, 'cierre de la lámina 2')
 s.footer(PIE, '2')
-s.notes('Tiempo: 4 minutos, incluido el vídeo de 34 segundos.\n'
-        'Qué decir: Google Slides es la herramienta de presentaciones de Google; '
-        'vive en Drive y se abre con cualquier navegador.\n'
-        'Insistir en lo importante para un principiante: no se instala, se guarda '
-        'solo y se comparte con un enlace.\n'
-        'Pulsar el vídeo de la diapositiva y, al terminar, pedir que cada persona '
-        'abra drive.google.com en su ordenador o móvil.')
+s.notes(guion.notas('que_es'))
 
 # ---------- 3 · EN BLANCO O PLANTILLA ----------
 s = Slide(d, 'Crear')
@@ -177,26 +179,23 @@ b = callout(s, cy + card_h + 0.2, 'ok',
                                     'AccentSpanG')]}])
 check_space(b, 'cierre de la lámina 3')
 s.footer(PIE, '3')
-s.notes('Tiempo: 3 minutos.\n'
-        'Qué decir: al darle a Nuevo → Google Slides aparecen dos caminos: una '
-        'presentación en blanco o una plantilla.\n'
-        'Enseñar la captura: la plantilla ya trae fondos, títulos y cajas '
-        'colocadas; solo hay que sustituir el texto.\n'
-        'Consejo: para la práctica de hoy vale cualquiera de las dos; si alguien '
-        'se bloquea, que elija una plantilla y cambie solo el título.')
+s.notes(guion.notas('crear'))
 
 # ---------- 4 · IMAGEN Y TEXTO ----------
 s = Slide(d, 'ImagenTexto')
 y = head(s, '3 · IMAGEN Y TEXTO', 'Insertar una imagen y escribir texto',
          'Las tres zonas que se tocan en este paso, marcadas en la captura.')
 iy = y + 0.15
-iw = 18.4
+# La tarjeta de los tres pasos es más ancha que antes (11,4 cm en vez de 10,5):
+# con 10,5 el texto de la fila 1 medía 9,18 cm en una caja de 8,55 y se partía en
+# dos líneas, de modo que la fila 3 quedaba pegada al borde inferior.
+lx, lw = 20.40, 11.4
+iw = lx - 2.0 - 0.5
 ih = iw / (1721 / 853.0)
 s.image(os.path.join(ASSETS, 'captura_editor.png'), 2.0, iy, iw, ih,
         name='cap-editor',
         desc=('Captura del editor de Google Slides con tres marcas numeradas: '
               'el menú Insertar, la herramienta Texto y el lienzo de la diapositiva.'))
-lx, lw = 21.3, 10.5
 s.rect('RoundW', lx, iy, lw, ih, desc='')
 s.text(lx + 0.55, iy + 0.3, lw - 1.1, 1.0,
        [{'s': 'CardTitleG', 'r': [('Los tres clics', None)]}])
@@ -205,26 +204,22 @@ rows = [
     ('2', 'Herramienta Texto', 'Crea un cuadro de texto.'),
     ('3', 'Lienzo', 'Arrastra y mueve la caja.'),
 ]
+filas = [[{'s': 'BodySG', 'r': [(titulo, 'AccentSpanG')]},
+          {'s': 'CardBodyG', 'r': [(texto, None)]}] for _, titulo, texto in rows]
+hrow = [block_h(s, f, lw - 2.0) for f in filas]
+# El aire entre filas se reparte por el alto de la tarjeta: así no queda un
+# hueco al final cuando el texto ocupa menos que la captura.
+rgap = max(0.28, min(0.72, (ih - 1.28 - sum(hrow) - 0.35) / (len(rows) - 1)))
 yy = iy + 1.28
-for num, title, desc in rows:
-    items = [{'s': 'BodySG', 'r': [(title, 'AccentSpanG')]},
-             {'s': 'CardBodyG', 'r': [(desc, None)]}]
-    hrow = block_h(s, items, lw - 2.0)
+for (num, _, _), items, hf in zip(rows, filas, hrow):
     _badge(s, lx + 0.55, yy + 0.05, num, size=0.68)
-    s.text(lx + 1.5, yy, lw - 1.95, hrow + 0.2, items)
-    yy += hrow + 0.28
+    s.text(lx + 1.5, yy, lw - 1.95, hf + 0.2, items)
+    yy += hf + rgap
 b = callout(s, iy + ih + 0.3, 'ok',
             [{'s': 'BodySG', 'r': [('Prueba: inserta una imagen y escribe un título de seis palabras.', None)]}])
 check_space(b, 'cierre de la lámina 4')
 s.footer(PIE, '4')
-s.notes('Tiempo: 5 minutos, la parte práctica más larga.\n'
-        'Qué decir: 1 es el menú Insertar (Imagen, cuadro de texto, forma…); 2 '
-        'es la herramienta Texto; 3 es el lienzo donde se coloca todo.\n'
-        'Hacerlo en directo: Insertar → Imagen → Subir desde el ordenador, '
-        'elegir una foto y arrastrarla al sitio; después crear un título con la '
-        'herramienta Texto o haciendo doble clic en el recuadro.\n'
-        'Recordar la regla de oro: una imagen grande que ayude a entender y poco '
-        'texto alrededor.')
+s.notes(guion.notas('imagen_texto'))
 
 # ---------- 5 · LOS CUATRO MENÚS ----------
 s = Slide(d, 'Menus')
@@ -256,13 +251,7 @@ b = callout(s, b + 0.4, 'info',
                                     'AccentSpanG')]}])
 check_space(b, 'cierre de la lámina 5')
 s.footer(PIE, '5')
-s.notes('Tiempo: 4 minutos.\n'
-        'Qué decir: no hay que memorizar todos los menús; con Archivo, Editar, '
-        'Ver e Insertar se hace una presentación completa.\n'
-        'Dar un ejemplo de cada uno: Archivo → Descargar → PDF; Editar → Deshacer; '
-        'Ver → Notas del orador; Insertar → Imagen.\n'
-        'Pedir al grupo que busque en su pantalla el menú Insertar y que diga en '
-        'voz alta qué opciones ven.')
+s.notes(guion.notas('menus'))
 
 # ---------- 6 · GUARDAR Y COMPARTIR ----------
 s = Slide(d, 'Guardar')
@@ -292,14 +281,7 @@ b = callout(s, b + 0.4, 'info',
                                    ('es lo primero que se ve.', 'AccentSpanG')]}])
 check_space(b, 'cierre de la lámina 6')
 s.footer(PIE, '6')
-s.notes('Tiempo: 4 minutos.\n'
-        'Qué decir: lo primero que pregunta el alumnado es dónde se guarda. En '
-        'Google Slides se guarda solo en Drive; no hay botón de guardar.\n'
-        'Enseñar el título de arriba a la izquierda: se hace clic y se cambia el '
-        'nombre por uno reconocible.\n'
-        'Explicar los tres permisos con ejemplos: Lector para quien solo mira, '
-        'Comentador para quien aporta ideas y Editor para quien monta la '
-        'presentación con nosotros.')
+s.notes(guion.notas('guardar'))
 
 # ---------- 7 · VENTAJAS E INCONVENIENTES ----------
 s = Slide(d, 'Ventajas')
@@ -322,13 +304,7 @@ b = callout(s, b + 0.4, 'ok',
                                     'AccentSpanG')]}])
 check_space(b, 'cierre de la lámina 7')
 s.footer(PIE, '7')
-s.notes('Tiempo: 3 minutos.\n'
-        'Qué decir: las ventajas son claras para un aula con ordenadores: gratis, '
-        'sin instalación, se guarda solo y se comparte con un enlace.\n'
-        'Los límites también: sin internet no se edita, hace falta cuenta de '
-        'Google y las plantillas se repiten; cada uno tiene su arreglo al lado.\n'
-        'Cerrar con la idea de que para una presentación sencilla de clase, '
-        'Google Slides es más que suficiente.')
+s.notes(guion.notas('ventajas'))
 
 # ---------- 8 · PRÁCTICA GUIADA ----------
 s = Slide(d, 'Practica')
@@ -354,45 +330,32 @@ b = tile(s, 2.0, b + 0.3, 29.8,
          'Al terminar, cada persona enseña su diapositiva al grupo en menos de un minuto.')
 check_space(b, 'cierre de la lámina 8')
 s.footer(PIE, '8')
-s.notes('Tiempo: 8 minutos de práctica guiada, dentro de la sesión de 20–30.\n'
-        'Qué decir: se hace a la vez, paso a paso, esperando a que todo el grupo '
-        'termine cada punto antes de pasar al siguiente.\n'
-        'Si alguien no tiene cuenta de Google, se sienta junto a un compañero y '
-        'repite los clics en la misma pantalla.\n'
-        'Al final, cada persona enseña su diapositiva en menos de un minuto; lo '
-        'que importa es que se entienda la idea, no el diseño.')
+s.notes(guion.notas('practica'))
 
 # ---------- 9 · CIERRE ----------
 s = Slide(d, 'Cierre')
-dark_bg(s)
-chip(s, 2.3, 2.5, 'CIERRE · SESIÓN FORMATIVA', 'BtnTeal')
-ty = 3.8
+pastel_bg(s, PASTEL_BLOBS_CIERRE)
+chip(s, 2.3, 3.75, 'CIERRE · SESIÓN FORMATIVA', 'ChipLTeal', 'ChipTextD')
+ty = 5.1
 titulo = 'Ya sabes crear y presentar'
-th = block_h(s, [{'s': 'TitleD', 'r': [(titulo, None)]}], 29.0)
+th = block_h(s, [{'s': 'TitleP', 'r': [(titulo, None)]}], 29.0)
 s.text(2.3, ty, 29.0, th + 0.35,
-       [{'s': 'TitleD', 'r': [(titulo, None)]}], name='titulo')
+       [{'s': 'TitleP', 'r': [(titulo, None)]}], name='titulo')
 sy = ty + th + 0.55
 subtitulo = ('Una idea por diapositiva, una imagen que ayude y una prueba '
              'antes de presentar.')
-sh = block_h(s, [{'s': 'SubLD', 'r': [(subtitulo, None)]}], 28.0)
-s.text(2.3, sy, 28.0, sh + 0.3,
-       [{'s': 'SubLD', 'r': [(subtitulo, None)]}], name='subtitulo')
+sh = block_h(s, [{'s': 'SubG', 'r': [(subtitulo, None)]}], 24.0)
+s.text(2.3, sy, 24.0, sh + 0.3,
+       [{'s': 'SubG', 'r': [(subtitulo, None)]}], name='subtitulo')
 cy = sy + sh + 0.65
-chips(s, 2.3, cy, [('20–30 MIN', 'BtnMagenta'),
-                   ('NIVEL BÁSICO', 'BtnAmber'),
-                   ('PREGUNTAS', 'BtnTeal')])
-s.text(2.3, cy + 1.65, 28.0, 1.8,
-       [{'s': 'BodySLight', 'r': [('Imparten: ', None), (AUTOR, 'WhiteSpanG')]}],
+chips(s, 2.3, cy, [('20–30 MIN', 'ChipLMagenta'),
+                   ('NIVEL BÁSICO', 'ChipLAmber'),
+                   ('PREGUNTAS', 'ChipLTeal')], style='ChipTextD')
+s.text(2.3, cy + 1.65, 22.0, 1.8,
+       [{'s': 'BodySG', 'r': [('Imparten: ', None), (AUTOR, 'AccentSpanG')]}],
        name='autoria')
-footer_dark(s, 'SSCE0110 · ' + AUTOR_FULL + ' · revisado el 16/12/2026',
-            '%d / %d' % (s.n, TOTAL))
-s.notes('Tiempo: 1 minuto de cierre y preguntas.\n'
-        'Qué decir: recordar las tres ideas que se llevan: una idea por '
-        'diapositiva, una imagen que ayude y probar siempre el modo presentación.\n'
-        'Abrir un turno breve de preguntas y recordar que la presentación de '
-        'práctica se queda compartida en Drive.\n'
-        'Cerrar agradeciendo la participación de Amelia, Antonio Jesús, Jacob y '
-        'María Gallego.')
+s.footer('SSCE0110 · ' + AUTOR_FULL + ' · revisado el 16/12/2026', None)
+s.notes(guion.notas('cierre'))
 
 d.save(SRC + '.fodp')
 d.save_alt(SRC + '.alt.json')

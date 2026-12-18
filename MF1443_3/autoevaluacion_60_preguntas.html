@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<!--
+  Autoevaluación 60 preguntas · MF1443_3 · SSCE0110
+  Para enviar por WhatsApp: adjunta este archivo COMO DOCUMENTO (no como texto).
+  Al recibirlo: descargar -> abrir en navegador (Chrome/Safari/Firefox).
+  Sin dependencias externas. Verde = acierto / Rojo = fallo.
+  Respuestas y resultado 0/60 guardados en localStorage del receptor.
+  Fuente: Solucionario de los ejercicios de autoevaluación del manual MF1443_3
+  (UD1 p.59, UD2 p.80, UD3 p.102, UD4 p.123, UD5 p.146, UD6 p.189)
+-->
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Autoevaluación 60 preguntas · MF1443_3 · UD1-UD6</title>
+<meta name="description" content="Autoevaluación interactiva de las 60 preguntas de MF1443_3 (UD1 a UD6): correcta en verde, incorrecta en rojo, explicación, guardado automático y resultado X/60.">
+<meta name="author" content="Aj Fonts"><meta name="theme-color" content="#2563eb"><meta name="color-scheme" content="light">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:14px;line-height:1.5;color:#1a2332;background:#eef1f5;padding:0 0 44px}
+.top{position:static;background:#fff;border-bottom:1px solid #e4e8ec}
+@media (min-width:701px){.top{position:sticky;top:0;z-index:10;box-shadow:0 1px 3px rgba(15,23,42,.06)}}
+.top-in{max-width:1080px;margin:0 auto;padding:14px 20px 12px}
+.top h1{font-size:21px;line-height:1.2;margin-bottom:2px}
+.top .sub{font-size:12.5px;color:#5a6676;margin-bottom:10px}
+.score{display:table;width:100%;border:1px solid #e4e8ec;border-radius:10px;overflow:hidden;margin-bottom:10px}
+.score .c{display:table-cell;width:20%;padding:8px 10px;vertical-align:top;border-right:1px solid #e4e8ec;background:#f8fafc;text-align:center}
+.score .c:last-child{border-right:0}
+.score b{display:block;font-size:18px;line-height:1.1}
+.score span{font-size:9.5px;letter-spacing:.07em;text-transform:uppercase;color:#5a6676;font-weight:700}
+.bar{height:10px;background:#e9edf1;border-radius:6px;overflow:hidden;margin:4px 0 8px}
+.bar i{display:block;height:100%;width:0;background:#2563eb;transition:width .3s}
+.legend{font-size:12px;color:#5a6676;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:middle}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+button{font:inherit;font-size:13px;font-weight:600;padding:8px 12px;border-radius:8px;border:1px solid #cbd5e1;background:#fff;color:#1a2332;cursor:pointer}
+button:hover{background:#f1f5f9}button.primary{background:#2563eb;color:#fff;border-color:#2563eb}button.active{background:#1a2332;color:#fff;border-color:#1a2332}
+button.danger{color:#b91c1c;border-color:#fecaca}
+.saved{font-size:11.5px;color:#16a34a;font-weight:600}
+main{max-width:1080px;margin:0 auto;padding:18px 20px 0}
+</style>
+<style>
+.ud-h{font-size:19px;margin:22px 0 4px}.ud-s{font-size:12.5px;color:#5a6676;margin-bottom:12px}
+.q{background:#fff;border:1px solid #e4e8ec;border-radius:10px;padding:14px 16px;margin-bottom:10px}
+.q-head{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}
+.num{flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:#2563eb;color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.q-text{font-weight:600;font-size:15px;padding-top:4px}
+.tag{margin-left:auto;flex:0 0 auto;font-size:11px;font-weight:700;padding:3px 8px;border-radius:20px;background:#f1f5f9;color:#475569}
+.tag.ok{background:#dcfce7;color:#166534}.tag.bad{background:#fee2e2;color:#991b1b}
+.opt .lt{font-weight:700;margin-right:6px;color:#2563eb}
+.opt.correct .lt,.opt.wrong .lt{color:inherit}
+.opt{display:block;width:100%;text-align:left;background:#f8fafc;border:1px solid #e4e8ec;border-radius:8px;padding:9px 12px;margin-bottom:6px;font-weight:400}
+.opt:hover:not(:disabled){background:#eff6ff;border-color:#93c5fd}
+.opt:disabled{cursor:default}
+.opt.correct{background:#dcfce7!important;border-color:#16a34a!important;color:#14532d;font-weight:700}
+.opt.wrong{background:#fee2e2!important;border-color:#dc2626!important;color:#7f1d1d}
+.opt.reveal{border-style:dashed;border-color:#16a34a!important;background:#f0fdf4!important}
+.exp{display:none;margin-top:8px;background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:9px 12px;font-size:13px;color:#1e3a5f}
+.exp.show{display:block}
+.hide{display:none!important}
+footer{max-width:1080px;margin:22px auto 0;padding:0 20px;font-size:12px;color:#8a94a3}
+@media print{.top{position:static}.controls{display:none}body{background:#fff}}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+<style>
+/* ================= Responsive (móvil) ================= */
+
+@media (max-width:700px){
+ .top{position:static;box-shadow:none}
+ /* Barra compacta flotante: visible al hacer scroll, sin tapar la pregunta */
+ .mini-score{position:fixed;left:12px;right:12px;bottom:max(10px,env(safe-area-inset-bottom));z-index:20;display:flex;align-items:center;gap:10px;background:#1a2332;color:#fff;border-radius:12px;padding:10px 12px;box-shadow:0 4px 14px rgba(15,23,42,.28);font-size:13px}
+ .mini-score b{font-size:16px}
+ .mini-score .m-bar{flex:1;height:8px;background:#334155;border-radius:6px;overflow:hidden}
+ .mini-score .m-bar i{display:block;height:100%;width:0;background:#16a34a}
+ .mini-score button{flex:0 0 auto;border:0;background:#2563eb;color:#fff;border-radius:8px;padding:8px 10px;font-weight:700;min-height:36px}
+ body{padding-bottom:72px}
+ .top-in{padding:12px 14px 10px}
+ .top h1{font-size:19px}
+ .top .sub{font-size:12px}
+ /* Marcador en 2+3 (no una fila de 5) */
+ .score{display:flex;flex-wrap:wrap}
+ .score .c{flex:1 1 33.33%;width:auto;padding:7px 6px;border-right:0;border-bottom:1px solid #e4e8ec}
+ .score .c:nth-child(-n+3){border-bottom:0}
+ .score .c:nth-child(3n){border-right:0}
+ .score .c:last-child{flex:1 1 50%}
+ .score .c:nth-child(4){flex:1 1 50%}
+ .score b{font-size:17px}
+ .bar{height:9px}
+ .legend{gap:8px 10px;font-size:11.5px}
+ /* Controles con botones táctiles >=44px y en rejilla 2x4 */
+ .controls{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .controls button{padding:12px 10px;font-size:13.5px;min-height:44px}
+ .controls [data-f="all"]{grid-column:1 / -1}
+ main{padding:14px 12px 0}
+ .ud-h{font-size:18px}
+ .q{padding:12px;border-radius:12px}
+ .q-text{font-size:15px}
+ /* Botones de respuesta grandes para el pulgar */
+ .opt{padding:14px 12px;font-size:15px;min-height:48px;margin-bottom:8px}
+ .opt .lt{font-weight:700;margin-right:6px;color:#2563eb}
+ .opt.correct .lt,.opt.wrong .lt{color:inherit}
+ .exp{font-size:13px}
+ footer{padding:0 12px}
+ /* Marcas con borde grueso visible al alcance del pulgar */
+ .opt.correct,.opt.wrong{border-width:2px}
+}
+@media (max-width:480px){
+ .controls{grid-template-columns:1fr 1fr}
+ .score .c b{font-size:16px}
+ .score .c span{font-size:8.5px}
+ .q-head{gap:8px}
+ .num{flex:0 0 28px;width:28px;height:28px}
+ .q-text{font-size:14.5px}
+ .tag{font-size:10px;padding:3px 6px}
+}
+@media (min-width:701px){
+ .opt .lt{font-weight:700;margin-right:6px;color:#2563eb}
+ .opt.correct .lt,.opt.wrong .lt{color:inherit}
+}
+.mini-score{display:none}
+@media print{.mini-score{display:none}}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head><body>
+<header class="top"><div class="top-in">
+<h1>Autoevaluación · 60 preguntas · MF1443_3</h1>
+<div class="sub">UD 1–6 · Al responder: <b style="color:#16a34a">verde = acierto</b> · <b style="color:#dc2626">rojo = fallo</b> (se marca también la correcta). Tus respuestas se guardan solas en este navegador.</div>
+<details style="border:1px solid #e4e8ec;border-radius:8px;padding:9px 12px;background:#fffbeb;margin-bottom:10px">
+<summary style="font-weight:700;cursor:pointer">📲 Si te han enviado este archivo por WhatsApp, cómo abrirlo</summary>
+<div style="margin-top:8px;font-size:13px;color:#334155;line-height:1.55">
+1) En WhatsApp, toca el archivo y pulsa <b>abrir</b> o <b>descargar</b> (no basta con ver la vista previa).<br>
+2) Se abrirá en tu navegador (Chrome/Safari/Firefox). Responde y mira: <b style="color:#16a34a">verde = acierto</b>, <b style="color:#dc2626">rojo = fallo</b>.<br>
+3) Tu progreso <b>0/60 → 60/60</b> se guarda solo en tu móvil. Para enviar tu resultado, pulsa <b>Descargar resultado</b> o <b>Copiar resumen</b> y pega el texto en el grupo.<br>
+4) Si al abrir no se ve interactivo, prueba en otro navegador o descarga el archivo y ábrelo desde <b>Descargas</b>.
+</div></details>
+<div class="score">
+<div class="c"><b id="s-total">0/60</b><span>Aciertos</span></div>
+<div class="c"><b id="s-done">0/60</b><span>Respondidas</span></div>
+<div class="c"><b id="s-bad">0</b><span>Fallos</span></div>
+<div class="c"><b id="s-note">0,0</b><span>Nota /10</span></div>
+<div class="c"><b id="s-pct">0%</b><span>% aciertos</span></div>
+</div>
+<div class="bar"><i id="bar"></i></div>
+<div class="legend"><span><span class="dot" style="background:#dcfce7;border:1px solid #16a34a"></span>Correcta</span><span><span class="dot" style="background:#fee2e2;border:1px solid #dc2626"></span>Tu respuesta incorrecta</span><span id="per-ud">UD1 0/10 · UD2 0/10 · UD3 0/10 · UD4 0/10 · UD5 0/10 · UD6 0/10</span><span class="saved" id="saved"></span></div>
+<div class="controls">
+<button class="active" data-f="all">Todas (60)</button>
+<button data-f="ud1">UD 1</button><button data-f="ud2">UD 2</button><button data-f="ud3">UD 3</button><button data-f="ud4">UD 4</button><button data-f="ud5">UD 5</button><button data-f="ud6">UD 6</button>
+<button data-f="bad">Solo falladas</button><button data-f="todo">Sin responder</button>
+<button id="btn-reveal">Revelar correctas</button>
+<button id="btn-exp">Explicaciones: sí</button>
+<button class="primary" id="btn-share">📲 Compartir por WhatsApp</button>
+<button class="primary" id="btn-dl">Descargar resultado</button>
+<button id="btn-copy">Copiar resumen</button>
+<button class="danger" id="btn-reset">Reiniciar todo</button>
+</div>
+</div></header>
+<main id="app"></main>
+<div class="mini-score" id="mini-score"><b id="m-total">0/60</b><span class="m-bar"><i id="m-bar"></i></span><button id="m-top">↑ Inicio</button></div>
+<footer>MF1443_3 · SSCE0110 · Fuente: Solucionario de los ejercicios de autoevaluación del manual MF1443_3 (UD 1 p. 59, UD 2 p. 80, UD 3 p. 102, UD 4 p. 123, UD 5 p. 146, UD 6 p. 189). Guardado local: «mf1443_autoeval60_v1» (solo en este navegador/equipo). Si cambias de navegador, usa «Descargar resultado».</footer>
+<script>
+const UDS=[
+{id:"ud1",t:"UD 1 · Diseño y elaboración de material didáctico impreso",s:"Manual p. 59 · Medio y recurso, tipografía, párrafo, página, color, guion, licencias y prevención de riesgos",items:[
+{q:"¿Cuál es la principal diferencia entre un medio didáctico y un recurso didáctico?",opts:["El medio tiene un soporte físico y el recurso es digital.","El medio es creado con intencionalidad didáctica, el recurso no necesariamente.","El recurso siempre es más interactivo que el medio."],a:1,exp:"El medio se diseña expresamente para enseñar, con una intención didáctica planificada; cualquier recurso (un artículo, una película) solo se convierte en didáctico cuando el formador lo integra en una actividad con un objetivo."},
+{q:"¿Cuál de los siguientes es un ejemplo de medio didáctico?",opts:["Un artículo de periódico.","Un libro de texto.","Una película."],a:1,exp:"El libro de texto está concebido, escrito y editado para enseñar. El artículo y la película son recursos: pasan a ser didácticos cuando se usan con un objetivo de aprendizaje."},
+{q:"Según Edgar Dale, ¿qué forma de aprendizaje permite una mayor retención?",opts:["Leer información.","Escuchar información.","Experimentar directamente."],a:2,exp:"En el cono de la experiencia de Dale la retención crece desde lo simbólico (leer, oír) hacia lo vivencial (hacer, experimentar). De ahí el valor de la práctica y de los materiales manipulativos."},
+{q:"¿Cuál de los siguientes es un criterio importante para seleccionar un material impreso?",opts:["La facilidad de impresión.","La adecuación al contexto educativo.","La estética del material."],a:1,exp:"El material se elige por su coherencia con los objetivos, los contenidos, el grupo y el contexto (además de licencia, legibilidad y coste). La estética acompaña, pero no decide."},
+{q:"¿Cuáles son los cuatro elementos básicos del diseño gráfico que deben tenerse en cuenta al desarrollar materiales impresos para el aula?",opts:["Tipografía, párrafo, página, color.","Texto, imagen, título, color.","Encabezado, pie de página, párrafo, imagen."],a:0,exp:"El manual ordena el diseño impreso en cuatro bloques: tipografía (familia, cuerpo, interlineado), párrafo (alineación, longitud), página (márgenes, retícula, jerarquía) y color (contraste, coherencia)."},
+{q:"¿Cómo se diferencian las familias tipográficas según la presencia o ausencia de serifas, y cuál es el impacto de esta característica en la lectura de materiales impresos y digitales?",opts:["Las serifas son líneas que solo aparecen en títulos y mejoran la lectura digital.","Las tipografías con serifas son más adecuadas para materiales impresos, mientras que las sin serifas son recomendadas para pantallas.","Las serifas son líneas decorativas que mejoran la lectura en pantallas."],a:1,exp:"Las serifas (remates de las letras) guían la vista en papel y se asocian al texto impreso continuo; en pantalla, con píxeles y cuerpos pequeños, las familias sin serifas (paloseco) se leen mejor."},
+{q:"¿Qué función tienen los márgenes y la retícula en el diseño de una página, y cómo contribuyen a la organización y la estética de los contenidos impresos?",opts:["Los márgenes enmarcan el texto y la retícula organiza los elementos de la página.","Los márgenes son solo decorativos, mientras que la retícula es una estructura visual opcional.","Los márgenes separan imágenes y la retícula mejora el tamaño de la tipografía."],a:0,exp:"Los márgenes protegen el texto y dejan respirar la página; la retícula reparte espacios y alinea títulos, imágenes y texto, lo que aporta orden y coherencia visual."},
+{q:"¿Qué factores deben considerarse al seleccionar materiales didácticos impresos para asegurar que se adapten a los objetivos educativos y al contexto?",opts:["Objetivos, contenidos, características del estudiante y del contexto.","Solo los objetivos y contenidos.","Solo las características del estudiante y del contexto."],a:0,exp:"La selección es una decisión didáctica: exige cruzar objetivos, contenidos, características de quien aprende y contexto o modalidad de uso. Con uno o dos factores no basta."},
+{q:"¿Qué diferencia hay entre la propiedad intelectual y la propiedad industrial en términos de protección legal?",opts:["La propiedad intelectual protege obras literarias y artísticas, mientras que la industrial protege creaciones empleadas en actividades productivas.","La propiedad intelectual solo protege inventos, mientras que la propiedad industrial protege libros y obras artísticas.","La propiedad industrial protege únicamente el diseño gráfico, mientras que la propiedad intelectual cubre todos los tipos de obras."],a:0,exp:"La propiedad intelectual protege las creaciones del ingenio (obras literarias, artísticas, imágenes, software); la propiedad industrial protege patentes, marcas, diseños y modelos aplicados a la industria."},
+{q:"¿Cuál es una medida de prevención para evitar la fatiga visual en el entorno laboral?",opts:["Aplicar la regla del 20-20-20: hacer pausas cada 20 minutos, bajar la vista a 6 metros durante 20 segundos.","Aumentar la cantidad de luz artificial en el área de trabajo.","Cambiar la altura de la silla para evitar posturas forzadas."],a:0,exp:"La regla 20-20-20 (cada 20 minutos, mirar 20 segundos a unos 6 metros) es la medida básica frente a la fatiga visual. La luz debe ser adecuada y sin reflejos; la silla previene riesgos posturales, no visuales."}
+]},
+{id:"ud2",t:"UD 2 · Planificación y utilización de medios y recursos gráficos",s:"Manual p. 80 · Tipos de medios, ubicación en el aula, recomendaciones de uso, guion de sesión y plan B",items:[
+{q:"¿Cuál es el primer paso en la planificación de medios gráficos para una presentación educativa?",opts:["Seleccionar las herramientas de diseño gráfico.","Definir claramente los objetivos que deseas alcanzar.","Elegir los colores y tipografías a utilizar."],a:1,exp:"Primero el objetivo y el destinatario; la herramienta, la paleta y la tipografía son decisiones subordinadas a qué debe aprender el grupo."},
+{q:"¿Qué aspecto es crucial para adaptar los medios gráficos a tu audiencia?",opts:["Elegir el software más avanzado.","Conocer los intereses y el nivel de conocimiento de la audiencia.","Utilizar imágenes llamativas sin importar el contexto."],a:1,exp:"Adaptar es ajustar nivel, ejemplos, lenguaje visual y cantidad de información al punto de partida del grupo. Sin ese diagnóstico previo no hay adaptación posible."},
+{q:"¿Cuál de los siguientes es un tipo común de medio gráfico para representar datos numéricos?",opts:["Infografía.","Gráfico de barras.","Imagen de fondo."],a:1,exp:"El gráfico de barras compara magnitudes numéricas; la infografía combina texto e imagen para explicar y la imagen de fondo solo ambienta la diapositiva."},
+{q:"En el diseño gráfico, ¿qué técnica se utiliza para guiar la atención del espectador hacia la información más importante?",opts:["Espacio negativo.","Tamaño de las fuentes.","Jerarquía visual."],a:2,exp:"La jerarquía visual (tamaño, peso, color, posición) ordena las lecturas: qué se mira primero, qué después y qué al final. El espacio negativo y el tamaño son recursos a su servicio."},
+{q:"¿Qué debe incluirse para asegurar la accesibilidad de los medios gráficos para personas con discapacidad visual?",opts:["Solo colores contrastantes.","Texto alternativo para imágenes.","Animaciones dinámicas."],a:1,exp:"El texto alternativo describe la imagen a quien no puede verla. Un contraste alto ayuda, pero aislado no basta, y las animaciones pueden estorbar a algunos perfiles."},
+{q:"¿Cuál es una finalidad didáctica de las infografías en el contexto educativo?",opts:["Simplificar y organizar información compleja de manera accesible.","Reemplazar completamente el contenido textual.","Mostrar solo datos estadísticos."],a:0,exp:"La infografía traduce datos complejos a una estructura visual comprensible: complementa el texto y lo hace accesible, pero no lo sustituye."},
+{q:"¿Qué aspecto de la ubicación en el espacio es crucial para el diseño de presentaciones efectivas?",opts:["La distribución de elementos visuales para crear un equilibrio estético.","El uso exclusivo de texto sin imágenes.","Los colores vibrantes en todo el diseño."],a:0,exp:"El equilibrio y la distribución en el espacio (alineación, proporción, espacio negativo) hacen legible la presentación; el exceso de texto o de color lo rompe."},
+{q:"¿Cuál es una recomendación clave para mejorar la efectividad de los medios gráficos en presentaciones educativas?",opts:["Utilizar una gran cantidad de texto.","Mantener un estilo visual coherente en todos los medios gráficos.","Incluir efectos especiales en cada diapositiva."],a:1,exp:"La coherencia visual (tipografía, paleta, retícula, iconografía) reduce el esfuerzo de lectura y hace que varios materiales funcionen como una unidad."},
+{q:"¿Qué tipo de medio gráfico es más adecuado para mostrar relaciones espaciales y distribución de datos?",opts:["Infografía.","Mapa.","Gráfico de líneas."],a:1,exp:"El mapa representa relaciones espaciales y de distribución sobre un territorio; el gráfico de líneas muestra tendencias y la infografía combina varios recursos."},
+{q:"¿Qué aspecto es importante considerar al diseñar un guion para una sesión formativa?",opts:["La longitud de las diapositivas.","La estructura clara del contenido y la inclusión de momentos para la interacción.","La cantidad de recursos multimedia utilizados."],a:1,exp:"El guion de utilización ordena apertura, desarrollo, práctica y cierre, e incluye explícitamente los momentos de participación del grupo antes, durante y después del medio."}
+]},
+{id:"ud3",t:"UD 3 · Diseño y elaboración de materiales y presentaciones multimedia",s:"Manual p. 102 · Proyector, diapositivas, propiedad intelectual, aplicaciones informáticas y prevención de riesgos",items:[
+{q:"¿Cuál es el primer paso crucial en la creación de materiales multimedia?",opts:["Diseñar el estilo gráfico.","Definir los objetivos y conocer a la audiencia.","Seleccionar herramientas de diseño."],a:1,exp:"Antes de elegir herramienta o estilo hay que saber qué debe lograr el alumnado y quién es: objetivos, destinatarios y contexto de uso."},
+{q:"¿Qué aspecto es fundamental para una buena planificación y estructura de un material multimedia?",opts:["Crear una paleta de colores atractiva.","Organizar el contenido y desarrollar un guion o storyboard.","Elegir imágenes de alta calidad."],a:1,exp:"El guion o storyboard fija secuencia, pantallas, textos, recursos y duración antes de producir: es la estructura del material."},
+{q:"En el diseño visual de una presentación, ¿qué es importante mantener?",opts:["Un diseño gráfico variado en cada diapositiva.","Consistencia en colores, fuentes y elementos gráficos.","Una gran cantidad de texto en cada diapositiva."],a:1,exp:"La consistencia visual evita que el alumnado relea y reinterprete cada pantalla: plantilla común, paleta limitada y una idea por diapositiva."},
+{q:"¿Para qué sirve la relación de contraste en un proyector multimedia?",opts:["Para ajustar la resolución de la imagen.","Para determinar la claridad y nitidez de la proyección.","Para mejorar la visibilidad en condiciones de iluminación variadas."],a:1,exp:"El contraste (relación entre lo más claro y lo más oscuro) decide si la imagen proyectada se ve nítida. Conviene comprobarlo en el aula con la luz real de la sesión."},
+{q:"¿Qué se debe hacer antes de distribuir el material multimedia final?",opts:["Realizar pruebas y recopilar retroalimentación.","Comprobar los derechos de autor.","Elegir el software de diseño más avanzado."],a:0,exp:"Antes de publicar hay que probar el material (reproducción, audio, enlaces) en el equipo y el aula reales, y recoger la opinión de colegas o alumnos. Las licencias se revisan durante la producción."},
+{q:"En una presentación multimedia, ¿cómo se debe estructurar la conclusión?",opts:["Presentar nuevos temas.","Resumir los puntos clave y ofrecer una llamada a la acción.","Agregar una gran cantidad de imágenes."],a:1,exp:"El cierre sintetiza las ideas clave y dice qué hacer después (práctica, entrega, siguiente paso). No es el momento de introducir contenido nuevo."},
+{q:"¿Cuál es una recomendación para la ubicación de un proyector en un espacio?",opts:["Colocarlo en el centro de la habitación.","Ubicarlo en una esquina para maximizar el ángulo de proyección.","Asegurarse de que esté a una distancia adecuada de la pantalla."],a:2,exp:"La distancia de proyección y el ángulo respecto a la pantalla determinan tamaño y nitidez. Hay que evitar además el deslumbramiento en la mesa del formador y las sombras."},
+{q:"¿Qué medida ayuda a prevenir riesgos laborales en el diseño y elaboración de presentaciones multimedia?",opts:["Trabajar en un espacio oscuro.","Mantener una postura correcta y realizar pausas regulares.","Utilizar teclados y ratones de diseño elegante."],a:1,exp:"Ergonomía (pantalla a la altura de los ojos, postura neutra) y pausas regulares previenen la fatiga visual y postural. La luz debe ser adecuada, no escasa."},
+{q:"¿Cuál es una forma de proteger el medio ambiente al diseñar presentaciones multimedia?",opts:["Utilizar equipos con certificación de eficiencia energética y reciclar los equipos electrónicos.","Imprimir todas las diapositivas para distribuirlas en papel.","Usar solo materiales físicos para evitar el uso de tecnología."],a:0,exp:"Reducir consumo, elegir equipos con certificación energética y reciclar los residuos electrónicos (RAEE). Imprimir o sustituir lo digital por soportes físicos aumenta el impacto."},
+{q:"¿Qué aspecto es fundamental para una presentación multimedia efectiva en términos de diseño de diapositivas?",opts:["Usar una gran cantidad de efectos de sonido y animaciones.","Incluir una gran cantidad de texto para cubrir todos los detalles.","Mantener un equilibrio entre texto, imágenes y espacio en blanco."],a:2,exp:"El equilibrio entre texto, imagen y espacio en blanco mantiene la carga cognitiva bajo control: una idea por diapositiva y apoyos visuales con intención."}
+]},
+{id:"ud4",t:"UD 4 · Internet y la web como recurso didáctico",s:"Manual p. 123 · WWW, HTTP, URL, HTML, navegadores, mensajería, blogs, wikis y criterios de selección",items:[
+{q:"¿Qué es el WWW (World Wide Web)?",opts:["Un sistema de comunicación por correo electrónico.","Una red de computadoras que conecta servidores.","Un sistema de información en línea para acceder a documentos interconectados."],a:2,exp:"La Web es un servicio de Internet: documentos (páginas) enlazados por hipervínculos y accesibles con un navegador. Internet es la red; la Web, uno de sus servicios."},
+{q:"¿Cuál es la función del protocolo HTTP?",opts:["Transferir archivos a través de redes locales.","Definir cómo se deben formular y transmitir los mensajes entre el navegador y el servidor web.","Encriptar datos para mayor seguridad en la web."],a:1,exp:"HTTP (HyperText Transfer Protocol) es el protocolo de petición-respuesta que estructura el intercambio entre cliente y servidor. Su versión segura (HTTPS) cifra la comunicación."},
+{q:"¿Qué representa una URL en la web?",opts:["Un lenguaje de programación para web.","La dirección única de un recurso en la web.","Un tipo de servidor web."],a:1,exp:"La URL (Localizador Uniforme de Recursos) identifica y localiza un recurso: protocolo, dominio, ruta y parámetros."},
+{q:"¿Qué lenguaje se utiliza para estructurar páginas web?",opts:["HTML.","CSS.","JavaScript."],a:0,exp:"HTML define la estructura y el contenido (encabezados, párrafos, enlaces, imágenes); CSS da estilo y JavaScript añade interactividad."},
+{q:"¿Cuál de los siguientes es un navegador web?",opts:["Google Drive.","Mozilla Firefox.","Dropbox."],a:1,exp:"Firefox, como Chrome, Edge o Safari, es el programa cliente que interpreta y muestra las páginas. Drive y Dropbox son servicios de almacenamiento en la nube."},
+{q:"¿Qué servicio en Internet permite la comunicación en tiempo real mediante texto y multimedia?",opts:["Mensajería instantánea.","Correo electrónico.","Videoconferencia."],a:0,exp:"La mensajería instantánea permite conversación síncrona de texto y hoy también voz, archivos e imagen; el correo electrónico es asíncrono."},
+{q:"¿Cuál es la principal función de un blog?",opts:["Compartir contenido en formato de vídeos en vivo.","Crear y organizar contenido colaborativo.","Publicar artículos y contenido en orden cronológico inverso."],a:2,exp:"El blog publica entradas ordenadas de la más reciente a la más antigua, con categorías, etiquetas y comentarios. La edición colaborativa es propia de la wiki."},
+{q:"¿Qué tipo de plataforma es una wiki?",opts:["Un sitio para intercambiar mensajes en tiempo real.","Un blog personal para publicaciones regulares.","Una plataforma colaborativa para crear y editar contenido colectivamente."],a:2,exp:"Wiki es edición colaborativa de páginas enlazadas: cualquier usuario autorizado puede crear y modificar el contenido (Wikipedia es el caso más conocido)."},
+{q:"¿Qué criterio es importante al seleccionar recursos didácticos en la web?",opts:["La popularidad del recurso en redes sociales.","La accesibilidad y la facilidad de uso.","La cantidad de anuncios en el recurso."],a:1,exp:"Además de la calidad y la licencia, hay que comprobar que el recurso es accesible y fácil de usar: que se abre, se lee y funciona sin barreras ni fricción."},
+{q:"¿Qué lenguaje se usa para añadir interactividad a las páginas web?",opts:["HTML.","JavaScript.","CSS."],a:1,exp:"JavaScript se ejecuta en el navegador y añade comportamiento: validaciones, cuestionarios, animaciones y contenido dinámico."}
+]},
+{id:"ud5",t:"UD 5 · La pizarra digital interactiva (PDI)",s:"Manual p. 146 · Componentes, tecnología táctil, software educativo, ubicación, interactividad y mantenimiento",items:[
+{q:"¿Cuál es uno de los principales componentes de una PDI?",opts:["Escáner de documentos.","Proyector multimedia.","Calculadora científica."],a:1,exp:"Una PDI integra ordenador, proyector y superficie interactiva, además de software y herramientas. Sin proyector no hay contenido que manipular sobre la pizarra."},
+{q:"¿Qué tipo de tecnología suele usar una PDI para detectar la interacción táctil?",opts:["Tecnología de resonancia magnética.","Tecnología de infrarrojos.","Tecnología de radiofrecuencia."],a:1,exp:"Las pizarras más extendidas detectan el toque con sensores de infrarrojos; existen también electromagnéticas, resistivas y ópticas. Resonancia magnética y radiofrecuencia se asocian a otros dispositivos."},
+{q:"¿Cuál de las siguientes herramientas es utilizada para escribir y dibujar en una PDI?",opts:["Lápiz digital o stylus.","Teclado y ratón.","Micrófono."],a:0,exp:"El lápiz digital (o el propio dedo, según el modelo) permite escribir, dibujar y manipular objetos. Teclado y ratón sirven para introducir texto y navegar por menús."},
+{q:"¿Qué función cumple el software educativo en una PDI?",opts:["Solo realizar cálculos matemáticos.","Facilitar la creación, la modificación y la presentación de contenido interactivo.","Administrar el hardware de la pizarra."],a:1,exp:"El software de la PDI y el software educativo que corre sobre ella permiten crear, editar y presentar contenido interactivo; del hardware se ocupan los drivers y la configuración."},
+{q:"¿Cuál es una de las consideraciones clave para la ubicación de una PDI en el aula?",opts:["La PDI debe estar frente a una ventana para aprovechar la luz natural.","La PDI debe instalarse a una altura que permita la interacción cómoda tanto para estudiantes como para el profesor.","La PDI debe estar colocada en el centro del aula sin considerar la visibilidad."],a:1,exp:"La altura y la posición deben permitir escribir a todo el grupo y ver sin sombras ni deslumbramientos: hay que evitar ventanas enfrentadas o detrás de la pantalla y obstáculos entre proyector y pizarra."},
+{q:"¿Qué herramienta permite hacer anotaciones y subrayados en una PDI?",opts:["Herramientas de manipulación y navegación.","Herramientas de anotación y resaltado.","Herramientas de calibración."],a:1,exp:"Las herramientas de anotación (lápiz, rotulador, resaltador, goma) se usan sobre el contenido proyectado. La calibración alinea la posición del toque con el píxel."},
+{q:"¿Cuál es una de las ventajas de la interactividad de la PDI en el aula?",opts:["Mejora la participación activa y el compromiso de los estudiantes.","Reduce el número de recursos multimedia disponibles.","Elimina la necesidad de planificar las lecciones."],a:0,exp:"La PDI favorece la participación, la motivación y el trabajo colectivo sobre el contenido. En ningún caso sustituye la planificación de la sesión."},
+{q:"¿Qué se debe considerar al configurar el proyector multimedia en una PDI?",opts:["La distancia de proyección y el ángulo de visión deben asegurar una imagen clara y uniforme.","El proyector debe ser de la misma marca que la PDI.","El proyector debe estar escondido para evitar distracciones."],a:0,exp:"Distancia, ángulo, enfoque, resolución y luminosidad condicionan la calidad de la imagen. El proyector debe quedar accesible para ajustarlo y limpiarlo."},
+{q:"¿Cuál es una recomendación para el mantenimiento de una PDI?",opts:["No es necesario actualizar el software y el firmware.","Calibrar la PDI regularmente para mantener la precisión táctil.","Cambiar la ubicación de la PDI cada semana."],a:1,exp:"Calibrar periódicamente, mantener actualizados software y firmware, limpiar la superficie y los filtros y apagar correctamente el proyector."},
+{q:"¿Cómo puede la PDI fomentar la colaboración en el aula?",opts:["Permitiendo que solo el profesor interactúe con el contenido.","Facilitar que varios estudiantes trabajen juntos en la pizarra simultáneamente.","Limitando el acceso a los recursos digitales."],a:1,exp:"Al permitir la escritura y la manipulación simultánea de varios estudiantes, la PDI convierte la pizarra en un espacio de trabajo compartido."}
+]},
+{id:"ud6",t:"UD 6 · Entornos virtuales de aprendizaje (EVA)",s:"Manual p. 189 · Tipos de comunicación, LMS y LCMS, EVA frente a ERP, videoconferencia y repositorios",items:[
+{q:"¿Cuál de las siguientes es una característica clave de un EVA?",opts:["Gestión administrativa de instituciones educativas.","Almacenamiento y organización de materiales didácticos.","Creación de exámenes físicos."],a:1,exp:"El EVA (Moodle, Classroom…) almacena y organiza contenidos y actividades y da seguimiento al alumnado. La gestión administrativa corresponde a un ERP o sistema de gestión académica."},
+{q:"¿Qué tipo de comunicación facilita un foro de discusión en un EVA?",opts:["Comunicación asincrónica.","Comunicación sincrónica.","Comunicación presencial."],a:0,exp:"En el foro cada participante escribe y responde cuando puede, sin coincidir en el tiempo: es comunicación asincrónica. El chat y la videoconferencia son síncronos."},
+{q:"¿Cuál es una de las principales diferencias entre un EVA y un ERP educativo?",opts:["Un EVA se centra en la gestión administrativa, mientras que el ERP en el proceso de enseñanza y aprendizaje.","Un EVA se centra en el proceso de enseñanza y aprendizaje, mientras que el ERP en la gestión administrativa.","Ambos se enfocan en la gestión administrativa."],a:1,exp:"EVA = aprendizaje: contenidos, actividades, evaluación y seguimiento. ERP = gestión administrativa y académica: matrículas, expedientes, facturación."},
+{q:"¿Qué plataforma es un ejemplo conocido de un EVA?",opts:["Adobe Captivate Prime.","Google Classroom.","VirBELA."],a:1,exp:"Google Classroom es un EVA (o LMS ligero) de uso escolar. Captivate Prime es una plataforma de aprendizaje corporativo y VirBELA un entorno virtual 3D."},
+{q:"¿Qué tipo de plataforma se enfoca en la creación y administración de contenidos de aprendizaje?",opts:["LCMS.","LMS.","MOOC."],a:0,exp:"El LCMS (Learning Content Management System) crea, almacena y reutiliza contenidos. El LMS gestiona la experiencia y el seguimiento del alumno; un MOOC es un curso abierto y masivo."},
+{q:"¿Cuál es una ventaja de las herramientas de colaboración en tiempo real en un EVA?",opts:["Permiten la creación de contenido en tiempo real.","Facilitan la comunicación asincrónica.","Ofrecen acceso limitado a documentos."],a:0,exp:"Los editores y pizarras compartidas permiten construir contenido a la vez y ver los cambios al instante. La asincronía y el acceso restringido no son ventajas de una herramienta en tiempo real."},
+{q:"¿Qué tipo de comunicación es ideal para aclarar dudas al instante en un EVA?",opts:["Foros de discusión.","Correo electrónico.","Chat."],a:2,exp:"El chat y la mensajería instantánea resuelven dudas en segundos. Foro y correo son asíncronos y sirven para respuestas más elaboradas."},
+{q:"¿Cómo facilita un EVA la entrega de trabajos y evaluaciones?",opts:["Solo permite entregas en formato físico.","Permite entregar trabajos en línea y realizar exámenes con resultados instantáneos.","Solo permite la entrega de trabajos en papel."],a:1,exp:"Las tareas y cuestionarios del EVA reciben archivos en línea, aplican plazos y corrigen automáticamente muchos tipos de pregunta."},
+{q:"¿Qué ventaja ofrecen las videoconferencias en un entorno virtual de aprendizaje?",opts:["Solo permiten comunicación escrita.","Son exclusivas para la comunicación asincrónica.","Facilitan la interacción cara a cara a distancia y la presentación de contenido multimedia en directo."],a:2,exp:"La videoconferencia aporta presencia síncrona: ver y oír, compartir pantalla y presentar contenido en directo a distancia."},
+{q:"¿Qué recurso en un EVA permite a los estudiantes acceder a materiales educativos en cualquier momento?",opts:["Repositorio de documentos.","Herramientas de evaluación.","Mensajería y correo interno."],a:0,exp:"El repositorio (carpeta de archivos, biblioteca de contenidos) guarda los materiales y los deja disponibles en cualquier momento. Evaluación y mensajería cumplen otras funciones."}
+]}
+];
+
+const FLAT=[];UDS.forEach(u=>u.items.forEach((it,i)=>FLAT.push({ud:u.id,it,i})));
+const KEY='mf1443_autoeval60_v1';
+let state={};try{state=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){state={}}
+let filter='all',reveal=false,showExp=true;
+const $=id=>document.getElementById(id);
+const app=$('app');
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));$('saved').textContent='Guardado ✓ '+new Date().toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit',second:'2-digit'})}catch(e){$('saved').textContent='Sin guardado (navegador bloqueado)'}}
+const TOT=FLAT.length;
+function perUd(s){return UDS.map(u=>u.id.toUpperCase()+' '+s.per[u.id]+'/'+u.items.length).join(' · ')}
+function stats(){let ok=0,done=0,bad=0;const per={};UDS.forEach(u=>per[u.id]=0);
+ FLAT.forEach((f,n)=>{const r=state[n];if(r!=null){done++;if(r===f.it.a){ok++;per[f.ud]++}else bad++}});
+ return{ok,done,bad,per,note:(ok/TOT*10),pct:done?Math.round(ok/done*100):0}}
+function paintScore(){const s=stats();
+ $('s-total').textContent=s.ok+'/'+TOT;$('s-done').textContent=s.done+'/'+TOT;$('s-bad').textContent=s.bad;
+ $('s-note').textContent=s.note.toFixed(1).replace('.',',');$('s-pct').textContent=s.pct+'%';
+ $('bar').style.width=(s.ok/TOT*100)+'%';$('bar').className=s.ok>=TOT*0.75?'ok':'';
+ const mt=$('m-total'),mb=$('m-bar');if(mt){mt.textContent=s.ok+'/'+TOT;mb.style.width=(s.ok/TOT*100)+'%'}
+ $('per-ud').textContent=perUd(s)}
+function pass(f){if(filter==='all')return true;if(filter==='todo')return state[f.n]==null;
+ if(filter==='bad')return state[f.n]!=null&&state[f.n]!==f.it.a;return f.ud===filter}
+function render(){let n=0,html='';
+ UDS.forEach(u=>{const list=u.items.map((it,i)=>({ud:u.id,it,i,n:n++})).filter(pass);
+  if(!list.length)return;
+  html+='<h2 class="ud-h">'+esc(u.t)+'</h2><div class="ud-s">'+esc(u.s)+' · '+list.length+' pregunta(s)</div>';
+  list.forEach(f=>{const r=state[f.n],answered=r!=null,good=answered&&r===f.it.a;
+   html+='<article class="q" id="q'+f.n+'"><div class="q-head"><span class="num">'+(f.n+1)+'</span><div class="q-text">'+esc(f.it.q)+'</div>'
+   +(answered?'<span class="tag '+(good?'ok':'bad')+'">'+(good?'✓ Acierto':'✗ Fallo')+'</span>':'<span class="tag">Sin responder</span>')+'</div>';
+   f.it.opts.forEach((o,j)=>{let cls='opt';if(answered){if(j===f.it.a)cls+=' correct';else if(j===r)cls+=' wrong'}else if(reveal&&j===f.it.a)cls+=' reveal';
+    html+='<button class="'+cls+'" data-n="'+f.n+'" data-j="'+j+'" '+(answered?'disabled':'')+'><span class="lt">'+String.fromCharCode(65+j)+')</span>'+esc(o)+'</button>'});
+   html+='<div class="exp'+(showExp&&answered?' show':'')+'"><b>Correcta: '+String.fromCharCode(65+f.it.a)+') '+esc(f.it.opts[f.it.a])+'.</b> '+esc(f.it.exp)
+    +(answered&&!good?'<br>Tu respuesta: '+String.fromCharCode(65+r)+') '+esc(f.it.opts[r])+'.':'')+'</div></article>'});
+ });
+ app.innerHTML=html||'<p style="padding:20px;color:#5a6676">No hay preguntas con este filtro.</p>';
+ app.querySelectorAll('.opt:not(:disabled)').forEach(b=>b.onclick=()=>{const n=+b.dataset.n,j=+b.dataset.j;if(state[n]!=null)return;state[n]=j;save();paintScore();render()});
+ paintScore()}
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{filter=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('active',x===b));render()});
+$('btn-reveal').onclick=e=>{reveal=!reveal;e.target.textContent=reveal?'Ocultar correctas':'Revelar correctas';e.target.setAttribute('aria-pressed',reveal);render()};
+$('btn-exp').onclick=e=>{showExp=!showExp;e.target.textContent='Explicaciones: '+(showExp?'sí':'no');e.target.setAttribute('aria-pressed',showExp);render()};
+function summary(){const s=stats();let t='MF1443_3 · Autoevaluación 60 preguntas (UD1-UD6)\n'
+ +'Resultado: '+s.ok+'/'+TOT+' aciertos · '+s.done+'/'+TOT+' respondidas · '+s.bad+' fallos · Nota '+s.note.toFixed(1).replace('.',',')+'/10 ('+s.pct+'%)\n'
+ +perUd(s)+'\n'
+ +'Fecha: '+new Date().toLocaleString('es-ES')+'\n---\n';
+ UDS.forEach(u=>{t+='\n'+u.t+'\n';u.items.forEach((it,i)=>{const idx=FLAT.findIndex(f=>f.ud===u.id&&f.i===i);const r=state[idx];
+  const mark=r==null?'sin responder':(r===it.a?'ACIERTO':'FALLO');
+  t+=(idx+1)+'. ['+mark+'] '+it.q+'\n   Correcta: '+it.opts[it.a]+(r!=null&&r!==it.a?' | Tú: '+it.opts[r]:'')+'\n'})});
+ return t}
+$('btn-share').onclick=async e=>{
+ const cap=navigator.canShare&&navigator.canShare({files:[new File([' '],'x.html')]});
+ const file=()=>new File([document.documentElement.outerHTML],'MF1443_3_autoevaluacion_60_preguntas.html',{type:'text/html'});
+ if(cap){try{await navigator.share({title:'Autoevaluación 60 preguntas · MF1443_3',files:[file()]});e.target.textContent='Compartido ✓';return}catch(err){if(err&&err.name==='AbortError')return}}
+ const url=location.href;
+ const txt='Autoevaluación 60 preguntas MF1443_3 (UD1-UD6)\n· Abre el .html adjunto y responde (verde = acierto, rojo = fallo)\n· Tu resultado va de 0/60 a 60/60\n';
+ if(navigator.share){try{await navigator.share({title:'Autoevaluación 60 preguntas · MF1443_3',text:txt}) ;return}catch(err){if(err&&err.name==='AbortError')return}}
+ window.open('https://wa.me/?text='+encodeURIComponent(txt+url),'_blank','noopener')};
+$('btn-dl').onclick=()=>{const blob=new Blob([summary()],{type:'text/plain;charset=utf-8'});const a=document.createElement('a');
+ a.href=URL.createObjectURL(blob);a.download='MF1443_3_autoevaluacion_60_resultado.txt';a.click();URL.revokeObjectURL(a.href)};
+$('btn-copy').onclick=e=>{const done=()=>{e.target.textContent='Copiado ✓';setTimeout(()=>e.target.textContent='Copiar resumen',1500)};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(summary()).then(done).catch(()=>{fallback()});else fallback();
+ function fallback(){const ta=document.createElement('textarea');ta.value=summary();document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(x){}ta.remove();done()}};
+$('btn-reset').onclick=()=>{if(!confirm('¿Borrar todas tus respuestas guardadas y empezar de 0/60?'))return;state={};save();render()};
+const _mt=$('m-top');if(_mt)_mt.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+render();
+</script></body></html>

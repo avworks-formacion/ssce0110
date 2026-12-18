@@ -1,0 +1,1531 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Escalabilidad · De un curso a una red de academias</title>
+<meta name="description" content="Investigación, límites legales y plan de escalabilidad de una plataforma privada de formación no formal para certificados profesionales (SSCE0110 / Grado C), con base técnica en Winopo.">
+<meta name="author" content="Aj Fonts">
+<meta name="theme-color" content="#2563eb">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Escalabilidad · Investigación">
+<meta property="og:title" content="Escalabilidad · De un curso a una red de academias">
+<meta property="og:description" content="Qué se puede escalar, qué no, y en qué orden: producto, técnica, economía y cumplimiento.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M8 22V16M13 22V11M18 22V14M23 22V8' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #fafbfc;
+    --surface: #ffffff;
+    --surface-2: #f4f6f8;
+    --border: #e4e8ec;
+    --text: #1a2332;
+    --text-soft: #5a6676;
+    --text-muted: #8a94a3;
+    --accent: #2563eb;
+    --accent-soft: #dbeafe;
+    --accent-hover: #1d4ed8;
+    --warning: #d97706;
+    --warning-soft: #fef3c7;
+    --ok: #15803d;
+    --ok-soft: #dcfce7;
+    --bad: #b91c1c;
+    --bad-soft: #fee2e2;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: "SF Mono", Monaco, Consolas, "Courier New", monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+  body {
+    margin: 0;
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); }
+
+  a:focus-visible,
+  .btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .skip {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--accent);
+    color: #fff;
+    padding: 10px 16px;
+    z-index: 200;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .skip:focus { left: 8px; top: 8px; }
+
+  .wrap {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ---------- BARRA SUPERIOR ---------- */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .topbar .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    min-height: 62px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--text);
+  }
+
+  .brand svg { width: 32px; height: 32px; flex: none; }
+  .brand b { display: block; font-size: 15px; letter-spacing: 0.3px; }
+  .brand small { display: block; font-size: 11px; color: var(--text-muted); }
+
+  .topnav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+
+  .topnav a {
+    padding: 7px 11px;
+    border-radius: 99px;
+    font-size: 14px;
+    color: var(--text-soft);
+    text-decoration: none;
+    transition: background 0.15s, color 0.15s;
+  }
+
+  .topnav a:hover { background: var(--surface-2); color: var(--text); }
+
+  .topnav a.cta { background: var(--accent); color: #fff; font-weight: 600; }
+
+  .topnav a.cta:hover { background: var(--accent-hover); color: #fff; }
+
+  /* ---------- PORTADA ---------- */
+  .hero {
+    background: linear-gradient(135deg, #eff6ff 0%, #fafbfc 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 56px 0 48px;
+  }
+
+  .tag {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 5px 11px;
+    border-radius: 99px;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.9rem, 4vw, 2.7rem);
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+    margin: 16px 0 14px;
+    max-width: 30ch;
+  }
+
+  .hero h1 em { font-style: normal; color: var(--accent); }
+
+  .hero .lead {
+    font-size: 1.06rem;
+    color: var(--text-soft);
+    max-width: 72ch;
+    margin: 0 0 22px;
+  }
+
+  .chips {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0 0 26px;
+    padding: 0;
+  }
+
+  .chips li {
+    font-size: 13px;
+    color: var(--text-soft);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 5px 11px;
+  }
+
+  .cta-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 34px; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 18px;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: var(--radius-sm);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.15s, transform 0.15s;
+  }
+
+  .btn:hover { background: var(--accent-hover); transform: translateY(-1px); }
+
+  .btn.ghost { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+
+  .btn.ghost:hover { background: var(--surface-2); }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .stat b { display: block; font-size: 22px; line-height: 1; color: var(--accent); }
+
+  .stat span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-top: 5px;
+  }
+  /* ---------- SECCIONES ---------- */
+  .section { padding: 52px 0; border-bottom: 1px solid var(--border); }
+  .section:last-of-type { border-bottom: none; }
+
+  .head {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+    border-bottom: 2px solid var(--border);
+  }
+
+  .head .num { font-family: var(--mono); font-size: 13px; font-weight: 600; color: var(--accent); }
+  .head h2 { font-size: 1.4rem; margin: 0; }
+
+  .section .intro { color: var(--text-soft); max-width: 78ch; margin: 0 0 26px; }
+
+  h3 { font-size: 1.05rem; margin: 30px 0 10px; }
+  h3:first-of-type { margin-top: 6px; }
+
+  .section p { max-width: 82ch; }
+  .section ul, .section ol { max-width: 82ch; }
+  .section li { margin-bottom: 6px; }
+
+  /* ---------- TARJETAS ---------- */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 16px;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px 24px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .card .code { font: 700 12px var(--mono); color: var(--accent); letter-spacing: 0.5px; }
+  .card h3 { font-size: 17px; line-height: 1.35; margin: 7px 0 8px; }
+  .card p { font-size: 14px; color: var(--text-soft); margin: 0 0 14px; }
+
+  .card .meta { display: flex; gap: 8px; flex-wrap: wrap; margin: auto 0 0; }
+
+  .card .meta span {
+    font-size: 11px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 4px 8px;
+    color: var(--text-soft);
+  }
+
+  .card.soft { background: var(--surface-2); box-shadow: none; }
+
+  /* ---------- TABLA ---------- */
+  .table-wrap {
+    overflow-x: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    margin: 16px 0;
+  }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+
+  th, td {
+    padding: 11px 14px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--border);
+  }
+
+  th {
+    background: var(--surface-2);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+
+  tbody tr:last-child td { border-bottom: none; }
+  td code, p code, li code { font: 600 12px var(--mono); color: var(--accent); background: var(--surface-2); padding: 1px 5px; border-radius: 4px; }
+  td.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  tfoot td { background: var(--surface-2); font-weight: 600; }
+
+  /* ---------- AVISOS ---------- */
+  .callout {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 18px 0 0;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .callout strong { display: block; margin-bottom: 4px; }
+  .callout p { margin: 0; font-size: 14px; color: var(--text-soft); }
+  .callout.warn { border-left-color: var(--warning); background: var(--warning-soft); }
+  .callout.bad { border-left-color: var(--bad); background: var(--bad-soft); }
+  .callout.ok { border-left-color: var(--ok); background: var(--ok-soft); }
+
+  /* ---------- ETIQUETAS DE ESTADO ---------- */
+  .badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.5;
+    padding: 2px 9px;
+    border-radius: 99px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text-soft);
+    white-space: nowrap;
+  }
+
+  .badge.ok { background: var(--ok-soft); color: var(--ok); border-color: #bbf7d0; }
+  .badge.no { background: var(--bad-soft); color: var(--bad); border-color: #fecaca; }
+  .badge.warn { background: var(--warning-soft); color: #92400e; border-color: #fde68a; }
+  .badge.v { background: var(--accent-soft); color: var(--accent-hover); border-color: #bfdbfe; }
+
+  /* ---------- DIAGRAMA ---------- */
+  pre.flow {
+    font: 12px/1.55 var(--mono);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    overflow-x: auto;
+    color: var(--text-soft);
+    margin: 16px 0;
+  }
+
+  /* ---------- ÍNDICE ---------- */
+  .toc {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 4px 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+  }
+
+  .toc li { margin: 0; padding: 7px 0; border-bottom: 1px solid var(--border); }
+
+  .toc a { text-decoration: none; font-weight: 500; }
+  .toc a:hover { text-decoration: underline; }
+  .toc .n { font-family: var(--mono); font-size: 12px; color: var(--text-muted); margin-right: 8px; }
+
+  /* ---------- PIE ---------- */
+  footer {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 34px 0 42px;
+  }
+
+  footer .wrap {
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    color: var(--text-soft);
+  }
+
+  .foot-links { display: flex; gap: 14px; flex-wrap: wrap; }
+
+  footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  footer a:hover { text-decoration: underline; }
+
+  .small { font-size: 12px; color: var(--text-muted); margin: 12px 0 0; }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 820px) {
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .hero { padding: 40px 0 36px; }
+    .topnav a { padding: 6px 9px; font-size: 13px; }
+  }
+
+  @media (max-width: 560px) {
+    .wrap { padding: 0 16px; }
+    .section { padding: 38px 0; }
+    .hero h1 { max-width: none; }
+    .head { flex-wrap: wrap; }
+    .topnav {
+      width: 100%;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .topnav::-webkit-scrollbar { display: none; }
+    .topnav a { flex: none; }
+  }
+
+  @media print {
+    .topbar, .cta-row, .topnav { display: none; }
+    body { background: #fff; }
+    .section { padding: 16px 0; break-inside: avoid; }
+    .table-wrap, .callout, .card { box-shadow: none; }
+    a { color: var(--text); }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#principal">Saltar al contenido</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect width="32" height="32" rx="8" fill="#2563eb"/>
+        <path d="M8 22V16M13 22V11M18 22V14M23 22V8" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      <span>
+        <b>Escalabilidad</b>
+        <small>De un curso a una red de academias</small>
+      </span>
+    </a>
+    <nav class="topnav" aria-label="Índice del documento">
+      <a href="#veredicto">Veredicto</a>
+      <a href="#limites">Límites</a>
+      <a href="#tecnica">Técnica</a>
+      <a href="#economia">Economía</a>
+      <a href="#puertas">Puertas</a>
+      <a class="cta" href="ESCALABILIDAD.md">Ver .md</a>
+    </nav>
+  </div>
+</header>
+
+<main id="principal">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <span class="tag">Investigación · v1.0 · 10-dic-2026</span>
+      <h1>Escalabilidad: de <em>un curso</em> a una red de academias</h1>
+      <p class="lead">
+        Plataforma privada de formación no formal para certificados profesionales, empezando por
+        SSCE0110 (Docencia de la formación profesional para el empleo). Qué se puede escalar, qué no,
+        en qué orden y con qué números. Base técnica: <strong>Winopo</strong>.
+      </p>
+      <ul class="chips">
+        <li>Aprendizaje no formal · art. 2.2 LO 3/2022</li>
+        <li>SSCE0110 · Grado C</li>
+        <li>Sin autorización autonómica</li>
+        <li>Multi-tenant con RLS</li>
+        <li>No es asesoramiento jurídico</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn" href="#veredicto">Leer el veredicto</a>
+        <a class="btn ghost" href="ESCALABILIDAD.md">Versión Markdown</a>
+        <a class="btn ghost" href="index.html">Volver al portfolio</a>
+      </div>
+      <ul class="stats">
+        <li class="stat"><b>5</b><span>ejes de escala</span></li>
+        <li class="stat"><b>4</b><span>modelos de negocio</span></li>
+        <li class="stat"><b>6</b><span>fases con puerta</span></li>
+        <li class="stat"><b>1 → N</b><span>curso → academias</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="head"><span class="num">00</span><h2>Índice</h2></div>
+      <p class="intro">
+        Cada afirmación del documento lleva su estado: <span class="badge v">verificado</span> fuente
+        primaria consultada, <span class="badge">estimación</span> modelo propio con supuesto escrito, o
+        <span class="badge warn">pendiente</span> sin confirmar y bloqueante.
+      </p>
+      <ul class="toc">
+        <li><span class="n">01</span><a href="#veredicto">Veredicto</a></li>
+        <li><span class="n">02</span><a href="#ejes">Qué se escala y qué no</a></li>
+        <li><span class="n">03</span><a href="#limites">El límite duro: rotulación</a></li>
+        <li><span class="n">04</span><a href="#modelo">El modelo que se copia</a></li>
+        <li><span class="n">05</span><a href="#nicho">El nicho y la ventana</a></li>
+        <li><span class="n">06</span><a href="#contenido">Fábrica de contenido</a></li>
+        <li><span class="n">07</span><a href="#correccion">La corrección</a></li>
+        <li><span class="n">08</span><a href="#tecnica">Escalabilidad técnica</a></li>
+        <li><span class="n">09</span><a href="#comercial">De marca a red</a></li>
+        <li><span class="n">10</span><a href="#cumplimiento">Cumplimiento</a></li>
+        <li><span class="n">11</span><a href="#economia">Economía</a></li>
+        <li><span class="n">12</span><a href="#equipo">Equipo y soporte</a></li>
+        <li><span class="n">13</span><a href="#riesgos">Riesgos de crecer</a></li>
+        <li><span class="n">14</span><a href="#puertas">Puertas de fase</a></li>
+        <li><span class="n">15</span><a href="#roadmap">Roadmap</a></li>
+        <li><span class="n">16</span><a href="#decisiones">Decisiones abiertas</a></li>
+        <li><span class="n">17</span><a href="#fuentes">Fuentes y verificación</a></li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="veredicto">
+    <div class="wrap">
+      <div class="head"><span class="num">01</span><h2>Veredicto</h2></div>
+      <ol>
+        <li><strong>El negocio no es el certificado.</strong> El título oficial solo lo expide la
+          Administración a través de centros inscritos. Una plataforma privada puede enseñar, evaluar y
+          acreditar <em>su propio</em> aprovechamiento; no puede emitir el documento oficial ni llamarlo así.</li>
+        <li><strong>Eso no es un problema legal, es una categoría de producto.</strong> La LO 3/2022 define
+          el aprendizaje no formal como «el proceso de formación estructurado que no conduce a una
+          titulación, acreditación o certificación oficial» (art. 2.2). Es una etiqueta reconocida por la
+          ley, no una zona gris.</li>
+        <li><strong>Kodree demuestra el modelo.</strong> Vende cursos no oficiales con certificado propio a
+          8,25&nbsp;$/mes y no engaña a nadie porque nunca dice «acreditado». El encuadre honesto
+          <em>es</em> el producto.</li>
+        <li><strong>El cuello de botella no es el servidor: es la corrección.</strong> El coste variable
+          real son las horas de tutoría por alumno. Todo el diseño de escala gira alrededor de eso.</li>
+        <li><strong>El techo no es técnico, es de rotulación.</strong> Un solo tenant que escriba
+          «certificado de profesionalidad» en su landing contamina la marca de toda la red. El control
+          tiene que estar en el código.</li>
+      </ol>
+      <div class="callout ok">
+        <strong>Tesis en una frase</strong>
+        <p>Se escala de un curso a una red de academias cuando el producto deja de vender contenido
+          —que es gratis y público— y empieza a vender <strong>práctica corregida con evidencia
+          trazable</strong>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ejes">
+    <div class="wrap">
+      <div class="head"><span class="num">02</span><h2>Qué se escala y qué no</h2></div>
+      <p class="intro">
+        Cinco ejes, cada uno con su métrica, su techo y su palanca. Confundirlos es lo que hace fracasar
+        estos proyectos: se invierte en el eje técnico —barato y divertido— cuando el que duele es el de
+        corrección.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Eje</th><th>Métrica</th><th>Techo si no se toca</th><th>Palanca</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Contenido</strong></td>
+              <td>cursos / mes</td>
+              <td>1 curso cada 6-10 semanas (tu tiempo)</td>
+              <td>Programa oficial del BOE + fábrica con IA + revisión humana</td>
+            </tr>
+            <tr>
+              <td><strong>Alumnos</strong></td>
+              <td>alumnos activos</td>
+              <td>~2.000 por nodo (técnico) · ~60 por formador (corrección)</td>
+              <td>Cola, R2 sin egreso, rúbricas, corrección asistida</td>
+            </tr>
+            <tr>
+              <td><strong>Tenants</strong></td>
+              <td>academias activas</td>
+              <td>0 (no existe el modo)</td>
+              <td>Multi-tenant de Winopo + onboarding de 1 día</td>
+            </tr>
+            <tr>
+              <td><strong>Ingresos</strong></td>
+              <td>€/mes y margen bruto</td>
+              <td>1 producto, 1 precio</td>
+              <td>Suscripción + pago único + licencia B2B</td>
+            </tr>
+            <tr>
+              <td><strong>Cumplimiento</strong></td>
+              <td>reclamaciones de rotulación</td>
+              <td>1 (mata la marca)</td>
+              <td>Linter de reclamos + sello + contrato de tenant</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>La escalera</h3>
+      <pre class="flow">  FASE 0                FASE 1                FASE 2                FASE 3
+  1 curso           10-20 cursos           N academias          red + itinerarios
+  1 marca           catálogo propio        multi-tenant          + centros inscritos
+  ────────►         ────────►              ────────►             ────────►
+  valida            fábrica de             el producto           el sector
+  la cuota          contenido              es el software        usa tu estándar</pre>
+      <p>Cada flecha es una <strong>puerta</strong> con un número (§14). No se pasa por intuición.</p>
+    </div>
+  </section>
+  <section class="section" id="limites">
+    <div class="wrap">
+      <div class="head"><span class="num">03</span><h2>El límite duro: lo que no puede crecer</h2></div>
+      <p class="intro">
+        El único apartado que no admite interpretación. Base verificada en el BOE:
+      </p>
+      <ul>
+        <li><strong>LO 3/2022, art. 2.1</strong> — aprendizaje formal: «el proceso de formación estructurado
+          conducente a una titulación, acreditación o certificación oficial».</li>
+        <li><strong>LO 3/2022, art. 2.2</strong> — aprendizaje no formal: «el proceso de formación
+          estructurado que <strong>no</strong> conduce a una titulación, acreditación o certificación
+          oficial». <span class="badge v">verificado</span></li>
+        <li><strong>RD 34/2008</strong>, el que regulaba los certificados de profesionalidad:
+          <strong>derogado</strong> con efectos 23/07/2023, salvo el anexo IV; ese anexo IV se deroga el
+          04/03/2025 por el RD 86/2025. <span class="badge v">verificado</span></li>
+        <li>Sistema vigente: <strong>LO 3/2022 + RD 659/2023</strong>, con <strong>grados A, B, C, D y
+          E</strong> (art. 4 RD 659/2023). Los antiguos «certificados de profesionalidad» son hoy
+          <strong>certificados profesionales de Grado C</strong>. <span class="badge v">verificado</span></li>
+        <li><strong>Registros</strong>: Registro Estatal de Formación Profesional (arts. 14-15), Registro
+          Estatal de Acreditaciones de Competencias (arts. 16-18) y <strong>Registro General de Centros de
+          Formación Profesional</strong> (arts. 19-21). Sin inscripción no hay oferta oficial.</li>
+        <li><strong>RD 86/2025</strong>: evaluación y acreditación de <strong>competencias básicas</strong>
+          por experiencia laboral y vías no formales. Es la puerta del PEAC y no expide títulos de Grado C.</li>
+      </ul>
+
+      <h3>Tabla de rotulación</h3>
+      <p>Regla operativa: <strong>describe lo que haces, nunca lo que hace la Administración.</strong></p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Reclamo en la web</th><th>¿Viable?</th><th>Condición</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>«Curso <strong>SSCE0110</strong> · Docencia de la FPE»</td>
+              <td><span class="badge ok">Sí</span></td>
+              <td>Uso descriptivo del código oficial</td>
+            </tr>
+            <tr>
+              <td>«Formación alineada con el <strong>programa oficial</strong> (RD 1697/2011, anexo IV)»</td>
+              <td><span class="badge ok">Sí</span></td>
+              <td>El texto legal no está protegido (art. 13 TRLPI)</td>
+            </tr>
+            <tr>
+              <td>«<strong>Diploma de aprovechamiento</strong> verificable con QR»</td>
+              <td><span class="badge ok">Sí</span></td>
+              <td>Emitido por tu marca, sin símbolos oficiales</td>
+            </tr>
+            <tr>
+              <td>«Te preparamos para el <strong>procedimiento de acreditación de competencias</strong>»</td>
+              <td><span class="badge ok">Sí</span></td>
+              <td>Describiendo el trámite real</td>
+            </tr>
+            <tr>
+              <td>«<strong>Certificado de profesionalidad</strong> SSCE0110» · «Título oficial»</td>
+              <td><span class="badge no">No</span></td>
+              <td>Solo lo expide la Administración vía centro inscrito</td>
+            </tr>
+            <tr>
+              <td>«<strong>Homologado</strong>» · «acreditado por la Junta» · «baremable»</td>
+              <td><span class="badge no">No</span></td>
+              <td>Publicidad engañosa + apropiación de denominación pública</td>
+            </tr>
+            <tr>
+              <td>Logos del SEPE, Junta de Andalucía, UE o FSE</td>
+              <td><span class="badge no">No</span></td>
+              <td>Uso indebido de imagen institucional</td>
+            </tr>
+            <tr>
+              <td>«<strong>Bonificable por Fundae</strong>»</td>
+              <td><span class="badge warn">Solo con estructura</span></td>
+              <td>Requiere entidad inscrita en el Registro Estatal de Entidades de Formación y curso dentro
+                del sistema (<em>formación en el trabajo</em>, art. 33 Ley 3/2023)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        <strong>Qué se arriesga al cruzar la línea</strong> (estimación jurídica): publicidad engañosa
+        (Ley 34/1988), actos de engaño y competencia desleal (arts. 5 y 7 Ley 3/1991), información
+        precontractual y prácticas desleales (TRLGDCU). En el extremo —cobrar por un título oficial que no
+        puedes entregar— estafa (art. 248 CP).
+      </p>
+      <div class="callout bad">
+        <strong>El escenario realista no es penal</strong>
+        <p>Es la denuncia de un centro inscrito a Consumo → expediente → retirada de la web en plena
+          campaña de captación. Barato de evitar, carísimo de arreglar.</p>
+      </div>
+      <div class="callout warn">
+        <strong>Pendiente y bloqueante</strong>
+        <p>Si el régimen sancionador de la LO 3/2022 (Título VI, arts. 90 y ss.) alcanza a una plataforma
+          no inscrita que use la denominación, o si el encaje es solo consumo/publicidad. Una consulta de
+          una hora lo resuelve y condiciona el copy de toda la web.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="modelo">
+    <div class="wrap">
+      <div class="head"><span class="num">04</span><h2>El modelo que se copia (y el que no)</h2></div>
+      <p class="intro">Datos de kodree.com leídos hoy. <span class="badge v">verificado</span></p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Dimensión</th><th>Kodree</th><th>Tu nicho</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Qué vende</td><td>Habilidades tech</td><td>El papel que hace falta para trabajar</td></tr>
+            <tr><td>Precio</td><td>98,99 $/año · 39,99 $/mes · 199,99 $ lifetime</td><td>249 € curso · 390 € ruta · 990 €/año academia</td></tr>
+            <tr><td>Certificado</td><td>Propio, al 100% + proyectos</td><td>Propio <strong>+ dossier de evidencias</strong> para el PEAC</td></tr>
+            <tr><td>Método</td><td>«80% práctica», 1.500+ tareas</td><td>Igual, pero con <strong>rúbrica explícita</strong></td></tr>
+            <tr><td>Soporte</td><td>AI Buddy + comunidad</td><td>Tutor humano + IA de primer pase</td></tr>
+            <tr><td>Extra</td><td>«Crea un curso en segundos» con IA</td><td>Fábrica de contenido desde el anexo oficial</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid" style="margin-top:18px">
+        <div class="card">
+          <span class="code">SE COPIA</span>
+          <h3>El encuadre honesto</h3>
+          <p>Certificado propio sin fingir acreditación, suscripción barata, «aprende haciendo», IA como
+            tutor y como fábrica, reembolso sin fricción.</p>
+          <div class="meta"><span>certificado propio</span><span>práctica</span><span>precio bajo</span></div>
+        </div>
+        <div class="card">
+          <span class="code">NO SE COPIA</span>
+          <h3>Su cliente no necesita el papel</h3>
+          <p>El tuyo sí. Eso cambia el producto entero: hay que llevar al alumno hasta el título oficial por
+            una vía legal —PEAC, centro inscrito asociado, o presentándose por su cuenta—. Sin ese puente
+            vendes un curso bonito; con él, vendes un itinerario.</p>
+          <div class="meta"><span>PEAC</span><span>centro inscrito</span><span>itinerario</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="nicho">
+    <div class="wrap">
+      <div class="head"><span class="num">05</span><h2>El nicho y la ventana temporal</h2></div>
+      <p class="intro">
+        No es un mercado cualquiera: es <strong>la puerta de entrada del sector</strong>. Y hay una ventana
+        de 2-3 años que no se va a repetir.
+      </p>
+      <h3>Por qué SSCE0110 primero</h3>
+      <ul>
+        <li><strong>Nivel 3, 380 h</strong>: 340 h formativas + 40 h de prácticas (MP0353), sobre RD
+          1697/2011 anexo IV actualizado por RD 625/2013. Desglose verificado en el portfolio:
+          <code>MF1442_3</code> 60 h · <code>MF1443_3</code> 90 h · <code>MF1444_3</code> 100 h ·
+          <code>MF1445_3</code> 60 h · <code>MF1446_3</code> 30 h.</li>
+        <li><strong>Es requisito para impartir otros certificados.</strong> Quien lo saca, en la mayoría de
+          los casos quiere ser formador → cliente recurrente con LTV alto y con una necesidad evidente: el
+          siguiente certificado.</li>
+        <li><strong>Demanda estructural, no de moda.</strong> Cada convocatoria de formación subvencionada
+          exige docentes acreditados. La demanda no depende del ciclo económico: depende de las
+          convocatorias.</li>
+      </ul>
+
+      <h3>La ventana: dos códigos conviviendo</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Código</th><th>Situación</th><th>Búsqueda</th><th>Competencia</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>SSCE0110</code></td>
+              <td>Histórico, derogado el 04/03/2025 (RD 34/2008 anexo IV)</td>
+              <td>Alta y decreciente</td>
+              <td>Alta</td>
+            </tr>
+            <tr>
+              <td><code>SSC_C_017_5B</code></td>
+              <td>Nuevo, Grado C (el README cita RD 86/2026 — <span class="badge warn">pendiente</span>)</td>
+              <td>Baja y creciente</td>
+              <td><strong>Casi nula</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <strong>Estrategia:</strong> una página por código, canónicas separadas, aviso de vigencia en la del
+        código antiguo y redirección suave («este certificado se corresponde hoy con…»). Quien posicione el
+        código nuevo primero se queda la década. Es el mismo patrón del portfolio: contenido versionado,
+        nunca sobrescrito.
+      </p>
+      <div class="callout warn">
+        <strong>Riesgo documental</strong>
+        <p>El README asocia el código nuevo al <strong>RD 86/2026</strong>, pero el <strong>RD 86/2025</strong>
+          que sí se pudo verificar trata de competencias básicas. Antes de publicar nada: confirmar la norma
+          exacta y la fecha de efectos. Un código mal citado en una landing de formación es exactamente el
+          detalle que un competidor usa en una denuncia.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="contenido">
+    <div class="wrap">
+      <div class="head"><span class="num">06</span><h2>Escalabilidad del contenido: la fábrica</h2></div>
+      <p class="intro">
+        El contenido es gratis (está en el BOE) y a la vez es caro (hay que convertirlo en práctica). Ese es
+        el negocio de la fábrica.
+      </p>
+      <h3>La materia prima es libre</h3>
+      <p>
+        El programa formativo publicado en el BOE <strong>no está protegido</strong> por propiedad
+        intelectual: el art. 13 TRLPI excluye las disposiciones legales y reglamentarias. Puedes tomar los
+        resultados de aprendizaje, los criterios de evaluación y los contenidos del anexo IV y construir
+        encima sin licencia. Lo que <strong>no</strong> puedes copiar es el manual comercial del centro, el
+        de la editorial ni el material de otro formador.
+      </p>
+
+      <h3>El pipeline de un curso</h3>
+      <pre class="flow">ANEXO BOE ──► parser ──► RA / CE / contenidos ──► guion de práctica
+                                  │
+                                  ├──► banco de ítems (clave fija, revisada a mano)
+                                  ├──► tareas con rúbrica (3-5 criterios, 4 niveles)
+                                  ├──► entregables tipo (portfolio, programación didáctica)
+                                  └──► texto de lección (IA + revisión humana)
+                                                  │
+                                          PUBLICAR (versionado por RD)</pre>
+      <div class="callout">
+        <strong>Regla dura, heredada de Winopo</strong>
+        <p>La IA <strong>nunca</strong> fija la clave de un test ni la nota. Propone; un humano aprueba. Se
+          guarda quién aprobó y cuándo en <code>audit_log</code>. Sin eso, el producto no es defendible ante
+          un alumno que recurre.</p>
+      </div>
+
+      <h3>Coste por curso</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Concepto</th><th>Manual</th><th>Con fábrica</th><th>Supuesto</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Extracción del programa</td><td>6-10 h</td><td>1 h</td><td>Parser + revisión</td></tr>
+            <tr><td>Banco de ítems (150-200)</td><td>25-40 h</td><td>6-8 h</td><td>IA propone, humano valida</td></tr>
+            <tr><td>Tareas + rúbricas (12-20)</td><td>20-30 h</td><td>8-10 h</td><td>Rúbrica reutilizable entre cursos</td></tr>
+            <tr><td>Vídeo (opcional)</td><td>40-60 h de material</td><td>igual</td><td><strong>Se puede no grabar</strong> en F0-F1</td></tr>
+            <tr><td>Coste externo</td><td>1.500-4.000 €</td><td>0 €</td><td>Si lo produces tú</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Todas las cifras son <span class="badge">estimación</span> con el supuesto escrito.</p>
+
+      <div class="callout ok">
+        <strong>Decisión recomendada</strong>
+        <p><strong>No grabar vídeo en F0 ni F1.</strong> Texto + práctica + rúbrica es 10× más rápido, 10×
+          más barato y —esto es lo importante— <strong>se puede evaluar</strong>. Kodree ya demuestra que el
+          vídeo no es el producto; el ejercicio sí.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="correccion">
+    <div class="wrap">
+      <div class="head"><span class="num">07</span><h2>La corrección: el cuello de botella real</h2></div>
+      <p class="intro">Aquí se decide si el negocio tiene margen del 20% o del 85%.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Modo de corrección</th><th>Horas / alumno</th><th>Coste a 20 €/h</th><th>Margen sobre 249 €</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Todo a mano, sin rúbrica</td><td class="num">6-8 h</td><td class="num">120-160 €</td><td class="num">89-129 €</td></tr>
+            <tr><td>Rúbrica explícita + plantillas</td><td class="num">3-4 h</td><td class="num">60-80 €</td><td class="num">169-189 €</td></tr>
+            <tr><td>IA de primer pase + muestreo humano</td><td class="num">1-1,5 h</td><td class="num">20-30 €</td><td class="num"><strong>219-229 €</strong></td></tr>
+            <tr><td>Entre iguales + auditoría por muestreo</td><td class="num">0,5-1 h</td><td class="num">10-20 €</td><td class="num">229-239 €</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <strong>Conclusión:</strong> el margen no lo decide el hosting. Lo decide
+        <strong>cuántas rúbricas reutilizables</strong> tengas escritas antes del primer alumno.
+      </p>
+
+      <h3>Las cinco palancas, en orden de retorno</h3>
+      <ol>
+        <li><strong>Rúbrica estructurada</strong> (criterios + niveles + descriptores). Convierte «corregir»
+          en «marcar casillas y escribir dos frases». Va antes de la lección 1.</li>
+        <li><strong>IA como primer pase</strong>, con salida siempre revisable: propone nivel por criterio y
+          <strong>cita el fragmento</strong> del entregable que lo justifica. El humano acepta o corrige.
+          Queda registro de ambos.</li>
+        <li><strong>Muestreo</strong>: si IA y rúbrica coinciden y el alumno no recurre, no se revisa a mano.
+          Se audita un 10% aleatorio por cohorte.</li>
+        <li><strong>Corrección entre iguales</strong> en los entregables de menor peso, con rúbrica idéntica y
+          auditoría del tutor sobre una muestra.</li>
+        <li><strong>Cohortes</strong>: agrupar por convocatoria multiplica la eficiencia del tutor (una sesión
+          para 30 en vez de 30 correos). Convierte coste variable en coste fijo.</li>
+      </ol>
+
+      <h3>Capacidad por formador</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modelo</th><th>Alumnos simultáneos por formador</th></tr></thead>
+          <tbody>
+            <tr><td>Manual, sin rúbrica</td><td class="num">15-20</td></tr>
+            <tr><td>Rúbrica + plantillas</td><td class="num">40-50</td></tr>
+            <tr><td>Rúbrica + IA primer pase + cohortes</td><td class="num">100-150</td></tr>
+            <tr><td>+ entre iguales y auditoría por muestreo</td><td class="num"><strong>250-400</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout ok">
+        <strong>De 20 a 300 por formador</strong>
+        <p>Ese salto <em>es</em> la escalabilidad del negocio. Todo lo demás es fontanería.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="tecnica">
+    <div class="wrap">
+      <div class="head"><span class="num">08</span><h2>Escalabilidad técnica: de Winopo a la plataforma</h2></div>
+      <p class="intro">
+        El chasis existe, pero su valor no son las tablas: son cuatro decisiones de diseño ya probadas.
+        <span class="badge v">verificado</span> leyendo <code>migrations/</code> el 10-dic-2026.
+      </p>
+      <p>
+        Winopo tiene implementado <strong>F0</strong>: <code>0001_base</code> (extensiones y
+        <code>winopo_tenant()</code>), <code>0002_identidad</code> (<code>tenant</code>,
+        <code>app_user</code>, <code>membership</code>, <code>sesion</code>) y <code>0003_audit_log</code>.
+        Son <strong>cuatro tablas y una función</strong>. Las migraciones <code>0004</code>–<code>0017</code>
+        son <strong>números reservados</strong>: la cabecera declara qué tablas crearán, pero no hay DDL, y la
+        F1 no ha empezado.
+      </p>
+      <div class="callout warn">
+        <strong>No heredas un esquema; heredas el diseño del esquema</strong>
+        <p>Eso sigue siendo lo caro de acertar, pero cambia el plan: hay que escribir migraciones, no solo
+          renombrar el dominio (opositor/preparador → alumno/escuela).</p>
+      </div>
+
+      <h3>Qué se hereda (diseño, no código)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Pieza</th><th>Dónde está</th><th>Uso aquí</th></tr></thead>
+          <tbody>
+            <tr><td>Postgres 16 + <strong>RLS forzada</strong> con <code>winopo_tenant()</code></td><td><code>0001</code>, <code>0002</code></td><td>Aislamiento por escuela: sin contexto de tenant, cero filas</td></tr>
+            <tr><td>Políticas de arranque <code>membership_propia</code> y <code>sesion_por_token</code></td><td><code>0002</code></td><td>Login y cookie antes de conocer el tenant</td></tr>
+            <tr><td><code>sesion.token_hash</code> (SHA-256)</td><td><code>0002</code></td><td>Igual: el token en claro solo vive en la cookie</td></tr>
+            <tr><td>Tres ámbitos: <code>tenant</code> / <code>plataforma</code> / <code>admin</code></td><td><code>docs/alcance-v0.md</code> §3</td><td>Catálogo de certificados y <code>credencial</code> van a <code>plataforma</code></td></tr>
+            <tr><td><code>audit_log</code> append-only <strong>por trigger</strong></td><td><code>0003</code></td><td>Trazabilidad de evaluación, corrección y rotulación</td></tr>
+            <tr><td><code>membership</code> como tabla de roles</td><td><code>0002</code></td><td>Cambiar el <code>CHECK</code>: alumno, docente, tutor, admin</td></tr>
+            <tr><td>Un binario, dos perfiles (<code>api</code> / <code>worker</code>)</td><td><code>ARCHITECTURE.md</code></td><td>PDF y credenciales en el worker</td></tr>
+            <tr><td>Convenio de migraciones: <code>NNNN_</code>, sin huecos, RLS en la misma migración, una aplicada no se edita</td><td><code>migrations/README.md</code></td><td>Se copia tal cual; los stubs <code>0004</code>–<code>0017</code> reservan número por fase</td></tr>
+            <tr><td><code>app_user</code> con <code>anonimizado_en</code></td><td><code>0002</code></td><td>Supresión sin romper actas ni credenciales</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <strong>Qué no se hereda:</strong> nada de temario, entregas, corrección, cobro, archivos ni
+        consentimiento. Existen como número reservado y una línea de comentario.
+      </p>
+
+      <h3>Qué hay que añadir</h3>
+      <p>
+        Primero, <strong>ocupar los números reservados</strong> que ya encajan: no son tablas nuevas, son fases
+        que Winopo no ha escrito y aquí hacen falta desde el día uno.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Necesidad</th><th>Número reservado</th><th>Decisión</th></tr></thead>
+          <tbody>
+            <tr><td>Material didáctico versionado</td><td><code>0005_temario</code>, <code>0006_tema_version</code></td><td>Reutilizar el diseño tal cual</td></tr>
+            <tr><td>Autoevaluación</td><td><code>0007_pregunta</code>, <code>0008_test</code></td><td>La clave la fija la rúbrica, nunca la IA</td></tr>
+            <tr><td>Entregables y evidencias</td><td><code>0004_archivo</code></td><td>Ya prevé key R2 y <code>sha256</code> por archivo</td></tr>
+            <tr><td>Corrección con criterios</td><td><code>0011_correccion</code></td><td><code>entrega</code> + <code>correccion_item</code>; añadir rúbrica versionada</td></tr>
+            <tr><td>Cobro B2C y B2B</td><td><code>0014_billing</code></td><td><code>factura</code> sirve igual para alumno y escuela</td></tr>
+            <tr><td>Cola de trabajo</td><td><code>0009_job</code></td><td>PDF, credenciales y correo</td></tr>
+            <tr><td>RGPD</td><td><code>0013_consent</code></td><td>Añadir <code>tenant_legal</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Lo que no existe en Winopo: <strong>9 tablas nuevas</strong>, con su ámbito declarado.</p>
+      <pre class="flow">-- plataforma: catálogo normativo, de solo lectura
+certificado(codigo, nombre, nivel, rd, boe_url, vigente_desde, vigente_hasta)
+modulo_formativo(certificado_id, codigo, horas, orden)
+criterio_evaluacion(modulo_id, codigo, texto)      -- extraído del anexo del RD
+
+-- tenant: RLS forzada, todo lleva tenant_id
+curso(id, tenant_id, certificado_id, modalidad, precio, estado, temario_version_id)
+matricula(id, tenant_id, curso_id, user_id, compra_id, estado, iniciada_en, titulada_en)
+rubrica(id, tenant_id, curso_id, version, publicada_en)
+rubrica_criterio(id, rubrica_id, codigo, texto, peso, niveles_json)
+tenant_legal(tenant_id, razon_social, cif, n_inscripcion,
+             centro_inscrito, textos_json)
+
+-- plataforma: única excepción pública
+credencial(id, tenant_id, curso_id, user_id, hash, url_publica,
+           estado, emitida_en, revocada_en)</pre>
+      <p>
+        <code>tenant_legal.centro_inscrito</code> nace en <strong><code>false</code></strong> y el binario no
+        ofrece emisión oficial mientras lo sea: no es una columna informativa, es la puerta del modelo C.
+      </p>
+      <p>
+        <code>credencial</code> es la <strong>única excepción pública</strong>: devuelve solo
+        <code>hash + curso + fecha + estado</code> (nunca nombre, email ni DNI), con rate limit. Vive en
+        <code>plataforma</code> y <strong>no relaja la RLS de <code>tenant</code></strong>.
+      </p>
+      <p>
+        <strong>Dónde viven estas tablas.</strong> No se añaden al repositorio de Winopo: producto distinto,
+        base distinta y despliegue distinto, la misma regla que Winopo aplicó frente a Billka. Se copia el
+        esqueleto <code>0001</code>–<code>0003</code> y se sigue desde <code>0004</code>; lo que sí se
+        comparte es la convención de numerar por fase (D11).
+      </p>
+      <h3>Umbrales y qué hacer en cada uno</h3>
+      <p class="small">Estimaciones sobre un VPS 8 GB / 4 vCPU, Postgres en el mismo nodo, worker separado.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Alumnos activos</th><th>Cuello</th><th>Acción</th><th>Coste/mes</th></tr></thead>
+          <tbody>
+            <tr><td class="num">0-500</td><td>Ninguno</td><td>Nada</td><td class="num">30-50 €</td></tr>
+            <tr><td class="num">500-2.000</td><td>PDF (WeasyPrint: 0,3-2 s y 100-300 MB por proceso)</td><td>Limitar concurrencia a 1-2 por vCPU, cola con prioridad</td><td class="num">50-80 €</td></tr>
+            <tr><td class="num">2.000-10.000</td><td>Conexiones y escrituras de intentos</td><td>PgBouncer, réplica de lectura, índices por <code>tenant_id</code></td><td class="num">150-250 €</td></tr>
+            <tr><td class="num">10.000+</td><td>Vídeo y picos de convocatoria</td><td>R2/CDN, caché de catálogo, worker en nodo aparte</td><td class="num">300-600 €</td></tr>
+            <tr><td class="num">50.000+</td><td>Alcance multi-región</td><td>Solo si hay clientes fuera de España</td><td class="num">800 €+</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <strong>Datos para desdramatizar:</strong> 1 M de respuestas ocupa 200-400 MB; un test de 30 preguntas
+        es <strong>una</strong> petición; 1.000 alumnos examinándose 10 minutos son ~2 req/s. El sistema no se
+        rompe por alumnos: se rompe por <strong>PDF y vídeo</strong>, que son trabajos de cola, no de
+        <em>request</em>.
+      </p>
+      <div class="callout">
+        <strong>La ventaja de R2</strong>
+        <p>Egreso a 0 €. 45 h de vídeo a 1 Mbps ≈ 20 GB por curso; servidas desde S3 con 100.000
+          reproducciones costarían más que todo el resto de la infraestructura. Con R2, no.</p>
+      </div>
+
+      <h3>Lo que no se hace</h3>
+      <ul>
+        <li><strong>Microservicios.</strong> Un binario y un worker. Esta escala no los justifica.</li>
+        <li><strong>Redis.</strong> La cola en Postgres aguanta miles de trabajos/hora (decisión ya escrita en
+          Winopo: migración <code>0009_job</code> reservada).</li>
+        <li><strong>Kubernetes.</strong> Un VPS y un <code>systemd</code> bien hecho llegan a 10.000 alumnos.</li>
+        <li><strong>WebSockets para el progreso.</strong> Guardar al enviar, no en tiempo real.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="comercial">
+    <div class="wrap">
+      <div class="head"><span class="num">09</span><h2>De marca a red: escalabilidad comercial</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Modelo</th><th>Legalidad</th><th>Margen</th><th>Cuándo</th></tr></thead>
+          <tbody>
+            <tr><td><strong>A</strong></td><td>Formación no formal + diploma propio (Kodree puro)</td><td><span class="badge ok">Total</span></td><td>Alto</td><td><strong>Ahora</strong></td></tr>
+            <tr><td><strong>B</strong></td><td>Preparación del dossier de evidencias para el PEAC</td><td><span class="badge ok">Total</span></td><td>Medio-alto</td><td>Con 20 alumnos</td></tr>
+            <tr><td><strong>C</strong></td><td><strong>White-label para centros inscritos</strong>: ellos expiden el oficial, tú pones la herramienta</td><td><span class="badge ok">Total</span></td><td><strong>El mejor: recurrente</strong></td><td>Mes 6-12</td></tr>
+            <tr><td><strong>D</strong></td><td>B2B bonificado (Fundae)</td><td><span class="badge warn">Requiere entidad inscrita</span></td><td>Alto pero burocrático</td><td>Año 2</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <strong>A da caja y marca. C da escala.</strong>
+        <p>No compiten: <strong>C es A con el tenant ocupado por una academia en vez de por ti</strong>. Es el
+          modelo para el que Winopo ya tiene escrito el esqueleto (F0 en verde, identidad y RLS probadas):
+          aquí solo cambia qué rol ocupa el tenant.</p>
+      </div>
+
+      <h3>Por qué el tenant es el producto</h3>
+      <ul>
+        <li><strong>Coste marginal ≈ 0.</strong> Un tenant más son filas, no servidores.</li>
+        <li><strong>Ingreso recurrente y predecible</strong>: 990 €/año por academia (hasta 100 alumnos).</li>
+        <li><strong>El riesgo legal lo asume quien puede asumirlo</strong>: el centro inscrito emite el
+          título; tú emites la herramienta. El contrato dice exactamente eso.</li>
+        <li><strong>Efecto red sin marketplace</strong>: no cobras comisión (evitas problemas de
+          intermediación y de consumo), pero cada academia trae su alumnado, su contenido y su marca.</li>
+        <li><strong>Barrera de salida alta</strong>: actas, histórico de evaluaciones y credenciales emitidas
+          viven en tu sistema.</li>
+      </ul>
+      <h3>Economía del tenant</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Concepto</th><th>Valor</th></tr></thead>
+          <tbody>
+            <tr><td>Precio</td><td>990 €/año (≤100 alumnos) · 2.490 €/año (≤500)</td></tr>
+            <tr><td>Coste de servir</td><td>8-20 €/año (almacenamiento + PDFs)</td></tr>
+            <tr><td>Onboarding</td><td>4-8 h la primera vez, 1 h las siguientes</td></tr>
+            <tr><td>Churn esperado</td><td>10-15% anual (si el producto se usa de verdad)</td></tr>
+            <tr><td>LTV a 3 años</td><td>2.400-3.000 € menos soporte</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Con <strong>10 tenants</strong> el negocio cubre su infraestructura y su contenido para todo el año.
+        Con <strong>50</strong>, financia un equipo.
+      </p>
+
+      <h3>El embudo que sí escala</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Canal</th><th>CAC estimado</th><th>Comentario</th></tr></thead>
+          <tbody>
+            <tr><td>SEO por código de certificado (2 códigos × 20 certificados)</td><td class="num">0-20 €</td><td><strong>El activo principal.</strong> Página estática por curso</td></tr>
+            <tr><td>Contenido de utilidad (guías del PEAC, plantillas de programación didáctica)</td><td class="num">0-15 €</td><td>Enlazable, citable, sin caducidad</td></tr>
+            <tr><td>Comunidad de formadores</td><td class="num">10-30 €</td><td>Convierte alumnos en tenants</td></tr>
+            <tr><td>Ads</td><td class="num">60-150 €</td><td>Solo para validar mensaje, nunca como canal base</td></tr>
+            <tr><td>Partnerships con centros inscritos</td><td class="num">0 €</td><td>Venta de tú a tú; 2-3 llamadas por cierre</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cumplimiento">
+    <div class="wrap">
+      <div class="head"><span class="num">10</span><h2>Escalabilidad del cumplimiento</h2></div>
+      <p class="intro">
+        Un incumplimiento no escala: se multiplica. Con 1 marca controlas el copy; con 30 tenants y 200
+        alumnos no.
+      </p>
+
+      <h3>Lo que va en el código, no en un manual</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Control</th><th>Dónde vive</th><th>Qué hace</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>Linter de reclamos</strong></td>
+              <td>CMS, al publicar</td>
+              <td>Bloquea «certificado de profesionalidad», «oficial», «homologado», «Junta», «SEPE»,
+                «baremable», «subvencionado» en campos públicos. <strong>Fail-closed.</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Sello obligatorio</strong></td>
+              <td>Ficha, carrito, diploma, email</td>
+              <td>«Formación no formal. No conduce a certificación oficial.» Junto al CTA, no en el pie en gris</td>
+            </tr>
+            <tr>
+              <td><strong>Modo centro inscrito</strong></td>
+              <td>Feature flag</td>
+              <td>Desactivado por defecto; solo con CIF + nº de inscripción verificados <strong>a mano</strong>.
+                Hasta entonces, el botón de emisión oficial <strong>no existe en el binario</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Registro de aprobaciones</strong></td>
+              <td><code>audit_log</code></td>
+              <td>Quién aprobó cada ítem, cada rúbrica y cada corrección</td>
+            </tr>
+            <tr>
+              <td><strong>Verificación pública</strong></td>
+              <td>Endpoint</td>
+              <td>Solo <code>hash + curso + fecha + estado</code>. Sin datos personales. Rate limit</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>RGPD a escala multi-tenant</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Rol</th><th>Quién</th><th>Obligación</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Responsable</strong></td><td>La escuela (tenant) respecto de su alumnado</td><td>Informar, base jurídica, derechos</td></tr>
+            <tr><td><strong>Encargado</strong></td><td>Tú, respecto de los datos que gestionas para ella</td><td><strong>Contrato del art. 28 RGPD</strong>: un modelo, firmado N veces. Esto es lo que hace escalable el cumplimiento</td></tr>
+            <tr><td><strong>Responsable</strong></td><td>Tú, respecto de tu propio alumnado (modelo A)</td><td>RAT, política de privacidad, cookies</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Puntos finos que solo aparecen al crecer:</p>
+      <ul>
+        <li><strong>Evidencias de vídeo (microclase)</strong>: dato personal, potencialmente de terceros. Base
+          jurídica, finalidad, plazo de conservación y borrado. <strong>EIPD</strong> si se analiza el vídeo
+          automáticamente.</li>
+        <li><strong>Credencial verificable pública</strong>: nombre + curso visibles. Consentimiento explícito
+          y opción de mostrar solo iniciales.</li>
+        <li><strong>Encargados y transferencias</strong>: Stripe, Cloudflare, hosting. Región UE donde se pueda
+          y documentado (R2 tiene jurisdicción UE).</li>
+        <li><strong>Retención</strong>: actas y evaluaciones se conservan años (defensa ante reclamación); los
+          vídeos, no.</li>
+      </ul>
+
+      <h3>Consumo</h3>
+      <ul>
+        <li><strong>Desistimiento 14 días</strong>: el contenido digital pierde la excepción si se ejecuta con
+          consentimiento expreso y renuncia documentada (art. 103.m TRLGDCU). Si no, asume devoluciones.</li>
+        <li><strong>Información precontractual</strong> (art. 97 TRLGDCU): duración, precio total, requisitos
+          técnicos y naturaleza <strong>no oficial</strong> de la formación, antes del pago.</li>
+        <li><strong>Accesibilidad</strong>: WCAG 2.2 AA. La normativa europea (EAA, exigible desde 2025)
+          exceptúa a las microempresas en servicios, pero <strong>esa exención se pierde al crecer</strong> y
+          no cubre la contratación pública. Diseñar accesible desde el inicio sale gratis; retrofitear, no.
+          <span class="badge warn">transposición pendiente</span></li>
+        <li><strong>IA</strong>: transparencia sobre contenido generado y sobre el tutor automático (art. 50
+          del Reglamento europeo de IA). Nunca presentar la corrección de IA como evaluación humana.</li>
+      </ul>
+
+      <h3>Contrato de tenant: las cinco cláusulas que importan</h3>
+      <ol>
+        <li><strong>Quién es responsable del tratamiento</strong> y quién encargado (con DPA anexo).</li>
+        <li><strong>Prohibición de rotular</strong> como oficial lo que no lo es; el tenant responde de su copy
+          y de su publicidad.</li>
+        <li><strong>Propiedad del contenido</strong>: suyo el que sube, tuyo el que generas; licencia de uso
+          para operar.</li>
+        <li><strong>Credenciales y actas</strong>: portabilidad al salir (CSV/PDF) en 30 días; borrado a los 90.</li>
+        <li><strong>Suspensión inmediata</strong> por reclamación fundada de rotulación. Sin preaviso.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="economia">
+    <div class="wrap">
+      <div class="head"><span class="num">11</span><h2>Escalabilidad económica</h2></div>
+      <p class="intro">
+        Modelo con supuestos explícitos, no previsión: 249 € por curso, 390 € por ruta (el 30% la elige), 990 €
+        por tenant, coste de corrección 35 €/alumno (rúbrica + IA), ingreso medio 291 €/alumno. Sin descontar
+        Stripe (~1,8%) ni impuestos.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th></th><th>100 alumnos</th><th>1.000 alumnos</th><th>10.000 alumnos</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Ingreso cursos/rutas</td><td class="num">29.100 €</td><td class="num">291.300 €</td><td class="num">2.913.000 €</td></tr>
+            <tr><td>Ingreso tenants (10% del alumnado)</td><td class="num">0 €</td><td class="num">9.900 €</td><td class="num">99.000 €</td></tr>
+            <tr><td><strong>Ingreso total</strong></td><td class="num"><strong>29.100 €</strong></td><td class="num"><strong>301.200 €</strong></td><td class="num"><strong>3.012.000 €</strong></td></tr>
+            <tr><td>Corrección</td><td class="num">3.500 €</td><td class="num">35.000 €</td><td class="num">350.000 €</td></tr>
+            <tr><td>Infraestructura</td><td class="num">960 €</td><td class="num">2.400 €</td><td class="num">12.000 €</td></tr>
+            <tr><td>Contenido (amortizado)</td><td class="num">4.000 €</td><td class="num">4.000 €</td><td class="num">12.000 €</td></tr>
+            <tr><td>Equipo</td><td class="num">0 €</td><td class="num">0 €</td><td class="num">120.000 €</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><td>Margen bruto</td><td class="num">~20.600 €</td><td class="num">~259.800 €</td><td class="num">~2.518.000 €</td></tr>
+          </tfoot>
+        </table>
+      </div>
+      <p>
+        Con <strong>100 alumnos</strong> ya se paga todo y sobra para el año siguiente. Con
+        <strong>1.000</strong> el negocio es serio y el fundador vive de él. Los 10.000 no son un objetivo:
+        son la consecuencia de tener tenants.
+      </p>
+
+      <h3>Puntos de equilibrio</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Concepto</th><th>Break-even</th><th>Cálculo</th></tr></thead>
+          <tbody>
+            <tr><td>Infraestructura</td><td class="num"><strong>1 alumno/mes</strong></td><td>80 € ÷ 249 €</td></tr>
+            <tr><td>Contenido de un curso</td><td class="num"><strong>8-16 alumnos</strong></td><td>2.000-4.000 € ÷ 249 €</td></tr>
+            <tr><td>Sueldo de una persona</td><td class="num"><strong>~140 alumnos/año o 30 tenants</strong></td><td>30.000 € ÷ 210 € de margen · 30 × 990 €</td></tr>
+            <tr><td>Rentabilidad real del proyecto</td><td class="num"><strong>~40 alumnos + 3 tenants</strong></td><td>Cubre costes, tiempo y contenido nuevo</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Dónde está el apalancamiento</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Palanca</th><th>Efecto</th></tr></thead>
+          <tbody>
+            <tr><td>Sustituir corrección manual por rúbrica + IA</td><td>×3 en margen por alumno</td></tr>
+            <tr><td>Añadir tenants</td><td>Ingreso recurrente con coste marginal ~0</td></tr>
+            <tr><td>Reutilizar rúbricas entre certificados</td><td>Coste de curso nuevo baja 40-50%</td></tr>
+            <tr><td>SEO por código</td><td>CAC → 0 y no caduca</td></tr>
+            <tr><td>Suscripción de repaso (9 €/mes)</td><td>Ingreso residual de alumnos ya formados</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout bad">
+        <strong>Dónde no está</strong>
+        <p>En grabar más vídeo (sube el coste y no el precio) · en más funcionalidades (los alumnos pagan por
+          ser corregidos, no por un panel bonito) · en <em>Ads</em> (con 60-150 € de CAC y 249 € de precio, el
+          margen se lo come la publicidad).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="equipo">
+    <div class="wrap">
+      <div class="head"><span class="num">12</span><h2>Equipo y soporte</h2></div>
+      <h3>Qué absorbe una sola persona</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Función</th><th>Hasta</th><th>Después</th></tr></thead>
+          <tbody>
+            <tr><td>Soporte por email</td><td class="num">300 alumnos</td><td>Base de conocimiento + respuestas guardadas</td></tr>
+            <tr><td>Corrección</td><td class="num">40-50 alumnos simultáneos</td><td>Tutor a tiempo parcial</td></tr>
+            <tr><td>Contenido nuevo</td><td class="num">1 curso / 6 semanas</td><td>Fábrica + revisor freelance</td></tr>
+            <tr><td>Facturación y cobros</td><td>Automático</td><td>Igual</td></tr>
+            <tr><td>Cumplimiento</td><td>Revisión anual</td><td>Consulta legal puntual</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Cuándo contratar (en orden)</h3>
+      <ol>
+        <li><strong>Tutor</strong> (freelance, por cohorte) — cuando la corrección pase de 15 h/semana.</li>
+        <li><strong>Revisor de contenido</strong> (freelance) — cuando haya más de 3 cursos en producción a la vez.</li>
+        <li><strong>Soporte y éxito de tenant</strong> — a partir de 8-10 tenants.</li>
+        <li><strong>Desarrollo</strong> — solo si el roadmap técnico se bloquea más de 6 semanas seguidas.</li>
+      </ol>
+
+      <h3>Soporte que no escala (y hay que matar pronto)</h3>
+      <ul>
+        <li>WhatsApp personal como canal principal.</li>
+        <li>Contestar dudas de contenido que ya están en la FAQ → convertirlas en lección.</li>
+        <li>Llamadas de 40 minutos con alumnos que no han abierto el curso → onboarding asíncrono grabado.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="riesgos">
+    <div class="wrap">
+      <div class="head"><span class="num">13</span><h2>Riesgos que solo aparecen al crecer</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Riesgo</th><th>Cuándo aparece</th><th>Señal temprana</th><th>Mitigación</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Un tenant rotula mal</strong></td><td>2º tenant</td><td>Alguien publica «oficial» en su landing</td><td>Linter + cláusula + auditoría mensual del copy</td></tr>
+            <tr><td><strong>Contenido desactualizado</strong></td><td>Cambio de BOE</td><td>Un alumno cita un módulo que ya no existe</td><td>Contenido versionado por RD + fecha de revisión visible</td></tr>
+            <tr><td><strong>Competencia de un tenant</strong></td><td>10 tenants</td><td>Una academia copia el método y se va</td><td>El valor está en el histórico y las actas, no en el temario</td></tr>
+            <tr><td><strong>Dependencia de una persona</strong></td><td>Baja</td><td>Te pones enfermo y se para la corrección</td><td>Segundo corrector formado desde el alumno 100</td></tr>
+            <tr><td><strong>Fraude de credenciales</strong></td><td>1.000 credenciales</td><td>Alguien presume de un diploma que no es suyo</td><td>URL verificable + hash + estado; el papel no se puede falsificar</td></tr>
+            <tr><td><strong>Impagos B2B</strong></td><td>5 tenants</td><td>Factura a 60 días</td><td>Cobro anual por adelantado o trimestral con Stripe</td></tr>
+            <tr><td><strong>Saturación de convocatoria</strong></td><td>1.000 alumnos</td><td>Todo el mundo entra la misma semana</td><td>Cola con prioridad, aperturas escalonadas</td></tr>
+            <tr><td><strong>Reclamación por no oficialidad</strong></td><td>1 alumno enfadado</td><td>«Yo pensaba que era el título»</td><td>Sello visible + email de bienvenida que lo repite + FAQ</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout warn">
+        <strong>El último es el importante</strong>
+        <p>El riesgo no es que la ley te pille, es que un alumno se sienta engañado. Se resuelve con
+          claridad, no con letra pequeña.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="puertas">
+    <div class="wrap">
+      <div class="head"><span class="num">14</span><h2>Puertas de fase</h2></div>
+      <p class="intro">No se pasa a la fase siguiente por entusiasmo. Se pasa por número.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Puerta</th><th>Métrica</th><th>Umbral</th><th>Si no se alcanza</th></tr></thead>
+          <tbody>
+            <tr><td rowspan="3"><strong>G0 → G1</strong></td><td>Alumnos de pago</td><td class="num"><strong>≥ 20</strong></td><td>Revisar mensaje y precio; no construir catálogo</td></tr>
+            <tr><td>Curso completo</td><td class="num">1</td><td>—</td></tr>
+            <tr><td>Reclamaciones de rotulación</td><td class="num"><strong>0</strong></td><td>Bloqueante absoluto</td></tr>
+            <tr><td rowspan="4"><strong>G1 → G2</strong></td><td>Alumnos acumulados</td><td class="num"><strong>≥ 60</strong></td><td>El problema es distribución, no producto</td></tr>
+            <tr><td>Finalización</td><td class="num"><strong>≥ 35%</strong></td><td>Revisar exigencia y acompañamiento</td></tr>
+            <tr><td>Tiempo de corrección</td><td class="num"><strong>≤ 45 min/alumno</strong></td><td>Reescribir rúbricas antes de escalar</td></tr>
+            <tr><td>NPS</td><td class="num"><strong>≥ 40</strong></td><td>No escalar un producto que no gusta</td></tr>
+            <tr><td rowspan="3"><strong>G2 → G3</strong></td><td>Tenants de pago</td><td class="num"><strong>≥ 1</strong></td><td>Sin demanda B2B, seguir en D2C</td></tr>
+            <tr><td>Margen bruto</td><td class="num"><strong>≥ 85%</strong></td><td>Revisar corrección e infraestructura</td></tr>
+            <tr><td>Disponibilidad</td><td class="num"><strong>≥ 99,5%</strong></td><td>Cola y límites de PDF</td></tr>
+            <tr><td rowspan="3"><strong>G3 → G4</strong></td><td>Tenants</td><td class="num"><strong>≥ 5</strong></td><td>El onboarding no está resuelto</td></tr>
+            <tr><td>Certificados publicados</td><td class="num"><strong>≥ 3</strong></td><td>La fábrica no funciona</td></tr>
+            <tr><td>Acuerdo con centro inscrito</td><td class="num"><strong>1</strong></td><td>Sin puente al título oficial, el techo es bajo</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <strong>Regla</strong>
+        <p>Si una puerta no se abre en 90 días, se <strong>mata la hipótesis</strong>, no se pospone. Es la
+          misma disciplina del portfolio: criterios verificables, sin autoengaño.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="roadmap">
+    <div class="wrap">
+      <div class="head"><span class="num">15</span><h2>Roadmap con criterios de aceptación</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Fase</th><th>Alcance</th><th>Criterio de aceptación</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>F0</strong> <span class="badge">3 sem</span></td>
+              <td>Landing estática SEO (dos páginas: código viejo y nuevo) + 1 curso
+                (<code>MF1442_3</code>) + registro + Stripe + progreso + <strong>diploma verificable</strong></td>
+              <td>Un alumno paga, avanza y verifica su diploma por URL pública</td>
+            </tr>
+            <tr>
+              <td><strong>F1</strong> <span class="badge">4 sem</span></td>
+              <td>Rúbricas, entregables, evidencias en R2, informe PDF con WeasyPrint</td>
+              <td>Un tutor corrige con rúbrica versionada y queda en <code>audit_log</code></td>
+            </tr>
+            <tr>
+              <td><strong>F2</strong> <span class="badge">4 sem</span></td>
+              <td>Modo academia (tenant) + B2B + actas</td>
+              <td>Una academia gestiona un grupo de 20 sin ver datos de otra</td>
+            </tr>
+            <tr>
+              <td><strong>F3</strong> <span class="badge">3 sem</span></td>
+              <td>Tutor IA + generador de ítems desde el anexo, con revisión humana</td>
+              <td><strong>0 ítems</strong> publicados sin aprobación humana (test automatizado)</td>
+            </tr>
+            <tr>
+              <td><strong>F4</strong> <span class="badge">6 sem</span></td>
+              <td>10-15 certificados del sector servicios/administración + itinerarios</td>
+              <td>Catálogo con páginas estáticas, precios y canónicas</td>
+            </tr>
+            <tr>
+              <td><strong>F5</strong></td>
+              <td>Dossier PEAC + acuerdo con centro inscrito</td>
+              <td>1 centro inscrito como tenant emitiendo títulos oficiales</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">
+        <strong>Descartado explícitamente:</strong> app móvil nativa, marketplace con comisión, vídeo propio en
+        F0-F2, gamificación, foros moderados 24/7, integración con Moodle.
+      </p>
+    </div>
+  </section>
+  <section class="section" id="decisiones">
+    <div class="wrap">
+      <div class="head"><span class="num">16</span><h2>Decisiones abiertas</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Decisión</th><th>Opciones</th><th>Recomendación</th></tr></thead>
+          <tbody>
+            <tr><td><strong>D1</strong></td><td>Marca</td><td>Propia / «en colaboración con [centro]»</td><td>Propia en F0; colaboración en F3</td></tr>
+            <tr><td><strong>D2</strong></td><td>Orden comercial</td><td>D2C primero / B2B primero</td><td><strong>D2C</strong>: valida producto; C es el negocio</td></tr>
+            <tr><td><strong>D3</strong></td><td>Formato</td><td>Vídeo / texto + práctica</td><td><strong>Texto + práctica</strong>: 10× más barato y evaluable</td></tr>
+            <tr><td><strong>D4</strong></td><td>Precio</td><td>Suscripción / pago único</td><td><strong>Pago único</strong> + repaso mensual barato</td></tr>
+            <tr><td><strong>D5</strong></td><td>Nombre</td><td><code>aulacert</code> · <code>rubricafp</code> · <code>modulofp</code> · <code>acreditapro</code> · <code>evidentia</code> · <code>cualifica</code></td><td><strong>Nada antes de OEPM clase 41.</strong> Nunca «certificado de profesionalidad» en la marca</td></tr>
+            <tr><td><strong>D6</strong></td><td>Responsable del tratamiento</td><td>Tú / el tenant</td><td>Definirlo <strong>antes</strong> del primer tenant (DPA art. 28)</td></tr>
+            <tr><td><strong>D7</strong></td><td>Nombre del «no oficial» en la UI</td><td>Diploma / credencial / constancia</td><td><strong>Credencial</strong> + sello; «certificado» es ambiguo aquí</td></tr>
+            <tr><td><strong>D8</strong></td><td>Credencial</td><td>Open Badges 3.0 / PDF + hash</td><td><strong>PDF + hash + URL</strong> en F0; OB3 con un tenant grande</td></tr>
+            <tr><td><strong>D9</strong></td><td>Tenant</td><td>Por escuela / por formador</td><td><strong>Por escuela</strong> (el autónomo cabe como escuela de 1)</td></tr>
+            <tr><td><strong>D10</strong></td><td>Código nuevo</td><td>Publicar ya / esperar verificación</td><td><strong>Esperar</strong>: un código mal citado es un pasivo</td></tr>
+            <tr><td><strong>D11</strong></td><td>Dónde viven las migraciones nuevas</td><td>Fork del esqueleto F0 / segunda vertical en el repo de Winopo</td><td><strong>Fork</strong>: producto, base y despliegue propios. Se copian <code>0001</code>–<code>0003</code> y se sigue desde <code>0004</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="fuentes">
+    <div class="wrap">
+      <div class="head"><span class="num">17</span><h2>Fuentes y estado de verificación</h2></div>
+      <h3>Verificado el 10-dic-2026</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Fuente</th><th>Qué se tomó</th></tr></thead>
+          <tbody>
+            <tr><td>kodree.com (home y precios)</td><td>Precios, certificado propio, método, «crea un curso en segundos»</td></tr>
+            <tr><td><code>winopo/migrations/0001</code>–<code>0017</code> (leídas hoy)</td><td>F0 real: <code>tenant</code>, <code>app_user</code>, <code>membership</code>, <code>sesion</code>, <code>audit_log</code>, <code>winopo_tenant()</code>. De <code>0004</code> a <code>0017</code>, números reservados sin DDL</td></tr>
+            <tr><td><code>github.com/systemavworks/winopo</code> (README, <code>ARCHITECTURE.md</code>, <code>docs/decisiones.md</code> D1–D24, <code>docs/alcance-v0.md</code>)</td><td>Diseño: RLS forzada, tres ámbitos, <code>token_hash</code>, cola en Postgres, Stripe dos circuitos, R2, WeasyPrint</td></tr>
+            <tr><td><code>SSCE0110/README.md</code> (este repo)</td><td>380 h, 6 módulos, RD 1697/2011, RD 625/2013, CEFI Almonte</td></tr>
+            <tr><td><strong>BOE-A-2022-5139</strong> (LO 3/2022)</td><td>Índice; art. 2 literal (formal / no formal); art. 168 sobre oferta</td></tr>
+            <tr><td><strong>BOE-A-2023-16889</strong> (RD 659/2023)</td><td>Índice; art. 4 (grados A-E); anexos XII, XV y XVIII</td></tr>
+            <tr><td><strong>BOE-A-2008-1628</strong> (RD 34/2008)</td><td>Nota de derogación (23/07/2023; anexo IV el 04/03/2025)</td></tr>
+            <tr><td><strong>BOE-A-2025-2575</strong> (RD 86/2025)</td><td>Competencias básicas por experiencia laboral y vías no formales</td></tr>
+            <tr><td>SEPE / Fundae</td><td>Formación en el trabajo (art. 33 Ley 3/2023); Registro Estatal de Entidades de Formación; Catálogo de Especialidades</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Pendiente de verificar</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Tema</th><th>Por qué importa</th><th>Cómo resolverlo</th></tr></thead>
+          <tbody>
+            <tr><td>Inscripción de entidades en <strong>Andalucía</strong></td><td>Determina si algún día se ofrece el título en nombre propio</td><td>Portal de la Consejería (hoy 404) o llamada al registro</td></tr>
+            <tr><td><code>SSC_C_017_5B</code> / RD 86/2026</td><td>Nombre y SEO del curso estrella</td><td>Confirmar norma en BOE antes de publicar</td></tr>
+            <tr><td><strong>Régimen sancionador</strong> aplicable a plataformas no inscritas</td><td>Condiciona el copy de toda la web</td><td>Consulta legal (1 h)</td></tr>
+            <tr><td><strong>OEPM clase 41</strong></td><td>Nombre de marca</td><td>Búsqueda en OEPM / localtrademarks</td></tr>
+            <tr><td><strong>Precios de competidores directos</strong></td><td>Fijar los 249/390 €</td><td>Captura manual; los buscadores estaban bloqueados</td></tr>
+            <tr><td><strong>Transposición española de la EAA</strong></td><td>Accesibilidad exigible y sus exenciones</td><td>BOE</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout warn">
+        <strong>Advertencia</strong>
+        <p>Este documento es <strong>investigación y diseño de producto</strong>. No es asesoramiento jurídico
+          ni fiscal. Las estimaciones económicas son un modelo con supuestos explícitos, no una previsión. Las
+          afirmaciones marcadas como <em>pendiente</em> no deben usarse en material público hasta confirmarse.</p>
+      </div>
+      <p class="small">Documento vivo. Se actualiza cuando cambia la norma, no cuando cambia la opinión.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong>Escalabilidad</strong> · Investigación v1.0 · 10-dic-2026<br>
+      Autor: Aj Fonts · Andalucía · Material propio, no oficial.
+    </div>
+    <div class="foot-links">
+      <a href="ESCALABILIDAD.md">ESCALABILIDAD.md</a>
+      <a href="index.html">Portfolio SSCE0110</a>
+      <a href="#top">Volver arriba</a>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

@@ -10,6 +10,9 @@ entregar un .pptx defendible:
    PowerPoint (`ppt/notesSlides/`) al pasar por `soffice`.
 3. Texto alternativo (`desc=`): LibreOffice NO lo exporta al .pptx, así que se
 guarda en un `.alt.json` gemelo que `postprocess_pptx.py` inyecta después.
+4. Animaciones de entrada (`Slide.animate` / `Slide.animate_since`): se guardan
+   en un `.anim.json` gemelo que `postprocess_pptx.py --animate` convierte en
+   el `p:timing` nativo de PowerPoint (fade, wipes y fade-up).
 
 Uso mínimo:
 
@@ -76,6 +79,7 @@ class Deck:
         # El orden de hijos que exige ODF: meta, font-face-decls, styles…
         self.meta_el = el(self.root, 'office', 'meta')
         self.alt = {}
+        self.anim = {}
         ff = el(self.root, 'office', 'font-face-decls')
         for name in (FONT,):
             el(ff, 'style', 'font-face', style__name=name,
@@ -207,6 +211,17 @@ class Deck:
             json.dump(data, f, ensure_ascii=False, indent=1)
         return path
 
+    def save_anim(self, path):
+        """Escribe el mapa de animaciones de entrada que consume postprocess_pptx.py."""
+        slides = []
+        for k in sorted(self.anim):
+            if self.anim[k]['effects']:
+                slides.append({'slide': k, 'name': self.anim[k]['name'],
+                               'effects': self.anim[k]['effects']})
+        with open(path, 'w', encoding='utf-8') as f:
+            json.dump({'slides': slides}, f, ensure_ascii=False, indent=1)
+        return path
+
 
 class Slide:
     n = 0
@@ -222,21 +237,65 @@ class Slide:
         # LibreOffice no exporta el nombre de la diapositiva al .pptx: el mapa
         # de texto alternativo se indexa por número de diapositiva.
         self.alt = deck.alt.setdefault(self.n, {'name': self.name, 'shapes': {}})
+        self.anim = deck.anim.setdefault(self.n, {'name': self.name, 'effects': []})
+        self.created = []
 
     # ---------- utilidades internas ----------
     def _name(self, prefix, name):
         self._k += 1
-        return name or '%s%d' % (prefix, self._k)
+        out = name or '%s%d' % (prefix, self._k)
+        self.created.append(out)
+        return out
 
     def _alt(self, name, desc):
         if desc is not None:
             self.alt['shapes'][name] = desc
+
+    # ---------- animaciones de entrada ----------
+    def mark(self):
+        """Marca de posición: `animate_since` anima lo creado a partir de aquí."""
+        return len(self.created)
+
+    def animate(self, name, effect='fade', delay=0, dur=500):
+        """Declara una animación de entrada para una forma (o lista de formas).
+
+        `effect`: `fade`, `fade-up`, `wipe-up`, `wipe-down`, `wipe-left`,
+        `wipe-right`. `delay` y `dur` en milisegundos. Se aplica en
+        `postprocess_pptx.py --animate` sobre el `.anim.json` gemelo.
+        """
+        names = [name] if isinstance(name, str) else list(name)
+        for n in names:
+            self.anim['effects'].append({'name': n, 'effect': effect,
+                                         'delay': int(delay), 'dur': int(dur)})
+        return self
+
+    def animate_since(self, mark, effect='fade', delay=0, dur=500, step=0):
+        """Anima todas las formas creadas después de `mark()`.
+
+        `step` añade milisegundos extra a cada forma, para escalonar un grupo.
+        """
+        for i, name in enumerate(self.created[mark:]):
+            self.animate(name, effect, delay + i * step, dur)
+        return self
 
     # ---------- formas ----------
     def rect(self, style, x, y, w, h, name=None, desc=None):
         """Rectángulo. `desc=''` lo declara decorativo; `desc='…'` le pone alt."""
         name = self._name('r', name)
         el(self.page, 'draw', 'rect', draw__style_name=style, draw__name=name,
+           svg__x='%scm' % x, svg__y='%scm' % y,
+           svg__width='%scm' % w, svg__height='%scm' % h)
+        self._alt(name, desc)
+        return name
+
+    def ellipse(self, style, x, y, w, h, name=None, desc=None):
+        """Elipse (un círculo si `w` y `h` coinciden), para manchas pastel.
+
+        Se exporta como forma de Office igual que `rect`, así que `desc=''` la
+        declara decorativa y `desc='…'` le pone texto alternativo.
+        """
+        name = self._name('e', name)
+        el(self.page, 'draw', 'ellipse', draw__style_name=style, draw__name=name,
            svg__x='%scm' % x, svg__y='%scm' % y,
            svg__width='%scm' % w, svg__height='%scm' % h)
         self._alt(name, desc)

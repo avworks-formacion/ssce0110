@@ -1,0 +1,3454 @@
+{
+ "slides": [
+  {
+   "slide": 1,
+   "name": "Portada",
+   "effects": [
+    {
+     "name": "r6",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 400
+    },
+    {
+     "name": "t7",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 400
+    },
+    {
+     "name": "titulo",
+     "effect": "fade-up",
+     "delay": 150,
+     "dur": 600
+    },
+    {
+     "name": "subtitulo",
+     "effect": "fade-up",
+     "delay": 350,
+     "dur": 500
+    },
+    {
+     "name": "r10",
+     "effect": "fade-up",
+     "delay": 550,
+     "dur": 450
+    },
+    {
+     "name": "t11",
+     "effect": "fade-up",
+     "delay": 605,
+     "dur": 450
+    },
+    {
+     "name": "r12",
+     "effect": "fade-up",
+     "delay": 660,
+     "dur": 450
+    },
+    {
+     "name": "t13",
+     "effect": "fade-up",
+     "delay": 715,
+     "dur": 450
+    },
+    {
+     "name": "r14",
+     "effect": "fade-up",
+     "delay": 770,
+     "dur": 450
+    },
+    {
+     "name": "t15",
+     "effect": "fade-up",
+     "delay": 825,
+     "dur": 450
+    },
+    {
+     "name": "t16",
+     "effect": "fade-up",
+     "delay": 720,
+     "dur": 400
+    },
+    {
+     "name": "r17",
+     "effect": "fade",
+     "delay": 600,
+     "dur": 400
+    },
+    {
+     "name": "t18",
+     "effect": "fade",
+     "delay": 600,
+     "dur": 400
+    },
+    {
+     "name": "img19",
+     "effect": "fade-up",
+     "delay": 800,
+     "dur": 420
+    },
+    {
+     "name": "t20",
+     "effect": "fade-up",
+     "delay": 845,
+     "dur": 420
+    },
+    {
+     "name": "img21",
+     "effect": "fade-up",
+     "delay": 890,
+     "dur": 420
+    },
+    {
+     "name": "t22",
+     "effect": "fade-up",
+     "delay": 935,
+     "dur": 420
+    },
+    {
+     "name": "img23",
+     "effect": "fade-up",
+     "delay": 980,
+     "dur": 420
+    },
+    {
+     "name": "t24",
+     "effect": "fade-up",
+     "delay": 1025,
+     "dur": 420
+    },
+    {
+     "name": "img25",
+     "effect": "fade-up",
+     "delay": 1070,
+     "dur": 420
+    },
+    {
+     "name": "t26",
+     "effect": "fade-up",
+     "delay": 1115,
+     "dur": 420
+    },
+    {
+     "name": "img27",
+     "effect": "fade-up",
+     "delay": 1160,
+     "dur": 420
+    },
+    {
+     "name": "t28",
+     "effect": "fade-up",
+     "delay": 1205,
+     "dur": 420
+    },
+    {
+     "name": "img29",
+     "effect": "fade-up",
+     "delay": 1250,
+     "dur": 420
+    },
+    {
+     "name": "t30",
+     "effect": "fade-up",
+     "delay": 1295,
+     "dur": 420
+    },
+    {
+     "name": "img31",
+     "effect": "fade-up",
+     "delay": 1340,
+     "dur": 420
+    },
+    {
+     "name": "t32",
+     "effect": "fade-up",
+     "delay": 1385,
+     "dur": 420
+    },
+    {
+     "name": "img33",
+     "effect": "fade-up",
+     "delay": 1430,
+     "dur": 420
+    },
+    {
+     "name": "t34",
+     "effect": "fade-up",
+     "delay": 1475,
+     "dur": 420
+    },
+    {
+     "name": "img35",
+     "effect": "fade-up",
+     "delay": 1520,
+     "dur": 420
+    },
+    {
+     "name": "t36",
+     "effect": "fade-up",
+     "delay": 1565,
+     "dur": 420
+    }
+   ]
+  },
+  {
+   "slide": 2,
+   "name": "Mapa",
+   "effects": [
+    {
+     "name": "antetitulo-fondo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "antetitulo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "titulo",
+     "effect": "wipe-up",
+     "delay": 120,
+     "dur": 550
+    },
+    {
+     "name": "subtitulo",
+     "effect": "fade-up",
+     "delay": 320,
+     "dur": 480
+    },
+    {
+     "name": "r6",
+     "effect": "fade",
+     "delay": 380,
+     "dur": 450
+    },
+    {
+     "name": "img7",
+     "effect": "fade",
+     "delay": 415,
+     "dur": 450
+    },
+    {
+     "name": "t8",
+     "effect": "fade",
+     "delay": 450,
+     "dur": 450
+    },
+    {
+     "name": "t9",
+     "effect": "fade",
+     "delay": 485,
+     "dur": 450
+    },
+    {
+     "name": "r10",
+     "effect": "fade",
+     "delay": 520,
+     "dur": 450
+    },
+    {
+     "name": "img11",
+     "effect": "fade",
+     "delay": 555,
+     "dur": 450
+    },
+    {
+     "name": "t12",
+     "effect": "fade",
+     "delay": 590,
+     "dur": 450
+    },
+    {
+     "name": "t13",
+     "effect": "fade",
+     "delay": 625,
+     "dur": 450
+    },
+    {
+     "name": "t14",
+     "effect": "fade",
+     "delay": 660,
+     "dur": 450
+    },
+    {
+     "name": "r15",
+     "effect": "fade-up",
+     "delay": 500,
+     "dur": 380
+    },
+    {
+     "name": "img16",
+     "effect": "fade-up",
+     "delay": 525,
+     "dur": 380
+    },
+    {
+     "name": "t17",
+     "effect": "fade-up",
+     "delay": 550,
+     "dur": 380
+    },
+    {
+     "name": "t18",
+     "effect": "fade-up",
+     "delay": 575,
+     "dur": 380
+    },
+    {
+     "name": "r19",
+     "effect": "fade-up",
+     "delay": 600,
+     "dur": 380
+    },
+    {
+     "name": "img20",
+     "effect": "fade-up",
+     "delay": 625,
+     "dur": 380
+    },
+    {
+     "name": "t21",
+     "effect": "fade-up",
+     "delay": 650,
+     "dur": 380
+    },
+    {
+     "name": "t22",
+     "effect": "fade-up",
+     "delay": 675,
+     "dur": 380
+    },
+    {
+     "name": "r23",
+     "effect": "fade-up",
+     "delay": 700,
+     "dur": 380
+    },
+    {
+     "name": "img24",
+     "effect": "fade-up",
+     "delay": 725,
+     "dur": 380
+    },
+    {
+     "name": "t25",
+     "effect": "fade-up",
+     "delay": 750,
+     "dur": 380
+    },
+    {
+     "name": "t26",
+     "effect": "fade-up",
+     "delay": 775,
+     "dur": 380
+    },
+    {
+     "name": "r27",
+     "effect": "fade-up",
+     "delay": 800,
+     "dur": 380
+    },
+    {
+     "name": "img28",
+     "effect": "fade-up",
+     "delay": 825,
+     "dur": 380
+    },
+    {
+     "name": "t29",
+     "effect": "fade-up",
+     "delay": 850,
+     "dur": 380
+    },
+    {
+     "name": "t30",
+     "effect": "fade-up",
+     "delay": 875,
+     "dur": 380
+    },
+    {
+     "name": "r31",
+     "effect": "fade-up",
+     "delay": 900,
+     "dur": 380
+    },
+    {
+     "name": "img32",
+     "effect": "fade-up",
+     "delay": 925,
+     "dur": 380
+    },
+    {
+     "name": "t33",
+     "effect": "fade-up",
+     "delay": 950,
+     "dur": 380
+    },
+    {
+     "name": "t34",
+     "effect": "fade-up",
+     "delay": 975,
+     "dur": 380
+    },
+    {
+     "name": "r35",
+     "effect": "fade-up",
+     "delay": 1000,
+     "dur": 380
+    },
+    {
+     "name": "img36",
+     "effect": "fade-up",
+     "delay": 1025,
+     "dur": 380
+    },
+    {
+     "name": "t37",
+     "effect": "fade-up",
+     "delay": 1050,
+     "dur": 380
+    },
+    {
+     "name": "t38",
+     "effect": "fade-up",
+     "delay": 1075,
+     "dur": 380
+    },
+    {
+     "name": "r39",
+     "effect": "fade-up",
+     "delay": 1100,
+     "dur": 380
+    },
+    {
+     "name": "img40",
+     "effect": "fade-up",
+     "delay": 1125,
+     "dur": 380
+    },
+    {
+     "name": "t41",
+     "effect": "fade-up",
+     "delay": 1150,
+     "dur": 380
+    },
+    {
+     "name": "t42",
+     "effect": "fade-up",
+     "delay": 1175,
+     "dur": 380
+    },
+    {
+     "name": "r43",
+     "effect": "fade-up",
+     "delay": 1200,
+     "dur": 380
+    },
+    {
+     "name": "img44",
+     "effect": "fade-up",
+     "delay": 1225,
+     "dur": 380
+    },
+    {
+     "name": "t45",
+     "effect": "fade-up",
+     "delay": 1250,
+     "dur": 380
+    },
+    {
+     "name": "t46",
+     "effect": "fade-up",
+     "delay": 1275,
+     "dur": 380
+    },
+    {
+     "name": "r47",
+     "effect": "fade-up",
+     "delay": 1300,
+     "dur": 380
+    },
+    {
+     "name": "img48",
+     "effect": "fade-up",
+     "delay": 1325,
+     "dur": 380
+    },
+    {
+     "name": "t49",
+     "effect": "fade-up",
+     "delay": 1350,
+     "dur": 380
+    },
+    {
+     "name": "t50",
+     "effect": "fade-up",
+     "delay": 1375,
+     "dur": 380
+    },
+    {
+     "name": "r51",
+     "effect": "fade",
+     "delay": 1050,
+     "dur": 500
+    },
+    {
+     "name": "r52",
+     "effect": "fade",
+     "delay": 1100,
+     "dur": 500
+    },
+    {
+     "name": "t53",
+     "effect": "fade",
+     "delay": 1150,
+     "dur": 500
+    }
+   ]
+  },
+  {
+   "slide": 3,
+   "name": "WWW",
+   "effects": [
+    {
+     "name": "antetitulo-fondo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "antetitulo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "titulo",
+     "effect": "wipe-up",
+     "delay": 120,
+     "dur": 550
+    },
+    {
+     "name": "subtitulo",
+     "effect": "fade-up",
+     "delay": 320,
+     "dur": 480
+    },
+    {
+     "name": "foto-concepto",
+     "effect": "fade",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "icono-concepto",
+     "effect": "fade",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "r8",
+     "effect": "fade-up",
+     "delay": 480,
+     "dur": 450
+    },
+    {
+     "name": "r9",
+     "effect": "fade-up",
+     "delay": 525,
+     "dur": 450
+    },
+    {
+     "name": "t10",
+     "effect": "fade-up",
+     "delay": 570,
+     "dur": 450
+    },
+    {
+     "name": "t11",
+     "effect": "fade-up",
+     "delay": 615,
+     "dur": 450
+    },
+    {
+     "name": "r12",
+     "effect": "fade-up",
+     "delay": 360,
+     "dur": 420
+    },
+    {
+     "name": "r13",
+     "effect": "fade-up",
+     "delay": 385,
+     "dur": 420
+    },
+    {
+     "name": "t14",
+     "effect": "fade-up",
+     "delay": 410,
+     "dur": 420
+    },
+    {
+     "name": "r15",
+     "effect": "fade-up",
+     "delay": 435,
+     "dur": 420
+    },
+    {
+     "name": "img16",
+     "effect": "fade-up",
+     "delay": 460,
+     "dur": 420
+    },
+    {
+     "name": "t17",
+     "effect": "fade-up",
+     "delay": 485,
+     "dur": 420
+    },
+    {
+     "name": "t18",
+     "effect": "fade-up",
+     "delay": 510,
+     "dur": 420
+    },
+    {
+     "name": "t19",
+     "effect": "fade-up",
+     "delay": 535,
+     "dur": 420
+    },
+    {
+     "name": "r20",
+     "effect": "fade-up",
+     "delay": 560,
+     "dur": 420
+    },
+    {
+     "name": "img21",
+     "effect": "fade-up",
+     "delay": 585,
+     "dur": 420
+    },
+    {
+     "name": "t22",
+     "effect": "fade-up",
+     "delay": 610,
+     "dur": 420
+    },
+    {
+     "name": "t23",
+     "effect": "fade-up",
+     "delay": 635,
+     "dur": 420
+    },
+    {
+     "name": "t24",
+     "effect": "fade-up",
+     "delay": 660,
+     "dur": 420
+    },
+    {
+     "name": "r25",
+     "effect": "fade-up",
+     "delay": 685,
+     "dur": 420
+    },
+    {
+     "name": "img26",
+     "effect": "fade-up",
+     "delay": 710,
+     "dur": 420
+    },
+    {
+     "name": "t27",
+     "effect": "fade-up",
+     "delay": 735,
+     "dur": 420
+    },
+    {
+     "name": "t28",
+     "effect": "fade-up",
+     "delay": 760,
+     "dur": 420
+    },
+    {
+     "name": "t29",
+     "effect": "fade-up",
+     "delay": 785,
+     "dur": 420
+    },
+    {
+     "name": "r30",
+     "effect": "fade-up",
+     "delay": 810,
+     "dur": 420
+    },
+    {
+     "name": "img31",
+     "effect": "fade-up",
+     "delay": 835,
+     "dur": 420
+    },
+    {
+     "name": "t32",
+     "effect": "fade-up",
+     "delay": 860,
+     "dur": 420
+    },
+    {
+     "name": "t33",
+     "effect": "fade-up",
+     "delay": 885,
+     "dur": 420
+    },
+    {
+     "name": "t34",
+     "effect": "fade-up",
+     "delay": 910,
+     "dur": 420
+    },
+    {
+     "name": "r35",
+     "effect": "fade",
+     "delay": 900,
+     "dur": 500
+    },
+    {
+     "name": "r36",
+     "effect": "fade",
+     "delay": 955,
+     "dur": 500
+    },
+    {
+     "name": "t37",
+     "effect": "fade",
+     "delay": 1010,
+     "dur": 500
+    }
+   ]
+  },
+  {
+   "slide": 4,
+   "name": "HTTP",
+   "effects": [
+    {
+     "name": "antetitulo-fondo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "antetitulo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "titulo",
+     "effect": "wipe-up",
+     "delay": 120,
+     "dur": 550
+    },
+    {
+     "name": "subtitulo",
+     "effect": "fade-up",
+     "delay": 320,
+     "dur": 480
+    },
+    {
+     "name": "foto-concepto",
+     "effect": "fade-up",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "icono-concepto",
+     "effect": "fade-up",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "r8",
+     "effect": "fade-up",
+     "delay": 480,
+     "dur": 450
+    },
+    {
+     "name": "r9",
+     "effect": "fade-up",
+     "delay": 525,
+     "dur": 450
+    },
+    {
+     "name": "t10",
+     "effect": "fade-up",
+     "delay": 570,
+     "dur": 450
+    },
+    {
+     "name": "t11",
+     "effect": "fade-up",
+     "delay": 615,
+     "dur": 450
+    },
+    {
+     "name": "r12",
+     "effect": "wipe-right",
+     "delay": 360,
+     "dur": 420
+    },
+    {
+     "name": "r13",
+     "effect": "wipe-right",
+     "delay": 380,
+     "dur": 420
+    },
+    {
+     "name": "t14",
+     "effect": "wipe-right",
+     "delay": 400,
+     "dur": 420
+    },
+    {
+     "name": "r15",
+     "effect": "wipe-right",
+     "delay": 420,
+     "dur": 420
+    },
+    {
+     "name": "t16",
+     "effect": "wipe-right",
+     "delay": 440,
+     "dur": 420
+    },
+    {
+     "name": "r17",
+     "effect": "wipe-right",
+     "delay": 460,
+     "dur": 420
+    },
+    {
+     "name": "t18",
+     "effect": "wipe-right",
+     "delay": 480,
+     "dur": 420
+    },
+    {
+     "name": "t19",
+     "effect": "wipe-right",
+     "delay": 500,
+     "dur": 420
+    },
+    {
+     "name": "r20",
+     "effect": "wipe-right",
+     "delay": 520,
+     "dur": 420
+    },
+    {
+     "name": "t21",
+     "effect": "wipe-right",
+     "delay": 540,
+     "dur": 420
+    },
+    {
+     "name": "t22",
+     "effect": "wipe-right",
+     "delay": 560,
+     "dur": 420
+    },
+    {
+     "name": "r23",
+     "effect": "wipe-right",
+     "delay": 580,
+     "dur": 420
+    },
+    {
+     "name": "t24",
+     "effect": "wipe-right",
+     "delay": 600,
+     "dur": 420
+    },
+    {
+     "name": "r25",
+     "effect": "wipe-right",
+     "delay": 620,
+     "dur": 420
+    },
+    {
+     "name": "t26",
+     "effect": "wipe-right",
+     "delay": 640,
+     "dur": 420
+    },
+    {
+     "name": "r27",
+     "effect": "wipe-right",
+     "delay": 660,
+     "dur": 420
+    },
+    {
+     "name": "t28",
+     "effect": "wipe-right",
+     "delay": 680,
+     "dur": 420
+    },
+    {
+     "name": "r29",
+     "effect": "wipe-right",
+     "delay": 700,
+     "dur": 420
+    },
+    {
+     "name": "t30",
+     "effect": "wipe-right",
+     "delay": 720,
+     "dur": 420
+    },
+    {
+     "name": "r31",
+     "effect": "wipe-right",
+     "delay": 740,
+     "dur": 420
+    },
+    {
+     "name": "t32",
+     "effect": "wipe-right",
+     "delay": 760,
+     "dur": 420
+    },
+    {
+     "name": "t33",
+     "effect": "wipe-right",
+     "delay": 780,
+     "dur": 420
+    },
+    {
+     "name": "t34",
+     "effect": "wipe-right",
+     "delay": 800,
+     "dur": 420
+    },
+    {
+     "name": "r35",
+     "effect": "wipe-right",
+     "delay": 820,
+     "dur": 420
+    },
+    {
+     "name": "img36",
+     "effect": "wipe-right",
+     "delay": 840,
+     "dur": 420
+    },
+    {
+     "name": "t37",
+     "effect": "wipe-right",
+     "delay": 860,
+     "dur": 420
+    },
+    {
+     "name": "t38",
+     "effect": "wipe-right",
+     "delay": 880,
+     "dur": 420
+    },
+    {
+     "name": "r39",
+     "effect": "fade",
+     "delay": 900,
+     "dur": 500
+    },
+    {
+     "name": "r40",
+     "effect": "fade",
+     "delay": 955,
+     "dur": 500
+    },
+    {
+     "name": "t41",
+     "effect": "fade",
+     "delay": 1010,
+     "dur": 500
+    }
+   ]
+  },
+  {
+   "slide": 5,
+   "name": "URL",
+   "effects": [
+    {
+     "name": "antetitulo-fondo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "antetitulo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "titulo",
+     "effect": "wipe-up",
+     "delay": 120,
+     "dur": 550
+    },
+    {
+     "name": "subtitulo",
+     "effect": "fade-up",
+     "delay": 320,
+     "dur": 480
+    },
+    {
+     "name": "foto-concepto",
+     "effect": "fade",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "icono-concepto",
+     "effect": "fade",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "r8",
+     "effect": "fade-up",
+     "delay": 480,
+     "dur": 450
+    },
+    {
+     "name": "r9",
+     "effect": "fade-up",
+     "delay": 525,
+     "dur": 450
+    },
+    {
+     "name": "t10",
+     "effect": "fade-up",
+     "delay": 570,
+     "dur": 450
+    },
+    {
+     "name": "t11",
+     "effect": "fade-up",
+     "delay": 615,
+     "dur": 450
+    },
+    {
+     "name": "r12",
+     "effect": "fade",
+     "delay": 360,
+     "dur": 420
+    },
+    {
+     "name": "r13",
+     "effect": "fade",
+     "delay": 385,
+     "dur": 420
+    },
+    {
+     "name": "t14",
+     "effect": "fade",
+     "delay": 410,
+     "dur": 420
+    },
+    {
+     "name": "r15",
+     "effect": "fade",
+     "delay": 435,
+     "dur": 420
+    },
+    {
+     "name": "t16",
+     "effect": "fade",
+     "delay": 460,
+     "dur": 420
+    },
+    {
+     "name": "t17",
+     "effect": "fade",
+     "delay": 485,
+     "dur": 420
+    },
+    {
+     "name": "r18",
+     "effect": "fade",
+     "delay": 510,
+     "dur": 420
+    },
+    {
+     "name": "t19",
+     "effect": "fade",
+     "delay": 535,
+     "dur": 420
+    },
+    {
+     "name": "t20",
+     "effect": "fade",
+     "delay": 560,
+     "dur": 420
+    },
+    {
+     "name": "r21",
+     "effect": "fade",
+     "delay": 585,
+     "dur": 420
+    },
+    {
+     "name": "t22",
+     "effect": "fade",
+     "delay": 610,
+     "dur": 420
+    },
+    {
+     "name": "t23",
+     "effect": "fade",
+     "delay": 635,
+     "dur": 420
+    },
+    {
+     "name": "r24",
+     "effect": "fade",
+     "delay": 660,
+     "dur": 420
+    },
+    {
+     "name": "t25",
+     "effect": "fade",
+     "delay": 685,
+     "dur": 420
+    },
+    {
+     "name": "t26",
+     "effect": "fade",
+     "delay": 710,
+     "dur": 420
+    },
+    {
+     "name": "r27",
+     "effect": "fade",
+     "delay": 735,
+     "dur": 420
+    },
+    {
+     "name": "t28",
+     "effect": "fade",
+     "delay": 760,
+     "dur": 420
+    },
+    {
+     "name": "t29",
+     "effect": "fade",
+     "delay": 785,
+     "dur": 420
+    },
+    {
+     "name": "t30",
+     "effect": "fade",
+     "delay": 810,
+     "dur": 420
+    },
+    {
+     "name": "r31",
+     "effect": "fade",
+     "delay": 900,
+     "dur": 500
+    },
+    {
+     "name": "r32",
+     "effect": "fade",
+     "delay": 955,
+     "dur": 500
+    },
+    {
+     "name": "t33",
+     "effect": "fade",
+     "delay": 1010,
+     "dur": 500
+    }
+   ]
+  },
+  {
+   "slide": 6,
+   "name": "HTML",
+   "effects": [
+    {
+     "name": "antetitulo-fondo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "antetitulo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "titulo",
+     "effect": "wipe-up",
+     "delay": 120,
+     "dur": 550
+    },
+    {
+     "name": "subtitulo",
+     "effect": "fade-up",
+     "delay": 320,
+     "dur": 480
+    },
+    {
+     "name": "foto-concepto",
+     "effect": "fade-up",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "icono-concepto",
+     "effect": "fade-up",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "r8",
+     "effect": "fade-up",
+     "delay": 480,
+     "dur": 450
+    },
+    {
+     "name": "r9",
+     "effect": "fade-up",
+     "delay": 525,
+     "dur": 450
+    },
+    {
+     "name": "t10",
+     "effect": "fade-up",
+     "delay": 570,
+     "dur": 450
+    },
+    {
+     "name": "t11",
+     "effect": "fade-up",
+     "delay": 615,
+     "dur": 450
+    },
+    {
+     "name": "r12",
+     "effect": "wipe-left",
+     "delay": 360,
+     "dur": 420
+    },
+    {
+     "name": "r13",
+     "effect": "wipe-left",
+     "delay": 385,
+     "dur": 420
+    },
+    {
+     "name": "t14",
+     "effect": "wipe-left",
+     "delay": 410,
+     "dur": 420
+    },
+    {
+     "name": "code-bg",
+     "effect": "wipe-left",
+     "delay": 435,
+     "dur": 420
+    },
+    {
+     "name": "t16",
+     "effect": "wipe-left",
+     "delay": 460,
+     "dur": 420
+    },
+    {
+     "name": "t17",
+     "effect": "wipe-left",
+     "delay": 485,
+     "dur": 420
+    },
+    {
+     "name": "t18",
+     "effect": "wipe-left",
+     "delay": 510,
+     "dur": 420
+    },
+    {
+     "name": "r19",
+     "effect": "wipe-left",
+     "delay": 535,
+     "dur": 420
+    },
+    {
+     "name": "r20",
+     "effect": "wipe-left",
+     "delay": 560,
+     "dur": 420
+    },
+    {
+     "name": "t21",
+     "effect": "wipe-left",
+     "delay": 585,
+     "dur": 420
+    },
+    {
+     "name": "r22",
+     "effect": "wipe-left",
+     "delay": 610,
+     "dur": 420
+    },
+    {
+     "name": "t23",
+     "effect": "wipe-left",
+     "delay": 635,
+     "dur": 420
+    },
+    {
+     "name": "r24",
+     "effect": "wipe-left",
+     "delay": 660,
+     "dur": 420
+    },
+    {
+     "name": "t25",
+     "effect": "wipe-left",
+     "delay": 685,
+     "dur": 420
+    },
+    {
+     "name": "r26",
+     "effect": "wipe-left",
+     "delay": 710,
+     "dur": 420
+    },
+    {
+     "name": "t27",
+     "effect": "wipe-left",
+     "delay": 735,
+     "dur": 420
+    },
+    {
+     "name": "r28",
+     "effect": "wipe-left",
+     "delay": 760,
+     "dur": 420
+    },
+    {
+     "name": "t29",
+     "effect": "wipe-left",
+     "delay": 785,
+     "dur": 420
+    },
+    {
+     "name": "r30",
+     "effect": "fade",
+     "delay": 900,
+     "dur": 500
+    },
+    {
+     "name": "r31",
+     "effect": "fade",
+     "delay": 955,
+     "dur": 500
+    },
+    {
+     "name": "t32",
+     "effect": "fade",
+     "delay": 1010,
+     "dur": 500
+    }
+   ]
+  },
+  {
+   "slide": 7,
+   "name": "CSS",
+   "effects": [
+    {
+     "name": "antetitulo-fondo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "antetitulo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "titulo",
+     "effect": "wipe-up",
+     "delay": 120,
+     "dur": 550
+    },
+    {
+     "name": "subtitulo",
+     "effect": "fade-up",
+     "delay": 320,
+     "dur": 480
+    },
+    {
+     "name": "foto-concepto",
+     "effect": "fade",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "icono-concepto",
+     "effect": "fade",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "r8",
+     "effect": "fade-up",
+     "delay": 480,
+     "dur": 450
+    },
+    {
+     "name": "r9",
+     "effect": "fade-up",
+     "delay": 525,
+     "dur": 450
+    },
+    {
+     "name": "t10",
+     "effect": "fade-up",
+     "delay": 570,
+     "dur": 450
+    },
+    {
+     "name": "t11",
+     "effect": "fade-up",
+     "delay": 615,
+     "dur": 450
+    },
+    {
+     "name": "r12",
+     "effect": "fade-up",
+     "delay": 360,
+     "dur": 420
+    },
+    {
+     "name": "r13",
+     "effect": "fade-up",
+     "delay": 385,
+     "dur": 420
+    },
+    {
+     "name": "t14",
+     "effect": "fade-up",
+     "delay": 410,
+     "dur": 420
+    },
+    {
+     "name": "t15",
+     "effect": "fade-up",
+     "delay": 435,
+     "dur": 420
+    },
+    {
+     "name": "t16",
+     "effect": "fade-up",
+     "delay": 460,
+     "dur": 420
+    },
+    {
+     "name": "r17",
+     "effect": "fade-up",
+     "delay": 485,
+     "dur": 420
+    },
+    {
+     "name": "t18",
+     "effect": "fade-up",
+     "delay": 510,
+     "dur": 420
+    },
+    {
+     "name": "t19",
+     "effect": "fade-up",
+     "delay": 535,
+     "dur": 420
+    },
+    {
+     "name": "r20",
+     "effect": "fade-up",
+     "delay": 560,
+     "dur": 420
+    },
+    {
+     "name": "img21",
+     "effect": "fade-up",
+     "delay": 585,
+     "dur": 420
+    },
+    {
+     "name": "t22",
+     "effect": "fade-up",
+     "delay": 610,
+     "dur": 420
+    },
+    {
+     "name": "r23",
+     "effect": "fade-up",
+     "delay": 635,
+     "dur": 420
+    },
+    {
+     "name": "t24",
+     "effect": "fade-up",
+     "delay": 660,
+     "dur": 420
+    },
+    {
+     "name": "t25",
+     "effect": "fade-up",
+     "delay": 685,
+     "dur": 420
+    },
+    {
+     "name": "t26",
+     "effect": "fade-up",
+     "delay": 710,
+     "dur": 420
+    },
+    {
+     "name": "r27",
+     "effect": "fade",
+     "delay": 900,
+     "dur": 500
+    },
+    {
+     "name": "r28",
+     "effect": "fade",
+     "delay": 955,
+     "dur": 500
+    },
+    {
+     "name": "t29",
+     "effect": "fade",
+     "delay": 1010,
+     "dur": 500
+    }
+   ]
+  },
+  {
+   "slide": 8,
+   "name": "JavaScript",
+   "effects": [
+    {
+     "name": "antetitulo-fondo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "antetitulo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "titulo",
+     "effect": "wipe-up",
+     "delay": 120,
+     "dur": 550
+    },
+    {
+     "name": "subtitulo",
+     "effect": "fade-up",
+     "delay": 320,
+     "dur": 480
+    },
+    {
+     "name": "foto-concepto",
+     "effect": "fade-up",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "icono-concepto",
+     "effect": "fade-up",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "r8",
+     "effect": "fade-up",
+     "delay": 480,
+     "dur": 450
+    },
+    {
+     "name": "r9",
+     "effect": "fade-up",
+     "delay": 525,
+     "dur": 450
+    },
+    {
+     "name": "t10",
+     "effect": "fade-up",
+     "delay": 570,
+     "dur": 450
+    },
+    {
+     "name": "t11",
+     "effect": "fade-up",
+     "delay": 615,
+     "dur": 450
+    },
+    {
+     "name": "r12",
+     "effect": "wipe-right",
+     "delay": 360,
+     "dur": 420
+    },
+    {
+     "name": "r13",
+     "effect": "wipe-right",
+     "delay": 385,
+     "dur": 420
+    },
+    {
+     "name": "t14",
+     "effect": "wipe-right",
+     "delay": 410,
+     "dur": 420
+    },
+    {
+     "name": "r15",
+     "effect": "wipe-right",
+     "delay": 435,
+     "dur": 420
+    },
+    {
+     "name": "img16",
+     "effect": "wipe-right",
+     "delay": 460,
+     "dur": 420
+    },
+    {
+     "name": "t17",
+     "effect": "wipe-right",
+     "delay": 485,
+     "dur": 420
+    },
+    {
+     "name": "t18",
+     "effect": "wipe-right",
+     "delay": 510,
+     "dur": 420
+    },
+    {
+     "name": "t19",
+     "effect": "wipe-right",
+     "delay": 535,
+     "dur": 420
+    },
+    {
+     "name": "r20",
+     "effect": "wipe-right",
+     "delay": 560,
+     "dur": 420
+    },
+    {
+     "name": "img21",
+     "effect": "wipe-right",
+     "delay": 585,
+     "dur": 420
+    },
+    {
+     "name": "t22",
+     "effect": "wipe-right",
+     "delay": 610,
+     "dur": 420
+    },
+    {
+     "name": "t23",
+     "effect": "wipe-right",
+     "delay": 635,
+     "dur": 420
+    },
+    {
+     "name": "t24",
+     "effect": "wipe-right",
+     "delay": 660,
+     "dur": 420
+    },
+    {
+     "name": "r25",
+     "effect": "wipe-right",
+     "delay": 685,
+     "dur": 420
+    },
+    {
+     "name": "img26",
+     "effect": "wipe-right",
+     "delay": 710,
+     "dur": 420
+    },
+    {
+     "name": "t27",
+     "effect": "wipe-right",
+     "delay": 735,
+     "dur": 420
+    },
+    {
+     "name": "t28",
+     "effect": "wipe-right",
+     "delay": 760,
+     "dur": 420
+    },
+    {
+     "name": "r29",
+     "effect": "wipe-right",
+     "delay": 785,
+     "dur": 420
+    },
+    {
+     "name": "t30",
+     "effect": "wipe-right",
+     "delay": 810,
+     "dur": 420
+    },
+    {
+     "name": "r31",
+     "effect": "fade",
+     "delay": 900,
+     "dur": 500
+    },
+    {
+     "name": "r32",
+     "effect": "fade",
+     "delay": 955,
+     "dur": 500
+    },
+    {
+     "name": "t33",
+     "effect": "fade",
+     "delay": 1010,
+     "dur": 500
+    }
+   ]
+  },
+  {
+   "slide": 9,
+   "name": "Servidores",
+   "effects": [
+    {
+     "name": "antetitulo-fondo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "antetitulo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "titulo",
+     "effect": "wipe-up",
+     "delay": 120,
+     "dur": 550
+    },
+    {
+     "name": "subtitulo",
+     "effect": "fade-up",
+     "delay": 320,
+     "dur": 480
+    },
+    {
+     "name": "foto-concepto",
+     "effect": "fade",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "icono-concepto",
+     "effect": "fade",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "r8",
+     "effect": "fade-up",
+     "delay": 480,
+     "dur": 450
+    },
+    {
+     "name": "r9",
+     "effect": "fade-up",
+     "delay": 525,
+     "dur": 450
+    },
+    {
+     "name": "t10",
+     "effect": "fade-up",
+     "delay": 570,
+     "dur": 450
+    },
+    {
+     "name": "t11",
+     "effect": "fade-up",
+     "delay": 615,
+     "dur": 450
+    },
+    {
+     "name": "r12",
+     "effect": "fade",
+     "delay": 360,
+     "dur": 420
+    },
+    {
+     "name": "r13",
+     "effect": "fade",
+     "delay": 385,
+     "dur": 420
+    },
+    {
+     "name": "t14",
+     "effect": "fade",
+     "delay": 410,
+     "dur": 420
+    },
+    {
+     "name": "r15",
+     "effect": "fade",
+     "delay": 435,
+     "dur": 420
+    },
+    {
+     "name": "img16",
+     "effect": "fade",
+     "delay": 460,
+     "dur": 420
+    },
+    {
+     "name": "t17",
+     "effect": "fade",
+     "delay": 485,
+     "dur": 420
+    },
+    {
+     "name": "t18",
+     "effect": "fade",
+     "delay": 510,
+     "dur": 420
+    },
+    {
+     "name": "r19",
+     "effect": "fade",
+     "delay": 535,
+     "dur": 420
+    },
+    {
+     "name": "img20",
+     "effect": "fade",
+     "delay": 560,
+     "dur": 420
+    },
+    {
+     "name": "t21",
+     "effect": "fade",
+     "delay": 585,
+     "dur": 420
+    },
+    {
+     "name": "t22",
+     "effect": "fade",
+     "delay": 610,
+     "dur": 420
+    },
+    {
+     "name": "r23",
+     "effect": "fade",
+     "delay": 635,
+     "dur": 420
+    },
+    {
+     "name": "img24",
+     "effect": "fade",
+     "delay": 660,
+     "dur": 420
+    },
+    {
+     "name": "t25",
+     "effect": "fade",
+     "delay": 685,
+     "dur": 420
+    },
+    {
+     "name": "t26",
+     "effect": "fade",
+     "delay": 710,
+     "dur": 420
+    },
+    {
+     "name": "t27",
+     "effect": "fade",
+     "delay": 735,
+     "dur": 420
+    },
+    {
+     "name": "t28",
+     "effect": "fade",
+     "delay": 760,
+     "dur": 420
+    },
+    {
+     "name": "t29",
+     "effect": "fade",
+     "delay": 785,
+     "dur": 420
+    },
+    {
+     "name": "r30",
+     "effect": "fade",
+     "delay": 900,
+     "dur": 500
+    },
+    {
+     "name": "r31",
+     "effect": "fade",
+     "delay": 955,
+     "dur": 500
+    },
+    {
+     "name": "t32",
+     "effect": "fade",
+     "delay": 1010,
+     "dur": 500
+    }
+   ]
+  },
+  {
+   "slide": 10,
+   "name": "IP",
+   "effects": [
+    {
+     "name": "antetitulo-fondo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "antetitulo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "titulo",
+     "effect": "wipe-up",
+     "delay": 120,
+     "dur": 550
+    },
+    {
+     "name": "subtitulo",
+     "effect": "fade-up",
+     "delay": 320,
+     "dur": 480
+    },
+    {
+     "name": "foto-concepto",
+     "effect": "fade-up",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "icono-concepto",
+     "effect": "fade-up",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "r8",
+     "effect": "fade-up",
+     "delay": 480,
+     "dur": 450
+    },
+    {
+     "name": "r9",
+     "effect": "fade-up",
+     "delay": 525,
+     "dur": 450
+    },
+    {
+     "name": "t10",
+     "effect": "fade-up",
+     "delay": 570,
+     "dur": 450
+    },
+    {
+     "name": "t11",
+     "effect": "fade-up",
+     "delay": 615,
+     "dur": 450
+    },
+    {
+     "name": "r12",
+     "effect": "wipe-left",
+     "delay": 360,
+     "dur": 420
+    },
+    {
+     "name": "r13",
+     "effect": "wipe-left",
+     "delay": 385,
+     "dur": 420
+    },
+    {
+     "name": "t14",
+     "effect": "wipe-left",
+     "delay": 410,
+     "dur": 420
+    },
+    {
+     "name": "r15",
+     "effect": "wipe-left",
+     "delay": 435,
+     "dur": 420
+    },
+    {
+     "name": "t16",
+     "effect": "wipe-left",
+     "delay": 460,
+     "dur": 420
+    },
+    {
+     "name": "t17",
+     "effect": "wipe-left",
+     "delay": 485,
+     "dur": 420
+    },
+    {
+     "name": "t18",
+     "effect": "wipe-left",
+     "delay": 510,
+     "dur": 420
+    },
+    {
+     "name": "r19",
+     "effect": "wipe-left",
+     "delay": 535,
+     "dur": 420
+    },
+    {
+     "name": "t20",
+     "effect": "wipe-left",
+     "delay": 560,
+     "dur": 420
+    },
+    {
+     "name": "t21",
+     "effect": "wipe-left",
+     "delay": 585,
+     "dur": 420
+    },
+    {
+     "name": "t22",
+     "effect": "wipe-left",
+     "delay": 610,
+     "dur": 420
+    },
+    {
+     "name": "r23",
+     "effect": "wipe-left",
+     "delay": 635,
+     "dur": 420
+    },
+    {
+     "name": "t24",
+     "effect": "wipe-left",
+     "delay": 660,
+     "dur": 420
+    },
+    {
+     "name": "t25",
+     "effect": "wipe-left",
+     "delay": 685,
+     "dur": 420
+    },
+    {
+     "name": "t26",
+     "effect": "wipe-left",
+     "delay": 710,
+     "dur": 420
+    },
+    {
+     "name": "r27",
+     "effect": "wipe-left",
+     "delay": 735,
+     "dur": 420
+    },
+    {
+     "name": "t28",
+     "effect": "wipe-left",
+     "delay": 760,
+     "dur": 420
+    },
+    {
+     "name": "r29",
+     "effect": "wipe-left",
+     "delay": 785,
+     "dur": 420
+    },
+    {
+     "name": "t30",
+     "effect": "wipe-left",
+     "delay": 810,
+     "dur": 420
+    },
+    {
+     "name": "t31",
+     "effect": "wipe-left",
+     "delay": 835,
+     "dur": 420
+    },
+    {
+     "name": "r32",
+     "effect": "wipe-left",
+     "delay": 860,
+     "dur": 420
+    },
+    {
+     "name": "t33",
+     "effect": "wipe-left",
+     "delay": 885,
+     "dur": 420
+    },
+    {
+     "name": "t34",
+     "effect": "wipe-left",
+     "delay": 910,
+     "dur": 420
+    },
+    {
+     "name": "r35",
+     "effect": "wipe-left",
+     "delay": 935,
+     "dur": 420
+    },
+    {
+     "name": "t36",
+     "effect": "wipe-left",
+     "delay": 960,
+     "dur": 420
+    },
+    {
+     "name": "t37",
+     "effect": "wipe-left",
+     "delay": 985,
+     "dur": 420
+    },
+    {
+     "name": "r38",
+     "effect": "wipe-left",
+     "delay": 1010,
+     "dur": 420
+    },
+    {
+     "name": "t39",
+     "effect": "wipe-left",
+     "delay": 1035,
+     "dur": 420
+    },
+    {
+     "name": "t40",
+     "effect": "wipe-left",
+     "delay": 1060,
+     "dur": 420
+    },
+    {
+     "name": "r41",
+     "effect": "fade",
+     "delay": 900,
+     "dur": 500
+    },
+    {
+     "name": "r42",
+     "effect": "fade",
+     "delay": 955,
+     "dur": 500
+    },
+    {
+     "name": "t43",
+     "effect": "fade",
+     "delay": 1010,
+     "dur": 500
+    }
+   ]
+  },
+  {
+   "slide": 11,
+   "name": "Navegadores",
+   "effects": [
+    {
+     "name": "antetitulo-fondo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "antetitulo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "titulo",
+     "effect": "wipe-up",
+     "delay": 120,
+     "dur": 550
+    },
+    {
+     "name": "subtitulo",
+     "effect": "fade-up",
+     "delay": 320,
+     "dur": 480
+    },
+    {
+     "name": "foto-concepto",
+     "effect": "fade",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "icono-concepto",
+     "effect": "fade",
+     "delay": 420,
+     "dur": 500
+    },
+    {
+     "name": "r8",
+     "effect": "fade-up",
+     "delay": 480,
+     "dur": 450
+    },
+    {
+     "name": "r9",
+     "effect": "fade-up",
+     "delay": 525,
+     "dur": 450
+    },
+    {
+     "name": "t10",
+     "effect": "fade-up",
+     "delay": 570,
+     "dur": 450
+    },
+    {
+     "name": "t11",
+     "effect": "fade-up",
+     "delay": 615,
+     "dur": 450
+    },
+    {
+     "name": "r12",
+     "effect": "fade",
+     "delay": 360,
+     "dur": 420
+    },
+    {
+     "name": "r13",
+     "effect": "fade",
+     "delay": 385,
+     "dur": 420
+    },
+    {
+     "name": "t14",
+     "effect": "fade",
+     "delay": 410,
+     "dur": 420
+    },
+    {
+     "name": "r15",
+     "effect": "fade",
+     "delay": 435,
+     "dur": 420
+    },
+    {
+     "name": "r16",
+     "effect": "fade",
+     "delay": 460,
+     "dur": 420
+    },
+    {
+     "name": "e17",
+     "effect": "fade",
+     "delay": 485,
+     "dur": 420
+    },
+    {
+     "name": "e18",
+     "effect": "fade",
+     "delay": 510,
+     "dur": 420
+    },
+    {
+     "name": "e19",
+     "effect": "fade",
+     "delay": 535,
+     "dur": 420
+    },
+    {
+     "name": "r20",
+     "effect": "fade",
+     "delay": 560,
+     "dur": 420
+    },
+    {
+     "name": "t21",
+     "effect": "fade",
+     "delay": 585,
+     "dur": 420
+    },
+    {
+     "name": "r22",
+     "effect": "fade",
+     "delay": 610,
+     "dur": 420
+    },
+    {
+     "name": "t23",
+     "effect": "fade",
+     "delay": 635,
+     "dur": 420
+    },
+    {
+     "name": "t24",
+     "effect": "fade",
+     "delay": 660,
+     "dur": 420
+    },
+    {
+     "name": "r25",
+     "effect": "fade",
+     "delay": 685,
+     "dur": 420
+    },
+    {
+     "name": "t26",
+     "effect": "fade",
+     "delay": 710,
+     "dur": 420
+    },
+    {
+     "name": "t27",
+     "effect": "fade",
+     "delay": 735,
+     "dur": 420
+    },
+    {
+     "name": "r28",
+     "effect": "wipe-up",
+     "delay": 520,
+     "dur": 420
+    },
+    {
+     "name": "r29",
+     "effect": "wipe-up",
+     "delay": 550,
+     "dur": 420
+    },
+    {
+     "name": "t30",
+     "effect": "wipe-up",
+     "delay": 580,
+     "dur": 420
+    },
+    {
+     "name": "r31",
+     "effect": "wipe-up",
+     "delay": 610,
+     "dur": 420
+    },
+    {
+     "name": "t32",
+     "effect": "wipe-up",
+     "delay": 640,
+     "dur": 420
+    },
+    {
+     "name": "t33",
+     "effect": "wipe-up",
+     "delay": 670,
+     "dur": 420
+    },
+    {
+     "name": "r34",
+     "effect": "wipe-up",
+     "delay": 700,
+     "dur": 420
+    },
+    {
+     "name": "t35",
+     "effect": "wipe-up",
+     "delay": 730,
+     "dur": 420
+    },
+    {
+     "name": "t36",
+     "effect": "wipe-up",
+     "delay": 760,
+     "dur": 420
+    },
+    {
+     "name": "r37",
+     "effect": "wipe-up",
+     "delay": 790,
+     "dur": 420
+    },
+    {
+     "name": "t38",
+     "effect": "wipe-up",
+     "delay": 820,
+     "dur": 420
+    },
+    {
+     "name": "t39",
+     "effect": "wipe-up",
+     "delay": 850,
+     "dur": 420
+    },
+    {
+     "name": "r40",
+     "effect": "wipe-up",
+     "delay": 880,
+     "dur": 420
+    },
+    {
+     "name": "t41",
+     "effect": "wipe-up",
+     "delay": 910,
+     "dur": 420
+    },
+    {
+     "name": "t42",
+     "effect": "wipe-up",
+     "delay": 940,
+     "dur": 420
+    },
+    {
+     "name": "r43",
+     "effect": "wipe-up",
+     "delay": 970,
+     "dur": 420
+    },
+    {
+     "name": "t44",
+     "effect": "wipe-up",
+     "delay": 1000,
+     "dur": 420
+    },
+    {
+     "name": "t45",
+     "effect": "wipe-up",
+     "delay": 1030,
+     "dur": 420
+    },
+    {
+     "name": "r46",
+     "effect": "wipe-up",
+     "delay": 1060,
+     "dur": 420
+    },
+    {
+     "name": "t47",
+     "effect": "wipe-up",
+     "delay": 1090,
+     "dur": 420
+    },
+    {
+     "name": "r48",
+     "effect": "fade",
+     "delay": 900,
+     "dur": 500
+    },
+    {
+     "name": "r49",
+     "effect": "fade",
+     "delay": 955,
+     "dur": 500
+    },
+    {
+     "name": "t50",
+     "effect": "fade",
+     "delay": 1010,
+     "dur": 500
+    }
+   ]
+  },
+  {
+   "slide": 12,
+   "name": "Esquema",
+   "effects": [
+    {
+     "name": "antetitulo-fondo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "antetitulo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "titulo",
+     "effect": "wipe-up",
+     "delay": 120,
+     "dur": 550
+    },
+    {
+     "name": "subtitulo",
+     "effect": "fade-up",
+     "delay": 320,
+     "dur": 480
+    },
+    {
+     "name": "r6",
+     "effect": "fade-up",
+     "delay": 360,
+     "dur": 420
+    },
+    {
+     "name": "e7",
+     "effect": "fade-up",
+     "delay": 385,
+     "dur": 420
+    },
+    {
+     "name": "t8",
+     "effect": "fade-up",
+     "delay": 410,
+     "dur": 420
+    },
+    {
+     "name": "img9",
+     "effect": "fade-up",
+     "delay": 435,
+     "dur": 420
+    },
+    {
+     "name": "t10",
+     "effect": "fade-up",
+     "delay": 460,
+     "dur": 420
+    },
+    {
+     "name": "t11",
+     "effect": "fade-up",
+     "delay": 485,
+     "dur": 420
+    },
+    {
+     "name": "r12",
+     "effect": "fade-up",
+     "delay": 510,
+     "dur": 420
+    },
+    {
+     "name": "e13",
+     "effect": "fade-up",
+     "delay": 535,
+     "dur": 420
+    },
+    {
+     "name": "t14",
+     "effect": "fade-up",
+     "delay": 560,
+     "dur": 420
+    },
+    {
+     "name": "img15",
+     "effect": "fade-up",
+     "delay": 585,
+     "dur": 420
+    },
+    {
+     "name": "t16",
+     "effect": "fade-up",
+     "delay": 610,
+     "dur": 420
+    },
+    {
+     "name": "t17",
+     "effect": "fade-up",
+     "delay": 635,
+     "dur": 420
+    },
+    {
+     "name": "r18",
+     "effect": "fade-up",
+     "delay": 660,
+     "dur": 420
+    },
+    {
+     "name": "e19",
+     "effect": "fade-up",
+     "delay": 685,
+     "dur": 420
+    },
+    {
+     "name": "t20",
+     "effect": "fade-up",
+     "delay": 710,
+     "dur": 420
+    },
+    {
+     "name": "img21",
+     "effect": "fade-up",
+     "delay": 735,
+     "dur": 420
+    },
+    {
+     "name": "t22",
+     "effect": "fade-up",
+     "delay": 760,
+     "dur": 420
+    },
+    {
+     "name": "t23",
+     "effect": "fade-up",
+     "delay": 785,
+     "dur": 420
+    },
+    {
+     "name": "r24",
+     "effect": "fade-up",
+     "delay": 810,
+     "dur": 420
+    },
+    {
+     "name": "e25",
+     "effect": "fade-up",
+     "delay": 835,
+     "dur": 420
+    },
+    {
+     "name": "t26",
+     "effect": "fade-up",
+     "delay": 860,
+     "dur": 420
+    },
+    {
+     "name": "img27",
+     "effect": "fade-up",
+     "delay": 885,
+     "dur": 420
+    },
+    {
+     "name": "t28",
+     "effect": "fade-up",
+     "delay": 910,
+     "dur": 420
+    },
+    {
+     "name": "t29",
+     "effect": "fade-up",
+     "delay": 935,
+     "dur": 420
+    },
+    {
+     "name": "r30",
+     "effect": "fade-up",
+     "delay": 960,
+     "dur": 420
+    },
+    {
+     "name": "e31",
+     "effect": "fade-up",
+     "delay": 985,
+     "dur": 420
+    },
+    {
+     "name": "t32",
+     "effect": "fade-up",
+     "delay": 1010,
+     "dur": 420
+    },
+    {
+     "name": "img33",
+     "effect": "fade-up",
+     "delay": 1035,
+     "dur": 420
+    },
+    {
+     "name": "t34",
+     "effect": "fade-up",
+     "delay": 1060,
+     "dur": 420
+    },
+    {
+     "name": "t35",
+     "effect": "fade-up",
+     "delay": 1085,
+     "dur": 420
+    },
+    {
+     "name": "r36",
+     "effect": "fade-up",
+     "delay": 1110,
+     "dur": 420
+    },
+    {
+     "name": "e37",
+     "effect": "fade-up",
+     "delay": 1135,
+     "dur": 420
+    },
+    {
+     "name": "t38",
+     "effect": "fade-up",
+     "delay": 1160,
+     "dur": 420
+    },
+    {
+     "name": "img39",
+     "effect": "fade-up",
+     "delay": 1185,
+     "dur": 420
+    },
+    {
+     "name": "t40",
+     "effect": "fade-up",
+     "delay": 1210,
+     "dur": 420
+    },
+    {
+     "name": "t41",
+     "effect": "fade-up",
+     "delay": 1235,
+     "dur": 420
+    },
+    {
+     "name": "r42",
+     "effect": "fade",
+     "delay": 950,
+     "dur": 500
+    },
+    {
+     "name": "r43",
+     "effect": "fade",
+     "delay": 1005,
+     "dur": 500
+    },
+    {
+     "name": "t44",
+     "effect": "fade",
+     "delay": 1060,
+     "dur": 500
+    }
+   ]
+  },
+  {
+   "slide": 13,
+   "name": "Cierre",
+   "effects": [
+    {
+     "name": "antetitulo-fondo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "antetitulo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "titulo",
+     "effect": "wipe-up",
+     "delay": 120,
+     "dur": 550
+    },
+    {
+     "name": "subtitulo",
+     "effect": "fade-up",
+     "delay": 320,
+     "dur": 480
+    },
+    {
+     "name": "r10",
+     "effect": "fade-up",
+     "delay": 350,
+     "dur": 420
+    },
+    {
+     "name": "e11",
+     "effect": "fade-up",
+     "delay": 375,
+     "dur": 420
+    },
+    {
+     "name": "t12",
+     "effect": "fade-up",
+     "delay": 400,
+     "dur": 420
+    },
+    {
+     "name": "t13",
+     "effect": "fade-up",
+     "delay": 425,
+     "dur": 420
+    },
+    {
+     "name": "t14",
+     "effect": "fade-up",
+     "delay": 450,
+     "dur": 420
+    },
+    {
+     "name": "r15",
+     "effect": "fade-up",
+     "delay": 475,
+     "dur": 420
+    },
+    {
+     "name": "e16",
+     "effect": "fade-up",
+     "delay": 500,
+     "dur": 420
+    },
+    {
+     "name": "t17",
+     "effect": "fade-up",
+     "delay": 525,
+     "dur": 420
+    },
+    {
+     "name": "t18",
+     "effect": "fade-up",
+     "delay": 550,
+     "dur": 420
+    },
+    {
+     "name": "t19",
+     "effect": "fade-up",
+     "delay": 575,
+     "dur": 420
+    },
+    {
+     "name": "r20",
+     "effect": "fade-up",
+     "delay": 600,
+     "dur": 420
+    },
+    {
+     "name": "e21",
+     "effect": "fade-up",
+     "delay": 625,
+     "dur": 420
+    },
+    {
+     "name": "t22",
+     "effect": "fade-up",
+     "delay": 650,
+     "dur": 420
+    },
+    {
+     "name": "t23",
+     "effect": "fade-up",
+     "delay": 675,
+     "dur": 420
+    },
+    {
+     "name": "t24",
+     "effect": "fade-up",
+     "delay": 700,
+     "dur": 420
+    },
+    {
+     "name": "r25",
+     "effect": "fade",
+     "delay": 800,
+     "dur": 450
+    },
+    {
+     "name": "r26",
+     "effect": "fade",
+     "delay": 850,
+     "dur": 450
+    },
+    {
+     "name": "t27",
+     "effect": "fade",
+     "delay": 900,
+     "dur": 450
+    },
+    {
+     "name": "r28",
+     "effect": "fade",
+     "delay": 1100,
+     "dur": 450
+    },
+    {
+     "name": "r29",
+     "effect": "fade",
+     "delay": 1145,
+     "dur": 450
+    },
+    {
+     "name": "t30",
+     "effect": "fade",
+     "delay": 1190,
+     "dur": 450
+    }
+   ]
+  },
+  {
+   "slide": 14,
+   "name": "Proceso",
+   "effects": [
+    {
+     "name": "antetitulo-fondo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "antetitulo",
+     "effect": "fade",
+     "delay": 0,
+     "dur": 350
+    },
+    {
+     "name": "titulo",
+     "effect": "wipe-up",
+     "delay": 120,
+     "dur": 550
+    },
+    {
+     "name": "subtitulo",
+     "effect": "fade-up",
+     "delay": 320,
+     "dur": 480
+    },
+    {
+     "name": "r6",
+     "effect": "fade-up",
+     "delay": 360,
+     "dur": 420
+    },
+    {
+     "name": "r7",
+     "effect": "fade-up",
+     "delay": 380,
+     "dur": 420
+    },
+    {
+     "name": "t8",
+     "effect": "fade-up",
+     "delay": 400,
+     "dur": 420
+    },
+    {
+     "name": "r9",
+     "effect": "fade-up",
+     "delay": 420,
+     "dur": 420
+    },
+    {
+     "name": "img10",
+     "effect": "fade-up",
+     "delay": 440,
+     "dur": 420
+    },
+    {
+     "name": "t11",
+     "effect": "fade-up",
+     "delay": 460,
+     "dur": 420
+    },
+    {
+     "name": "t12",
+     "effect": "fade-up",
+     "delay": 480,
+     "dur": 420
+    },
+    {
+     "name": "r13",
+     "effect": "fade-up",
+     "delay": 500,
+     "dur": 420
+    },
+    {
+     "name": "img14",
+     "effect": "fade-up",
+     "delay": 520,
+     "dur": 420
+    },
+    {
+     "name": "t15",
+     "effect": "fade-up",
+     "delay": 540,
+     "dur": 420
+    },
+    {
+     "name": "t16",
+     "effect": "fade-up",
+     "delay": 560,
+     "dur": 420
+    },
+    {
+     "name": "r17",
+     "effect": "fade-up",
+     "delay": 580,
+     "dur": 420
+    },
+    {
+     "name": "img18",
+     "effect": "fade-up",
+     "delay": 600,
+     "dur": 420
+    },
+    {
+     "name": "t19",
+     "effect": "fade-up",
+     "delay": 620,
+     "dur": 420
+    },
+    {
+     "name": "t20",
+     "effect": "fade-up",
+     "delay": 640,
+     "dur": 420
+    },
+    {
+     "name": "r21",
+     "effect": "fade-up",
+     "delay": 660,
+     "dur": 420
+    },
+    {
+     "name": "img22",
+     "effect": "fade-up",
+     "delay": 680,
+     "dur": 420
+    },
+    {
+     "name": "t23",
+     "effect": "fade-up",
+     "delay": 700,
+     "dur": 420
+    },
+    {
+     "name": "t24",
+     "effect": "fade-up",
+     "delay": 720,
+     "dur": 420
+    },
+    {
+     "name": "r25",
+     "effect": "fade-up",
+     "delay": 740,
+     "dur": 420
+    },
+    {
+     "name": "img26",
+     "effect": "fade-up",
+     "delay": 760,
+     "dur": 420
+    },
+    {
+     "name": "t27",
+     "effect": "fade-up",
+     "delay": 780,
+     "dur": 420
+    },
+    {
+     "name": "t28",
+     "effect": "fade-up",
+     "delay": 800,
+     "dur": 420
+    },
+    {
+     "name": "r29",
+     "effect": "fade-up",
+     "delay": 820,
+     "dur": 420
+    },
+    {
+     "name": "img30",
+     "effect": "fade-up",
+     "delay": 840,
+     "dur": 420
+    },
+    {
+     "name": "t31",
+     "effect": "fade-up",
+     "delay": 860,
+     "dur": 420
+    },
+    {
+     "name": "t32",
+     "effect": "fade-up",
+     "delay": 880,
+     "dur": 420
+    },
+    {
+     "name": "r33",
+     "effect": "fade-up",
+     "delay": 900,
+     "dur": 420
+    },
+    {
+     "name": "r34",
+     "effect": "fade-up",
+     "delay": 920,
+     "dur": 420
+    },
+    {
+     "name": "t35",
+     "effect": "fade-up",
+     "delay": 940,
+     "dur": 420
+    },
+    {
+     "name": "r36",
+     "effect": "fade-up",
+     "delay": 960,
+     "dur": 420
+    },
+    {
+     "name": "t37",
+     "effect": "fade-up",
+     "delay": 980,
+     "dur": 420
+    },
+    {
+     "name": "t38",
+     "effect": "fade-up",
+     "delay": 1000,
+     "dur": 420
+    },
+    {
+     "name": "r39",
+     "effect": "fade-up",
+     "delay": 1020,
+     "dur": 420
+    },
+    {
+     "name": "t40",
+     "effect": "fade-up",
+     "delay": 1040,
+     "dur": 420
+    },
+    {
+     "name": "t41",
+     "effect": "fade-up",
+     "delay": 1060,
+     "dur": 420
+    },
+    {
+     "name": "r42",
+     "effect": "fade-up",
+     "delay": 1080,
+     "dur": 420
+    },
+    {
+     "name": "t43",
+     "effect": "fade-up",
+     "delay": 1100,
+     "dur": 420
+    },
+    {
+     "name": "t44",
+     "effect": "fade-up",
+     "delay": 1120,
+     "dur": 420
+    },
+    {
+     "name": "r45",
+     "effect": "fade-up",
+     "delay": 1140,
+     "dur": 420
+    },
+    {
+     "name": "t46",
+     "effect": "fade-up",
+     "delay": 1160,
+     "dur": 420
+    },
+    {
+     "name": "t47",
+     "effect": "fade-up",
+     "delay": 1180,
+     "dur": 420
+    },
+    {
+     "name": "r48",
+     "effect": "fade",
+     "delay": 950,
+     "dur": 500
+    },
+    {
+     "name": "r49",
+     "effect": "fade",
+     "delay": 1005,
+     "dur": 500
+    },
+    {
+     "name": "t50",
+     "effect": "fade",
+     "delay": 1060,
+     "dur": 500
+    }
+   ]
+  },
+  {
+   "slide": 15,
+   "name": "Gracias",
+   "effects": [
+    {
+     "name": "titulo",
+     "effect": "fade-up",
+     "delay": 120,
+     "dur": 650
+    },
+    {
+     "name": "subtitulo",
+     "effect": "fade-up",
+     "delay": 300,
+     "dur": 550
+    },
+    {
+     "name": "t7",
+     "effect": "fade-up",
+     "delay": 480,
+     "dur": 500
+    },
+    {
+     "name": "r8",
+     "effect": "fade-up",
+     "delay": 660,
+     "dur": 450
+    },
+    {
+     "name": "t9",
+     "effect": "fade-up",
+     "delay": 715,
+     "dur": 450
+    },
+    {
+     "name": "r10",
+     "effect": "fade-up",
+     "delay": 770,
+     "dur": 450
+    },
+    {
+     "name": "t11",
+     "effect": "fade-up",
+     "delay": 825,
+     "dur": 450
+    },
+    {
+     "name": "r12",
+     "effect": "fade-up",
+     "delay": 880,
+     "dur": 450
+    },
+    {
+     "name": "t13",
+     "effect": "fade-up",
+     "delay": 935,
+     "dur": 450
+    },
+    {
+     "name": "r14",
+     "effect": "fade-up",
+     "delay": 990,
+     "dur": 450
+    },
+    {
+     "name": "t15",
+     "effect": "fade-up",
+     "delay": 1045,
+     "dur": 450
+    },
+    {
+     "name": "e16",
+     "effect": "fade-up",
+     "delay": 820,
+     "dur": 420
+    },
+    {
+     "name": "img17",
+     "effect": "fade-up",
+     "delay": 865,
+     "dur": 420
+    },
+    {
+     "name": "t18",
+     "effect": "fade-up",
+     "delay": 910,
+     "dur": 420
+    },
+    {
+     "name": "e19",
+     "effect": "fade-up",
+     "delay": 955,
+     "dur": 420
+    },
+    {
+     "name": "img20",
+     "effect": "fade-up",
+     "delay": 1000,
+     "dur": 420
+    },
+    {
+     "name": "t21",
+     "effect": "fade-up",
+     "delay": 1045,
+     "dur": 420
+    },
+    {
+     "name": "e22",
+     "effect": "fade-up",
+     "delay": 1090,
+     "dur": 420
+    },
+    {
+     "name": "img23",
+     "effect": "fade-up",
+     "delay": 1135,
+     "dur": 420
+    },
+    {
+     "name": "t24",
+     "effect": "fade-up",
+     "delay": 1180,
+     "dur": 420
+    },
+    {
+     "name": "e25",
+     "effect": "fade-up",
+     "delay": 1225,
+     "dur": 420
+    },
+    {
+     "name": "img26",
+     "effect": "fade-up",
+     "delay": 1270,
+     "dur": 420
+    },
+    {
+     "name": "t27",
+     "effect": "fade-up",
+     "delay": 1315,
+     "dur": 420
+    },
+    {
+     "name": "e28",
+     "effect": "fade-up",
+     "delay": 1360,
+     "dur": 420
+    },
+    {
+     "name": "img29",
+     "effect": "fade-up",
+     "delay": 1405,
+     "dur": 420
+    },
+    {
+     "name": "t30",
+     "effect": "fade-up",
+     "delay": 1450,
+     "dur": 420
+    },
+    {
+     "name": "e31",
+     "effect": "fade-up",
+     "delay": 1495,
+     "dur": 420
+    },
+    {
+     "name": "img32",
+     "effect": "fade-up",
+     "delay": 1540,
+     "dur": 420
+    },
+    {
+     "name": "t33",
+     "effect": "fade-up",
+     "delay": 1585,
+     "dur": 420
+    },
+    {
+     "name": "e34",
+     "effect": "fade-up",
+     "delay": 1630,
+     "dur": 420
+    },
+    {
+     "name": "img35",
+     "effect": "fade-up",
+     "delay": 1675,
+     "dur": 420
+    },
+    {
+     "name": "t36",
+     "effect": "fade-up",
+     "delay": 1720,
+     "dur": 420
+    },
+    {
+     "name": "e37",
+     "effect": "fade-up",
+     "delay": 1765,
+     "dur": 420
+    },
+    {
+     "name": "img38",
+     "effect": "fade-up",
+     "delay": 1810,
+     "dur": 420
+    },
+    {
+     "name": "t39",
+     "effect": "fade-up",
+     "delay": 1855,
+     "dur": 420
+    },
+    {
+     "name": "e40",
+     "effect": "fade-up",
+     "delay": 1900,
+     "dur": 420
+    },
+    {
+     "name": "img41",
+     "effect": "fade-up",
+     "delay": 1945,
+     "dur": 420
+    },
+    {
+     "name": "t42",
+     "effect": "fade-up",
+     "delay": 1990,
+     "dur": 420
+    },
+    {
+     "name": "t43",
+     "effect": "fade-up",
+     "delay": 1000,
+     "dur": 500
+    }
+   ]
+  }
+ ]
+}

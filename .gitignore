@@ -34,6 +34,11 @@ __pycache__/
 * sample-*.pdf
 book-attachment-*.pdf
 *.epub
+# Solucionario del manual MF1443_3 (book-attachment-8952 descargado de la
+# editorial): sirve solo para montar las claves de las 60 preguntas; no se
+# publica. Las preguntas y las explicaciones propias sí están en
+# MF1443_3/autoevaluacion_60_preguntas.html y en modulo_MF1443_3.html.
+/MF1443_3/autoevaluacion_LIBRO_*.pdf
 
 # Material didáctico entregado por el centro (docencia ajena)
 # Ojo con el nombre, que se parecen: la del centro es «Diapositivas UA2 MF1442.pdf»
@@ -93,3 +98,14 @@ book-attachment-*.pdf
 ssce0110_portfolio*.json
 portfolio_*.json
 backup_*.json
+
+# Carpeta de trabajo del vídeo-resumen (MF1443_3/fuentes/video_resumen_google_slides):
+# láminas a 1080p, los 848 JPEG del clip, el WAV maestro y la caché de voz
+# (≈250 MB). Se regenera sola al lanzar el generador; los entregables (.srt y
+# póster) viven en la raíz de MF1443_3 y no los toca esta regla.
+/MF1443_3/fuentes/video_resumen_google_slides/
+
+# Vídeo-resumen montado (66 MB): supera el máximo recomendado de GitHub (50 MB).
+# Se queda en local y se regenera con MF1443_3/fuentes/generar_video_resumen_google_slides.py;
+# el guion, los subtítulos, el póster y las fuentes sí están versionados.
+/MF1443_3/video_resumen_google_slides.mp4

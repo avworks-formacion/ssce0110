@@ -1,0 +1,1999 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<office:document xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0" xmlns:presentation="urn:oasis:names:tc:opendocument:xmlns:presentation:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:meta="urn:oasis:names:tc:opendocument:xmlns:meta:1.0" office:version="1.2" office:mimetype="application/vnd.oasis.opendocument.presentation">
+  <office:meta>
+    <dc:title>Guía del formador · montar el 1.2.2 en Google Workspace · MF1443_3</dc:title>
+    <dc:creator>Aj Fonts · CEFI Formación (Almonte)</dc:creator>
+    <meta:initial-creator>Aj Fonts · CEFI Formación (Almonte)</meta:initial-creator>
+    <dc:subject>SSCE0110 · MF1443_3 · guía del formador · Drive, Slides, Classroom</dc:subject>
+    <dc:description>Diecinueve láminas para quien monta o imparte el epígrafe 1.2.2: qué piezas hay, por qué no hace falta ningún complemento, cuenta y rol, carpeta de Drive, subida, conversión a Slides, permisos, presentación en aula, Classroom, regeneración y lista de comprobación.</dc:description>
+    <meta:keyword>SSCE0110, MF1443_3, 1.2.2, guía del formador, Google Drive, Google Slides, Classroom, permisos, presentador</meta:keyword>
+  </office:meta>
+  <office:font-face-decls>
+    <style:font-face style:name="Liberation Sans" svg:font-family="'Liberation Sans'" style:font-family-generic="swiss" style:font-pitch="variable"/>
+  </office:font-face-decls>
+  <office:styles>
+    <style:style style:name="frTop" style:family="graphic">
+      <style:graphic-properties draw:fill="none" draw:stroke="none" draw:textarea-vertical-align="top"/>
+    </style:style>
+    <style:style style:name="frMid" style:family="graphic">
+      <style:graphic-properties draw:fill="none" draw:stroke="none" draw:textarea-vertical-align="middle"/>
+    </style:style>
+    <style:style style:name="frBot" style:family="graphic">
+      <style:graphic-properties draw:fill="none" draw:stroke="none" draw:textarea-vertical-align="bottom"/>
+    </style:style>
+    <style:style style:name="Accent" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#3B34C7" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="Accent2" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#00958C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="Dark" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#16152B" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="Paper" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FBFAFF" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="CardBg" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#F6F5FB" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CardW" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FFFFFF" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CellBgW" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FFFFFF" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CellBgAlt" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#F6F5FB" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="CellBgHead" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#16152B" draw:stroke="solid" draw:stroke-color="#16152B" draw:shadow="none" draw:stroke-width="0.03cm"/>
+    </style:style>
+    <style:style style:name="PillIndigo" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#3B34C7" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="PillTeal" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#00958C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="PillMagenta" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#D6218C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="PillAmber" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#F2A20C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="RoundW" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FFFFFF" draw:stroke="solid" draw:stroke-color="#E3E1F0" draw:shadow="none" draw:stroke-width="0.03cm" draw:corner-radius="0.45cm"/>
+    </style:style>
+    <style:style style:name="RoundDark" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#16152B" draw:stroke="solid" draw:stroke-color="#2A2946" draw:shadow="none" draw:stroke-width="0.03cm" draw:corner-radius="0.45cm"/>
+    </style:style>
+    <style:style style:name="CodeBg" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#101426" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none" draw:corner-radius="0.4cm"/>
+    </style:style>
+    <style:style style:name="BtnIndigo" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#3B34C7" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none" draw:corner-radius="0.4cm"/>
+    </style:style>
+    <style:style style:name="BarIndigo" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#3B34C7" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="ChipLIndigo" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#C2CDFF" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none" draw:corner-radius="0.4cm"/>
+    </style:style>
+    <style:style style:name="BtnTeal" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#00958C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none" draw:corner-radius="0.4cm"/>
+    </style:style>
+    <style:style style:name="BarTeal" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#00958C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="ChipLTeal" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#9EE7D4" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none" draw:corner-radius="0.4cm"/>
+    </style:style>
+    <style:style style:name="BtnMagenta" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#D6218C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none" draw:corner-radius="0.4cm"/>
+    </style:style>
+    <style:style style:name="BarMagenta" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#D6218C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="ChipLMagenta" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FFB4D0" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none" draw:corner-radius="0.4cm"/>
+    </style:style>
+    <style:style style:name="BtnAmber" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#F2A20C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none" draw:corner-radius="0.4cm"/>
+    </style:style>
+    <style:style style:name="BarAmber" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#F2A20C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none"/>
+    </style:style>
+    <style:style style:name="ChipLAmber" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FFD68C" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none" draw:corner-radius="0.4cm"/>
+    </style:style>
+    <style:style style:name="CallIndigo" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#EEF0FF" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none" draw:corner-radius="0.35cm"/>
+    </style:style>
+    <style:style style:name="CallTeal" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#E6F6F3" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none" draw:corner-radius="0.35cm"/>
+    </style:style>
+    <style:style style:name="CallAmber" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FFF4E0" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none" draw:corner-radius="0.35cm"/>
+    </style:style>
+    <style:style style:name="CallMagenta" style:family="graphic">
+      <style:graphic-properties draw:fill="solid" draw:fill-color="#FCE8F4" draw:stroke="none" draw:stroke-color="#000000" draw:shadow="none" draw:corner-radius="0.35cm"/>
+    </style:style>
+  </office:styles>
+  <office:automatic-styles>
+    <style:page-layout style:name="pm1">
+      <style:page-layout-properties fo:page-width="33.867cm" fo:page-height="19.05cm" style:print-orientation="landscape" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:margin-left="0cm" fo:margin-right="0cm"/>
+      <style:drawing-page-properties draw:fill="solid" draw:fill-color="#FFFFFF"/>
+    </style:page-layout>
+    <text:list-style style:name="LB">
+      <text:list-level-style-bullet text:level="1" text:bullet-char="•">
+        <style:list-level-properties text:space-before="0.55cm" text:min-label-width="0.5cm" fo:text-align="left"/>
+        <style:text-properties fo:font-size="24pt" fo:color="#3B34C7"/>
+      </text:list-level-style-bullet>
+      <text:list-level-style-bullet text:level="2" text:bullet-char="–">
+        <style:list-level-properties text:space-before="1.1cm" text:min-label-width="0.5cm" fo:text-align="left"/>
+        <style:text-properties fo:font-size="22pt" fo:color="#3B34C7"/>
+      </text:list-level-style-bullet>
+    </text:list-style>
+    <style:style style:name="Kicker" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.2cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="18pt" fo:color="#00958C" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Title" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="100%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="36pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="TitleBig" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.2cm" fo:line-height="100%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="60pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Subtitle" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="SubLight" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="26pt" fo:color="#C9C7DE" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Body" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.16cm" fo:line-height="118%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="26pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BodyS" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.14cm" fo:line-height="118%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Small" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="115%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="22pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Footer" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="12pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardTitle" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.06cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="28pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardBody" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="115%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardNote" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.05cm" fo:line-height="112%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="20pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BigNum" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="48pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BigNumS" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="40pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellBig" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="110%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellText" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="110%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellTextB" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="110%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellSm" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="108%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="22pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellHeadText" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="22pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="PillText" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="18pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="AccentSpan" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="TealSpan" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#00958C" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="WhiteSpan" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BigWhite" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="60pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="KickerDark" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="17pt" fo:color="#4FE0D0" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="TitleG" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.05cm" fo:line-height="100%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="40pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="TitleD" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.15cm" fo:line-height="100%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="62pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="SubG" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.08cm" fo:line-height="115%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="22pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="SubLD" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="115%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#C9C7DE" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardTitleG" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.05cm" fo:line-height="110%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="24pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CardBodyG" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="115%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="20pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BodyG" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.12cm" fo:line-height="118%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="20pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BodySG" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="115%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="19pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="BodySLight" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="115%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="19pt" fo:color="#C9C7DE" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="SmallG" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.08cm" fo:line-height="112%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="17pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="SmallDark" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.08cm" fo:line-height="112%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="17pt" fo:color="#A7A4C4" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="FooterG" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="12pt" fo:color="#5A5872" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="FooterDark" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="12pt" fo:color="#8F8CB0" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="ChipText" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="center" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="15pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="ChipTextD" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="center" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="15pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Badge" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="center" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="120%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="28pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="Mega" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="100%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="190pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="MegaLabel" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.05cm" fo:line-height="105%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="32pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellBigG" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="110%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="20pt" fo:color="#16152B" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellSmG" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="108%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="19pt" fo:color="#16152B" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CellHeadG" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.1cm" fo:line-height="108%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="19pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="CodeG" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="start" fo:margin-top="0cm" fo:margin-bottom="0.04cm" fo:line-height="128%"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="16pt" fo:color="#E6EDF7" fo:font-weight="normal" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="AccentSpanG" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="20pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="TealSpanG" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="20pt" fo:color="#00958C" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="WhiteSpanG" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="20pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal"/>
+    </style:style>
+    <style:style style:name="LinkG" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="18pt" fo:color="#3B34C7" fo:font-weight="bold" fo:font-style="normal" style:text-underline-style="solid" style:text-underline-width="auto" style:text-underline-color="font-color"/>
+    </style:style>
+    <style:style style:name="LinkDarkG" style:family="text">
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="18pt" fo:color="#FFFFFF" fo:font-weight="bold" fo:font-style="normal" style:text-underline-style="solid" style:text-underline-width="auto" style:text-underline-color="font-color"/>
+    </style:style>
+  </office:automatic-styles>
+  <office:master-styles>
+    <style:master-page style:name="Default" style:page-layout-name="pm1"/>
+  </office:master-styles>
+  <office:body>
+    <office:presentation>
+      <draw:page draw:name="Portada" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Dark" draw:name="fondo" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="Accent" draw:name="r2" svg:x="0cm" svg:y="0cm" svg:width="0.55cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="Accent2" draw:name="r3" svg:x="0.55cm" svg:y="0cm" svg:width="0.18cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="BtnTeal" draw:name="r4" svg:x="2.3cm" svg:y="2.6cm" svg:width="9.661677083333334cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t5" svg:x="2.5cm" svg:y="2.8200000000000003cm" svg:width="9.261677083333334cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">GUÍA DEL FORMADOR · MF1443_3</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.3cm" svg:y="4.05cm" svg:width="28.6cm" svg:height="4.9cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleD">Montar el 1.2.2 en Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.3cm" svg:y="9.3cm" svg:width="26.6cm" svg:height="3.2cm">
+          <draw:text-box>
+            <text:p text:style-name="SubLD">De los archivos del repositorio a la carpeta que abre el alumnado: subir, convertir, compartir, presentar y regenerar. Sin instalar nada.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="BtnTeal" draw:name="r8" svg:x="2.3cm" svg:y="13.0cm" svg:width="5.859035807291666cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.5cm" svg:y="13.22cm" svg:width="5.459035807291666cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">0 COMPLEMENTOS</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="BtnMagenta" draw:name="r10" svg:x="8.509035807291665cm" svg:y="13.0cm" svg:width="5.5751875cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="8.709035807291665cm" svg:y="13.22cm" svg:width="5.1751875cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">13 LÁMINAS · 16:9</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="BtnAmber" draw:name="r12" svg:x="14.434223307291665cm" svg:y="13.0cm" svg:width="5.031634114583333cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t13" svg:x="14.634223307291665cm" svg:y="13.22cm" svg:width="4.631634114583333cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">DRIVE + SLIDES</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="26.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="FooterDark">SSCE0110 · Aj Fonts · CEFI Formación (Almonte) · revisado el 16/12/2026</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="30.2cm" svg:y="17.55cm" svg:width="1.8cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="FooterDark">1</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: esta guía no repite el contenido del epígrafe (el párrafo y sus tipos están en la teoría y en los decks).</text:p>
+              <text:p text:style-name="Body">Explica el envoltorio: qué archivos hay, dónde se publican, con qué permisos y cómo se regeneran.</text:p>
+              <text:p text:style-name="Body">La idea que hay que llevarse: se hace todo desde el navegador, con una cuenta de Google y cero instalaciones.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="QueEs" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarIndigo" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnIndigo" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="3.0556927083333334cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="2.6556927083333335cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">LA GUÍA</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">Qué es esta guía y para quién</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="1.275168472222222cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">El envoltorio: archivos, publicación y permisos. El contenido no se repite.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r6" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="9.6cm" svg:height="5.527231111111111cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r7" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="0.16cm" svg:height="5.527231111111111cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.5cm" svg:y="6.258557361111111cm" svg:width="8.65cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Para quién</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.5cm" svg:y="7.506994027777778cm" svg:width="8.6cm" svg:height="3.878794444444445cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Quien monta o imparte: formador o profesor del módulo.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r10" svg:x="12.1cm" svg:y="5.998557361111112cm" svg:width="9.6cm" svg:height="5.527231111111111cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r11" svg:x="12.1cm" svg:y="5.998557361111112cm" svg:width="0.16cm" svg:height="5.527231111111111cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="12.6cm" svg:y="6.258557361111111cm" svg:width="8.65cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Qué explica</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t13" svg:x="12.6cm" svg:y="7.506994027777778cm" svg:width="8.6cm" svg:height="3.878794444444445cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">El envoltorio: archivos que se entregan, dónde se publican y con qué permisos.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r14" svg:x="22.2cm" svg:y="5.998557361111112cm" svg:width="9.6cm" svg:height="5.527231111111111cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r15" svg:x="22.2cm" svg:y="5.998557361111112cm" svg:width="0.16cm" svg:height="5.527231111111111cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="22.7cm" svg:y="6.258557361111111cm" svg:width="8.65cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Qué no repite</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t17" svg:x="22.7cm" svg:y="7.506994027777778cm" svg:width="8.6cm" svg:height="3.878794444444445cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">El contenido del epígrafe: está en la teoría y en los decks.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CallTeal" draw:name="r18" svg:x="2.0cm" svg:y="12.025788472222223cm" svg:width="29.8cm" svg:height="2.459397222222222cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r19" svg:x="2.0cm" svg:y="12.025788472222223cm" svg:width="0.18cm" svg:height="2.459397222222222cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t20" svg:x="2.65cm" svg:y="12.295788472222222cm" svg:width="28.7cm" svg:height="2.059397222222222cm">
+          <draw:text-box>
+            <text:p text:style-name="BodySG">Al alumnado no se le entrega esta guía: <text:span text:style-name="AccentSpanG">se le entrega un solo enlace, el de la carpeta de Drive.</text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">2</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: la guía es para quien monta o imparte, no para el grupo. Al alumnado se le manda un enlace.</text:p>
+              <text:p text:style-name="Body">Si alguien pregunta por los contenidos de tipografía, párrafo o sangría, se le remite a la teoría y a los decks; aquí solo se monta la entrega.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Piezas" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarIndigo" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnIndigo" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="4.016626302083334cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="3.616626302083334cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">LAS PIEZAS</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">Cuatro piezas, dos decks</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="1.275168472222222cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">El repositorio guarda el origen; Drive guarda lo que abre el alumnado.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="piezas-c0-0" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="14.2cm" svg:height="1.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="piezas-t0-0" svg:x="2.16cm" svg:y="6.1285573611111115cm" svg:width="13.879999999999999cm" svg:height="0.8500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadG">Pieza y archivo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="piezas-c0-1" svg:x="16.2cm" svg:y="5.998557361111112cm" svg:width="15.6cm" svg:height="1.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="piezas-t0-1" svg:x="16.36cm" svg:y="6.1285573611111115cm" svg:width="15.28cm" svg:height="0.8500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadG">Para qué sirve</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="piezas-c1-0" svg:x="2.0cm" svg:y="7.048557361111111cm" svg:width="14.2cm" svg:height="1.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="piezas-t1-0" svg:x="2.16cm" svg:y="7.178557361111111cm" svg:width="13.879999999999999cm" svg:height="1.75cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBigG">Deck de proyección (13) · presentacion_…_parrafo_aula.pptx</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="piezas-c1-1" svg:x="16.2cm" svg:y="7.048557361111111cm" svg:width="15.6cm" svg:height="1.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="piezas-t1-1" svg:x="16.36cm" svg:y="7.178557361111111cm" svg:width="15.28cm" svg:height="1.75cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Se proyecta en clase: cuerpo 24–28 pt, seis líneas por lámina y notas en las trece.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="piezas-c2-0" svg:x="2.0cm" svg:y="8.99855736111111cm" svg:width="14.2cm" svg:height="1.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="piezas-t2-0" svg:x="2.16cm" svg:y="9.128557361111111cm" svg:width="13.879999999999999cm" svg:height="1.75cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBigG">Deck de estudio (23) · presentacion_…_parrafo.pptx</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="piezas-c2-1" svg:x="16.2cm" svg:y="8.99855736111111cm" svg:width="15.6cm" svg:height="1.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="piezas-t2-1" svg:x="16.36cm" svg:y="9.128557361111111cm" svg:width="15.28cm" svg:height="1.75cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Material de lectura con el test de diez preguntas. No se proyecta.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="piezas-c3-0" svg:x="2.0cm" svg:y="10.94855736111111cm" svg:width="14.2cm" svg:height="1.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="piezas-t3-0" svg:x="2.16cm" svg:y="11.07855736111111cm" svg:width="13.879999999999999cm" svg:height="1.75cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBigG">Generadores y auditoría · MF1443_3/fuentes/</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="piezas-c3-1" svg:x="16.2cm" svg:y="10.94855736111111cm" svg:width="15.6cm" svg:height="1.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="piezas-t3-1" svg:x="16.36cm" svg:y="11.07855736111111cm" svg:width="15.28cm" svg:height="1.75cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Regenerar los decks sin PowerPoint y comprobar que caben (sección 8).</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="piezas-c4-0" svg:x="2.0cm" svg:y="12.89855736111111cm" svg:width="14.2cm" svg:height="1.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="piezas-t4-0" svg:x="2.16cm" svg:y="13.02855736111111cm" svg:width="13.879999999999999cm" svg:height="1.75cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBigG">Entrega en la nube · carpeta «MF1443_3 · 1.2.2 El párrafo»</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="piezas-c4-1" svg:x="16.2cm" svg:y="12.89855736111111cm" svg:width="15.6cm" svg:height="1.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="piezas-t4-1" svg:x="16.36cm" svg:y="13.02855736111111cm" svg:width="15.28cm" svg:height="1.75cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Dos presentaciones nativas de Slides (13 y 23) y el PDF, compartidas por enlace.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CallIndigo" draw:name="r26" svg:x="2.0cm" svg:y="15.298557361111108cm" svg:width="29.8cm" svg:height="1.5546986111111112cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r27" svg:x="2.0cm" svg:y="15.298557361111108cm" svg:width="0.18cm" svg:height="1.5546986111111112cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t28" svg:x="2.65cm" svg:y="15.568557361111107cm" svg:width="28.7cm" svg:height="1.1546986111111113cm">
+          <draw:text-box>
+            <text:p text:style-name="BodySG">En la carpeta compartida quedan tres archivos: <text:span text:style-name="AccentSpanG">Slides de 13, Slides de 23 y el PDF.</text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">3</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: la tabla distingue el origen (repositorio) de la entrega (Drive). Son dos decks del mismo contenido: 13 láminas para proyectar y 23 para leer.</text:p>
+              <text:p text:style-name="Body">En la carpeta compartida solo hay tres archivos: las dos presentaciones nativas y el PDF de respaldo.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="CeroComplementos" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Dark" draw:name="fondo" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="Accent" draw:name="r2" svg:x="0cm" svg:y="0cm" svg:width="0.55cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="Accent2" draw:name="r3" svg:x="0.55cm" svg:y="0cm" svg:width="0.18cm" svg:height="19.05cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.3cm" svg:y="2.55cm" svg:width="20.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="KickerDark">LO PRIMERO</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="cifra" svg:x="2.4cm" svg:y="4.0cm" svg:width="13.0cm" svg:height="7.7cm">
+          <draw:text-box>
+            <text:p text:style-name="Mega">0</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="etiqueta" svg:x="2.8cm" svg:y="11.3cm" svg:width="13.0cm" svg:height="2.7cm">
+          <draw:text-box>
+            <text:p text:style-name="MegaLabel">complementos</text:p>
+            <text:p text:style-name="MegaLabel">que instalar</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r7" svg:x="17.4cm" svg:y="5.6cm" svg:width="14.4cm" svg:height="2.5265988888888886cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="17.95cm" svg:y="5.869999999999999cm" svg:width="13.3cm" svg:height="2.1265988888888887cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyG">Solo un navegador y una cuenta de Google.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r9" svg:x="17.4cm" svg:y="8.52659888888889cm" svg:width="14.4cm" svg:height="2.5265988888888886cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t10" svg:x="17.95cm" svg:y="8.796598888888889cm" svg:width="13.3cm" svg:height="2.1265988888888887cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyG">Ni Drive para escritorio, ni plantillas, ni complementos del Marketplace.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r11" svg:x="17.4cm" svg:y="11.45319777777778cm" svg:width="14.4cm" svg:height="2.5265988888888886cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="17.95cm" svg:y="11.723197777777779cm" svg:width="13.3cm" svg:height="2.1265988888888887cm">
+          <draw:text-box>
+            <text:p text:style-name="BodyG">Si alguien dice que hace falta un complemento, no es cierto.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="26.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="FooterDark">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="30.2cm" svg:y="17.55cm" svg:width="1.8cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="FooterDark">4</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: Drive y Slides se usan desde el navegador con una cuenta de Google. No hay que descargar Drive para escritorio ni instalar complementos.</text:p>
+              <text:p text:style-name="Body">Si alguien ha oído que hace falta un complemento del Marketplace para presentar, se le dice con claridad que no es cierto.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="SinComplementos" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarIndigo" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnIndigo" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="4.66287109375cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="4.262871093749999cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">LA PREGUNTA</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">Por qué no hace falta</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="1.275168472222222cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">Cuatro razones; ninguna depende de instalar nada en ningún equipo.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r6" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="14.3cm" svg:height="4.756270555555555cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r7" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="0.16cm" svg:height="4.756270555555555cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.5cm" svg:y="6.258557361111111cm" svg:width="13.350000000000001cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Las notas viajan dentro</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.5cm" svg:y="7.506994027777778cm" svg:width="13.3cm" svg:height="3.107833888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Las 13 láminas llevan notesSlide y sobreviven a la conversión a Slides.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r10" svg:x="17.5cm" svg:y="5.998557361111112cm" svg:width="14.3cm" svg:height="4.756270555555555cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r11" svg:x="17.5cm" svg:y="5.998557361111112cm" svg:width="0.16cm" svg:height="4.756270555555555cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="18.0cm" svg:y="6.258557361111111cm" svg:width="13.350000000000001cm" svg:height="2.2468733333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">La vista de presentador es nativa</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t13" svg:x="18.0cm" svg:y="8.545430694444445cm" svg:width="13.3cm" svg:height="2.0693972222222223cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">En el desplegable de Presentar: notas y cronómetro en otra ventana.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r14" svg:x="2.0cm" svg:y="11.204827916666666cm" svg:width="14.3cm" svg:height="4.6225325cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r15" svg:x="2.0cm" svg:y="11.204827916666666cm" svg:width="0.16cm" svg:height="4.6225325cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="2.5cm" svg:y="11.464827916666666cm" svg:width="13.350000000000001cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Los complementos no viajan</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t17" svg:x="2.5cm" svg:y="12.713264583333332cm" svg:width="13.3cm" svg:height="2.974095833333334cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Se instalan en cada cuenta, no en el archivo: quien reciba el enlace no los tendría.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r18" svg:x="17.5cm" svg:y="11.204827916666666cm" svg:width="14.3cm" svg:height="4.6225325cm"/>
+        <draw:rect draw:style-name="PillAmber" draw:name="r19" svg:x="17.5cm" svg:y="11.204827916666666cm" svg:width="0.16cm" svg:height="4.6225325cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t20" svg:x="18.0cm" svg:y="11.464827916666666cm" svg:width="13.350000000000001cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Y piden permisos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t21" svg:x="18.0cm" svg:y="12.713264583333332cm" svg:width="13.3cm" svg:height="2.974095833333334cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Acceso a tus archivos de Drive para proyectar trece láminas: riesgo gratuito.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">5</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: las cuatro razones se resumen en una: lo que hace falta ya está en el archivo o en el navegador.</text:p>
+              <text:p text:style-name="Body">La más contundente para el aula es la tercera: los complementos se instalan por cuenta, así que quien reciba el enlace no vería lo mismo.</text:p>
+              <text:p text:style-name="Body">Para la vista de presentador hay que permitir ventanas emergentes de docs.google.com.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="ComplementosOpcionales" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarIndigo" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnIndigo" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="7.0943919270833335cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="6.694391927083333cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">SI AUN ASÍ SE QUIEREN</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">Opcionales y de quien prepara</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="1.275168472222222cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">Son opcionales y de quien prepara: ninguno es necesario para lo que hay montado.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="opcionales-c0-0" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="8.0cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t0-0" svg:x="2.16cm" svg:y="6.1285573611111115cm" svg:width="7.68cm" svg:height="0.75cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadG">Complemento</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="opcionales-c0-1" svg:x="10.0cm" svg:y="5.998557361111112cm" svg:width="8.2cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t0-1" svg:x="10.16cm" svg:y="6.1285573611111115cm" svg:width="7.879999999999999cm" svg:height="0.75cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadG">Para qué</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="opcionales-c0-2" svg:x="18.2cm" svg:y="5.998557361111112cm" svg:width="13.6cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t0-2" svg:x="18.36cm" svg:y="6.1285573611111115cm" svg:width="13.28cm" svg:height="0.75cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadG">Aviso</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="opcionales-c1-0" svg:x="2.0cm" svg:y="6.948557361111112cm" svg:width="8.0cm" svg:height="1.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t1-0" svg:x="2.16cm" svg:y="7.078557361111112cm" svg:width="7.68cm" svg:height="1.6500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBigG">Remote for Slides</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="opcionales-c1-1" svg:x="10.0cm" svg:y="6.948557361111112cm" svg:width="8.2cm" svg:height="1.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t1-1" svg:x="10.16cm" svg:y="7.078557361111112cm" svg:width="7.879999999999999cm" svg:height="1.6500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Pasar láminas desde el móvil</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="opcionales-c1-2" svg:x="18.2cm" svg:y="6.948557361111112cm" svg:width="13.6cm" svg:height="1.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t1-2" svg:x="18.36cm" svg:y="7.078557361111112cm" svg:width="13.28cm" svg:height="1.6500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Pide acceso a tus presentaciones; con un mando USB no hace falta.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="opcionales-c2-0" svg:x="2.0cm" svg:y="8.798557361111111cm" svg:width="8.0cm" svg:height="1.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t2-0" svg:x="2.16cm" svg:y="8.928557361111112cm" svg:width="7.68cm" svg:height="1.6500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBigG">Slides Timer</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="opcionales-c2-1" svg:x="10.0cm" svg:y="8.798557361111111cm" svg:width="8.2cm" svg:height="1.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t2-1" svg:x="10.16cm" svg:y="8.928557361111112cm" svg:width="7.879999999999999cm" svg:height="1.6500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Cronómetro visible en la lámina</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="opcionales-c2-2" svg:x="18.2cm" svg:y="8.798557361111111cm" svg:width="13.6cm" svg:height="1.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t2-2" svg:x="18.36cm" svg:y="8.928557361111112cm" svg:width="13.28cm" svg:height="1.6500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Se instala por cuenta; el público no lo ve si no está en el aula.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="opcionales-c3-0" svg:x="2.0cm" svg:y="10.648557361111111cm" svg:width="8.0cm" svg:height="1.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t3-0" svg:x="2.16cm" svg:y="10.778557361111112cm" svg:width="7.68cm" svg:height="1.6500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBigG">Unsplash Photos</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="opcionales-c3-1" svg:x="10.0cm" svg:y="10.648557361111111cm" svg:width="8.2cm" svg:height="1.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t3-1" svg:x="10.16cm" svg:y="10.778557361111112cm" svg:width="7.879999999999999cm" svg:height="1.6500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Fotos con licencia libre</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="opcionales-c3-2" svg:x="18.2cm" svg:y="10.648557361111111cm" svg:width="13.6cm" svg:height="1.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t3-2" svg:x="18.36cm" svg:y="10.778557361111112cm" svg:width="13.28cm" svg:height="1.6500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Pide permiso de lectura; el deck no usa fotos.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="opcionales-c4-0" svg:x="2.0cm" svg:y="12.49855736111111cm" svg:width="8.0cm" svg:height="1.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t4-0" svg:x="2.16cm" svg:y="12.628557361111111cm" svg:width="7.68cm" svg:height="1.6500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBigG">Slides Toolbox</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="opcionales-c4-1" svg:x="10.0cm" svg:y="12.49855736111111cm" svg:width="8.2cm" svg:height="1.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t4-1" svg:x="10.16cm" svg:y="12.628557361111111cm" svg:width="7.879999999999999cm" svg:height="1.6500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Alinear y limpiar formas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="opcionales-c4-2" svg:x="18.2cm" svg:y="12.49855736111111cm" svg:width="13.6cm" svg:height="1.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t4-2" svg:x="18.36cm" svg:y="12.628557361111111cm" svg:width="13.28cm" svg:height="1.6500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Útil para editar; estorba en clase.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="opcionales-c5-0" svg:x="2.0cm" svg:y="14.34855736111111cm" svg:width="8.0cm" svg:height="1.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t5-0" svg:x="2.16cm" svg:y="14.478557361111111cm" svg:width="7.68cm" svg:height="1.6500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBigG">Pear Deck / Nearpod</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="opcionales-c5-1" svg:x="10.0cm" svg:y="14.34855736111111cm" svg:width="8.2cm" svg:height="1.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t5-1" svg:x="10.16cm" svg:y="14.478557361111111cm" svg:width="7.879999999999999cm" svg:height="1.6500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Preguntas en directo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="opcionales-c5-2" svg:x="18.2cm" svg:y="14.34855736111111cm" svg:width="13.6cm" svg:height="1.85cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="opcionales-t5-2" svg:x="18.36cm" svg:y="14.478557361111111cm" svg:width="13.28cm" svg:height="1.6500000000000001cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Cambia el deck y pide cuenta de centro; es otro modelo de clase.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">6</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: si se instala uno, se hace en el equipo desde el que se presenta, se comprueba antes de clase y se desinstala al terminar si no se va a usar más.</text:p>
+              <text:p text:style-name="Body">El aviso que importa es el de los permisos: casi todos piden acceso a las presentaciones o a la cuenta. Para proyectar trece láminas no compensa.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="CuentaRol" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarTeal" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnTeal" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="5.437438802083334cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="5.037438802083334cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">PASO 1 · CUENTA</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">Cuenta, rol y navegador</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="1.275168472222222cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">Lo único imprescindible: una cuenta de Google y un navegador actualizado.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r6" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="14.3cm" svg:height="4.6225325cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r7" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="0.16cm" svg:height="4.6225325cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.5cm" svg:y="6.258557361111111cm" svg:width="13.350000000000001cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Cuenta personal o del centro</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.5cm" svg:y="7.506994027777778cm" svg:width="13.3cm" svg:height="2.974095833333334cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Con Workspace del centro, el administrador puede bloquear el enlace público.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r10" svg:x="17.5cm" svg:y="5.998557361111112cm" svg:width="14.3cm" svg:height="4.6225325cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r11" svg:x="17.5cm" svg:y="5.998557361111112cm" svg:width="0.16cm" svg:height="4.6225325cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="18.0cm" svg:y="6.258557361111111cm" svg:width="13.350000000000001cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">La cuenta no puede caducar</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t13" svg:x="18.0cm" svg:y="7.506994027777778cm" svg:width="13.3cm" svg:height="2.974095833333334cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Si es de alumno o temporal, el enlace deja de funcionar cuando se cierra.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r14" svg:x="2.0cm" svg:y="11.071089861111112cm" svg:width="14.3cm" svg:height="4.6225325cm"/>
+        <draw:rect draw:style-name="PillMagenta" draw:name="r15" svg:x="2.0cm" svg:y="11.071089861111112cm" svg:width="0.16cm" svg:height="4.6225325cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="2.5cm" svg:y="11.331089861111112cm" svg:width="13.350000000000001cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Rol en Classroom</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t17" svg:x="2.5cm" svg:y="12.579526527777778cm" svg:width="13.3cm" svg:height="2.974095833333334cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Matriculada como alumna no se puede crear material: la API responde 403.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r18" svg:x="17.5cm" svg:y="11.071089861111112cm" svg:width="14.3cm" svg:height="4.6225325cm"/>
+        <draw:rect draw:style-name="PillAmber" draw:name="r19" svg:x="17.5cm" svg:y="11.071089861111112cm" svg:width="0.16cm" svg:height="4.6225325cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t20" svg:x="18.0cm" svg:y="11.331089861111112cm" svg:width="13.350000000000001cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Navegador</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t21" svg:x="18.0cm" svg:y="12.579526527777778cm" svg:width="13.3cm" svg:height="2.974095833333334cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Permitir ventanas emergentes de docs.google.com. No hay que instalar nada.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">7</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: la cuenta de prueba de la entrega fue crujeink@gmail.com, una cuenta personal: nadie más decide los permisos de compartir. Con cuenta del centro, el administrador puede bloquear «cualquiera con el enlace».</text:p>
+              <text:p text:style-name="Body">Ojo con usar la cuenta temporal del aula: cuando se cierra, los enlaces dejan de funcionar. Para material de curso, cuenta del centro o cuenta propia.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="CarpetaDrive" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarTeal" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnTeal" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="5.790409505208333cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="5.390409505208333cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">PASO 2 · CARPETA</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">Preparar la carpeta en Drive</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="1.275168472222222cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">Una carpeta, un enlace: lo que se comparte es la carpeta, no cada archivo.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r6" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="9.6cm" svg:height="8.235667777777778cm"/>
+        <draw:rect draw:style-name="BtnIndigo" draw:name="r7" svg:x="2.45cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t8" svg:x="2.45cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">1</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.5cm" svg:y="7.968557361111112cm" svg:width="8.65cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Crear la carpeta</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t10" svg:x="2.5cm" svg:y="9.176994027777779cm" svg:width="8.6cm" svg:height="4.93723111111111cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">En Mi unidad, con nombre estable: MF1443_3 · 1.2.2 El párrafo.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r11" svg:x="12.049999999999999cm" svg:y="5.998557361111112cm" svg:width="9.6cm" svg:height="8.235667777777778cm"/>
+        <draw:rect draw:style-name="BtnTeal" draw:name="r12" svg:x="12.499999999999998cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t13" svg:x="12.499999999999998cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">2</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t14" svg:x="12.549999999999999cm" svg:y="7.968557361111112cm" svg:width="8.65cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">El nombre importa</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t15" svg:x="12.549999999999999cm" svg:y="9.176994027777779cm" svg:width="8.6cm" svg:height="4.93723111111111cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Es lo primero que ve quien abre el enlace y lo que se cita en Classroom.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r16" svg:x="22.099999999999998cm" svg:y="5.998557361111112cm" svg:width="9.6cm" svg:height="8.235667777777778cm"/>
+        <draw:rect draw:style-name="BtnMagenta" draw:name="r17" svg:x="22.549999999999997cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t18" svg:x="22.549999999999997cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">3</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t19" svg:x="22.599999999999998cm" svg:y="7.968557361111112cm" svg:width="8.65cm" svg:height="2.2468733333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Mejor en unidad compartida</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t20" svg:x="22.599999999999998cm" svg:y="10.215430694444445cm" svg:width="8.6cm" svg:height="3.8987944444444436cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">El material sobrevive a cambios de profesorado; las reglas las fija el administrador.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CallTeal" draw:name="r21" svg:x="2.0cm" svg:y="14.584225138888888cm" svg:width="29.8cm" svg:height="2.459397222222222cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r22" svg:x="2.0cm" svg:y="14.584225138888888cm" svg:width="0.18cm" svg:height="2.459397222222222cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t23" svg:x="2.65cm" svg:y="14.854225138888888cm" svg:width="28.7cm" svg:height="2.059397222222222cm">
+          <draw:text-box>
+            <text:p text:style-name="BodySG">Una sola carpeta y no una por archivo: <text:span text:style-name="AccentSpanG">se comparte un enlace, no tres; si se sustituye el PDF, el enlace sigue valiendo.</text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">8</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: la carpeta que está en uso se llama «MF1443_3 · 1.2.2 El párrafo» y vive dentro de «CEFI.SSCE0110 HABILITACIÓN DOCENTE».</text:p>
+              <text:p text:style-name="Body">El nombre no es decorativo: es lo primero que ve quien recibe el enlace y lo que se cita en Classroom. Módulo, epígrafe y título, en ese orden.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="SubirOriginales" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarTeal" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnTeal" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="4.9183593750000005cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="4.518359375cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">PASO 3 · SUBIR</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">Subir los originales, sin forzar el formato</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="1.275168472222222cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">Tal como salen del repositorio: los dos .pptx y el PDF de proyección.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r6" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="14.3cm" svg:height="3.7178338888888884cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r7" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="0.16cm" svg:height="3.7178338888888884cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.5cm" svg:y="6.258557361111111cm" svg:width="13.350000000000001cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Qué se sube</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.5cm" svg:y="7.506994027777778cm" svg:width="13.3cm" svg:height="2.0693972222222223cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">El .pptx de 13, el .pptx de 23 y el .pdf de proyección.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r10" svg:x="17.5cm" svg:y="5.998557361111112cm" svg:width="14.3cm" svg:height="3.7178338888888884cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r11" svg:x="17.5cm" svg:y="5.998557361111112cm" svg:width="0.16cm" svg:height="3.7178338888888884cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="18.0cm" svg:y="6.258557361111111cm" svg:width="13.350000000000001cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Cómo se sube</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t13" svg:x="18.0cm" svg:y="7.506994027777778cm" svg:width="13.3cm" svg:height="2.0693972222222223cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Arrastrar a la carpeta o Nuevo → Subir archivos.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CallAmber" draw:name="r14" svg:x="2.0cm" svg:y="10.216391250000001cm" svg:width="29.8cm" svg:height="2.459397222222222cm"/>
+        <draw:rect draw:style-name="PillAmber" draw:name="r15" svg:x="2.0cm" svg:y="10.216391250000001cm" svg:width="0.18cm" svg:height="2.459397222222222cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="2.65cm" svg:y="10.48639125cm" svg:width="28.7cm" svg:height="2.059397222222222cm">
+          <draw:text-box>
+            <text:p text:style-name="BodySG">No se fuerza el tipo «Presentación de Google» en la subida: <text:span text:style-name="AccentSpanG">por API, Drive devuelve HTTP 400 invalidContentType</text:span>; en la interfaz, subir un .pptx solo lo guarda.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CallIndigo" draw:name="r17" svg:x="2.0cm" svg:y="13.125788472222222cm" svg:width="29.8cm" svg:height="2.459397222222222cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r18" svg:x="2.0cm" svg:y="13.125788472222222cm" svg:width="0.18cm" svg:height="2.459397222222222cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t19" svg:x="2.65cm" svg:y="13.395788472222222cm" svg:width="28.7cm" svg:height="2.059397222222222cm">
+          <draw:text-box>
+            <text:p text:style-name="BodySG">No activar «Convertir los archivos subidos a formato de Google»: <text:span text:style-name="AccentSpanG">es global y hace perder el original .pptx sin avisar.</text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">9</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: se suben los originales sin tocar el tipo. Si se pide por API que entre ya como presentación de Google, Drive responde 400 invalidContentType.</text:p>
+              <text:p text:style-name="Body">Tampoco se activa la conversión automática de Drive: es global para todas las subidas y se queda sin el .pptx original. La conversión se hace copiando, en el paso siguiente.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="ConvertirSlides" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarTeal" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnTeal" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="6.38828515625cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="5.98828515625cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">PASO 4 · CONVERTIR</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">Convertir a presentación de Google</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="1.275168472222222cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">Una copia nativa en la misma carpeta; el .pptx original se queda donde estaba.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r6" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="7.05cm" svg:height="8.235667777777778cm"/>
+        <draw:rect draw:style-name="BtnIndigo" draw:name="r7" svg:x="2.45cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t8" svg:x="2.45cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">1</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.5cm" svg:y="7.968557361111112cm" svg:width="6.1cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Abrir el .pptx</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t10" svg:x="2.5cm" svg:y="9.176994027777779cm" svg:width="6.05cm" svg:height="4.93723111111111cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Doble clic o Abrir con → Presentaciones de Google.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r11" svg:x="9.45cm" svg:y="5.998557361111112cm" svg:width="7.05cm" svg:height="8.235667777777778cm"/>
+        <draw:rect draw:style-name="BtnTeal" draw:name="r12" svg:x="9.899999999999999cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t13" svg:x="9.899999999999999cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">2</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t14" svg:x="9.95cm" svg:y="7.968557361111112cm" svg:width="6.1cm" svg:height="2.2468733333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Guardar como…</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t15" svg:x="9.95cm" svg:y="10.215430694444445cm" svg:width="6.05cm" svg:height="3.8987944444444436cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Archivo → Guardar como presentación de Google.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r16" svg:x="16.9cm" svg:y="5.998557361111112cm" svg:width="7.05cm" svg:height="8.235667777777778cm"/>
+        <draw:rect draw:style-name="BtnMagenta" draw:name="r17" svg:x="17.349999999999998cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t18" svg:x="17.349999999999998cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">3</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t19" svg:x="17.4cm" svg:y="7.968557361111112cm" svg:width="6.1cm" svg:height="2.2468733333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Renombrar la copia</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t20" svg:x="17.4cm" svg:y="10.215430694444445cm" svg:width="6.05cm" svg:height="3.8987944444444436cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">«1.2.2 El párrafo · proyección (13 láminas)».</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r21" svg:x="24.349999999999998cm" svg:y="5.998557361111112cm" svg:width="7.05cm" svg:height="8.235667777777778cm"/>
+        <draw:rect draw:style-name="BtnAmber" draw:name="r22" svg:x="24.799999999999997cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t23" svg:x="24.799999999999997cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">4</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t24" svg:x="24.849999999999998cm" svg:y="7.968557361111112cm" svg:width="6.1cm" svg:height="2.2468733333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Comprobar y limpiar</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t25" svg:x="24.849999999999998cm" svg:y="10.215430694444445cm" svg:width="6.05cm" svg:height="3.8987944444444436cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">13 diapositivas, 16:9 y notas; borrar los .pptx de la carpeta.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CallAmber" draw:name="r26" svg:x="2.0cm" svg:y="14.534225138888889cm" svg:width="29.8cm" svg:height="2.459397222222222cm"/>
+        <draw:rect draw:style-name="PillAmber" draw:name="r27" svg:x="2.0cm" svg:y="14.534225138888889cm" svg:width="0.18cm" svg:height="2.459397222222222cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t28" svg:x="2.65cm" svg:y="14.804225138888889cm" svg:width="28.7cm" svg:height="2.059397222222222cm">
+          <draw:text-box>
+            <text:p text:style-name="BodySG">La conversión congela una foto del archivo: <text:span text:style-name="AccentSpanG">si se regenera el .pptx hay que volver a subir, convertir y sustituir.</text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">10</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: la copia nativa se renombra con el nombre que verá el alumnado; la de 23 láminas se llama «1.2.2 El párrafo · estudio (23 láminas)».</text:p>
+              <text:p text:style-name="Body">Antes de borrar nada se comprueban las 13 diapositivas, el 16:9 y las notas (Ver → Mostrar notas del orador). Después se borran los .pptx intermedios para que queden tres archivos.</text:p>
+              <text:p text:style-name="Body">Por API, la conversión es una copia con tipo google-apps.presentation y el borrado del .pptx; lo que se edite en Slides no vuelve al repositorio.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="CompartirCarpeta" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarTeal" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnTeal" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="6.436819661458333cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="6.036819661458333cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">PASO 5 · COMPARTIR</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">Compartir la carpeta: lector, por enlace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="1.275168472222222cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">El alumnado abre sin cuenta, sin instalar nada y sin tocar el repositorio.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r6" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="9.6cm" svg:height="7.197231111111111cm"/>
+        <draw:rect draw:style-name="BtnIndigo" draw:name="r7" svg:x="2.45cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t8" svg:x="2.45cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">1</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.5cm" svg:y="7.968557361111112cm" svg:width="8.65cm" svg:height="2.2468733333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Clic derecho en la carpeta</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t10" svg:x="2.5cm" svg:y="10.215430694444445cm" svg:width="8.6cm" svg:height="2.860357777777777cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Compartir → Compartir con otros.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r11" svg:x="12.049999999999999cm" svg:y="5.998557361111112cm" svg:width="9.6cm" svg:height="7.197231111111111cm"/>
+        <draw:rect draw:style-name="BtnTeal" draw:name="r12" svg:x="12.499999999999998cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t13" svg:x="12.499999999999998cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">2</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t14" svg:x="12.549999999999999cm" svg:y="7.968557361111112cm" svg:width="8.65cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Cambiar el acceso</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t15" svg:x="12.549999999999999cm" svg:y="9.176994027777779cm" svg:width="8.6cm" svg:height="3.8987944444444436cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">De «Restringido» a «Cualquier persona que tenga el enlace», rol Lector.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r16" svg:x="22.099999999999998cm" svg:y="5.998557361111112cm" svg:width="9.6cm" svg:height="7.197231111111111cm"/>
+        <draw:rect draw:style-name="BtnMagenta" draw:name="r17" svg:x="22.549999999999997cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t18" svg:x="22.549999999999997cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">3</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t19" svg:x="22.599999999999998cm" svg:y="7.968557361111112cm" svg:width="8.65cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Probar sin sesión</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t20" svg:x="22.599999999999998cm" svg:y="9.176994027777779cm" svg:width="8.6cm" svg:height="3.8987944444444436cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">En una ventana privada se ve la carpeta, sus tres archivos y la presentación.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CallAmber" draw:name="r21" svg:x="2.0cm" svg:y="13.595788472222223cm" svg:width="29.8cm" svg:height="2.459397222222222cm"/>
+        <draw:rect draw:style-name="PillAmber" draw:name="r22" svg:x="2.0cm" svg:y="13.595788472222223cm" svg:width="0.18cm" svg:height="2.459397222222222cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t23" svg:x="2.65cm" svg:y="13.865788472222222cm" svg:width="28.7cm" svg:height="2.059397222222222cm">
+          <draw:text-box>
+            <text:p text:style-name="BodySG">El permiso se hereda: <text:span text:style-name="AccentSpanG">si un archivo restringe, el enlace de la carpeta puede no abrirlo; el candado debe estar en «Compartir con la carpeta».</text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">11</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: el permiso está puesto en la carpeta, no en los archivos sueltos. Si alguien restringe un archivo concreto, deja de heredar y el enlace de la carpeta puede fallar.</text:p>
+              <text:p text:style-name="Body">Dejar activado que se pueda descargar, imprimir y copiar: si se desactiva, el PDF de respaldo no se puede bajar y se pierde la copia sin conexión.</text:p>
+              <text:p text:style-name="Body">Por API el permiso activo es anyoneWithLink, role reader y allowFileDiscovery false.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Roles" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarTeal" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnTeal" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="5.094803385416667cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="4.694803385416667cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">PASO 5 · ROLES</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">Qué rol para quién</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="1.275168472222222cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">El que está puesto es Lector; Editor nunca para el grupo entero.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="roles-c0-0" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="6.0cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="roles-t0-0" svg:x="2.16cm" svg:y="6.1285573611111115cm" svg:width="5.68cm" svg:height="0.75cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadG">Rol</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="roles-c0-1" svg:x="8.0cm" svg:y="5.998557361111112cm" svg:width="12.0cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="roles-t0-1" svg:x="8.16cm" svg:y="6.1285573611111115cm" svg:width="11.68cm" svg:height="0.75cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadG">Qué puede hacer</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgHead" draw:name="roles-c0-2" svg:x="20.0cm" svg:y="5.998557361111112cm" svg:width="11.8cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="roles-t0-2" svg:x="20.16cm" svg:y="6.1285573611111115cm" svg:width="11.48cm" svg:height="0.75cm">
+          <draw:text-box>
+            <text:p text:style-name="CellHeadG">Cuándo usarlo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="roles-c1-0" svg:x="2.0cm" svg:y="6.948557361111112cm" svg:width="6.0cm" svg:height="2.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="roles-t1-0" svg:x="2.16cm" svg:y="7.078557361111112cm" svg:width="5.68cm" svg:height="2.0cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBigG">Lector</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="roles-c1-1" svg:x="8.0cm" svg:y="6.948557361111112cm" svg:width="12.0cm" svg:height="2.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="roles-t1-1" svg:x="8.16cm" svg:y="7.078557361111112cm" svg:width="11.68cm" svg:height="2.0cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Ver, presentar y (si está permitido) descargar, imprimir y copiar.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="roles-c1-2" svg:x="20.0cm" svg:y="6.948557361111112cm" svg:width="11.8cm" svg:height="2.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="roles-t1-2" svg:x="20.16cm" svg:y="7.078557361111112cm" svg:width="11.48cm" svg:height="2.0cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">El que está puesto: es el que necesita el alumnado.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="roles-c2-0" svg:x="2.0cm" svg:y="9.148557361111113cm" svg:width="6.0cm" svg:height="2.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="roles-t2-0" svg:x="2.16cm" svg:y="9.278557361111114cm" svg:width="5.68cm" svg:height="2.0cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBigG">Comentador</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="roles-c2-1" svg:x="8.0cm" svg:y="9.148557361111113cm" svg:width="12.0cm" svg:height="2.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="roles-t2-1" svg:x="8.16cm" svg:y="9.278557361111114cm" svg:width="11.68cm" svg:height="2.0cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Además, dejar comentarios.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgAlt" draw:name="roles-c2-2" svg:x="20.0cm" svg:y="9.148557361111113cm" svg:width="11.8cm" svg:height="2.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="roles-t2-2" svg:x="20.16cm" svg:y="9.278557361111114cm" svg:width="11.48cm" svg:height="2.0cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Para devolver observaciones sobre el material, si interesa.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="roles-c3-0" svg:x="2.0cm" svg:y="11.348557361111112cm" svg:width="6.0cm" svg:height="2.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="roles-t3-0" svg:x="2.16cm" svg:y="11.478557361111113cm" svg:width="5.68cm" svg:height="2.0cm">
+          <draw:text-box>
+            <text:p text:style-name="CellBigG">Editor</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="roles-c3-1" svg:x="8.0cm" svg:y="11.348557361111112cm" svg:width="12.0cm" svg:height="2.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="roles-t3-1" svg:x="8.16cm" svg:y="11.478557361111113cm" svg:width="11.68cm" svg:height="2.0cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Cambiar el archivo para todo el grupo: un cambio lo ven todos.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CellBgW" draw:name="roles-c3-2" svg:x="20.0cm" svg:y="11.348557361111112cm" svg:width="11.8cm" svg:height="2.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="roles-t3-2" svg:x="20.16cm" svg:y="11.478557361111113cm" svg:width="11.48cm" svg:height="2.0cm">
+          <draw:text-box>
+            <text:p text:style-name="CellSmG">Nunca: quien edita descuadra el diseño que el generador ha medido.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CallIndigo" draw:name="r30" svg:x="2.0cm" svg:y="13.99855736111111cm" svg:width="29.8cm" svg:height="2.459397222222222cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r31" svg:x="2.0cm" svg:y="13.99855736111111cm" svg:width="0.18cm" svg:height="2.459397222222222cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t32" svg:x="2.65cm" svg:y="14.26855736111111cm" svg:width="28.7cm" svg:height="2.059397222222222cm">
+          <draw:text-box>
+            <text:p text:style-name="BodySG">Por API: anyoneWithLink, role reader, allowFileDiscovery false: <text:span text:style-name="AccentSpanG">se abre con el enlace, pero no aparece en búsquedas ni en el Drive de nadie.</text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">12</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: el enlace se abre, pero con allowFileDiscovery en false no aparece en las búsquedas de Google ni en el Drive de nadie: solo llega quien tiene el enlace.</text:p>
+              <text:p text:style-name="Body">Editor para el grupo entero es un error: cualquiera descuadra las tarjetas, que están medidas para ese texto exacto.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="AntesDeEntrar" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarMagenta" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnMagenta" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="5.0457727864583335cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="4.645772786458333cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">PASO 6 · ANTES</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">Antes de entrar en clase</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="1.275168472222222cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">Cuatro comprobaciones que se hacen una vez, antes de que llegue el grupo.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r6" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="7.05cm" svg:height="8.235667777777778cm"/>
+        <draw:rect draw:style-name="BtnIndigo" draw:name="r7" svg:x="2.45cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t8" svg:x="2.45cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">1</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.5cm" svg:y="7.968557361111112cm" svg:width="6.1cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">13 láminas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t10" svg:x="2.5cm" svg:y="9.176994027777779cm" svg:width="6.05cm" svg:height="4.93723111111111cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Abrir la de proyección y confirmar que arriba pone 13.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r11" svg:x="9.45cm" svg:y="5.998557361111112cm" svg:width="7.05cm" svg:height="8.235667777777778cm"/>
+        <draw:rect draw:style-name="BtnTeal" draw:name="r12" svg:x="9.899999999999999cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t13" svg:x="9.899999999999999cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">2</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t14" svg:x="9.95cm" svg:y="7.968557361111112cm" svg:width="6.1cm" svg:height="2.2468733333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Ventanas emergentes</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t15" svg:x="9.95cm" svg:y="10.215430694444445cm" svg:width="6.05cm" svg:height="3.8987944444444436cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Permitir las de docs.google.com y probar la vista de presentador.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r16" svg:x="16.9cm" svg:y="5.998557361111112cm" svg:width="7.05cm" svg:height="8.235667777777778cm"/>
+        <draw:rect draw:style-name="BtnMagenta" draw:name="r17" svg:x="17.349999999999998cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t18" svg:x="17.349999999999998cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">3</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t19" svg:x="17.4cm" svg:y="7.968557361111112cm" svg:width="6.1cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Proyector</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t20" svg:x="17.4cm" svg:y="9.176994027777779cm" svg:width="6.05cm" svg:height="4.93723111111111cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Silenciar notificaciones; comprobar que el proyector está en 16:9.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r21" svg:x="24.349999999999998cm" svg:y="5.998557361111112cm" svg:width="7.05cm" svg:height="8.235667777777778cm"/>
+        <draw:rect draw:style-name="BtnAmber" draw:name="r22" svg:x="24.799999999999997cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t23" svg:x="24.799999999999997cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">4</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t24" svg:x="24.849999999999998cm" svg:y="7.968557361111112cm" svg:width="6.1cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Respaldo</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t25" svg:x="24.849999999999998cm" svg:y="9.176994027777779cm" svg:width="6.05cm" svg:height="4.93723111111111cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Tener la pestaña del PDF abierta por si falla la red.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CallAmber" draw:name="r26" svg:x="2.0cm" svg:y="14.584225138888888cm" svg:width="29.8cm" svg:height="2.459397222222222cm"/>
+        <draw:rect draw:style-name="PillAmber" draw:name="r27" svg:x="2.0cm" svg:y="14.584225138888888cm" svg:width="0.18cm" svg:height="2.459397222222222cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t28" svg:x="2.65cm" svg:y="14.854225138888888cm" svg:width="28.7cm" svg:height="2.059397222222222cm">
+          <draw:text-box>
+            <text:p text:style-name="BodySG">El PDF es respaldo de la imagen, no del guion: <text:span text:style-name="AccentSpanG">tiene las mismas 13 láminas a 16:9, pero no lleva las notas del orador.</text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">13</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: se abre la presentación de 13 láminas, no la de 23, y se confirma que arriba pone 13.</text:p>
+              <text:p text:style-name="Body">La vista de presentador se prueba una vez antes de clase: hay que permitir ventanas emergentes de docs.google.com.</text:p>
+              <text:p text:style-name="Body">Si cae la red y se proyecta el PDF, hay que llevar las notas impresas o en el cuaderno: el PDF no las tiene.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="EnClase" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarMagenta" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnMagenta" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="5.947505859375cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="5.547505859375cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">PASO 6 · EN CLASE</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">Presentar sin instalar nada</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="1.275168472222222cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">Las notas y el cronómetro salen en una ventana aparte que se queda en tu pantalla.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r6" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="14.3cm" svg:height="6.531929722222222cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r7" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="0.16cm" svg:height="6.531929722222222cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.5cm" svg:y="6.258557361111111cm" svg:width="13.350000000000001cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Presentar</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.5cm" svg:y="7.506994027777778cm" svg:width="13.3cm" svg:height="4.883493055555556cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Botón Presentar arriba a la derecha; la vista de presentador abre las notas y el cronómetro.</text:p>
+            <text:p text:style-name="CardBodyG">Esa ventana se queda en tu pantalla, no en el proyector.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r10" svg:x="17.5cm" svg:y="5.998557361111112cm" svg:width="14.3cm" svg:height="6.531929722222222cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r11" svg:x="17.5cm" svg:y="5.998557361111112cm" svg:width="0.16cm" svg:height="6.531929722222222cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="18.0cm" svg:y="6.258557361111111cm" svg:width="13.350000000000001cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Teclas</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t13" svg:x="18.0cm" svg:y="7.506994027777778cm" svg:width="13.3cm" svg:height="4.883493055555556cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">→ o espacio avanzan; ← retrocede; B deja la pantalla en negro.</text:p>
+            <text:p text:style-name="CardBodyG">S muestra u oculta las notas; Esc sale de la presentación.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CallIndigo" draw:name="r14" svg:x="2.0cm" svg:y="12.830487083333335cm" svg:width="29.8cm" svg:height="3.4640958333333334cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r15" svg:x="2.0cm" svg:y="12.830487083333335cm" svg:width="0.18cm" svg:height="3.4640958333333334cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="2.65cm" svg:y="13.100487083333334cm" svg:width="28.7cm" svg:height="3.0640958333333335cm">
+          <draw:text-box>
+            <text:p text:style-name="BodySG">No se edita en clase: es un archivo compartido. Para anotar, <text:span text:style-name="AccentSpanG">Archivo → Crear una copia</text:span> y trabajar sobre ella.</text:p>
+            <text:p text:style-name="BodySG">Si sale en el proyector, <text:span text:style-name="AccentSpanG">mueve su ventana</text:span>: la de notas se queda.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">14</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: un clic en Presentar y la vista de presentador se abre en otra ventana. Las teclas son las de siempre: flechas, B para negro, S para las notas, Esc para salir.</text:p>
+              <text:p text:style-name="Body">No se toca el texto en clase: el archivo es compartido y un cambio lo ven todos. Para anotar, se crea una copia propia.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Classroom" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarAmber" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnAmber" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="6.711490234375cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="6.3114902343749995cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">PASO 7 · CLASSROOM</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">Publicar en Classroom</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="1.275168472222222cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">Hace falta rol de profesor en el curso: con cuenta de alumno, la API responde 403.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r6" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="7.05cm" svg:height="8.235667777777778cm"/>
+        <draw:rect draw:style-name="BtnIndigo" draw:name="r7" svg:x="2.45cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t8" svg:x="2.45cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">1</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.5cm" svg:y="7.968557361111112cm" svg:width="6.1cm" svg:height="2.2468733333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Entrar como profesor</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t10" svg:x="2.5cm" svg:y="10.215430694444445cm" svg:width="6.05cm" svg:height="3.8987944444444436cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">classroom.google.com con cuenta profesora del curso.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r11" svg:x="9.45cm" svg:y="5.998557361111112cm" svg:width="7.05cm" svg:height="8.235667777777778cm"/>
+        <draw:rect draw:style-name="BtnTeal" draw:name="r12" svg:x="9.899999999999999cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t13" svg:x="9.899999999999999cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">2</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t14" svg:x="9.95cm" svg:y="7.968557361111112cm" svg:width="6.1cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Crear material</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t15" svg:x="9.95cm" svg:y="9.176994027777779cm" svg:width="6.05cm" svg:height="4.93723111111111cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Trabajo en clase → Crear → Material.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r16" svg:x="16.9cm" svg:y="5.998557361111112cm" svg:width="7.05cm" svg:height="8.235667777777778cm"/>
+        <draw:rect draw:style-name="BtnMagenta" draw:name="r17" svg:x="17.349999999999998cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t18" svg:x="17.349999999999998cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">3</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t19" svg:x="17.4cm" svg:y="7.968557361111112cm" svg:width="6.1cm" svg:height="2.2468733333333333cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Añadir el enlace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t20" svg:x="17.4cm" svg:y="10.215430694444445cm" svg:width="6.05cm" svg:height="3.8987944444444436cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Añadir → Google Drive o Enlace (la carpeta).</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r21" svg:x="24.349999999999998cm" svg:y="5.998557361111112cm" svg:width="7.05cm" svg:height="8.235667777777778cm"/>
+        <draw:rect draw:style-name="BtnAmber" draw:name="r22" svg:x="24.799999999999997cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm"/>
+        <draw:frame draw:style-name="frMid" draw:name="t23" svg:x="24.799999999999997cm" svg:y="6.278557361111112cm" svg:width="1.45cm" svg:height="1.45cm">
+          <draw:text-box>
+            <text:p text:style-name="Badge">4</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t24" svg:x="24.849999999999998cm" svg:y="7.968557361111112cm" svg:width="6.1cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">Publicar</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t25" svg:x="24.849999999999998cm" svg:y="9.176994027777779cm" svg:width="6.05cm" svg:height="4.93723111111111cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">Apunta al archivo: se ve la misma presentación, no una copia.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CallAmber" draw:name="r26" svg:x="2.0cm" svg:y="14.634225138888889cm" svg:width="29.8cm" svg:height="2.459397222222222cm"/>
+        <draw:rect draw:style-name="PillAmber" draw:name="r27" svg:x="2.0cm" svg:y="14.634225138888889cm" svg:width="0.18cm" svg:height="2.459397222222222cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t28" svg:x="2.65cm" svg:y="14.904225138888888cm" svg:width="28.7cm" svg:height="2.059397222222222cm">
+          <draw:text-box>
+            <text:p text:style-name="BodySG">Con cuenta de alumno no se puede: <text:span text:style-name="AccentSpanG">la API devuelve 403</text:span>. Salidas: que la profesora pegue el enlace en el aula o crear un curso propio.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">15</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: la cuenta con la que se probó la entrega, crujeink@gmail.com, está matriculada como alumna en CEFI.SSCE0110, así que crear material devuelve 403.</text:p>
+              <text:p text:style-name="Body">Por eso la entrega se hizo con un enlace a la carpeta de Drive. Si se quiere publicar en Classroom, lo hace la profesora del curso o se crea un curso propio.</text:p>
+              <text:p text:style-name="Body">El material apunta al archivo compartido: el alumnado ve la misma presentación, no una copia.</text:p>
+              <text:p text:style-name="Body">Para que cada estudiante tenga su copia y pueda anotar, se publica como Tarea con la opción de crear copia para cada estudiante; el original de la carpeta no se toca.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Regenerar" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarAmber" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnAmber" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="6.653199218749999cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="6.253199218749999cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">PASO 8 · REGENERAR</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">El deck no se edita a mano</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="2.2703369444444443cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">Se escribe con un generador y se convierte con LibreOffice; el .fodp es origen generado.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CodeBg" draw:name="bloque-codigo" svg:x="2.0cm" svg:y="6.993725833333333cm" svg:width="29.8cm" svg:height="6.2cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="codigo" svg:x="2.5cm" svg:y="7.243725833333333cm" svg:width="28.8cm" svg:height="5.7cm">
+          <draw:text-box>
+            <text:p text:style-name="CodeG">cd MF1443_3/fuentes</text:p>
+            <text:p text:style-name="CodeG">python3 generar_presentacion_112_aula.py</text:p>
+            <text:p text:style-name="CodeG">soffice --headless --convert-to pptx --outdir .. presentacion_MF1443_3_1.2.2_parrafo_aula.fodp</text:p>
+            <text:p text:style-name="CodeG">soffice --headless --convert-to pdf  --outdir .. presentacion_MF1443_3_1.2.2_parrafo_aula.fodp</text:p>
+            <text:p text:style-name="CodeG">python3 postprocess_pptx.py ../presentacion_MF1443_3_1.2.2_parrafo_aula.pptx --alt presentacion_MF1443_3_1.2.2_parrafo_aula.alt.json</text:p>
+            <text:p text:style-name="CodeG">python3 check_deck.py ../presentacion_MF1443_3_1.2.2_parrafo_aula.pptx --strict</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CallIndigo" draw:name="r8" svg:x="2.0cm" svg:y="13.693725833333334cm" svg:width="29.8cm" svg:height="2.459397222222222cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r9" svg:x="2.0cm" svg:y="13.693725833333334cm" svg:width="0.18cm" svg:height="2.459397222222222cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t10" svg:x="2.65cm" svg:y="13.963725833333333cm" svg:width="28.7cm" svg:height="2.059397222222222cm">
+          <draw:text-box>
+            <text:p text:style-name="BodySG">El orden importa: <text:span text:style-name="AccentSpanG">generar → convertir → posprocesar → auditar</text:span>; la auditoría comprueba justo lo que arregla el posproceso.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="requisitos" svg:x="2.3cm" svg:y="16.553123055555552cm" svg:width="29.2cm" svg:height="1.2cm">
+          <draw:text-box>
+            <text:p text:style-name="SmallG">Requisitos: Python 3.9+, lxml, LibreOffice 7+, poppler-utils, Pillow y fonts-liberation.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">16</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: los decks no se editan a mano; se escribe el generador, se convierte con LibreOffice y se posprocesa el .pptx.</text:p>
+              <text:p text:style-name="Body">El orden no se puede cambiar: postprocess_pptx.py arregla metadatos, alt text y decorativas; check_deck.py comprueba eso mismo al final.</text:p>
+              <text:p text:style-name="Body">Después de regenerar hay que volver a subir el .pptx a Drive, convertirlo y sustituir la presentación de Slides: el enlace de la carpeta no cambia, el del archivo sí.</text:p>
+              <text:p text:style-name="Body">Salida esperada del deck de aula: 13 diapositivas, 13 con notas, 119 decorativas marcadas, una sola tipografía y 12 pt de mínimo. Si se añade texto, se revisan las láminas en imagen antes de dar nada por bueno.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Checklist" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarAmber" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnAmber" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="3.9279908854166665cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="3.5279908854166666cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">CHECKLIST</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">Lista de comprobación final</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="1.275168472222222cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">Siete cosas que deben cumplirse antes de dar la entrega por buena.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r6" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="14.3cm" svg:height="8.541326944444446cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r7" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="0.16cm" svg:height="8.541326944444446cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.5cm" svg:y="6.258557361111111cm" svg:width="13.350000000000001cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">La entrega</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.5cm" svg:y="7.506994027777778cm" svg:width="13.3cm" svg:height="6.89289027777778cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">1 · La carpeta tiene tres archivos: Slides de 13, Slides de 23 y el PDF.</text:p>
+            <text:p text:style-name="CardBodyG">2 · Permiso «cualquiera con el enlace → Lector», probado sin sesión.</text:p>
+            <text:p text:style-name="CardBodyG">3 · La de 13 tiene 13 diapositivas, 16:9 y notas en todas.</text:p>
+            <text:p text:style-name="CardBodyG">4 · El PDF se descarga sin cuenta.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r10" svg:x="17.5cm" svg:y="5.998557361111112cm" svg:width="14.3cm" svg:height="8.541326944444446cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r11" svg:x="17.5cm" svg:y="5.998557361111112cm" svg:width="0.16cm" svg:height="8.541326944444446cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t12" svg:x="18.0cm" svg:y="6.258557361111111cm" svg:width="13.350000000000001cm" svg:height="1.2084366666666666cm">
+          <draw:text-box>
+            <text:p text:style-name="CardTitleG">El aula</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="t13" svg:x="18.0cm" svg:y="7.506994027777778cm" svg:width="13.3cm" svg:height="6.89289027777778cm">
+          <draw:text-box>
+            <text:p text:style-name="CardBodyG">5 · Ventanas emergentes y vista de presentador probadas en el aula.</text:p>
+            <text:p text:style-name="CardBodyG">6 · Enlace publicado en Classroom o entregado a quien imparte.</text:p>
+            <text:p text:style-name="CardBodyG">7 · Nada instalado: ni complementos, ni Drive para escritorio.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="CallTeal" draw:name="r14" svg:x="2.0cm" svg:y="14.889884305555556cm" svg:width="29.8cm" svg:height="1.5546986111111112cm"/>
+        <draw:rect draw:style-name="PillTeal" draw:name="r15" svg:x="2.0cm" svg:y="14.889884305555556cm" svg:width="0.18cm" svg:height="1.5546986111111112cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t16" svg:x="2.65cm" svg:y="15.159884305555556cm" svg:width="28.7cm" svg:height="1.1546986111111113cm">
+          <draw:text-box>
+            <text:p text:style-name="BodySG">Con esto, quien imparte tiene todo lo que hace falta; <text:span text:style-name="AccentSpanG">el alumnado, un solo enlace.</text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">17</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: la lista se repasa en un minuto y evita los tres fallos típicos: dejar los .pptx intermedios en la carpeta, dejar el permiso restringido o desactivar la descarga.</text:p>
+              <text:p text:style-name="Body">La descarga sin cuenta se garantiza dejando activo que se pueda descargar, imprimir y copiar en la configuración de uso compartido.</text:p>
+              <text:p text:style-name="Body">La prueba de fuego es abrir el enlace en una ventana privada, sin sesión de Google: se ve la carpeta con sus tres archivos y la presentación se abre.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Enlaces" draw:master-page-name="Default">
+        <draw:rect draw:style-name="BarAmber" draw:name="barra-superior" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="0.3cm"/>
+        <draw:rect draw:style-name="BtnAmber" draw:name="antetitulo-fondo" svg:x="2.0cm" svg:y="1.3cm" svg:width="3.4285898437499998cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="antetitulo" svg:x="2.2cm" svg:y="1.52cm" svg:width="3.02858984375cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">ENLACES</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.0cm" svg:y="2.62cm" svg:width="29.8cm" svg:height="1.873388888888889cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleG">Dónde está cada cosa</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.0cm" svg:y="4.423388888888889cm" svg:width="29.2cm" svg:height="1.275168472222222cm">
+          <draw:text-box>
+            <text:p text:style-name="SubG">Los enlaces vivos del material; los de archivo cambian si se regenera el deck.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="RoundW" draw:name="r6" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="29.8cm" svg:height="8.075709444444444cm"/>
+        <draw:rect draw:style-name="PillIndigo" draw:name="r7" svg:x="2.0cm" svg:y="5.998557361111112cm" svg:width="0.16cm" svg:height="8.075709444444444cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t8" svg:x="2.65cm" svg:y="6.298557361111111cm" svg:width="28.6cm" svg:height="7.675709444444443cm">
+          <draw:text-box>
+            <text:p text:style-name="BodySG">Carpeta compartida · <text:span text:style-name="LinkG"><text:a xlink:type="simple" xlink:href="https://drive.google.com/drive/folders/1OlQdBRh9vNvGv-v44Ag8iVKIRSa0E5v0">drive.google.com/drive/folders/1OlQdBRh9vNvGv-v44Ag8iVKIRSa0E5v0</text:a></text:span></text:p>
+            <text:p text:style-name="BodySG">Presentación de 13 láminas · <text:span text:style-name="LinkG"><text:a xlink:type="simple" xlink:href="https://docs.google.com/presentation/d/1LsNUPLKbGz88E4Z56mgB2zwJeOpablHo5dVN0BVDLDc">docs.google.com/presentation/d/1LsNUPLKbGz88E4Z56mgB2zwJeOpablHo5dVN0BVDLDc</text:a></text:span></text:p>
+            <text:p text:style-name="BodySG">Presentación de 23 láminas · <text:span text:style-name="LinkG"><text:a xlink:type="simple" xlink:href="https://docs.google.com/presentation/d/1aK4WT-6OkY_BDSeY7DdjZKfVGqVACqY1IuE5VoVFkC4">docs.google.com/presentation/d/1aK4WT-6OkY_BDSeY7DdjZKfVGqVACqY1IuE5VoVFkC4</text:a></text:span></text:p>
+            <text:p text:style-name="BodySG">PDF de proyección · <text:span text:style-name="LinkG"><text:a xlink:type="simple" xlink:href="https://drive.google.com/file/d/1XgETU7qdvgO1YTqvJgnFsR9nJ8W4qPg-/view">drive.google.com/file/d/1XgETU7qdvgO1YTqvJgnFsR9nJ8W4qPg-/view</text:a></text:span></text:p>
+            <text:p text:style-name="BodySG">Generadores y tema · <text:span text:style-name="LinkG"><text:a xlink:type="simple" xlink:href="https://github.com/avworks-formacion/ssce0110/tree/main/MF1443_3/fuentes">github.com/avworks-formacion/ssce0110/tree/main/MF1443_3/fuentes</text:a></text:span></text:p>
+            <text:p text:style-name="BodySG">Esta guía · <text:span text:style-name="LinkG"><text:a xlink:type="simple" xlink:href="https://avworks-formacion.github.io/ssce0110/MF1443_3/guia_formador_1.2.2.html">avworks-formacion.github.io/ssce0110/MF1443_3/guia_formador_1.2.2.html</text:a></text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="22.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">MF1443_3 · 1.2.2 · Guía del formador · Google Workspace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="26.0cm" svg:y="17.55cm" svg:width="6.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="Footer">18</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Qué decir: si un enlace de archivo deja de funcionar después de regenerar el deck, se debe a que sustituir el archivo cambia su enlace; el enlace de la carpeta no cambia.</text:p>
+              <text:p text:style-name="Body">La guía del formador y el README de fuentes se publican con GitHub Pages: se edita, se hace commit y push, y en un minuto está.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+      <draw:page draw:name="Cierre" draw:master-page-name="Default">
+        <draw:rect draw:style-name="Dark" draw:name="fondo" svg:x="0cm" svg:y="0cm" svg:width="33.867cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="Accent" draw:name="r2" svg:x="0cm" svg:y="0cm" svg:width="0.55cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="Accent2" draw:name="r3" svg:x="0.55cm" svg:y="0cm" svg:width="0.18cm" svg:height="19.05cm"/>
+        <draw:rect draw:style-name="BtnTeal" draw:name="r4" svg:x="2.3cm" svg:y="2.6cm" svg:width="8.653614583333333cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t5" svg:x="2.5cm" svg:y="2.8200000000000003cm" svg:width="8.253614583333333cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">MF1443_3 · 1.2.2 EL PÁRRAFO</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="titulo" svg:x="2.3cm" svg:y="4.05cm" svg:width="28.6cm" svg:height="4.9cm">
+          <draw:text-box>
+            <text:p text:style-name="TitleD">Tres archivos, un enlace</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="subtitulo" svg:x="2.3cm" svg:y="9.3cm" svg:width="26.6cm" svg:height="2.6cm">
+          <draw:text-box>
+            <text:p text:style-name="SubLD">Subir, convertir, compartir, presentar y regenerar: todo desde el navegador.</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="BtnTeal" draw:name="r8" svg:x="2.3cm" svg:y="12.3cm" svg:width="5.859035807291666cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t9" svg:x="2.5cm" svg:y="12.520000000000001cm" svg:width="5.459035807291666cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">0 COMPLEMENTOS</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="BtnMagenta" draw:name="r10" svg:x="8.509035807291665cm" svg:y="12.3cm" svg:width="5.5751875cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t11" svg:x="8.709035807291665cm" svg:y="12.520000000000001cm" svg:width="5.1751875cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">13 LÁMINAS · 16:9</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:rect draw:style-name="BtnAmber" draw:name="r12" svg:x="14.434223307291665cm" svg:y="12.3cm" svg:width="9.131848958333332cm" svg:height="0.95cm"/>
+        <draw:frame draw:style-name="frTop" draw:name="t13" svg:x="14.634223307291665cm" svg:y="12.520000000000001cm" svg:width="8.731848958333332cm" svg:height="0.62cm">
+          <draw:text-box>
+            <text:p text:style-name="ChipText">1 ENLACE PARA EL ALUMNADO</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="enlace-guia" svg:x="2.3cm" svg:y="14.2cm" svg:width="29.2cm" svg:height="1.7cm">
+          <draw:text-box>
+            <text:p text:style-name="BodySLight">Guía del formador · <text:span text:style-name="LinkDarkG"><text:a xlink:type="simple" xlink:href="https://avworks-formacion.github.io/ssce0110/MF1443_3/guia_formador_1.2.2.html">avworks-formacion.github.io/ssce0110/MF1443_3/guia_formador_1.2.2.html</text:a></text:span></text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-izq" svg:x="2.0cm" svg:y="17.55cm" svg:width="26.0cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="FooterDark">SSCE0110 · Aj Fonts · CEFI Formación (Almonte) · revisado el 16/12/2026</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <draw:frame draw:style-name="frTop" draw:name="pie-der" svg:x="30.2cm" svg:y="17.55cm" svg:width="1.8cm" svg:height="0.9cm">
+          <draw:text-box>
+            <text:p text:style-name="FooterDark">19</text:p>
+          </draw:text-box>
+        </draw:frame>
+        <presentation:notes>
+          <draw:frame presentation:class="notes" presentation:placeholder="true" draw:layer="layout" svg:x="2cm" svg:y="1.5cm" svg:width="29cm" svg:height="16cm">
+            <draw:text-box>
+              <text:p text:style-name="Body">Cierre: tres archivos en la carpeta (Slides de 13, Slides de 23 y el PDF), un enlace para el alumnado y cero complementos.</text:p>
+              <text:p text:style-name="Body">La guía del formador queda publicada en GitHub Pages; el detalle de la entrega y de las decisiones está en docs/investigacion_presentaciones.md.</text:p>
+              <text:p text:style-name="Body">Si hay que regenerar, se repite la cadena del paso 8 y se sustituye la presentación en Drive.</text:p>
+            </draw:text-box>
+          </draw:frame>
+        </presentation:notes>
+      </draw:page>
+    </office:presentation>
+  </office:body>
+</office:document>

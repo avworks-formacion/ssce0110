@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<!--
+  Autoevaluación 40 preguntas · MF1442_3 · SSCE0110
+  Para enviar por WhatsApp: adjunta este archivo COMO DOCUMENTO (no como texto).
+  Al recibirlo: descargar -> abrir en navegador (Chrome/Safari/Firefox).
+  Sin dependencias externas. Verde = acierto / Rojo = fallo.
+  Respuestas y resultado 0/40 guardados en localStorage del receptor.
+  Fuente: modulo_MF1442_3.html (UD1 p.39, UD2 p.59, UD3 p.126, UD4 p.147)
+-->
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Autoevaluación 40 preguntas · MF1442_3 · UD1-UD4</title>
+<meta name="description" content="Autoevaluación interactiva de las 40 preguntas de MF1442_3 (UD1 a UD4): correcta en verde, incorrecta en rojo, explicación, guardado automático y resultado X/40.">
+<meta name="author" content="Aj Fonts"><meta name="theme-color" content="#2563eb"><meta name="color-scheme" content="light">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:14px;line-height:1.5;color:#1a2332;background:#eef1f5;padding:0 0 44px}
+.top{position:static;background:#fff;border-bottom:1px solid #e4e8ec}
+@media (min-width:701px){.top{position:sticky;top:0;z-index:10;box-shadow:0 1px 3px rgba(15,23,42,.06)}}
+.top-in{max-width:1080px;margin:0 auto;padding:14px 20px 12px}
+.top h1{font-size:21px;line-height:1.2;margin-bottom:2px}
+.top .sub{font-size:12.5px;color:#5a6676;margin-bottom:10px}
+.score{display:table;width:100%;border:1px solid #e4e8ec;border-radius:10px;overflow:hidden;margin-bottom:10px}
+.score .c{display:table-cell;width:20%;padding:8px 10px;vertical-align:top;border-right:1px solid #e4e8ec;background:#f8fafc;text-align:center}
+.score .c:last-child{border-right:0}
+.score b{display:block;font-size:18px;line-height:1.1}
+.score span{font-size:9.5px;letter-spacing:.07em;text-transform:uppercase;color:#5a6676;font-weight:700}
+.bar{height:10px;background:#e9edf1;border-radius:6px;overflow:hidden;margin:4px 0 8px}
+.bar i{display:block;height:100%;width:0;background:#2563eb;transition:width .3s}
+.legend{font-size:12px;color:#5a6676;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:middle}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+button{font:inherit;font-size:13px;font-weight:600;padding:8px 12px;border-radius:8px;border:1px solid #cbd5e1;background:#fff;color:#1a2332;cursor:pointer}
+button:hover{background:#f1f5f9}button.primary{background:#2563eb;color:#fff;border-color:#2563eb}button.active{background:#1a2332;color:#fff;border-color:#1a2332}
+button.danger{color:#b91c1c;border-color:#fecaca}
+.saved{font-size:11.5px;color:#16a34a;font-weight:600}
+main{max-width:1080px;margin:0 auto;padding:18px 20px 0}
+</style>
+<style>
+.ud-h{font-size:19px;margin:22px 0 4px}.ud-s{font-size:12.5px;color:#5a6676;margin-bottom:12px}
+.q{background:#fff;border:1px solid #e4e8ec;border-radius:10px;padding:14px 16px;margin-bottom:10px}
+.q-head{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}
+.num{flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:#2563eb;color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.q-text{font-weight:600;font-size:15px;padding-top:4px}
+.tag{margin-left:auto;flex:0 0 auto;font-size:11px;font-weight:700;padding:3px 8px;border-radius:20px;background:#f1f5f9;color:#475569}
+.tag.ok{background:#dcfce7;color:#166534}.tag.bad{background:#fee2e2;color:#991b1b}
+.opt .lt{font-weight:700;margin-right:6px;color:#2563eb}
+.opt.correct .lt,.opt.wrong .lt{color:inherit}
+.opt{display:block;width:100%;text-align:left;background:#f8fafc;border:1px solid #e4e8ec;border-radius:8px;padding:9px 12px;margin-bottom:6px;font-weight:400}
+.opt:hover:not(:disabled){background:#eff6ff;border-color:#93c5fd}
+.opt:disabled{cursor:default}
+.opt.correct{background:#dcfce7!important;border-color:#16a34a!important;color:#14532d;font-weight:700}
+.opt.wrong{background:#fee2e2!important;border-color:#dc2626!important;color:#7f1d1d}
+.opt.reveal{border-style:dashed;border-color:#16a34a!important;background:#f0fdf4!important}
+.exp{display:none;margin-top:8px;background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:9px 12px;font-size:13px;color:#1e3a5f}
+.exp.show{display:block}
+.hide{display:none!important}
+footer{max-width:1080px;margin:22px auto 0;padding:0 20px;font-size:12px;color:#8a94a3}
+@media print{.top{position:static}.controls{display:none}body{background:#fff}}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+<style>
+/* ================= Responsive (móvil) ================= */
+
+@media (max-width:700px){
+ .top{position:static;box-shadow:none}
+ /* Barra compacta flotante: visible al hacer scroll, sin tapar la pregunta */
+ .mini-score{position:fixed;left:12px;right:12px;bottom:max(10px,env(safe-area-inset-bottom));z-index:20;display:flex;align-items:center;gap:10px;background:#1a2332;color:#fff;border-radius:12px;padding:10px 12px;box-shadow:0 4px 14px rgba(15,23,42,.28);font-size:13px}
+ .mini-score b{font-size:16px}
+ .mini-score .m-bar{flex:1;height:8px;background:#334155;border-radius:6px;overflow:hidden}
+ .mini-score .m-bar i{display:block;height:100%;width:0;background:#16a34a}
+ .mini-score button{flex:0 0 auto;border:0;background:#2563eb;color:#fff;border-radius:8px;padding:8px 10px;font-weight:700;min-height:36px}
+ body{padding-bottom:72px}
+ .top-in{padding:12px 14px 10px}
+ .top h1{font-size:19px}
+ .top .sub{font-size:12px}
+ /* Marcador en 2+3 (no una fila de 5) */
+ .score{display:flex;flex-wrap:wrap}
+ .score .c{flex:1 1 33.33%;width:auto;padding:7px 6px;border-right:0;border-bottom:1px solid #e4e8ec}
+ .score .c:nth-child(-n+3){border-bottom:0}
+ .score .c:nth-child(3n){border-right:0}
+ .score .c:last-child{flex:1 1 50%}
+ .score .c:nth-child(4){flex:1 1 50%}
+ .score b{font-size:17px}
+ .bar{height:9px}
+ .legend{gap:8px 10px;font-size:11.5px}
+ /* Controles con botones táctiles >=44px y en rejilla 2x4 */
+ .controls{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .controls button{padding:12px 10px;font-size:13.5px;min-height:44px}
+ .controls [data-f="all"]{grid-column:1 / -1}
+ main{padding:14px 12px 0}
+ .ud-h{font-size:18px}
+ .q{padding:12px;border-radius:12px}
+ .q-text{font-size:15px}
+ /* Botones de respuesta grandes para el pulgar */
+ .opt{padding:14px 12px;font-size:15px;min-height:48px;margin-bottom:8px}
+ .opt .lt{font-weight:700;margin-right:6px;color:#2563eb}
+ .opt.correct .lt,.opt.wrong .lt{color:inherit}
+ .exp{font-size:13px}
+ footer{padding:0 12px}
+ /* Marcas con borde grueso visible al alcance del pulgar */
+ .opt.correct,.opt.wrong{border-width:2px}
+}
+@media (max-width:480px){
+ .controls{grid-template-columns:1fr 1fr}
+ .score .c b{font-size:16px}
+ .score .c span{font-size:8.5px}
+ .q-head{gap:8px}
+ .num{flex:0 0 28px;width:28px;height:28px}
+ .q-text{font-size:14.5px}
+ .tag{font-size:10px;padding:3px 6px}
+}
+@media (min-width:701px){
+ .opt .lt{font-weight:700;margin-right:6px;color:#2563eb}
+ .opt.correct .lt,.opt.wrong .lt{color:inherit}
+}
+.mini-score{display:none}
+@media print{.mini-score{display:none}}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head><body>
+<header class="top"><div class="top-in">
+<h1>Autoevaluación · 40 preguntas · MF1442_3</h1>
+<div class="sub">UD 1–4 · Al responder: <b style="color:#16a34a">verde = acierto</b> · <b style="color:#dc2626">rojo = fallo</b> (se marca también la correcta). Tus respuestas se guardan solas en este navegador.</div>
+<details style="border:1px solid #e4e8ec;border-radius:8px;padding:9px 12px;background:#fffbeb;margin-bottom:10px">
+<summary style="font-weight:700;cursor:pointer">📲 Si te han enviado este archivo por WhatsApp, cómo abrirlo</summary>
+<div style="margin-top:8px;font-size:13px;color:#334155;line-height:1.55">
+1) En WhatsApp, toca el archivo y pulsa <b>abrir</b> o <b>descargar</b> (no basta con ver la vista previa).<br>
+2) Se abrirá en tu navegador (Chrome/Safari/Firefox). Responde y mira: <b style="color:#16a34a">verde = acierto</b>, <b style="color:#dc2626">rojo = fallo</b>.<br>
+3) Tu progreso <b>0/40 → 40/40</b> se guarda solo en tu móvil. Para enviar tu resultado, pulsa <b>Descargar resultado</b> o <b>Copiar resumen</b> y pega el texto en el grupo.<br>
+4) Si al abrir no se ve interactivo, prueba en otro navegador o descarga el archivo y ábrelo desde <b>Descargas</b>.
+</div></details>
+<div class="score">
+<div class="c"><b id="s-total">0/40</b><span>Aciertos</span></div>
+<div class="c"><b id="s-done">0/40</b><span>Respondidas</span></div>
+<div class="c"><b id="s-bad">0</b><span>Fallos</span></div>
+<div class="c"><b id="s-note">0,0</b><span>Nota /10</span></div>
+<div class="c"><b id="s-pct">0%</b><span>% aciertos</span></div>
+</div>
+<div class="bar"><i id="bar"></i></div>
+<div class="legend"><span><span class="dot" style="background:#dcfce7;border:1px solid #16a34a"></span>Correcta</span><span><span class="dot" style="background:#fee2e2;border:1px solid #dc2626"></span>Tu respuesta incorrecta</span><span id="per-ud">UD1 0/10 · UD2 0/10 · UD3 0/10 · UD4 0/10</span><span class="saved" id="saved"></span></div>
+<div class="controls">
+<button class="active" data-f="all">Todas (40)</button>
+<button data-f="ud1">UD 1</button><button data-f="ud2">UD 2</button><button data-f="ud3">UD 3</button><button data-f="ud4">UD 4</button>
+<button data-f="bad">Solo falladas</button><button data-f="todo">Sin responder</button>
+<button id="btn-reveal">Revelar correctas</button>
+<button id="btn-exp">Explicaciones: sí</button>
+<button class="primary" id="btn-share">📲 Compartir por WhatsApp</button>
+<button class="primary" id="btn-dl">Descargar resultado</button>
+<button id="btn-copy">Copiar resumen</button>
+<button class="danger" id="btn-reset">Reiniciar todo</button>
+</div>
+</div></header>
+<main id="app"></main>
+<div class="mini-score" id="mini-score"><b id="m-total">0/40</b><span class="m-bar"><i id="m-bar"></i></span><button id="m-top">↑ Inicio</button></div>
+<footer>MF1442_3 · SSCE0110 · Fuente: modulo_MF1442_3.html — Solucionario del manual (UD 1 p. 39, UD 2 p. 59, UD 3 p. 126, UD 4 p. 147). Guardado local: «mf1442_autoeval40_v1» (solo en este navegador/equipo). Si cambias de navegador, usa «Descargar resultado».</footer>
+<script>
+const UDS=[
+{id:'ud1',t:'UD 1 · Estructura de la Formación Profesional',s:'LO 3/2022, grados A–E, modalidades y niveles UE/CNCP',items:[
+{q:"Según la Ley Orgánica 3/2022, ¿cuál de estas funciones corresponde al Sistema de Formación Profesional?",opts:["Garantizar exclusivamente la inserción laboral de jóvenes.","Desarrollar itinerarios formativos individuales y colectivos.","Ofrecer formación gratuita únicamente a empresas grandes."],a:1,exp:"El Sistema de FP cualifica, acredita y orienta a lo largo de la vida; los itinerarios formativos individuales y colectivos son su instrumento."},
+{q:"¿Qué nivel de cualificación de la UE corresponde a los Programas de Cualificación Profesional Inicial (PCPI)?",opts:["Nivel 1.","Nivel 2.","Nivel 3."],a:0,exp:"El PCPI se sitúa en el nivel 1 (tareas sencillas, con supervisión). El SSCE0110 es de nivel 3 del CNCP."},
+{q:"¿Qué característica distingue a la formación de demanda frente a la formación de oferta?",opts:["La formación de demanda está liderada por las administraciones públicas.","La formación de demanda permite a las empresas gestionar créditos formativos a través de bonificaciones.","La formación de demanda está dirigida exclusivamente a trabajadores desocupados."],a:1,exp:"En demanda la empresa decide y se bonifica en cuotas; la de oferta la programan las administraciones para desempleados."},
+{q:"¿Qué son los proyectos formativos en el contexto de la formación en alternancia con el empleo?",opts:["Contratos exclusivamente laborales sin formación.","Actividades recreativas para fomentar la convivencia en el entorno laboral.","Unidades de formación que componen un programa educativo."],a:2,exp:"Estructuran la formación de escuelas taller, talleres de empleo, etc., ligada a práctica productiva real."},
+{q:"¿Cuál es el principal objetivo de la Formación Profesional para el Empleo (FPE)?",opts:["Proveer formación exclusivamente teórica en centros educativos.","Facilitar la adquisición de competencias profesionales mediante un enfoque mixto de formación y empleo.","Ofrecer empleo permanente sin necesidad de formación adicional."],a:1,exp:"La FPE es política activa de empleo: mejora la cualificación de ocupados y desempleados para aumentar su empleabilidad."}
+,{q:"¿Qué grados de formación profesional tienen carácter dual de forma obligatoria?",opts:["Grados A y B.","Grados C y D.","Todos los grados."],a:1,exp:"Art. 151 RD 659/2023: en C (certificado profesional) y D (ciclos formativos) la formación en empresa es parte del currículo."},
+{q:"¿Cuál es la duración mínima de la fase de formación en la empresa para las ofertas duales (excepto nivel 1)?",opts:["25 % de la duración total de la formación.","15 % de la duración total de la formación.","50 % de la duración total de la formación."],a:0,exp:"Régimen general: 25–35 % del total (art. 159 RD 659/2023); nivel 1 puede bajar al 20 %."},
+{q:"¿Cuál es la principal diferencia entre formación y educación?",opts:["La formación se centra en la enseñanza teórica, mientras que la educación se enfoca en habilidades prácticas.","La formación tiene un carácter práctico y de corto plazo, mientras que la educación implica valores y efectos a largo plazo.","La educación está orientada al ámbito laboral y la formación al desarrollo personal."],a:1,exp:"Formación = desempeño concreto, práctica y corto plazo; educación = desarrollo integral de la persona, valores y largo plazo."},
+{q:"¿Qué porcentaje mínimo de formación debe ser en línea para que un programa se considere de teleformación?",opts:["50%.","80%.","100%."],a:1,exp:"Al menos 80 % en línea (< 20 % presencial), plataforma virtual, seguimiento y tutoría."},
+{q:"En la modalidad mixta, ¿qué requisito es obligatorio?",opts:["Toda la formación debe ser presencial.","Debe haber tutorías presenciales obligatoriamente.","Debe incluir una parte de formación presencial a lo largo de los módulos."],a:2,exp:"Mixta = presencialidad superior al 20 %; si baja de ese umbral, la acción se considera teleformación."}]},
+{id:'ud2',t:'UD 2 · Certificados, módulos y acceso',s:'SEPE, estructura del certificado, vías de obtención y prescripciones',items:[
+{q:"¿Qué organismo regula los certificados de profesionalidad en España?",opts:["El Ministerio de Trabajo.","El Servicio Público de Empleo Estatal (SEPE).","La Unión Europea."],a:1,exp:"El SEPE, junto con los servicios autonómicos de empleo, regula y expide los certificados (RD 34/2008)."},
+{q:"¿Qué niveles de cualificación profesional tienen los certificados de profesionalidad?",opts:["1, 2 y 3.","2, 3 y 4.","1, 3 y 4."],a:0,exp:"Niveles 1, 2 y 3 del CNCP (el SSCE0110 es de nivel 3). Los niveles 4 y 5 se reservan a otras cualificaciones."},
+{q:"¿Cuál de las siguientes no es una vía de obtención de un certificado de profesionalidad?",opts:["Formación oficial.","Examen nacional único.","Acreditación de competencias."],a:1,exp:"Las vías son formación, acreditación de competencias y mixta. No existe examen nacional único."},
+{q:"¿Qué se incluye en la estructura de un certificado de profesionalidad?",opts:["Relación de módulos formativos.","Listado de empresas asociadas.","Salario estimado del puesto relacionado."],a:0,exp:"Perfil profesional, formación con módulos y UF (referente formativo) y prescripciones. Salario y empresas no forman parte."},
+{q:"¿Qué se exige para acceder a la formación de certificados de nivel 1?",opts:["Un título universitario.","No se exigen requisitos académicos ni profesionales.","Experiencia laboral mínima."],a:1,exp:"Nivel 1: sin requisitos. Nivel 2: ESO. Nivel 3: bachillerato (o equivalentes)."},
+{q:"¿Qué caracteriza a los módulos formativos de un certificado?",opts:["Solo pueden impartirse en centros universitarios.","Incluyen evaluación de capacidades y contenidos específicos.","No tienen duración establecida."],a:1,exp:"Duración fijada, objetivos, contenidos y criterios que verifican capacidades y contenidos del perfil."},
+{q:"¿Qué documento acredita la superación de todas las unidades formativas de un módulo?",opts:["Certificación académica.","Diploma universitario.","Certificado de módulo formativo."],a:2,exp:"Acreditación parcial acumulable para obtener después el certificado de profesionalidad completo."},
+{q:"¿Cuál es el tiempo mínimo de experiencia laboral para solicitar la exención del módulo de prácticas?",opts:["3 meses.","6 meses.","1 año."],a:1,exp:"El manual fija en seis meses la experiencia mínima; la exención la resuelve la administración competente."},
+{q:"¿Qué se debe incluir en la programación didáctica de un certificado de profesionalidad?",opts:["Presupuesto del curso.","Estrategias para alcanzar objetivos educativos.","Listado de recursos tecnológicos."],a:1,exp:"Objetivos, contenidos, actividades, metodología, recursos y evaluación (referente formativo). El presupuesto no forma parte."},
+{q:"¿Quién puede impartir un certificado de profesionalidad?",opts:["Cualquier persona con experiencia laboral.","Certificado de módulo formativo.","Profesionales con habilitación docente y experiencia en la materia."],a:2,exp:"Titulación y experiencia según el módulo, además de la habilitación docente. Experiencia sola no basta."}
+]},
+{id:'ud3',t:'UD 3 · Programación didáctica',s:'Objetivos, contenidos (3 saberes), metodología, recursos y evaluación',items:[
+{q:"¿Cuál es el objetivo principal de la programación didáctica?",opts:["Crear actividades innovadoras sin seguir un plan.","Proporcionar un mapa claro y detallado para organizar el proceso educativo.","Evaluar únicamente los resultados finales de los alumnos."],a:1,exp:"Es el mapa: objetivos, contenidos, actividades, metodología, recursos, evaluación y temporalización."},
+{q:"¿Qué tipo de contenido está relacionado con el saber hacer?",opts:["Contenidos actitudinales.","Contenidos conceptuales.","Contenidos procedimentales."],a:2,exp:"Conceptuales = saber; procedimentales = saber hacer; actitudinales = saber ser y estar."},
+{q:"¿Cuál de las siguientes características no pertenece a la programación de acciones formativas?",opts:["Cerrada y rígida.","Coherente.","Flexible."],a:0,exp:"Debe ser coherente, flexible y abierta al ajuste: se revisa con resultados y contexto."},
+{q:"¿Qué metodología combina elementos presenciales con teleformación?",opts:["Presencial.","Mixta o semipresencial.","Exclusivamente a distancia."],a:1,exp:"Mixta (semipresencial) = presencialidad superior al 20 % del total."},
+{q:"¿Qué criterio es fundamental para seleccionar los recursos pedagógicos?",opts:["La disponibilidad del formador para utilizarlos.","Su adaptación a los objetivos y contenidos del programa.","Su precio más económico."],a:1,exp:"Coherencia con objetivos, contenidos, metodología y características del grupo."},
+{q:"¿Por qué es importante que la programación didáctica sea flexible?",opts:["Para adaptarse a cambios en el contexto o necesidades del alumnado.","Para eliminar la necesidad de planificar con antelación.","Para reducir la cantidad de contenidos impartidos."],a:0,exp:"Permite reajustar tiempos, actividades y agrupamientos sin sustituir la planificación previa."},
+{q:"¿Qué tipo de competencias se enfocan en el saber ser o saber estar?",opts:["Competencias básicas.","Competencias actitudinales.","Competencias digitales."],a:1,exp:"Valores, actitudes y normas de conducta (puntualidad, cooperación, seguridad)."},
+{q:"¿Cuál es el principal objetivo de la evaluación formativa?",opts:["Conocer el nivel inicial del alumnado antes de comenzar la formación.","Comprobar si los participantes han adquirido las competencias finales.","Valorar el progreso durante el proceso de enseñanza-aprendizaje."],a:2,exp:"Formativa = progreso durante el proceso con retroalimentación; inicial = a); final/sumativa = b)."},
+{q:"En la modalidad de teleformación, ¿qué característica es clave para el aprendizaje colaborativo?",opts:["Presencialidad del formador.","Uso de herramientas TIC para fomentar la interacción.","Calendarios estrictos y rígidos."],a:1,exp:"Foros, wikis, videoclases y tareas grupales: la interacción crea colaboración."},
+{q:"¿Cómo deben estar redactados los objetivos de aprendizaje?",opts:["De manera clara, medible y utilizando verbos observables.","Con un lenguaje técnico y especializado para profesionales.","Con varios desempeños en un mismo objetivo para ahorrar tiempo."],a:0,exp:"Verbo observable en infinitivo + contenido + condición: un solo desempeño por objetivo y evaluable."}
+]},
+{id:'ud4',t:'UD 4 · Temporalización y unidades didácticas',s:'Secuenciación, justificación, tipos de actividad y guía didáctica',items:[
+{q:"¿Cuál es el propósito de la programación temporalizada en la formación profesional?",opts:["Garantizar improvisación en las sesiones.","Estructurar el aprendizaje de manera organizada y efectiva.","Reducir la carga de planificación de los formadores."],a:1,exp:"Ordena contenidos y actividades en el calendario real para que el aprendizaje sea organizado y efectivo."},
+{q:"¿Qué nivel de concreción organiza las sesiones en bloques integrales con todos los elementos?",opts:["Programación didáctica.","Marco general.","Unidades didácticas."],a:2,exp:"La UD integra objetivos, contenidos, actividades, recursos y evaluación con sentido propio; la programación las contiene."},
+{q:"¿Qué principio es clave para una secuenciación efectiva de contenidos?",opts:["Aumentar la dificultad de manera gradual.","Combinar todos los temas en una sola sesión.","Evitar actividades prácticas."],a:0,exp:"De lo simple a lo complejo, asegurando prerrequisitos y con práctica creciente."},
+{q:"¿Cuál de las siguientes no es una función de la guía didáctica en teleformación?",opts:["Activar el aprendizaje.","Sustituir completamente al formador.","Orientar y motivar al participante."],a:1,exp:"Orienta, activa y motiva, pero no sustituye la tutoría: el acompañamiento y la evaluación son del formador."},
+{q:"¿Qué elemento debe incluirse en la justificación de una unidad didáctica?",opts:["Relación con la programación y conocimientos previos.","Opiniones de los participantes sobre otros temas.","Actividades realizadas por otros docentes."],a:0,exp:"Explica por qué esa unidad está ahí: su relación con la programación, el perfil y los conocimientos previos."},
+{q:"¿Qué actividad se utiliza para conocer el nivel inicial de los participantes?",opts:["Actividad de desarrollo.","Actividad de síntesis.","Actividad de evaluación inicial."],a:2,exp:"La evaluación inicial (diagnóstica) detecta conocimientos y necesidades de partida."},
+{q:"¿Qué tipo de recursos se deben detallar en una unidad didáctica?",opts:["Recursos materiales y humanos necesarios.","Solo materiales teóricos.","Recursos utilizados en otros cursos similares."],a:0,exp:"Medios materiales y humanos, instalaciones, bibliografía y anexos necesarios para ejecutar la UD."},
+{q:"¿Qué criterio es esencial para adaptar la secuenciación de actividades?",opts:["Ignorar las diferencias individuales.","Atender la diversidad y necesidades de los alumnos.","Priorizar actividades de baja dificultad."],a:1,exp:"La atención a la diversidad ajusta tiempos, apoyos y niveles de exigencia."},
+{q:"¿Cuál es una característica de las unidades didácticas?",opts:["Tienen siempre una duración fija.","Facilitan la práctica diaria y se adaptan al ritmo de los participantes.","Se diseñan sin relación con los objetivos generales."],a:1,exp:"Flexibles: su duración se ajusta al grupo y siempre derivan de los objetivos generales."},
+{q:"En una guía de teleformación, ¿qué apartado detalla el uso de la plataforma virtual?",opts:["Evaluación.","Descripción de la plataforma.","Tutorías."],a:1,exp:"Describe la plataforma (acceso, navegación, herramientas y soporte); evaluación y tutorías son apartados distintos."}
+]}];
+const FLAT=[];UDS.forEach(u=>u.items.forEach((it,i)=>FLAT.push({ud:u.id,it,i})));
+const KEY='mf1442_autoeval40_v1';
+let state={};try{state=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){state={}}
+let filter='all',reveal=false,showExp=true;
+const $=id=>document.getElementById(id);
+const app=$('app');
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));$('saved').textContent='Guardado ✓ '+new Date().toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit',second:'2-digit'})}catch(e){$('saved').textContent='Sin guardado (navegador bloqueado)'}}
+function stats(){let ok=0,done=0,bad=0;const per={ud1:0,ud2:0,ud3:0,ud4:0};
+ FLAT.forEach((f,n)=>{const r=state[n];if(r!=null){done++;if(r===f.it.a){ok++;per[f.ud]++}else bad++}});
+ return{ok,done,bad,per,note:(ok/40*10),pct:done?Math.round(ok/done*100):0}}
+function paintScore(){const s=stats();
+ $('s-total').textContent=s.ok+'/40';$('s-done').textContent=s.done+'/40';$('s-bad').textContent=s.bad;
+ $('s-note').textContent=s.note.toFixed(1).replace('.',',');$('s-pct').textContent=s.pct+'%';
+ $('bar').style.width=(s.ok/40*100)+'%';$('bar').className=s.ok>=30?'ok':'';
+ const mt=$('m-total'),mb=$('m-bar');if(mt){mt.textContent=s.ok+'/40';mb.style.width=(s.ok/40*100)+'%'}
+ $('per-ud').textContent='UD1 '+s.per.ud1+'/10 · UD2 '+s.per.ud2+'/10 · UD3 '+s.per.ud3+'/10 · UD4 '+s.per.ud4+'/10'}
+function pass(f){if(filter==='all')return true;if(filter==='todo')return state[f.n]==null;
+ if(filter==='bad')return state[f.n]!=null&&state[f.n]!==f.it.a;return f.ud===filter}
+function render(){let n=0,html='';
+ UDS.forEach(u=>{const list=u.items.map((it,i)=>({ud:u.id,it,i,n:n++})).filter(pass);
+  if(!list.length)return;
+  html+='<h2 class="ud-h">'+esc(u.t)+'</h2><div class="ud-s">'+esc(u.s)+' · '+list.length+' pregunta(s)</div>';
+  list.forEach(f=>{const r=state[f.n],answered=r!=null,good=answered&&r===f.it.a;
+   html+='<article class="q" id="q'+f.n+'"><div class="q-head"><span class="num">'+(f.n+1)+'</span><div class="q-text">'+esc(f.it.q)+'</div>'
+   +(answered?'<span class="tag '+(good?'ok':'bad')+'">'+(good?'✓ Acierto':'✗ Fallo')+'</span>':'<span class="tag">Sin responder</span>')+'</div>';
+   f.it.opts.forEach((o,j)=>{let cls='opt';if(answered){if(j===f.it.a)cls+=' correct';else if(j===r)cls+=' wrong'}else if(reveal&&j===f.it.a)cls+=' reveal';
+    html+='<button class="'+cls+'" data-n="'+f.n+'" data-j="'+j+'" '+(answered?'disabled':'')+'><span class="lt">'+String.fromCharCode(65+j)+')</span>'+esc(o)+'</button>'});
+   html+='<div class="exp'+(showExp&&answered?' show':'')+'"><b>Correcta: '+String.fromCharCode(65+f.it.a)+') '+esc(f.it.opts[f.it.a])+'.</b> '+esc(f.it.exp)
+    +(answered&&!good?'<br>Tu respuesta: '+String.fromCharCode(65+r)+') '+esc(f.it.opts[r])+'.':'')+'</div></article>'});
+ });
+ app.innerHTML=html||'<p style="padding:20px;color:#5a6676">No hay preguntas con este filtro.</p>';
+ app.querySelectorAll('.opt:not(:disabled)').forEach(b=>b.onclick=()=>{const n=+b.dataset.n,j=+b.dataset.j;if(state[n]!=null)return;state[n]=j;save();paintScore();render()});
+ paintScore()}
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{filter=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('active',x===b));render()});
+$('btn-reveal').onclick=e=>{reveal=!reveal;e.target.textContent=reveal?'Ocultar correctas':'Revelar correctas';e.target.setAttribute('aria-pressed',reveal);render()};
+$('btn-exp').onclick=e=>{showExp=!showExp;e.target.textContent='Explicaciones: '+(showExp?'sí':'no');e.target.setAttribute('aria-pressed',showExp);render()};
+function summary(){const s=stats();let t='MF1442_3 · Autoevaluación 40 preguntas (UD1-UD4)\n'
+ +'Resultado: '+s.ok+'/40 aciertos · '+s.done+'/40 respondidas · '+s.bad+' fallos · Nota '+s.note.toFixed(1).replace('.',',')+'/10 ('+s.pct+'%)\n'
+ +'UD1 '+s.per.ud1+'/10 · UD2 '+s.per.ud2+'/10 · UD3 '+s.per.ud3+'/10 · UD4 '+s.per.ud4+'/10\n'
+ +'Fecha: '+new Date().toLocaleString('es-ES')+'\n---\n';
+ UDS.forEach(u=>{t+='\n'+u.t+'\n';u.items.forEach((it,i)=>{const idx=FLAT.findIndex(f=>f.ud===u.id&&f.i===i);const r=state[idx];
+  const mark=r==null?'sin responder':(r===it.a?'ACIERTO':'FALLO');
+  t+=(idx+1)+'. ['+mark+'] '+it.q+'\n   Correcta: '+it.opts[it.a]+(r!=null&&r!==it.a?' | Tú: '+it.opts[r]:'')+'\n'})});
+ return t}
+$('btn-share').onclick=async e=>{
+ const cap=navigator.canShare&&navigator.canShare({files:[new File([' '],'x.html')]});
+ const file=()=>new File([document.documentElement.outerHTML],'MF1442_3_autoevaluacion_40_preguntas.html',{type:'text/html'});
+ if(cap){try{await navigator.share({title:'Autoevaluación 40 preguntas · MF1442_3',files:[file()]});e.target.textContent='Compartido ✓';return}catch(err){if(err&&err.name==='AbortError')return}}
+ const url=location.href;
+ const txt='Autoevaluación 40 preguntas MF1442_3 (UD1-UD4)\n· Abre el .html adjunto y responde (verde = acierto, rojo = fallo)\n· Tu resultado va de 0/40 a 40/40\n';
+ if(navigator.share){try{await navigator.share({title:'Autoevaluación 40 preguntas · MF1442_3',text:txt}) ;return}catch(err){if(err&&err.name==='AbortError')return}}
+ window.open('https://wa.me/?text='+encodeURIComponent(txt+url),'_blank','noopener')};
+$('btn-dl').onclick=()=>{const blob=new Blob([summary()],{type:'text/plain;charset=utf-8'});const a=document.createElement('a');
+ a.href=URL.createObjectURL(blob);a.download='MF1442_3_autoevaluacion_40_resultado.txt';a.click();URL.revokeObjectURL(a.href)};
+$('btn-copy').onclick=e=>{const done=()=>{e.target.textContent='Copiado ✓';setTimeout(()=>e.target.textContent='Copiar resumen',1500)};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(summary()).then(done).catch(()=>{fallback()});else fallback();
+ function fallback(){const ta=document.createElement('textarea');ta.value=summary();document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(x){}ta.remove();done()}};
+$('btn-reset').onclick=()=>{if(!confirm('¿Borrar todas tus respuestas guardadas y empezar de 0/40?'))return;state={};save();render()};
+const _mt=$('m-top');if(_mt)_mt.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+render();
+</script></body></html>

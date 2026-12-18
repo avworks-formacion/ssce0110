@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<!--
+  Ficha apaisada A4 · Guía didáctica sesión formativa · MF1442_3
+  Origen: guia_didactica_seguridad_informatica.md
+  PDF A4 apaisado: sed 's|<body>|<body class="pdf">|' ficha_apaisada_seguridad_informatica.html > /tmp/ficha_apaisada.html
+  wkhtmltopdf --enable-local-file-access -q -O Landscape -s A4 -T 8mm -B 8mm -L 8mm -R 8mm /tmp/ficha_apaisada.html ficha_apaisada_seguridad_informatica.pdf
+-->
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ficha apaisada · Salvaguardas y tecnologías de seguridad · MF1442_3</title>
+<meta name="description" content="Ficha apaisada A4 de la sesión «Salvaguardas y tecnologías de seguridad» (120 min, nivel básico): objetivo, contenidos, temporalización, metodología, recursos y evaluación con los 4 ámbitos.">
+<meta name="author" content="Aj Fonts"><meta name="theme-color" content="#2563eb"><meta name="color-scheme" content="light">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:12.5px;line-height:1.45;color:#1a2332;background:#eef1f5;padding:18px 12px 36px}
+.hoja{max-width:1122px;margin:0 auto;background:#fff;border:1px solid #e4e8ec;border-radius:10px;padding:26px 28px 22px;box-shadow:0 1px 2px rgba(15,23,42,.05)}
+body.pdf{background:#fff;padding:0}body.pdf .hoja{max-width:none;margin:0;padding:0;border:0;border-radius:0;box-shadow:none}
+.cab{border-left:6px solid #2563eb;padding-left:14px;margin-bottom:12px}
+.cab .et{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#2563eb;font-weight:700;margin-bottom:4px}
+.cab h1{font-size:24px;line-height:1.2;font-weight:700;margin-bottom:5px}
+.cab .sub{font-size:12px;color:#5a6676}
+.obj{border:1px solid #bfdbfe;background:#eff6ff;border-radius:8px;padding:10px 14px;margin-bottom:12px}
+.obj h2{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#1d4ed8;margin-bottom:6px}
+.obj p{font-size:13.5px}
+.datos{display:table;width:100%;border:1px solid #e4e8ec;border-radius:8px;margin-bottom:12px;overflow:hidden}
+.datos .c{display:table-cell;width:20%;padding:7px 10px;vertical-align:top;border-right:1px solid #e4e8ec;font-size:11px;color:#5a6676}
+.datos .c:last-child{border-right:0}
+.datos b{display:block;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:#1a2332;margin-bottom:2px}
+table.cuadro{width:100%;border-collapse:collapse;table-layout:fixed;font-size:11.5px;line-height:1.34}
+table.cuadro th{background:#1a2332;color:#fff;text-align:left;vertical-align:bottom;padding:8px 6px;font-size:9.5px;letter-spacing:.04em;text-transform:uppercase}
+table.cuadro th small{display:block;font-size:8px;font-weight:400;letter-spacing:0;text-transform:none;color:#c8d2e0}
+table.cuadro td{border:1px solid #e4e8ec;padding:8px 7px;vertical-align:top}
+table.cuadro td.tipo{font-weight:700;font-size:12px;background:#f4f6f8;border-left:5px solid #2563eb}
+table.cuadro td.tipo span{display:block;font-weight:400;font-size:9px;color:#5a6676}
+tr.hacer td.tipo{border-left-color:#0f766e}tr.ser td.tipo{border-left-color:#b91c74}
+table.cuadro ul{list-style:none}table.cuadro li{padding-left:8px;position:relative;margin-bottom:2px}
+table.cuadro li::before{content:"·";position:absolute;left:1px;color:#8a97a8}
+.v{font-weight:700;color:#2563eb}tr.hacer .v{color:#0f766e}tr.ser .v{color:#b91c74}
+.cron{display:table;width:100%;margin-top:12px;border:1px solid #e4e8ec;border-radius:8px;overflow:hidden}
+.cron .c{display:table-cell;width:16.66%;padding:7px 8px;vertical-align:top;border-right:1px solid #e4e8ec;font-size:10.5px;color:#5a6676}
+.cron .c:last-child{border-right:0}
+.cron b{display:block;font-size:8.5px;letter-spacing:.06em;text-transform:uppercase;color:#2563eb;margin-bottom:2px}
+.cron .d b{color:#1a2332}
+.ambitos{display:table;width:100%;margin-top:10px;border:1px solid #e4e8ec;border-radius:8px;overflow:hidden}
+.ambitos .a{display:table-cell;width:25%;padding:8px 10px;vertical-align:top;border-right:1px solid #e4e8ec;font-size:10.5px;color:#5a6676}
+.ambitos .a:last-child{border-right:0}
+.ambitos b{display:block;font-size:11.5px;color:#1a2332;margin-bottom:3px}
+.ambitos .a:nth-child(1){border-top:4px solid #2563eb}
+.ambitos .a:nth-child(2){border-top:4px solid #059669}
+.ambitos .a:nth-child(3){border-top:4px solid #d97706}
+.ambitos .a:nth-child(4){border-top:4px solid #7c3aed}
+.notas{margin-top:12px;border-top:1px solid #e4e8ec;padding-top:9px;font-size:9.5px;color:#5a6676}
+.notas b{color:#1a2332}
+.notas .fila{display:table;width:100%}
+.notas .c{display:table-cell;width:25%;padding-right:10px;vertical-align:top}
+body.pdf{font-size:9px;line-height:1.22}
+body.pdf .cab{margin-bottom:6px}body.pdf .cab h1{font-size:16px;margin-bottom:2px}body.pdf .cab .sub{font-size:9.5px}
+body.pdf .obj{padding:6px 9px;margin-bottom:6px}body.pdf .obj p{font-size:10.5px}
+body.pdf .datos{margin-bottom:6px}body.pdf .datos .c{padding:4px 6px;font-size:9px}
+body.pdf table.cuadro{font-size:9px;line-height:1.2}body.pdf table.cuadro th{padding:4px 4px;font-size:8px}body.pdf table.cuadro td{padding:4px 4px}body.pdf table.cuadro td.tipo{font-size:10px}
+body.pdf .cron{margin-top:5px}body.pdf .cron .c{padding:4px 5px;font-size:8px}
+body.pdf .ambitos{margin-top:5px}body.pdf .ambitos .a{padding:4px 6px;font-size:8.5px}
+body.pdf .notas{margin-top:5px;padding-top:4px;font-size:7.8px}
+@page{size:A4 landscape;margin:8mm}
+@media print{body{background:#fff;padding:0}.hoja{border:0;box-shadow:none;padding:0}}
+</style></head><body><div class="hoja">
+<div class="cab">
+  <div class="et">Ficha apaisada · Guía didáctica de sesión formativa · MF1442_3</div>
+  <h1>Salvaguardas y tecnologías de seguridad en los sistemas informáticos de una empresa</h1>
+  <div class="sub">Nivel básico · 120 min (105 lectivos + 15 descanso) · Presencial / aula taller con equipamiento informático · PC, portátil y móvil</div>
+</div>
+
+<div class="obj">
+  <h2>Objetivo general</h2>
+  <p><b>Identificar las salvaguardas y tecnologías de seguridad más habituales en los dispositivos propios en el trabajo (PC, portátil y móvil) y aplicar medidas prioritarias</b>, distinguiendo los cuatro ámbitos de actuación (<b>RR. HH., ambiental, físico y acceso lógico</b>) y reconociendo el riesgo que reduce cada una de ellas.</p>
+</div>
+
+<div class="datos">
+  <div class="c"><b>Sesión</b>Salvaguardas y tecnologías de seguridad en los sistemas informáticos de una empresa</div>
+  <div class="c"><b>Duración</b>120 min = <b>105 lectivos</b> + <b>15 descanso</b></div>
+  <div class="c"><b>Alumnado</b>Nivel básico, sin conocimientos técnicos previos</div>
+  <div class="c"><b>Modalidad</b>Presencial / aula taller con equipamiento informático</div>
+  <div class="c"><b>Dispositivos</b>PC · portátil · móvil</div>
+</div>
+<table class="cuadro">
+  <colgroup><col style="width:9%"><col style="width:16.5%"><col style="width:18.5%"><col style="width:15%"><col style="width:17%"><col style="width:11%"><col style="width:13%"></colgroup>
+  <thead><tr>
+    <th>Tipo<small>de saber</small></th>
+    <th>Objetivos<small>¿para qué?</small></th>
+    <th>Contenidos<small>¿qué?</small></th>
+    <th>Metodología<small>¿cómo?</small></th>
+    <th>Actividades<small>¿que hace el alumnado?</small></th>
+    <th>Temporalización<small>¿cuándo?</small></th>
+    <th>Recursos / Evaluación<small>¿con qué?</small></th>
+  </tr></thead>
+  <tbody>
+    <tr>
+      <td class="tipo">Conceptual<span>saber</span></td>
+      <td><span class="v">Identificar · reconocer</span>
+        <ul>
+          <li><b>Identificar</b> las principales salvaguardas y tecnologías de seguridad habituales en dispositivos de trabajo (PC, portátil y móvil).</li>
+          <li><b>Reconocer</b> los diferentes tipos de riesgos informáticos asociados a cada entorno y que medida los reduce.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Salvaguardas y tecnologías de seguridad habituales en dispositivos corporativos (PC, portátil y móvil).</li>
+          <li>Los cuatro ámbitos de actuación: <b>RR. HH., ambiental, físico y acceso lógico</b>.</li>
+          <li>Tipologia de riesgos informáticos asociados a cada medida de seguridad.</li>
+        </ul>
+      </td>
+      <td><b>Interrogativa / Descubrimiento</b> (bloque 1) + <b>Expositiva-Participativa</b> (bloque 2)</td>
+      <td>
+        <ul>
+          <li>Detecta por si mismo los <b>riesgos cotidianos</b>: móvil en la mesa, contraseñas en post-its (bloque 1).</li>
+          <li>Identifica en <b>esquemas visuales</b> las salvaguardas por dispositivo y ambito (bloque 2).</li>
+        </ul>
+      </td>
+      <td><b>00-45 min</b><br>15 + 30 min</td>
+      <td>
+        <ul>
+          <li>Presentación con esquemas e iconos por color (4 ámbitos).</li>
+          <li>Infografía «Decálogo de seguridad» (PDF o impresa).</li>
+          <li>Vídeo 2-3 min: ingeniería social o descuidos físicos.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr class="hacer">
+      <td class="tipo">Procedimental<span>saber hacer</span></td>
+      <td><span class="v">Diferenciar · aplicar</span>
+        <ul>
+          <li><b>Diferenciar</b> (distinguir) las medidas de seguridad segúnn los cuatro ámbitos: RR. HH., ambiental, físico y acceso lógico.</li>
+          <li><b>Aplicar</b> medidas prioritarias de protección en los dispositivos propios del puesto de trabajo.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li><b>Diferenciación</b> y clasificación de las salvaguardas segúnn su ambito de actuación.</li>
+          <li>Asociacion de cada tecnologia o medida con el <b>riesgo especifico que mitiga</b>.</li>
+          <li><b>Aplicación</b> practica de medidas prioritarias en PC, portátil y móvil.</li>
+        </ul>
+      </td>
+      <td><b>Activa / Estudio de casos</b> cooperativo (bloque 3) + <b>Demostrativa</b> — metodo de los 4 pasos (bloque 4)</td>
+      <td>
+        <ul>
+          <li>En <b>parejas/grupos</b>: clasifica <b>12 casos</b> por ambito y riesgo (Anexo I).</li>
+          <li>Configura en su PC/móvil: <b>bloqueo automatico, actualizaciones y 2FA</b> (Anexo II).</li>
+        </ul>
+      </td>
+      <td><b>60-105 min</b><br>20 + 25 min</td>
+      <td>
+        <ul>
+          <li>Ficha Actividad 1: tabla 12 casos (Anexo I).</li>
+          <li>Guia paso a paso con capturas (Anexo II).</li>
+          <li>Muestras fisicas: cable Kensington, filtro privacidad, llave USB.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr class="ser">
+      <td class="tipo">Actitudinal<span>saber ser</span></td>
+      <td><span class="v">Valorar · asumir</span>
+        <ul>
+          <li><b>Valorar</b> la importancia de proteger la informacion y los dispositivos corporativos frente a amenazas cotidianas.</li>
+          <li><b>Asumir</b> hábitos responsables y preventivos en el uso diario de las herramientas tecnológicas de la empresa.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Concienciación sobre los riesgos de seguridad en el entorno laboral cotidiano.</li>
+          <li>Responsabilidad y rigor en el cumplimiento de las <b>normas y políticas</b> de seguridad de la organización.</li>
+        </ul>
+      </td>
+      <td><b>Interrogativa y Evaluativa</b> (cierre) + transversal en toda la sesión</td>
+      <td>
+        <ul>
+          <li>Detecta riesgos en su puesto y <b>asume un compromiso</b> de buenas practicas.</li>
+          <li>Participa en la <b>recapitulación conjunta</b> y el cuestionario final (Anexo III).</li>
+        </ul>
+      </td>
+      <td><b>00-120 min</b><br>transversal + 105-120 cierre</td>
+      <td>
+        <ul>
+          <li>Lluvia de ideas guiada (inicial).</li>
+          <li>Lista de cotejo del formador (Anexo II).</li>
+          <li>Cuestionario final: ≥ 70 % aciertos (Anexo III).</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="cron">
+  <div class="c"><b>00-15 · 1 Introducción</b>Interrogativa/Descubrimiento. Preguntas sobre hábitos (móvil en la mesa, post-its). <i>Actitudinal</i></div>
+  <div class="c"><b>15-45 · 2 Contenidos clave</b>Expositiva-Participativa. 4 ámbitos y salvaguardas en PC/portátil/móvil. <i>Conceptual</i></div>
+  <div class="c d"><b>45-60 · Descanso</b>15 min</div>
+  <div class="c"><b>60-80 · 3 Actividad 1</b>Activa/Casos cooperativo. Clasificar medidas por ambito y riesgo (12 casos). <i>Procedimental — Diferenciar</i></div>
+  <div class="c"><b>80-105 · 4 Actividad 2</b>Demostrativa 4 pasos. Configurar medidas prioritarias en PC/móvil. <i>Procedimental — Aplicar</i></div>
+  <div class="c"><b>105-120 · 5 Cierre</b>Interrogativa/Evaluativa. Síntesis, compromiso y prueba objetiva (Anexo III). <i>Conceptual + Actitudinal</i></div>
+</div>
+
+<div class="ambitos">
+  <div class="a"><b>RR. HH. — Recursos humanos</b>Formacion antiphishing, acuerdos de confidencialidad, protocolo de bajas. <b>Riesgo:</b> error humano / ingeniería social.</div>
+  <div class="a"><b>Ambiental</b>SAI, extintores/detectores, climatización de la sala de servidores. <b>Riesgo:</b> cortes de luz, incendio, sobrecalentamiento.</div>
+  <div class="a"><b>Físico</b>Kensington, filtro de privacidad, torno/lector de tarjetas. <b>Riesgo:</b> robo, espionaje visual, intrusión.</div>
+  <div class="a"><b>Acceso lógico</b>Bloqueo automatico, 2FA, cifrado + borrado remoto. <b>Riesgo:</b> acceso no autorizado, suplantacion, fuga de datos.</div>
+</div>
+
+<div class="notas">
+  <div class="fila">
+    <div class="c"><b>Metodología general.</b> Aprendizaje significativo (parte de descuidos reales) y progresión: cognitivo (expositiva/interrogativa) → analítico (activa/casos) → práctico (demostrativa).</div>
+    <div class="c"><b>Evaluación.</b> <b>Inicial:</b> lluvia de ideas (≥ 2 descuidos). <b>Formativa:</b> ficha 12 casos + lista de cotejo (≥ 75 % y 2 medidas sin ayuda). <b>Sumativa:</b> test breve (≥ 70 %).</div>
+    <div class="c"><b>Criterios.</b> <i>Conceptual:</i> ≥ 2 tecnologías por dispositivo y su riesgo. <i>Procedimental:</i> clasifica sin errores y configura ≥ 2 medidas. <i>Actitudinal:</i> participa y asume normas.</div>
+    <div class="c"><b>Anexos.</b> I: 12 casos para clasificar. II: lista de cotejo (bloqueo ≤ 5 min, actualizaciones, 2FA). III: cuestionario de 5 preguntas (Kensington, SAI, RR. HH., 2FA y relacionar dispositivo-medida-riesgo).</div>
+  </div>
+  <div style="margin-top:5px;font-size:7.2px;color:#8a97a8">MF1442_3 · Ficha apaisada A4 · Origen: guia_didactica_seguridad_informatica.md · 120 min · nivel básico</div>
+</div>
+</div></body></html>

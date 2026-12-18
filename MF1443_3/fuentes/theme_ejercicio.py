@@ -27,7 +27,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from deck import q  # noqa: E402
 from theme_aula import check_space, PAD_LIMIT, _width  # noqa: E402
-from theme_canva import block_h, WHITE  # noqa: E402
+from theme_canva import block_h, WHITE, TITLE_INSET, BODY_INSET  # noqa: E402
 
 # ---------- paleta del taller: un color = una idea ----------
 AZUL = '#1D4ED8'    # blanco encima: 6,7:1
@@ -95,11 +95,12 @@ def _reset_palette(d):
     # textos: gris más oscuro para que se lea desde el fondo
     for name in ('SubG', 'CardBodyG', 'SmallG', 'FooterG'):
         _ink(d, name, GRIS)
-    for name in ('CardTitleG', 'BodyG', 'BodySG'):
+    for name in ('CardTitleG', 'BodyG', 'BodySG', 'TitleP'):
         _ink(d, name, TINTA)
     _ink(d, 'AccentSpanG', AZUL)
     _ink(d, 'TealSpanG', VERDE)
     _ink(d, 'LinkG', AZUL)
+    _ink(d, 'ChipTextD', TINTA)
     # textos sobre fondo oscuro
     _ink(d, 'SubLD', '#C9D4EA')
     _ink(d, 'BodySLight', '#D6DEEE')
@@ -158,14 +159,14 @@ def _badge(s, x, y, num, size=0.62):
 
 # ---------- tarjetas con icono ----------
 def _icard_need(s, w, title, body):
-    th = block_h(s, [{'s': 'CardTitleG', 'r': [(title, None)]}], w - 1.15)
-    return 0.28 + 1.45 + 0.24 + th + 0.12 + block_h(s, body, w - 1.35) + 0.30
+    th = block_h(s, [{'s': 'CardTitleG', 'r': [(title, None)]}], w - TITLE_INSET)
+    return 0.28 + 1.45 + 0.24 + th + 0.12 + block_h(s, body, w - BODY_INSET) + 0.30
 
 
 def iconcard(s, x, y, w, h, glyph, color, title, body):
     """Tarjeta blanca con icono de color, título y cuerpo medido."""
     h = max(h or 0, _icard_need(s, w, title, body))
-    th = block_h(s, [{'s': 'CardTitleG', 'r': [(title, None)]}], w - 1.15)
+    th = block_h(s, [{'s': 'CardTitleG', 'r': [(title, None)]}], w - TITLE_INSET)
     s.rect('RoundW', x, y, w, h, desc='')
     icon(s, x + 0.45, y + 0.28, 1.45, glyph, color)
     ty = y + 0.28 + 1.45 + 0.24

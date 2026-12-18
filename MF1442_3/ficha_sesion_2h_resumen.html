@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<!--
+  NUEVA ficha de sesión formativa (resumida) · MF0486_3 UA4 · Salvaguardas · 2 h (120 min)
+  Origen: ficha_sesion_formativa_2h.html (2 páginas: cuadro 3 saberes + evaluación/test)
+  Resumida a 1 página A4 horizontal: 3x7=21 celdas + cronómetro + evaluación en 3 cifras
+  Sin gráficas, sin segunda página, sin test completo (ver evaluación abajo)
+  Regenerar PDF (A4 horizontal, 1 página):
+    sed 's|<body>|<body class="pdf">|' ficha_sesion_2h_resumen.html > /tmp/ficha2h.html
+    wkhtmltopdf --enable-local-file-access -q -O Landscape -s A4 \
+      -T 8mm -B 8mm -L 8mm -R 8mm /tmp/ficha2h.html ficha_sesion_2h_resumen.pdf
+-->
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ficha resumida · 2 h · Salvaguardas en el dispositivo propio · MF0486_3</title>
+<meta name="description" content="Ficha resumida de 2 horas (MF0486_3, UA4): salvaguardas en el dispositivo propio (PC/portátil y móvil). Objetivos, contenidos, metodología, actividades, temporalización, recursos y evaluación por tipo de saber. Una página A4 horizontal.">
+<meta name="author" content="Aj Fonts"><meta name="theme-color" content="#2563eb"><meta name="color-scheme" content="light">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:12.5px;line-height:1.42;color:#1a2332;background:#eef1f5;padding:18px 12px 36px}
+.hoja{max-width:1122px;margin:0 auto;background:#fff;border:1px solid #e4e8ec;border-radius:10px;padding:24px 26px 20px;box-shadow:0 1px 2px rgba(15,23,42,.05)}
+body.pdf{background:#fff;padding:0}body.pdf .hoja{max-width:none;margin:0;padding:0;border:0;border-radius:0;box-shadow:none}
+.cab{border-left:6px solid #2563eb;padding-left:14px;margin-bottom:10px}.cab .et{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#2563eb;font-weight:700;margin-bottom:3px}
+.cab h1{font-size:22px;line-height:1.18;font-weight:700;margin-bottom:3px}.cab .sub{font-size:11.5px;color:#5a6676}
+.obj{border:1px solid #bfdbfe;background:#eff6ff;border-radius:8px;padding:8px 12px;margin-bottom:10px}.obj h2{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#1d4ed8;margin-bottom:4px}.obj p{font-size:12.5px}
+.datos{display:table;width:100%;border:1px solid #e4e8ec;border-radius:8px;margin-bottom:10px;overflow:hidden}
+.datos .c{display:table-cell;width:20%;padding:6px 8px;vertical-align:top;border-right:1px solid #e4e8ec;font-size:10.5px;color:#5a6676}.datos .c:last-child{border-right:0}.datos b{display:block;font-size:8.5px;letter-spacing:.07em;text-transform:uppercase;color:#1a2332;margin-bottom:2px}
+table.cuadro{width:100%;border-collapse:collapse;table-layout:fixed;font-size:11px;line-height:1.3}
+table.cuadro th{background:#1a2332;color:#fff;text-align:left;vertical-align:bottom;padding:6px 5px;font-size:9px;letter-spacing:.04em;text-transform:uppercase}
+table.cuadro th small{display:block;font-size:7.5px;font-weight:400;letter-spacing:0;text-transform:none;color:#c8d2e0}
+table.cuadro td{border:1px solid #e4e8ec;padding:6px 6px;vertical-align:top}
+table.cuadro td.tipo{font-weight:700;font-size:11.5px;background:#f4f6f8;border-left:5px solid #2563eb}table.cuadro td.tipo span{display:block;font-weight:400;font-size:8.5px;color:#5a6676}
+tr.hacer td.tipo{border-left-color:#0f766e}tr.ser td.tipo{border-left-color:#b91c74}
+table.cuadro ul{list-style:none}table.cuadro li{padding-left:8px;position:relative;margin-bottom:2px}table.cuadro li::before{content:"·";position:absolute;left:1px;color:#8a97a8}
+.v{font-weight:700;color:#2563eb}tr.hacer .v{color:#0f766e}tr.ser .v{color:#b91c74}
+.cron{display:table;width:100%;margin-top:10px;border:1px solid #e4e8ec;border-radius:8px;overflow:hidden}
+.cron .c{display:table-cell;width:14.28%;padding:6px 7px;vertical-align:top;border-right:1px solid #e4e8ec;font-size:10px;color:#5a6676}.cron .c:last-child{border-right:0}.cron b{display:block;font-size:8.5px;letter-spacing:.05em;text-transform:uppercase;color:#2563eb;margin-bottom:2px}.cron .d b{color:#1a2332}
+.notas{margin-top:10px;border-top:1px solid #e4e8ec;padding-top:8px;font-size:9px;color:#5a6676}.notas b{color:#1a2332}.notas .fila{display:table;width:100%}.notas .c{display:table-cell;width:25%;padding-right:10px;vertical-align:top}
+body.pdf{font-size:8.6px;line-height:1.2}
+body.pdf .cab{margin-bottom:5px}body.pdf .cab h1{font-size:14px;margin-bottom:1px}body.pdf .cab .sub{font-size:8.5px}
+body.pdf .obj{padding:5px 8px;margin-bottom:5px}body.pdf .obj p{font-size:9.5px}
+body.pdf .datos{margin-bottom:5px}body.pdf .datos .c{padding:3px 5px;font-size:8px}
+body.pdf table.cuadro{font-size:8.2px;line-height:1.18}body.pdf table.cuadro th{padding:3px 3px;font-size:7px}body.pdf table.cuadro td{padding:3px 3px}body.pdf table.cuadro td.tipo{font-size:8.5px}
+body.pdf .cron{margin-top:5px}body.pdf .cron .c{padding:3px 4px;font-size:7.5px}body.pdf .notas{margin-top:5px;padding-top:4px;font-size:7px}
+@page{size:A4 landscape;margin:8mm}@media print{body{background:#fff;padding:0}.hoja{border:0;box-shadow:none;padding:0}}
+</style></head><body><div class="hoja">
+<div class="cab"><div class="et">Ficha de sesión formativa · MF0486_3 · UA4 · Resumen</div>
+<h1>Salvaguardas y tecnologías de seguridad en los sistemas informáticos de la empresa</h1>
+<div class="sub">PC/portátil y móvil corporativo de uso habitual · Nivel básico · 02/12/2026 · 1 página A4 horizontal</div></div>
+<div class="obj"><h2>Objetivo general de la sesión</h2>
+<p><b>Identificar las salvaguardas y tecnologías de seguridad más habituales en el dispositivo propio de trabajo</b> (PC/portátil y móvil corporativo) y aplicar tres medidas prioritarias —contraseñas y doble factor, bloqueo de pantalla y actualizaciones con uso seguro de USB y redes—, distinguiendo los cuatro ámbitos (recursos humanos, ambiental, físico y acceso lógico) y reconociendo el riesgo que reduce cada una.</p></div>
+<div class="datos"><div class="c"><b>Módulo</b>MF0486_3 · Gestión de la seguridad informática</div><div class="c"><b>Sesión</b>UA4 · Sesión 1 · Nivel básico · 02/12/2026</div><div class="c"><b>Duración</b>2 h · 120 min: 105 min efectivos + 15 min descanso</div><div class="c"><b>Grupo</b>Grupos de 3–4 y grupo completo</div><div class="c"><b>Espacio</b>Aula con mesas agrupables, proyector y pizarra</div></div>
+<table class="cuadro"><colgroup><col style="width:9%"><col style="width:16.5%"><col style="width:18.5%"><col style="width:15%"><col style="width:17%"><col style="width:11%"><col style="width:13%"></colgroup>
+<thead><tr><th>Tipo<small>de saber</small></th><th>Objetivos<small>¿para qué? Verbo + Bloom</small></th><th>Contenidos<small>¿qué? Sustantivos</small></th><th>Metodología<small>¿cómo?</small></th><th>Actividades<small>¿qué hace el alumnado?</small></th><th>Temporalización<small>¿cuándo?</small></th><th>Recursos didácticos<small>¿con qué?</small></th></tr></thead>
+<tbody>
+<tr><td class="tipo">Conceptual<span>saber</span></td>
+<td><span class="v">Identificar (1) · explicar (2) · diferenciar (4)</span><ul><li>Identificar amenaza, vulnerabilidad, impacto y salvaguarda en el dispositivo propio.</li><li>Diferenciar preventiva, detectiva y correctiva.</li><li>Reconocer los 4 ámbitos sobre el PC/portátil y el móvil.</li></ul></td>
+<td><ul><li><b>Conceptos de riesgo:</b> amenaza, vulnerabilidad, impacto, salvaguarda; defensa en profundidad.</li><li><b>Los 4 ámbitos</b> (solo reconocerlos): RH, ambiental, físico y acceso lógico.</li><li><b>Activos a proteger:</b> PC/portátil, móvil corporativo y datos.</li></ul></td>
+<td><b>Expositivo + Interrogativo</b> (B1–B2). Formador: presenta, pregunta y reconduce. Alumnado: escucha, responde y corrige. Cuándo: contenidos nuevos y densos, antes de la práctica.</td>
+<td><ul><li>Escucha activa y toma de notas.</li><li>2 incidentes: robo del portátil y USB con datos perdido.</li><li>Clasifica 8 tarjetas preventiva/detectiva/correctiva.</li></ul></td>
+<td><b>B1–B2 · 25 min</b><ul><li>B1 Presentación — 10 min.</li><li>B2 Riesgo y salvaguarda — 15 min.</li></ul></td>
+<td><ul><li><b>Portátil del formador + proyector.</b></li><li>Guion de la sesión.</li><li>Pizarra y rotuladores.</li></ul></td></tr>
+<tr class="hacer"><td class="tipo">Procedimental<span>saber hacer</span></td>
+<td><span class="v">Aplicar (3) · diferenciar (4)</span><ul><li>Aplicar las 3 medidas: contraseñas + doble factor, bloqueo y actualizaciones.</li><li>Diferenciar el uso seguro de USB y redes.</li></ul></td>
+<td><ul><li><b>3 medidas:</b> contraseñas y MFA, bloqueo de pantalla, actualizaciones + antivirus.</li><li><b>Uso seguro:</b> no conectar USB desconocidos, no usar Wi-Fi pública con datos de la empresa.</li><li><b>Aplazado:</b> cifrado (mención), copias 3-2-1, borrado seguro, altas y bajas.</li></ul></td>
+<td><b>Demostrativo + Colaborativo + Estudio de caso</b> (B3–B5). Formador: modela, reparte roles y tutela. Alumnado: observa, construye y justifica. Cuándo: destrezas, equipo y desempeño real.</td>
+<td><ul><li>Checklist de 6 puntos sobre su propio PC/móvil: propone 2 mejoras.</li><li>Caso «becaria comparte la cuenta del administrador»: elige las 3 medidas.</li></ul></td>
+<td><b>B3–B5 · 70 min</b><ul><li>B3 4 ámbitos — 20 min.</li><li>B4 Práctica guiada — 30 min.</li><li>B5 Caso breve — 20 min.</li></ul></td>
+<td><ul><li><b>Portátil del formador + proyector.</b></li><li>Checklist de 6 puntos.</li><li>Enunciado del caso impreso.</li></ul></td></tr>
+<tr class="ser"><td class="tipo">Actitudinal<span>saber ser y estar</span></td>
+<td><span class="v">Colaborar · asumir</span><ul><li>Colaborar en grupo con roles y plazos.</li><li>Asumir la custodia del dispositivo y de su cuenta.</li><li>Respetar no usar cuentas ajenas ni datos de la empresa en dispositivos personales.</li></ul></td>
+<td><ul><li>Trabajo cooperativo y reparto de roles.</li><li>No compartir credenciales, bloquear la sesión, escritorio limpio.</li><li>No dejar PC/móvil desatendidos; cautela con USB y redes.</li></ul></td>
+<td><b>Colaborativo + Estudio de caso</b> (transversal, sin bloque propio). Formador: contrato de equipo y dilema. Alumnado: construye y justifica. Cuándo: equipo y normas de conducta.</td>
+<td><ul><li>Roles y plazos en el grupo (B1).</li><li>Caso de la cuenta compartida (B5).</li><li>Compromiso: una medida aplicable mañana (cierre).</li></ul></td>
+<td><b>Transversal · 15 min embebidos</b><ul><li>B1: 3 min · B4: 6 min · B5: 4 min · Cierre: 2 min.</li><li>Dentro de los 105 min; no es tiempo extra.</li></ul></td>
+<td><ul><li>Contrato de equipo.</li><li>Enunciado del caso.</li><li>Lista de control de observación.</li></ul></td></tr>
+</tbody></table>
+<div class="cron"><div class="c"><b>0–10 · B1 Presentación</b>Objetivos, encuadre y contrato de equipo (imp. 2).</div><div class="c"><b>10–25 · B2 Riesgo</b>Conceptos y 8 tarjetas (imp. 3).</div><div class="c"><b>25–45 · B3 4 ámbitos</b>Reconocimiento en el dispositivo (imp. 4).</div><div class="c d"><b>45–60 · Descanso</b>15 min tras 45 min de clase.</div><div class="c"><b>60–90 · B4 Práctica</b>Checklist de 6 puntos + 2 mejoras (imp. 6).</div><div class="c"><b>90–110 · B5 Caso</b>Cuenta compartida + 3 medidas (imp. 4).</div><div class="c"><b>110–120 · B6 Cierre</b>Síntesis, comprobación y compromiso (imp. 2).</div></div>
+<div class="notas"><div class="fila"><div class="c"><b>Evaluación (3 cifras).</b> <span style="color:#2563eb">Test objetivo 30 %:</span> 10 preguntas, ≥ 5/10 (serie breve en B6). <span style="color:#0f766e">Ejecución 40 %:</span> checklist (B4), ≥ 5/10, no compensable. <span style="color:#b91c74">Lista + escala 30 %:</span> pasos y conductas (custodia, bloqueo, no compartir credenciales) y rúbrica del caso (B5). <b>Evidencia mínima:</b> 6/8 tarjetas, 2 mejoras y caso justificado.</div><div class="c"><b>Tiempos (UD4).</b> Importancia 2·3·4·6·4·2 = 21 → 105 × importancia/21 = 10·15·20·30·20·10 = 105 min. + 15 descanso = 120 min.</div><div class="c"><b>Recursos únicos (sin duplicar).</b> Portátil del formador + proyector · guion · pizarra · checklist de 6 puntos · enunciado del caso · contrato de equipo · lista de control. Las 3 celdas que repetían «portátil» / «caso» se han unificado aquí.</div><div class="c"><b>Alcance nivel básico.</b> Solo dispositivo propio y 3 medidas prioritarias. Cifrado, copias 3-2-1, borrado seguro y gestión de altas/bajas: sesiones siguientes. Texto reducido ~45 % respecto a la ficha de 2 páginas; la 2ª página (tabla 3.11 + test completo) se sustituye por las 3 cifras de arriba.</div></div><div style="margin-top:5px;font-size:7px;color:#8a97a8">MF0486_3 · UA4 · Salvaguardas en el dispositivo propio (2 h · resumen 1 página) · Fuentes: ficha_sesion_formativa_2h.html, ficha_sesion_salvaguardas.html, cuadro_programacion_ejemplo.html</div></div>
+</div></body></html>

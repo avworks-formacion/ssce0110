@@ -22,6 +22,11 @@ WHITE = '#FFFFFF'
 SOFT_INDIGO, SOFT_TEAL = '#EEF0FF', '#E6F6F3'
 SOFT_AMBER, SOFT_MAGENTA = '#FFF4E0', '#FCE8F4'
 
+# Manchas pastel de portada y cierre (`pastel_bg`). Son los mismos tonos que las
+# llamadas de color del cuerpo, un punto más saturados para que se vean sobre
+# blanco: el deck abre y cierra claro, como el resto de láminas.
+PASTEL_SUN, PASTEL_ROSE, PASTEL_MINT = '#FFE2AA', '#FFD9E9', '#D8F3EC'
+
 # Impress compone la línea sobre la caja natural de la fuente (≈1,115 em) y
 # aplica después el porcentaje del estilo: 20 pt al 115 % ocupan 25,65 pt y no
 # 23. Medido sobre el PDF (pdftotext -bbox, lámina 17). Sin este factor, las
@@ -30,6 +35,19 @@ LO_LINE = 1.115
 
 BAR = {'info': 'PillIndigo', 'ok': 'PillTeal', 'warn': 'PillAmber'}
 BG = {'info': 'CallIndigo', 'ok': 'CallTeal', 'warn': 'CallAmber'}
+
+# El marco de texto que dibujan `card()` y `numcard()` es 0,95 cm más estrecho que
+# la tarjeta (título) y 1,00 cm (cuerpo). Se mide 5 mm por debajo de eso para
+# absorber el redondeo: medir a `w - 1,15` como antes daba una palabra de más y
+# una línea falsa —«Se guarda solo» mide 6,07 cm en una caja de 6,20 y salía en
+# dos líneas—, y cada línea falsa alargaba la tarjeta casi 1 cm.
+TITLE_INSET = 1.00   # caja del título = w - 0.95  →  se mide a w - 1.00
+BODY_INSET = 1.05    # caja del cuerpo  = w - 1.00  →  se mide a w - 1.05
+
+# Pastillas pastel: con tinta encima cada una pasa de 11:1, así que sirven igual
+# sobre blanco (portada y cierre claros) que sobre un impacto oscuro.
+CHIP_LIGHT = {'Indigo': '#C2CDFF', 'Teal': '#9EE7D4',
+              'Magenta': '#FFB4D0', 'Amber': '#FFD68C'}
 
 
 def block_h(s, items, width):
@@ -60,6 +78,7 @@ def build():
     d.para('KickerDark', 17, '#4FE0D0', bold=True, after=0.1)
     d.para('TitleG', 40, INK, bold=True, after=0.05, line=100)
     d.para('TitleD', 62, WHITE, bold=True, after=0.15, line=100)
+    d.para('TitleP', 56, INK, bold=True, after=0.1, line=100)
     d.para('SubG', 22, GREY, after=0.08, line=115)
     d.para('SubLD', 24, '#C9C7DE', after=0.1, line=115)
     d.para('CardTitleG', 24, INK, bold=True, after=0.05, line=110)
@@ -72,6 +91,7 @@ def build():
     d.para('FooterG', 12, GREY, after=0)
     d.para('FooterDark', 12, '#8F8CB0', after=0)
     d.para('ChipText', 15, WHITE, bold=True, after=0, align='center')
+    d.para('ChipTextD', 15, INK, bold=True, after=0, align='center')
     d.para('Badge', 28, WHITE, bold=True, after=0, align='center')
     d.para('Mega', 190, WHITE, bold=True, after=0, line=100)
     d.para('MegaLabel', 32, WHITE, bold=True, after=0.05, line=105)
@@ -95,10 +115,15 @@ def build():
                       ('Magenta', MAGENTA), ('Amber', AMBER)):
         d.graphic('Btn' + name, fill=col, radius='0.4cm')
         d.graphic('Bar' + name, fill=col)
+        d.graphic('ChipL' + name, fill=CHIP_LIGHT[name], radius='0.4cm')
     d.graphic('CallIndigo', fill=SOFT_INDIGO, radius='0.35cm')
     d.graphic('CallTeal', fill=SOFT_TEAL, radius='0.35cm')
     d.graphic('CallAmber', fill=SOFT_AMBER, radius='0.35cm')
     d.graphic('CallMagenta', fill=SOFT_MAGENTA, radius='0.35cm')
+    # Manchas pastel sin trazo: se dibujan como elipses (`blob`).
+    d.graphic('PastelSun', fill=PASTEL_SUN)
+    d.graphic('PastelRose', fill=PASTEL_ROSE)
+    d.graphic('PastelMint', fill=PASTEL_MINT)
     return d
 
 
@@ -108,6 +133,47 @@ def dark_bg(s):
     s.rect('Dark', 0, 0, 33.867, 19.05, name='fondo', desc='')
     s.rect('Accent', 0, 0, 0.55, 19.05, desc='')
     s.rect('Accent2', 0.55, 0, 0.18, 19.05, desc='')
+
+
+def blob(s, style, cx, cy, rx, ry=None, name=None):
+    """Mancha pastel: elipse centrada en (cx, cy) cm, de radios rx y ry.
+
+    Va siempre con `desc=''`: es decoración, la auditoría no debe pedirle
+    texto alternativo.
+    """
+    ry = rx if ry is None else ry
+    return s.ellipse(style, cx - rx, cy - ry, 2 * rx, 2 * ry,
+                     name=name, desc='')
+
+
+# Manchas de la portada: el sol arriba a la derecha (por encima del GIF, que
+# empieza en y = 3,1 y no admite nada detrás) y la rosa abajo a la izquierda,
+# bajo la línea de autoría. La menta es un punto pequeño junto a la barra.
+PASTEL_BLOBS = (
+    ('PastelSun', 28.6, 0.4, 7.2, 2.6, 'mancha-sol'),
+    ('PastelRose', 1.0, 20.3, 6.2, 4.0, 'mancha-rosa'),
+    ('PastelMint', 17.6, 1.9, 1.5, 1.5, 'mancha-menta'),
+)
+
+# Manchas del cierre: no hay imagen, así que el trío ocupa la mitad derecha,
+# por debajo del título (que llega hasta y = 7,3) y por encima del pie.
+PASTEL_BLOBS_CIERRE = (
+    ('PastelSun', 31.0, 10.2, 4.0, 4.0, 'mancha-sol'),
+    ('PastelRose', 26.2, 15.2, 2.4, 2.4, 'mancha-rosa'),
+    ('PastelMint', 30.3, 14.6, 1.6, 1.6, 'mancha-menta'),
+)
+
+
+def pastel_bg(s, blobs=PASTEL_BLOBS):
+    """Fondo claro de portada y cierre, hermano de `dark_bg`.
+
+    Mismo esqueleto que una lámina de cuerpo —fondo blanco y barra de color
+    arriba, como `head()`— con las manchas pastel debajo. Las manchas van
+    primero y la barra encima, para que ninguna la corte.
+    """
+    for style, cx, cy, rx, ry, name in blobs:
+        blob(s, style, cx, cy, rx, ry, name=name)
+    s.rect('BarIndigo', 0, 0, 33.867, 0.3, name='barra-superior', desc='')
 
 
 def footer_dark(s, left, right):
@@ -125,10 +191,13 @@ def chip(s, x, y, text, pill='BtnIndigo', style='ChipText'):
     return w
 
 
-def chips(s, x, y, specs, gap=0.35):
-    """Fila de pastillas; `specs` = (texto, forma). Devuelve la x final."""
+def chips(s, x, y, specs, gap=0.35, style='ChipText'):
+    """Fila de pastillas; `specs` = (texto, forma). Devuelve la x final.
+
+    Con fondo oscuro se usan las formas `ChipL*` y `style='ChipTextD'`.
+    """
     for text, pill in specs:
-        x += chip(s, x, y, text, pill) + gap
+        x += chip(s, x, y, text, pill, style) + gap
     return x
 
 
@@ -156,16 +225,17 @@ def head(s, kicker, title, subtitle=None, color='Indigo'):
 
 
 def _card_need(s, w, title, body):
-    # Se mide 0,3 cm más estrecho de lo que se dibuja: el marco de texto de
-    # Impress añade margen interno y una palabra de más cambia el número de líneas.
-    th = block_h(s, [{'s': 'CardTitleG', 'r': [(title, None)]}], w - 1.15)
-    return 0.26 + th + 0.16 + block_h(s, body, w - 1.35) + 0.30
+    # Se mide sobre la caja que de verdad se dibuja, 5 mm por debajo (ver
+    # TITLE_INSET/BODY_INSET): el marco de texto de Impress no añade margen
+    # interno, así que medir «de más» solo alarga la tarjeta con líneas falsas.
+    th = block_h(s, [{'s': 'CardTitleG', 'r': [(title, None)]}], w - TITLE_INSET)
+    return 0.26 + th + 0.16 + block_h(s, body, w - BODY_INSET) + 0.30
 
 
 def card(s, x, y, w, h, title, body, pill='PillIndigo'):
     """Tarjeta blanca redondeada con barra de color, título y cuerpo medido."""
     h = max(h or 0, _card_need(s, w, title, body))
-    th = block_h(s, [{'s': 'CardTitleG', 'r': [(title, None)]}], w - 1.15)
+    th = block_h(s, [{'s': 'CardTitleG', 'r': [(title, None)]}], w - TITLE_INSET)
     s.rect('RoundW', x, y, w, h, desc='')
     s.rect(pill, x, y, 0.16, h, desc='')
     s.text(x + 0.5, y + 0.26, w - 0.95, th + 0.12,
@@ -186,14 +256,14 @@ def cards(s, y, specs, w=9.6, gap=0.5, x0=2.0, limit=PAD_LIMIT):
 
 
 def _num_need(s, w, title, body):
-    th = block_h(s, [{'s': 'CardTitleG', 'r': [(title, None)]}], w - 1.15)
-    return 0.28 + 1.45 + 0.24 + th + 0.12 + block_h(s, body, w - 1.35) + 0.30
+    th = block_h(s, [{'s': 'CardTitleG', 'r': [(title, None)]}], w - TITLE_INSET)
+    return 0.28 + 1.45 + 0.24 + th + 0.12 + block_h(s, body, w - BODY_INSET) + 0.30
 
 
 def numcard(s, x, y, w, h, num, title, body, pill='BtnIndigo'):
     """Tarjeta con número en cuadro de color, título y cuerpo."""
     h = max(h or 0, _num_need(s, w, title, body))
-    th = block_h(s, [{'s': 'CardTitleG', 'r': [(title, None)]}], w - 1.15)
+    th = block_h(s, [{'s': 'CardTitleG', 'r': [(title, None)]}], w - TITLE_INSET)
     s.rect('RoundW', x, y, w, h, desc='')
     s.rect(pill, x + 0.45, y + 0.28, 1.45, 1.45, desc='')
     s.text(x + 0.45, y + 0.28, 1.45, 1.45, [{'s': 'Badge', 'r': [(num, None)]}],

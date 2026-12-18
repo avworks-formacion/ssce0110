@@ -44,7 +44,15 @@ alumnado. Son diez minutos si se hace en orden.
    Después de cualquiera de las dos, vuelve a pasar el comprobador.
 6. **Transiciones.** No hay ninguna, a propósito. Si añades una, que sea
    «Aparecer» o «Desvanecer» y solo si la sesión lo justifica: la unidad enseña
-   precisamente lo contrario del espectáculo.
+   precisamente lo contrario del espectáculo. La única excepción en la carpeta es
+   `presentacion_MF1443_3_sesion_google_slides.pptx` (otro deck, de 9 láminas),
+   que lleva una «cortinilla» nativa (`wipe` desde la izquierda, 0,8 s) en todas
+   las láminas. Se añade al regenerar con
+   `python3 postprocess_pptx.py ../presentacion_MF1443_3_sesion_google_slides.pptx --alt presentacion_MF1443_3_sesion_google_slides.alt.json --transition 1-9=wipe:l:800 --video 2:poster-video=presentacion_MF1443_3_sesion_google_slides/video_sesion_google_slides.mp4`;
+   no se toca a mano en PowerPoint, porque la siguiente conversión la borraría.
+   El `--video` hace lo mismo con el vídeo de práctica: Impress no exporta medios,
+   así que el posproceso incrusta el mp4 en la imagen del póster (lámina 2) y le
+   añade la reproducción automática.
 7. **Presentador.** Si vas a usar la vista del moderador, comprueba que el
    proyector está en 16:9 y que las notas se ven en tu pantalla, no en la pared.
 8. **Exportar el PDF definitivo.** Archivo → Exportar → Crear PDF. El PDF que hay

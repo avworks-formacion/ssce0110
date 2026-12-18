@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INTERNET: CONCEPTOS ASOCIADOS · UD 4 · MF1443_3</title>
+<meta name="description" content="13 láminas de la actividad de la UD 4 del MF1443_3: Internet, WWW, HTTP/HTTPS, URL, HTML, CSS, JavaScript, servidores web, IP y navegadores.">
+<meta name="author" content="Aj Fonts">
+<meta name="color-scheme" content="light">
+<style>
+:root{--ink:#2A2350;--grey:#5C5677;--line:#E9E1F4;--bg:#FFFBF6;--azul:#3B6FD6;--verde:#0F7A64;--rosa:#C23B6E;--ambar:#A46400;--violeta:#5B45B8;--cielo:#2170B8;
+--s-azul:#E4F1FD;--s-verde:#E1F6EE;--s-rosa:#FFE6EE;--s-ambar:#FFF3D2;--s-violeta:#EDE8FC;--s-cielo:#E2F4FA}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);line-height:1.45;padding:72px 0 80px;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+b,strong{font-weight:650}
+.toolbar{position:fixed;top:12px;right:14px;z-index:60;display:flex;gap:8px;align-items:center;background:rgba(255,255,255,.96);border:1px solid var(--line);border-radius:999px;padding:6px 8px;box-shadow:0 6px 18px rgba(42,35,80,.12)}
+.toolbar button{font:inherit;font-size:12.5px;font-weight:600;color:var(--ink);background:#f6f2fc;border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer}
+.toolbar button:hover{background:#ede6f8}.toolbar button.on{background:var(--violeta);border-color:var(--violeta);color:#fff}
+.toolbar .hint{font-size:11.5px;color:var(--grey);padding:0 8px 0 4px}
+.deck{display:flex;flex-direction:column;align-items:center;gap:26px}
+.slide{position:relative;width:1280px;min-height:720px;background:#fff;border-radius:20px;box-shadow:0 12px 34px rgba(42,35,80,.10);padding:38px 58px 52px;display:flex;flex-direction:column;overflow:hidden}
+.slide::after{content:attr(data-n) " / 15";position:absolute;right:26px;bottom:14px;font-size:11.5px;color:#9d97b5;letter-spacing:.1em}
+.foot{position:absolute;left:58px;bottom:14px;font-size:11.5px;color:#9d97b5}
+.kick{display:inline-block;align-self:flex-start;font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:#fff;font-weight:700;background:var(--violeta);border-radius:999px;padding:5px 13px;margin-bottom:9px}
+.kick.i{background:var(--azul)}.kick.t{background:var(--verde)}.kick.m{background:var(--rosa)}.kick.a{background:var(--ambar)}.kick.s{background:var(--cielo)}
+h1{font-size:52px;line-height:1.03;letter-spacing:-1.2px;margin:0 0 8px;font-weight:750}h1 .b{color:var(--azul)}
+.s-title{font-size:32px;margin:0 0 4px;letter-spacing:-.4px;font-weight:720;line-height:1.12}
+.s-sub{color:var(--grey);font-size:15px;margin:0}
+.body{flex:1;min-height:0;display:flex;flex-direction:column;gap:13px;padding-top:13px}
+.row{display:flex;gap:16px;align-items:stretch}
+.card{border:1px solid var(--line);border-radius:14px;background:#fff;padding:13px 18px;box-shadow:0 1px 2px rgba(42,35,80,.05)}
+.card .t{font-size:18px;font-weight:700;margin:0 0 4px}.card p{margin:0;font-size:14.5px;color:#3d385c;line-height:1.5}.card .q{font-weight:700;color:var(--ink);margin-top:5px}
+.photo{position:relative;flex:0 0 128px;width:128px;height:128px;border-radius:14px;overflow:hidden;background:#f4f0fb}
+.photo img.p{width:100%;height:100%;object-fit:cover;display:block}
+.photo .badge{position:absolute;right:-2px;bottom:-2px;width:46px;height:46px;border:2px solid #fff;border-radius:12px;overflow:hidden;background:#fff}
+.photo .badge img{width:100%;height:100%;display:block}
+.panel{border:1px solid var(--line);border-radius:16px;background:#fff;padding:14px 18px;position:relative;box-shadow:0 1px 2px rgba(42,35,80,.05)}
+.panel::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;border-radius:16px 0 0 16px;background:var(--accent,var(--azul))}
+.panel h3{margin:0 0 9px;font-size:17.5px;font-weight:720}
+.panel.indigo{--accent:var(--azul)}.panel.teal{--accent:var(--verde)}.panel.magenta{--accent:var(--rosa)}.panel.amber{--accent:var(--ambar)}.panel.violet{--accent:var(--violeta)}.panel.sky{--accent:var(--cielo)}
+.soft{border-radius:12px;padding:9px 12px;background:var(--s-azul);font-size:13.5px;line-height:1.35}
+.soft .st{font-weight:700;font-size:14.5px;display:block}.soft .sc{font-size:12.5px;color:var(--grey);display:block;margin-top:2px}
+.soft.azul{background:var(--s-azul)}.soft.verde{background:var(--s-verde)}.soft.rosa{background:var(--s-rosa)}.soft.ambar{background:var(--s-ambar)}.soft.violeta{background:var(--s-violeta)}.soft.cielo{background:var(--s-cielo)}
+.soft.centro{text-align:center}
+.callout{border-radius:14px;padding:11px 16px;font-size:14.5px;line-height:1.45;border-left:6px solid var(--verde);background:var(--s-verde)}
+.callout.warn{border-left-color:var(--ambar);background:var(--s-ambar)}.callout .l{font-weight:700}.callout .l.v{color:var(--verde)}.callout .l.a{color:var(--azul)}
+.mini{font-size:12.5px;color:var(--grey)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.chips{display:flex;gap:10px;flex-wrap:wrap}.chip{border-radius:999px;padding:6px 14px;font-size:12px;font-weight:700;letter-spacing:.05em;color:#fff}
+.chip.azul{background:var(--azul)}.chip.verde{background:var(--verde)}.chip.rosa{background:var(--rosa)}.chip.violeta{background:var(--violeta)}
+.cover{justify-content:center}
+.blob{position:absolute;border-radius:50%}
+.iconos{display:grid;grid-template-columns:repeat(3,94px);gap:10px 18px;justify-items:center}
+.iconos figure{margin:0;text-align:center}.iconos img{width:72px;height:72px;display:block;margin:0 auto 2px}.iconos figcaption{font-size:10.5px;font-weight:700}
+.flow{display:flex;align-items:center;gap:8px}.flow .soft{flex:1;min-width:0}.arr{font-size:21px;color:var(--verde);font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+.steps .soft{display:flex;gap:9px;align-items:center;padding:11px}
+.steps .num{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:15px}
+.steps img{width:38px;height:38px;border-radius:10px}
+.urlbar,.urllbl{display:flex;gap:5px;text-align:center}.urlbar{color:#fff;font-weight:700;font-size:15px}
+.urlbar div{padding:9px 4px;border-radius:8px;overflow:hidden;white-space:nowrap}
+.urllbl div{flex:1;min-width:0;font-size:11.5px;color:var(--grey)}.urllbl b{display:block;color:var(--ink);font-size:13px}
+.mock{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.mock .bar{background:var(--s-violeta);padding:6px 10px;display:flex;gap:5px;align-items:center}
+.mock .dot{width:9px;height:9px;border-radius:50%;background:var(--violeta)}
+.mock .url{flex:1;background:#fff;border-radius:999px;font-size:11px;padding:3px 10px;color:var(--grey);margin-left:8px}
+.mock .cont{padding:10px}
+.tag{border:1px solid var(--line);border-radius:9px;background:#fbf8ff;padding:5px 8px;font-size:11.5px}
+.chart{height:165px;display:flex;align-items:flex-end;gap:14px;border-bottom:2px solid #e7dff2;padding:0 6px}
+.chart .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.chart .v{font-size:12px;font-weight:700}.chart .b{width:68%;border-radius:6px 6px 0 0;min-height:3px}.chart .l{font-size:11.5px;color:var(--grey);margin-top:4px}
+.notes{display:none;margin-top:9px;border:1px dashed #c9bfe0;border-radius:10px;background:#fbf8ff;padding:9px 12px;font-size:12px;line-height:1.5;color:#3d385c}
+.notes b{color:var(--violeta)}body.notes-on .notes{display:block}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes slideL{from{opacity:0;transform:translateX(-60px)}to{opacity:1;transform:none}}
+@keyframes slideR{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:none}}
+@keyframes slideU{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes slideD{from{opacity:0;transform:translateY(-40px)}to{opacity:1;transform:none}}
+@keyframes zoomIn{from{opacity:0;transform:scale(.88)}to{opacity:1;transform:none}}
+@keyframes blurIn{from{opacity:0;filter:blur(8px)}to{opacity:1;filter:none}}
+@keyframes flipIn{from{opacity:0;transform:perspective(900px) rotateY(-22deg)}to{opacity:1;transform:none}}
+@keyframes bounceIn{0%{opacity:0;transform:scale(.8)}60%{opacity:1;transform:scale(1.04)}100%{transform:none}}
+@keyframes swingIn{from{opacity:0;transform:rotate(-3deg) translateY(24px)}to{opacity:1;transform:none}}
+@keyframes skewIn{from{opacity:0;transform:skewX(-9deg) translateX(-30px)}to{opacity:1;transform:none}}
+@keyframes dropIn{from{opacity:0;transform:translateY(-44px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes rotateIn{from{opacity:0;transform:rotate(-4deg) scale(.94)}to{opacity:1;transform:none}}
+@keyframes cascadeIn{from{opacity:0;transform:translateY(-26px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes revealIn{from{opacity:0;transform:scale(.95) translateY(18px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+body.js .slide{opacity:0}.slide.in{opacity:1;animation:var(--anim,fadeIn) .65s both}
+body.js .slide .a{opacity:0}body.js .slide.in .a{animation:rise .55s both;animation-delay:var(--d,120ms)}
+body.presenting{overflow:hidden;padding:0;background:#211b3d}
+body.presenting .toolbar{display:none}body.presenting .deck{gap:0}
+body.presenting .slide{display:none;position:fixed;inset:0;margin:auto;border-radius:0;box-shadow:none;z-index:40}
+body.presenting .slide.current{display:flex;opacity:1}
+.pnav{display:none;position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:70;gap:10px;background:rgba(255,255,255,.95);border:1px solid var(--line);border-radius:999px;padding:6px 10px}
+body.presenting .pnav{display:flex}
+.pnav button{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer;color:var(--ink)}
+.pnav span{font-size:12px;color:var(--grey);align-self:center}
+@page{size:338.7mm 190.5mm;margin:0}
+@media print{body{background:#fff;padding:0}.toolbar,.pnav{display:none!important}.deck{gap:0}
+.slide{opacity:1!important;animation:none!important;border-radius:0;box-shadow:none;break-after:page;page-break-after:always;height:720px;min-height:720px;overflow:hidden}
+.slide:last-child{break-after:auto;page-break-after:auto}.slide .a{opacity:1!important;animation:none!important}.notes{display:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.slide,.slide .a{opacity:1!important}}
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <button id="btnNotes" type="button">Notas del orador</button>
+  <button id="btnPresent" type="button">Presentar</button>
+  <button id="btnPrint" type="button">Imprimir / PDF</button>
+  <span class="hint">15 láminas · 16:9 · 1280 × 720</span>
+</div>
+<div class="pnav"><button id="prev" type="button">← Anterior</button><span id="pnum">1 / 13</span><button id="next" type="button">Siguiente →</button><button id="exit" type="button">Salir (Esc)</button></div>
+<div class="deck">
+<section class="slide cover" data-n="1" id="d1" style="--anim:fadeIn">
+  <span class="blob" style="width:420px;height:200px;right:-60px;top:-70px;background:#FFE2AA"></span>
+  <span class="blob" style="width:380px;height:170px;left:-70px;bottom:-60px;background:#D8F3EC"></span>
+  <span class="blob" style="width:190px;height:150px;right:240px;bottom:-70px;background:#FFD9E9"></span>
+  <div style="position:relative;display:flex;gap:28px;align-items:center">
+    <div style="flex:1">
+      <span class="kick">UD 4 · MF1443_3 · ACTIVIDAD</span>
+      <h1>INTERNET:<br><span class="b">CONCEPTOS ASOCIADOS</span></h1>
+      <p class="s-sub" style="font-size:17px;max-width:500px">Nueve conceptos para entender la web y usarla como recurso didáctico: significado, uso, esquema y aplicación en el aula.</p>
+      <div class="chips" style="margin-top:20px"><span class="chip azul">9 CONCEPTOS</span><span class="chip verde">15 LÁMINAS</span><span class="chip rosa">HTML + POWERPOINT</span></div>
+      <p class="mini" style="margin-top:12px">Autores: Antonio Jesús y Jacob · Actividad de la UD 4 · MF1443_3</p>
+    </div>
+    <div style="flex:1">
+      <div class="chips" style="justify-content:center;margin-bottom:10px"><span class="chip azul">9 CONCEPTOS · 9 ICONOS</span></div>
+      <div class="iconos">
+        <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/www.png" alt="Icono de WWW"><figcaption>WWW</figcaption></figure>
+        <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/http.png" alt="Icono de HTTP y HTTPS"><figcaption>HTTP / HTTPS</figcaption></figure>
+        <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/url.png" alt="Icono de URL"><figcaption>URL</figcaption></figure>
+        <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/html.png" alt="Icono de HTML"><figcaption>HTML</figcaption></figure>
+        <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/css.png" alt="Icono de CSS"><figcaption>CSS</figcaption></figure>
+        <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/javascript.png" alt="Icono de JavaScript"><figcaption>JAVASCRIPT</figcaption></figure>
+        <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/servidor.png" alt="Icono de servidor web"><figcaption>SERVIDOR</figcaption></figure>
+        <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/ip.png" alt="Icono de IP"><figcaption>IP</figcaption></figure>
+        <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/navegador.png" alt="Icono de navegador"><figcaption>NAVEGADOR</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="foot">SSCE0110 · Antonio Jesús y Jacob · CEFI Formación (Almonte) · diciembre 2026</div>
+  <div class="notes"><b>Qué decir:</b> presentación de la actividad de la UD 4. Nueve conceptos que hay que investigar y saber explicar con un ejemplo de aula cada uno.</div>
+</section>
+<section class="slide" data-n="2" id="d2" style="--anim:slideD">
+  <span class="kick i">CÓMO USAR ESTA PRESENTACIÓN</span>
+  <h2 class="s-title">Nueve conceptos, una misma red</h2>
+  <p class="s-sub">Tres preguntas por concepto: qué significa, para qué se usa y cómo ayuda a enseñar.</p>
+  <div class="body">
+    <div class="row">
+      <div class="soft azul a" style="flex:1.05;padding:14px;--d:120ms">
+        <div style="display:flex;gap:9px;align-items:center"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/red.png" alt="" style="width:40px;height:40px"><span class="st" style="font-size:17px">INTERNET · la infraestructura</span></div>
+        <p style="margin:7px 0 10px;font-size:13.5px">La red mundial de ordenadores conectados: cables, routers y direcciones IP.</p>
+        <div class="soft verde" style="padding:10px">
+          <div style="display:flex;gap:9px;align-items:center"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/www.png" alt="" style="width:34px;height:34px"><span class="st" style="font-size:15.5px">WEB (WWW) · el servicio</span></div>
+          <p style="margin:5px 0 0;font-size:13px;color:#3d385c">Páginas enlazadas por hipervínculos que se piden con HTTP/HTTPS y se ven en el navegador.</p>
+        </div>
+        <p class="mini" style="margin:8px 0 0">Otros servicios por Internet: correo, videollamada, mensajería y juegos en red.</p>
+      </div>
+      <div style="flex:1.45;display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+        <div class="soft azul a" style="--d:200ms"><b>1 · WWW</b><span class="sc">Páginas enlazadas</span></div>
+        <div class="soft verde a" style="--d:230ms"><b>2 · HTTP/HTTPS</b><span class="sc">Petición y respuesta</span></div>
+        <div class="soft rosa a" style="--d:260ms"><b>3 · URL</b><span class="sc">La dirección única</span></div>
+        <div class="soft ambar a" style="--d:290ms"><b>4 · HTML</b><span class="sc">La estructura</span></div>
+        <div class="soft violeta a" style="--d:320ms"><b>5 · CSS</b><span class="sc">La presentación</span></div>
+        <div class="soft cielo a" style="--d:350ms"><b>6 · JAVASCRIPT</b><span class="sc">La interactividad</span></div>
+        <div class="soft verde a" style="--d:380ms"><b>7 · SERVIDOR</b><span class="sc">Quién entrega</span></div>
+        <div class="soft ambar a" style="--d:410ms"><b>8 · IP</b><span class="sc">La dirección de red</span></div>
+        <div class="soft violeta a" style="--d:440ms"><b>9 · NAVEGADOR</b><span class="sc">La ventana a la web</span></div>
+      </div>
+    </div>
+    <div class="callout a" style="--d:520ms"><span class="l v">La actividad:</span> elige un concepto, investiga y completa su ficha (significado · uso · esquema · aplicación en el aula).</div>
+  </div>
+  <div class="foot">MF1443_3 · UD 4 · Internet: conceptos asociados</div>
+  <div class="notes"><b>Qué decir:</b> Internet es la gran red; la Web (WWW) es un servicio que funciona sobre ella. Cada lámina siguiente responde a las mismas tres preguntas.</div>
+</section>
+<section class="slide" data-n="3" id="d3" style="--anim:slideR">
+  <span class="kick i">CONCEPTO 1 DE 9 · WWW</span>
+  <h2 class="s-title">WWW: la telaraña de páginas enlazadas</h2>
+  <p class="s-sub">Páginas unidas por hipervínculos, accesibles con un navegador.</p>
+  <div class="body">
+    <div class="row a" style="--d:110ms">
+      <figure class="photo"><img class="p" src="navegadores_web.jpeg" alt="Logotipos de navegadores web"><span class="badge"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/www.png" alt="Icono de WWW"></span></figure>
+      <div class="card" style="flex:1"><div class="t">¿Qué significa?</div><p>Sistema de páginas y documentos enlazados por hipervínculos, accesibles con un navegador. La Web es un servicio que corre sobre Internet.</p><p class="q">«Internet es la red; la Web es el servicio que enlaza páginas.»</p></div>
+    </div>
+    <div class="panel indigo a" style="--d:240ms"><h3>Del clic a la página: cuatro piezas que ya conoces</h3>
+      <div class="flow"><div class="soft violeta centro"><span class="st">Navegador</span><span class="sc">pide la URL</span></div><span class="arr">→</span><div class="soft rosa centro"><span class="st">URL</span><span class="sc">dirección única</span></div><span class="arr">→</span><div class="soft verde centro"><span class="st">HTTP / HTTPS</span><span class="sc">petición y respuesta</span></div><span class="arr">→</span><div class="soft azul centro"><span class="st">Servidor</span><span class="sc">entrega la página</span></div></div>
+      <p class="mini" style="margin:9px 0 0">Un clic en un hipervínculo lleva a otra URL y a otra página.</p></div>
+    <div class="callout a" style="--d:380ms"><span class="l v">En la enseñanza:</span> convierte enlaces en una caza del tesoro. <span class="l a">En el aula:</span> pide citar con enlace y fecha (TASL).</div>
+  </div>
+  <div class="foot">MF1443_3 · UD 4 · Internet: conceptos asociados</div>
+  <div class="notes"><b>Qué decir:</b> la Web es un servicio de Internet, no toda Internet. El correo y la videollamada también viajan por Internet, pero no son la WWW.</div>
+</section>
+<section class="slide" data-n="4" id="d4" style="--anim:slideL">
+  <span class="kick t">CONCEPTO 2 DE 9 · HTTP · HTTPS</span>
+  <h2 class="s-title">HTTP y HTTPS: petición y respuesta</h2>
+  <p class="s-sub">El navegador pide y el servidor responde; HTTPS cifra.</p>
+  <div class="body">
+    <div class="row a" style="--d:110ms">
+      <figure class="photo"><img class="p" src="http_https.png" alt="Dos candados: HTTP abierto y HTTPS cerrado"><span class="badge"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/http.png" alt="Icono de HTTP y HTTPS"></span></figure>
+      <div class="card" style="flex:1"><div class="t">¿Qué significa?</div><p>Protocolo que define cómo se piden y transmiten los mensajes entre navegador y servidor. Sin estado: cada petición aparte.</p><p class="q">«Con HTTPS, el mensaje viaja cifrado por el camino.»</p></div>
+    </div>
+    <div class="panel teal a" style="--d:240ms"><h3>Una petición, paso a paso</h3>
+      <div class="flow"><div class="soft violeta centro"><span class="st">Navegador</span></div><span class="arr">→</span><div class="soft azul centro"><span class="st">GET /curso/index.html</span></div><span class="arr">→</span><div class="soft verde centro"><span class="st">Servidor web</span></div></div>
+      <div class="flow" style="margin-top:8px"><div class="soft violeta centro"><span class="st">Navegador</span></div><span class="arr">←</span><div class="soft verde centro"><span class="st">200 OK + HTML</span></div><span class="arr">←</span><div class="soft verde centro"><span class="st">Servidor web</span></div></div>
+      <p class="mini" style="margin:9px 0 0"><b>HTTPS = HTTP + TLS:</b> el candado cifra contraseñas, formularios y datos del alumnado.</p></div>
+    <div class="callout a" style="--d:380ms"><span class="l v">En la enseñanza:</span> comprueba el candado HTTPS antes de pedir datos. <span class="l a">En el aula:</span> compara una URL http con su https.</div>
+  </div>
+  <div class="foot">MF1443_3 · UD 4 · Internet: conceptos asociados</div>
+  <div class="notes"><b>Qué decir:</b> HTTP es el idioma de navegador y servidor: petición (GET, POST) y respuesta con código (200, 404, 500). HTTPS añade cifrado TLS.</div>
+</section>
+<section class="slide" data-n="5" id="d5" style="--anim:slideU">
+  <span class="kick m">CONCEPTO 3 DE 9 · URL</span>
+  <h2 class="s-title">URL: la dirección única de un recurso</h2>
+  <p class="s-sub">La dirección única de un recurso: qué se pide y a quién.</p>
+  <div class="body">
+    <div class="row a" style="--d:110ms">
+      <figure class="photo"><img class="p" src="url_image.jpeg" alt="Barra de direcciones con una URL de ejemplo"><span class="badge"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/url.png" alt="Icono de URL"></span></figure>
+      <div class="card" style="flex:1"><div class="t">¿Qué significa?</div><p>Dirección única de un recurso en Internet: página, imagen, vídeo o documento. El navegador la usa para pedirlo.</p><p class="q">«Si cambia la URL, cambia el recurso.»</p></div>
+    </div>
+    <div class="panel magenta a" style="--d:240ms"><h3>Anatomía de una URL</h3>
+      <div class="urlbar"><div style="flex:1.2;background:#3B6FD6">https://</div><div style="flex:2.2;background:#0F7A64">www.cefi.es</div><div style="flex:2.8;background:#A46400">/cursos/mf1443/</div><div style="flex:1.8;background:#C23B6E">?modulo=4</div><div style="flex:1.7;background:#5B45B8">#recursos</div></div>
+      <div class="urllbl"><div><b>protocolo</b>seguro (TLS)</div><div><b>dominio</b>el servidor</div><div><b>ruta</b>el recurso</div><div><b>parámetros</b>opciones</div><div><b>ancla</b>salto interno</div></div>
+      <p class="mini" style="margin:8px 0 0">URL semántica y estable: minúsculas, sin espacios y con palabras con sentido.</p></div>
+    <div class="callout a" style="--d:380ms"><span class="l v">En la enseñanza:</span> comparte la URL exacta de la fuente, no «búscalo». <span class="l a">En el aula:</span> pide acortar una URL y crear un QR.</div>
+  </div>
+  <div class="foot">MF1443_3 · UD 4 · Internet: conceptos asociados</div>
+  <div class="notes"><b>Qué decir:</b> la URL tiene cinco partes: protocolo, dominio, ruta, parámetros y ancla. Cambiar cualquiera cambia el recurso.</div>
+</section>
+<section class="slide" data-n="6" id="d6" style="--anim:zoomIn">
+  <span class="kick a">CONCEPTO 4 DE 9 · HTML</span>
+  <h2 class="s-title">HTML: la estructura del contenido</h2>
+  <p class="s-sub">Etiquetas que dicen qué es cada cosa: la estructura del contenido.</p>
+  <div class="body">
+    <div class="row a" style="--d:110ms">
+      <figure class="photo"><img class="p" src="html_image.jpeg" alt="Etiquetas HTML y un documento de ejemplo"><span class="badge"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/html.png" alt="Icono de HTML"></span></figure>
+      <div class="card" style="flex:1"><div class="t">¿Qué significa?</div><p>Lenguaje de marcado que define la estructura del contenido: títulos, párrafos, enlaces, imágenes y listas.</p><p class="q">«HTML pone el esqueleto; CSS viste y JavaScript actúa.»</p></div>
+    </div>
+    <div class="panel amber a" style="--d:240ms"><h3>Del código a la página</h3>
+      <div class="row" style="gap:12px">
+        <div style="flex:1;background:#2A2350;color:#EFEAFF;border-radius:10px;padding:10px 12px;font-family:ui-monospace,Consolas,monospace;font-size:12px;line-height:1.55"><b style="color:#fff">index.html</b><br><code>&lt;h1&gt;UD 4 · Internet&lt;/h1&gt;</code><br><code>&lt;img src="mapa.png" alt="Mapa de la red"&gt;</code></div>
+        <span class="arr">→</span>
+        <div style="flex:1.3;display:flex;flex-direction:column;gap:5px"><span class="tag">&lt;header&gt; cabecera</span><span class="tag">&lt;nav&gt; menú de navegación</span><span class="tag" style="background:var(--s-azul)">&lt;main&gt; &lt;h1&gt; y &lt;p&gt; con el contenido</span><span class="tag" style="background:var(--s-verde)">&lt;img alt="…"&gt; imagen descrita</span><span class="tag">&lt;footer&gt; pie de página</span></div>
+      </div></div>
+    <div class="callout a" style="--d:380ms"><span class="l v">En la enseñanza:</span> redacta apuntes con encabezados, listas y tablas. <span class="l a">En el aula:</span> pide una página HTML con su alt.</div>
+  </div>
+  <div class="foot">MF1443_3 · UD 4 · Internet: conceptos asociados</div>
+  <div class="notes"><b>Qué decir:</b> HTML no programa: marca. Etiquetas semánticas (header, nav, main, footer) y el atributo alt hacen la página comprensible y accesible.</div>
+</section>
+<section class="slide" data-n="7" id="d7" style="--anim:flipIn">
+  <span class="kick">CONCEPTO 5 DE 9 · CSS</span>
+  <h2 class="s-title">CSS: presentación y legibilidad</h2>
+  <p class="s-sub">Color, tipografía, espaciado y composición de la página.</p>
+  <div class="body">
+    <div class="row a" style="--d:110ms">
+      <figure class="photo"><img class="p" src="css_image.jpeg" alt="Logotipo de CSS junto a reglas de estilo"><span class="badge"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/css.png" alt="Icono de CSS"></span></figure>
+      <div class="card" style="flex:1"><div class="t">¿Qué significa?</div><p>Lenguaje de estilos que describe la presentación del HTML: colores, fuentes, tamaños, márgenes y diseño adaptable.</p><p class="q">«El HTML dice título; el CSS decide cómo se lee.»</p></div>
+    </div>
+    <div class="panel violet a" style="--d:240ms"><h3>La misma página, con y sin CSS</h3>
+      <div class="row" style="gap:12px">
+        <div style="flex:1"><p class="mini" style="margin:0 0 4px;text-align:center;font-weight:700">Sin CSS: solo estructura</p><div class="mock"><div class="cont" style="font-size:12.5px;color:#3d385c">UD 4. Internet. La web como recurso didáctico. HTML estructura. CSS presenta. Todo seguido, sin jerarquía ni contraste.</div></div></div>
+        <span class="arr">→</span>
+        <div style="flex:1"><p class="mini" style="margin:0 0 4px;text-align:center;font-weight:700">Con CSS: legible y jerárquica</p><div class="mock"><div class="cont"><b style="font-size:17px">UD 4 · Internet</b><div class="soft violeta" style="margin:6px 0;padding:6px 10px">La web como recurso didáctico</div><p class="mini" style="margin:0">Títulos grandes, texto con aire y contraste.</p></div></div></div>
+      </div>
+      <p class="mini" style="margin:8px 0 0">Regla, selector y propiedad: <code>h1 { font-size: 28pt; }</code> · la cascada aplica los estilos en orden.</p></div>
+    <div class="callout a" style="--d:380ms"><span class="l v">En la enseñanza:</span> contraste alto y 24–28 pt para proyectar e imprimir. <span class="l a">En el aula:</span> cambia solo el CSS y compara la legibilidad.</div>
+  </div>
+  <div class="foot">MF1443_3 · UD 4 · Internet: conceptos asociados</div>
+  <div class="notes"><b>Qué decir:</b> CSS separa el contenido de su presentación. Sin CSS todo pesa igual; con CSS hay jerarquía, aire y contraste.</div>
+</section>
+<section class="slide" data-n="8" id="d8" style="--anim:blurIn">
+  <span class="kick s">CONCEPTO 6 DE 9 · JAVASCRIPT</span>
+  <h2 class="s-title">JavaScript: la página que responde</h2>
+  <p class="s-sub">El lenguaje que da comportamiento e interactividad en la web.</p>
+  <div class="body">
+    <div class="row a" style="--d:110ms">
+      <figure class="photo"><img class="p" src="JavaScript_image.jpg" alt="Engranajes con HTML, CSS, JavaScript y PHP"><span class="badge"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/javascript.png" alt="Icono de JavaScript"></span></figure>
+      <div class="card" style="flex:1"><div class="t">¿Qué significa?</div><p>Lenguaje de programación que se ejecuta en el navegador: reacciona a clics, valida formularios y anima.</p><p class="q">«HTML estructura, CSS viste y JavaScript actúa.»</p></div>
+    </div>
+    <div class="panel sky a" style="--d:240ms"><h3>Las tres capas de una página</h3>
+      <div class="flow"><div class="soft ambar centro"><span class="st">HTML</span><span class="sc">estructura y contenido</span></div><span class="arr">+</span><div class="soft violeta centro"><span class="st">CSS</span><span class="sc">presentación y legibilidad</span></div><span class="arr">+</span><div class="soft cielo centro"><span class="st">JavaScript</span><span class="sc">comportamiento e interacción</span></div></div>
+      <div class="soft verde centro" style="margin-top:8px;font-weight:700">= Página web interactiva: el HTML da la estructura, el CSS la presenta y JavaScript la hace reaccionar.</div></div>
+    <div class="callout a" style="--d:380ms"><span class="l v">En la enseñanza:</span> busca respuesta inmediata: cuestionarios y simuladores. <span class="l a">En el aula:</span> prueba H5P o Moodle antes de programar.</div>
+  </div>
+  <div class="foot">MF1443_3 · UD 4 · Internet: conceptos asociados</div>
+  <div class="notes"><b>Qué decir:</b> JavaScript es el único de los tres lenguajes de la web que es de programación. Da respuesta inmediata: cuestionarios, pistas, simuladores.</div>
+</section>
+<section class="slide" data-n="9" id="d9" style="--anim:bounceIn">
+  <span class="kick t">CONCEPTO 7 DE 9 · SERVIDORES WEB</span>
+  <h2 class="s-title">Servidores web: guardar y entregar</h2>
+  <p class="s-sub">Equipos y programas que guardan el sitio y atienden cada petición.</p>
+  <div class="body">
+    <div class="row a" style="--d:110ms">
+      <figure class="photo"><img class="p" src="servidor-web.jpg" alt="Un servidor conectado a Internet y a varios equipos"><span class="badge"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/servidor.png" alt="Icono de servidor web"></span></figure>
+      <div class="card" style="flex:1"><div class="t">¿Qué significa?</div><p>Equipo y programa que guardan el sitio y responden a las peticiones HTTP: contenido estático o generado con datos.</p><p class="q">«El navegador pide; el servidor busca y responde.»</p></div>
+    </div>
+    <div class="panel teal a" style="--d:240ms"><h3>Del navegador al servidor, y vuelta</h3>
+      <div class="flow"><div class="soft violeta centro"><span class="st">Navegador</span><span class="sc">pide la URL</span></div><span class="arr">→</span><div class="soft verde centro"><span class="st">Servidor web</span><span class="sc">atiende la petición y busca el recurso</span></div><span class="arr">→</span><div class="soft ambar centro"><span class="st">Archivos y datos</span><span class="sc">contenido estático o dinámico</span></div></div>
+      <p class="mini" style="margin:9px 0 0;text-align:center;font-weight:700">← respuesta: la página (HTML + CSS + JS) vuelve al navegador</p></div>
+    <div class="callout a" style="--d:380ms"><span class="l v">En la enseñanza:</span> Moodle y tu portfolio viven en un servidor: explícalo. <span class="l a">En el aula:</span> distingue hospedaje, dominio y copia de seguridad.</div>
+  </div>
+  <div class="foot">MF1443_3 · UD 4 · Internet: conceptos asociados</div>
+  <div class="notes"><b>Qué decir:</b> un servidor web puede ser hardware, software o los dos. Apache, Nginx o IIS guardan el sitio y contestan con la página o con un error.</div>
+</section>
+<section class="slide" data-n="10" id="d10" style="--anim:swingIn">
+  <span class="kick a">CONCEPTO 8 DE 9 · IP</span>
+  <h2 class="s-title">IP: la dirección de cada dispositivo</h2>
+  <p class="s-sub">Número único de cada dispositivo; el DNS traduce el dominio.</p>
+  <div class="body">
+    <div class="row a" style="--d:110ms">
+      <figure class="photo"><img class="p" src="ip_dns_image.png" alt="Esquema de IP, DNS y sitio web"><span class="badge"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/ip.png" alt="Icono de IP"></span></figure>
+      <div class="card" style="flex:1"><div class="t">¿Qué significa?</div><p>Número que identifica un dispositivo en la red: IPv4 son cuatro grupos de 0 a 255; IPv6 es más larga.</p><p class="q">«Los nombres son para personas; las IP, para máquinas.»</p></div>
+    </div>
+    <div class="panel amber a" style="--d:240ms"><h3>Del nombre de dominio a la IP</h3>
+      <div class="row" style="gap:12px;align-items:center">
+        <div class="flow" style="flex:1.25"><div class="soft verde centro"><span class="st">www.cefi.es</span><span class="sc">nombre de dominio</span></div><span class="arr">→</span><div class="soft azul centro"><span class="st">DNS</span><span class="sc">nombre → IP</span></div><span class="arr">→</span><div class="soft verde centro"><span class="st">203.0.113.24</span><span class="sc">la IP del servidor</span></div></div>
+        <div class="soft ambar centro" style="flex:.85"><b style="font-size:15px">IPv4 en cuatro grupos</b><div style="display:flex;gap:5px;justify-content:center;margin:6px 0 4px"><span class="tag" style="font-weight:700">192</span><span class="tag" style="font-weight:700">168</span><span class="tag" style="font-weight:700">1</span><span class="tag" style="font-weight:700">24</span></div><span class="sc">0–255 · IPv6: 2001:db8::24</span></div>
+      </div>
+      <p class="mini" style="margin:8px 0 0">El router del centro asigna IP privadas (192.168.x.x) a los equipos del aula; la IP pública es la del centro.</p></div>
+    <div class="callout a" style="--d:380ms"><span class="l v">En la enseñanza:</span> PDI, proyector y portátiles comparten red: la IP lo explica. <span class="l a">En el aula:</span> no publiques IPs ni capturas de la red del centro.</div>
+  </div>
+  <div class="foot">MF1443_3 · UD 4 · Internet: conceptos asociados</div>
+  <div class="notes"><b>Qué decir:</b> el DNS es la guía de teléfonos de Internet: traduce el nombre a la IP. En el aula, el router reparte IP privadas.</div>
+</section>
+<section class="slide" data-n="11" id="d11" style="--anim:skewIn">
+  <span class="kick">CONCEPTO 9 DE 9 · NAVEGADORES</span>
+  <h2 class="s-title">Navegadores: la ventana a la web</h2>
+  <p class="s-sub">El programa que pide la página, la interpreta y la muestra.</p>
+  <div class="body">
+    <div class="row a" style="--d:110ms">
+      <figure class="photo"><img class="p" src="navegadores_web.webp" alt="Logotipos de cinco navegadores web"><span class="badge"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/navegador.png" alt="Icono de navegador"></span></figure>
+      <div class="card" style="flex:1"><div class="t">¿Qué significa?</div><p>Aplicación que da acceso a la Web: pide los recursos al servidor, interpreta HTML y CSS y ejecuta JavaScript.</p><p class="q">«La misma página se ve casi igual en cualquier navegador.»</p></div>
+    </div>
+    <div class="row a" style="--d:240ms">
+      <div class="panel violet" style="flex:1"><h3>Partes de un navegador</h3>
+        <div class="mock"><div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">https://www.cefi.es/cursos/mf1443/</span></div><div class="cont"><div class="soft azul" style="padding:5px 9px;font-weight:700">&lt;h1&gt; UD 4 · Internet</div><p class="mini" style="margin:7px 0 0">Pestañas · barra de direcciones · candado HTTPS · botones atrás y recargar · contenido HTML + CSS + JS.</p></div></div></div>
+      <div class="panel violet" style="flex:1.05"><h3>Cuota mundial de navegadores · nov. 2026</h3>
+        <div class="chart">
+          <div class="col"><span class="v">69,6 %</span><span class="b" style="height:108px;background:#3B6FD6"></span><span class="l">Chrome</span></div>
+          <div class="col"><span class="v">16,2 %</span><span class="b" style="height:25px;background:#0F7A64"></span><span class="l">Safari</span></div>
+          <div class="col"><span class="v">5,0 %</span><span class="b" style="height:8px;background:#C23B6E"></span><span class="l">Edge</span></div>
+          <div class="col"><span class="v">2,5 %</span><span class="b" style="height:4px;background:#A46400"></span><span class="l">Firefox</span></div>
+          <div class="col"><span class="v">6,7 %</span><span class="b" style="height:11px;background:#5B45B8"></span><span class="l">Otros</span></div>
+        </div>
+        <p class="mini" style="margin:6px 0 0">Fuente: <a href="https://gs.statcounter.com/browser-market-share" target="_blank" rel="noopener">StatCounter Global Stats</a>, nov. 2026.</p></div>
+    </div>
+    <div class="callout a" style="--d:380ms"><span class="l v">En la enseñanza:</span> elige un navegador común y actualizado y pruébalo. <span class="l a">En el aula:</span> abre el mismo recurso en dos navegadores y compara accesibilidad y zoom.</div>
+  </div>
+  <div class="foot">MF1443_3 · UD 4 · Internet: conceptos asociados</div>
+  <div class="notes"><b>Qué decir:</b> el navegador es el cliente de la Web. La gráfica es la cuota mundial de StatCounter en noviembre de 2026. Probar el recurso en más de un navegador es un buen ejercicio de accesibilidad.</div>
+</section>
+<section class="slide" data-n="12" id="d12" style="--anim:dropIn">
+  <span class="kick i">ESQUEMA GENERAL</span>
+  <h2 class="s-title">Cómo encaja todo cuando navegas</h2>
+  <p class="s-sub">Seis pasos: de la URL a la IP, petición HTTPS y página pintada.</p>
+  <div class="body">
+    <div class="steps a" style="--d:150ms">
+      <div class="soft azul"><span class="num" style="background:#3B6FD6">1</span><div><b>URL</b><span class="sc">Escribes https://www.cefi.es/cursos/</span></div></div>
+      <div class="soft ambar"><span class="num" style="background:#A46400">2</span><div><b>DNS e IP</b><span class="sc">El nombre se traduce en la IP del servidor.</span></div></div>
+      <div class="soft verde"><span class="num" style="background:#0F7A64">3</span><div><b>HTTP / HTTPS</b><span class="sc">El navegador pide el recurso con GET cifrado.</span></div></div>
+      <div class="soft cielo"><span class="num" style="background:#2170B8">4</span><div><b>Servidor web</b><span class="sc">Busca el archivo o lo genera con datos.</span></div></div>
+      <div class="soft violeta"><span class="num" style="background:#5B45B8">5</span><div><b>HTML + CSS + JS</b><span class="sc">El servidor devuelve la página y sus recursos.</span></div></div>
+      <div class="soft rosa"><span class="num" style="background:#C23B6E">6</span><div><b>Navegador y WWW</b><span class="sc">Pinta la página; los enlaces llevan a otra.</span></div></div>
+    </div>
+    <div class="callout warn a" style="--d:340ms"><span class="l">Cuándo falla:</span> DNS caído, 404 (no existe), 500 (error del servidor) o certificado caducado (HTTPS).</div>
+  </div>
+  <div class="foot">MF1443_3 · UD 4 · Internet: conceptos asociados</div>
+  <div class="notes"><b>Qué decir:</b> al escribir una dirección pasan seis cosas: URL, DNS e IP, HTTP/HTTPS, servidor, HTML+CSS+JS y navegador pintando la página dentro de la WWW.</div>
+</section>
+<section class="slide" data-n="13" id="d13" style="--anim:rotateIn">
+  <span class="blob" style="width:300px;height:200px;right:-70px;bottom:-60px;background:#E7E0FF"></span>
+  <span class="blob" style="width:150px;height:120px;right:360px;top:-50px;background:#FFE2AA"></span>
+  <span class="blob" style="width:150px;height:110px;left:-50px;top:40px;background:#D8F3EC"></span>
+  <span class="kick">USO DIDÁCTICO · CIERRE</span>
+  <h2 class="s-title">Del concepto al aula</h2>
+  <p class="s-sub">Antes de llevar la web al aula: comprobar, curar y citar.</p>
+  <div class="body">
+    <div class="grid3 a" style="--d:150ms;position:relative">
+      <div class="soft verde" style="padding:13px"><span class="st" style="font-size:18px">1 · Antes</span><span class="sc" style="font-size:14px">Comprueba HTTPS, autoría, licencia y accesibilidad.</span></div>
+      <div class="soft azul" style="padding:13px"><span class="st" style="font-size:18px">2 · Durante</span><span class="sc" style="font-size:14px">Convierte el contenido en tarea: caza del tesoro o cuestionario.</span></div>
+      <div class="soft rosa" style="padding:13px"><span class="st" style="font-size:18px">3 · Después</span><span class="sc" style="font-size:14px">Recoge evidencia, cita con TASL y revisa los enlaces.</span></div>
+    </div>
+    <div class="callout a" style="--d:300ms;position:relative"><span class="l v">Actividad:</span> en grupos de 2–3, elegid un concepto, completad su ficha (significado · uso · esquema · aplicación en el aula) y presentadla en dos minutos.</div>
+    <div class="card a" style="--d:420ms;position:relative;font-size:13.5px">
+      <p><b>Fuentes:</b> MDN Web Docs (español): <a href="https://developer.mozilla.org/es/docs/Web/HTTP" target="_blank" rel="noopener">HTTP</a> · <a href="https://developer.mozilla.org/es/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL" target="_blank" rel="noopener">URL</a> · <a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank" rel="noopener">HTML</a> · <a href="https://developer.mozilla.org/es/docs/Web/CSS" target="_blank" rel="noopener">CSS</a> · <a href="https://developer.mozilla.org/es/docs/Web/JavaScript" target="_blank" rel="noopener">JavaScript</a> · <a href="https://developer.mozilla.org/es/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work" target="_blank" rel="noopener">Internet</a> · <a href="https://developer.mozilla.org/es/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server" target="_blank" rel="noopener">servidor web</a> · <a href="https://developer.mozilla.org/es/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name" target="_blank" rel="noopener">dominio y DNS</a> · <a href="https://developer.mozilla.org/es/docs/Glossary/Browser" target="_blank" rel="noopener">navegador</a>.</p>
+      <p style="margin-top:5px"><b>También:</b> <a href="https://www.rfc-editor.org/rfc/rfc9110.html" target="_blank" rel="noopener">RFC 9110 · HTTP Semantics</a> · <a href="https://gs.statcounter.com/browser-market-share" target="_blank" rel="noopener">StatCounter: cuota de navegadores (nov. 2026)</a>.</p>
+    </div>
+  </div>
+  <div class="foot">MF1443_3 · UD 4 · Internet: conceptos asociados</div>
+  <div class="notes"><b>Qué decir:</b> antes de llevar un recurso web al aula hay que comprobar HTTPS, autoría, licencia y accesibilidad; durante, convertirlo en tarea; después, recoger evidencia, citar con TASL y revisar enlaces.</div>
+</section>
+<section class="slide" data-n="14" id="d14" style="--anim:revealIn">
+  <span class="kick t">EL PROCESO DE ENSEÑANZA-APRENDIZAJE</span>
+  <h2 class="s-title">Internet en el aula: ventajas y límites</h2>
+  <p class="s-sub">Qué aporta cada concepto al proceso y qué conviene vigilar.</p>
+  <div class="body">
+    <div class="row" style="gap:18px">
+      <div class="panel teal a" style="flex:1.45;--d:150ms"><h3>Ventajas para aprender</h3>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:9px">
+          <div class="soft azul"><div style="display:flex;gap:8px;align-items:center"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/lupa.png" alt="" style="width:32px;height:32px"><b>Acceso inmediato</b></div><span class="sc">Información y recursos variados al instante.</span></div>
+          <div class="soft ambar"><div style="display:flex;gap:8px;align-items:center"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/bombilla.png" alt="" style="width:32px;height:32px"><b>Motivación</b></div><span class="sc">Multimedia, interactividad y feedback rápido.</span></div>
+          <div class="soft violeta"><div style="display:flex;gap:8px;align-items:center"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/aula.png" alt="" style="width:32px;height:32px"><b>Atención a la diversidad</b></div><span class="sc">Distintos formatos, ritmos y niveles (DUA).</span></div>
+          <div class="soft verde"><div style="display:flex;gap:8px;align-items:center"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/red.png" alt="" style="width:32px;height:32px"><b>Colaboración</b></div><span class="sc">Wikis, foros y documentos compartidos.</span></div>
+          <div class="soft cielo"><div style="display:flex;gap:8px;align-items:center"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/grafica.png" alt="" style="width:32px;height:32px"><b>Actualización</b></div><span class="sc">Fuentes al día y conexión con el entorno real.</span></div>
+          <div class="soft rosa"><div style="display:flex;gap:8px;align-items:center"><img src="fuentes/presentacion_MF1443_3_UD4_iconos/check.png" alt="" style="width:32px;height:32px"><b>Ubicuidad</b></div><span class="sc">En cualquier momento y lugar; menos papel.</span></div>
+        </div>
+      </div>
+      <div class="panel amber a" style="flex:1;--d:260ms"><h3>Límites y cómo controlarlos</h3>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div class="soft ambar"><b>Brecha digital</b><span class="sc">Plan B sin conexión: materiales descargados.</span></div>
+          <div class="soft ambar"><b>Infoxicación y bulos</b><span class="sc">Curar fuentes fiables, verificar y citar (TASL).</span></div>
+          <div class="soft ambar"><b>Distracción y sobrecarga</b><span class="sc">Una tarea por recurso, tiempo acotado y guion.</span></div>
+          <div class="soft ambar"><b>Privacidad y licencias</b><span class="sc">HTTPS, permisos, datos mínimos y licencias.</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="callout a" style="--d:380ms"><span class="l a">En el proceso:</span> planificar (elegir y diseñar) → aplicar (fuente, medio y entorno) → evaluar (cuestionarios, evidencias y feedback).</div>
+  </div>
+  <div class="foot">MF1443_3 · UD 4 · Internet: conceptos asociados</div>
+  <div class="notes"><b>Qué decir:</b> esta lámina relaciona los conceptos con el proceso de enseñanza-aprendizaje: seis ventajas (acceso, motivación, diversidad, colaboración, actualización y ubicuidad) y cuatro límites con su medida (brecha digital, infoxicación, distracción y privacidad/licencias). Se usa para planificar, aplicar y evaluar.</div>
+</section>
+<section class="slide" data-n="15" id="d15" style="--anim:cascadeIn;justify-content:center">
+  <span class="blob" style="width:320px;height:210px;right:-70px;bottom:-70px;background:#E7E0FF"></span>
+  <span class="blob" style="width:190px;height:130px;right:120px;top:-50px;background:#FFE2AA"></span>
+  <span class="blob" style="width:230px;height:150px;left:-70px;top:10px;background:#D8F3EC"></span>
+  <div style="position:relative;display:flex;gap:26px;align-items:flex-start">
+    <div style="flex:1.25">
+      <span class="kick i">GRACIAS</span>
+      <h1 style="font-size:56px;margin:0 0 4px">Gracias</h1>
+      <p style="font-size:34px;font-weight:800;margin:6px 0 10px">Antonio Jesús y Jacob</p>
+      <p class="s-sub" style="font-size:16px;max-width:600px">Actividad de la UD 4 · MF1443_3 · Utilización de la web como recurso didáctico: investigar, comprobar y compartir.</p>
+      <div class="chips" style="margin-top:18px"><span class="chip azul">MF1443_3</span><span class="chip verde">UD 4 · INTERNET</span><span class="chip rosa">SSCE0110</span><span class="chip violeta">GRACIAS</span></div>
+      <p style="margin-top:22px;font-size:17px;font-weight:700;color:var(--azul)">Gracias por vuestra atención.</p>
+      <p class="s-sub" style="font-size:15px;max-width:560px">Ahora toca llevarlo al aula: elegir un concepto, comprobarlo, convertirlo en tarea y citar bien la fuente.</p>
+    </div>
+    <div class="iconos a" style="--d:220ms;grid-template-columns:repeat(3,86px);gap:10px 14px;padding-top:12px">
+      <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/www.png" alt="Icono de WWW" style="width:64px;height:64px"><figcaption>WWW</figcaption></figure>
+      <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/http.png" alt="Icono de HTTP y HTTPS" style="width:64px;height:64px"><figcaption>HTTP</figcaption></figure>
+      <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/url.png" alt="Icono de URL" style="width:64px;height:64px"><figcaption>URL</figcaption></figure>
+      <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/html.png" alt="Icono de HTML" style="width:64px;height:64px"><figcaption>HTML</figcaption></figure>
+      <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/css.png" alt="Icono de CSS" style="width:64px;height:64px"><figcaption>CSS</figcaption></figure>
+      <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/javascript.png" alt="Icono de JavaScript" style="width:64px;height:64px"><figcaption>JS</figcaption></figure>
+      <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/servidor.png" alt="Icono de servidor web" style="width:64px;height:64px"><figcaption>SERVIDOR</figcaption></figure>
+      <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/ip.png" alt="Icono de IP" style="width:64px;height:64px"><figcaption>IP</figcaption></figure>
+      <figure><img src="fuentes/presentacion_MF1443_3_UD4_iconos/navegador.png" alt="Icono de navegador" style="width:64px;height:64px"><figcaption>NAVEGADOR</figcaption></figure>
+    </div>
+  </div>
+  <div class="foot">MF1443_3 · UD 4 · Internet: conceptos asociados</div>
+  <div class="notes"><b>Qué decir:</b> cerramos la actividad de la UD 4 dando las gracias al grupo. Autores de la presentación: Antonio Jesús y Jacob.</div>
+</section>
+</div>
+<script>
+(function(){
+  document.body.classList.add('js');
+  var slides=[].slice.call(document.querySelectorAll('.slide'));
+  if(slides[0])slides[0].classList.add('in');
+  var btnNotes=document.getElementById('btnNotes'),btnPresent=document.getElementById('btnPresent'),btnPrint=document.getElementById('btnPrint');
+  if(btnNotes){btnNotes.addEventListener('click',function(){var on=document.body.classList.toggle('notes-on');btnNotes.classList.toggle('on',on);});}
+  if(btnPrint){btnPrint.addEventListener('click',function(){window.print();});}
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in');});},{threshold:.18});slides.forEach(function(s){io.observe(s);});}
+  else{slides.forEach(function(s){s.classList.add('in');});}
+  var cur=0,presenting=false,pnum=document.getElementById('pnum');
+  function show(i){cur=Math.max(0,Math.min(slides.length-1,i));slides.forEach(function(s){s.classList.remove('current');s.classList.remove('in');});var s=slides[cur];s.classList.add('current');void s.offsetWidth;s.classList.add('in');if(pnum)pnum.textContent=(cur+1)+' / '+slides.length;}
+  function start(){presenting=true;document.body.classList.add('presenting');show(cur);}
+  function stop(){presenting=false;document.body.classList.remove('presenting');slides.forEach(function(s){s.classList.remove('current');s.classList.add('in');});}
+  if(btnPresent){btnPresent.addEventListener('click',function(){presenting?stop():start();});}
+  document.getElementById('prev').addEventListener('click',function(){show(cur-1);});
+  document.getElementById('next').addEventListener('click',function(){show(cur+1);});
+  document.getElementById('exit').addEventListener('click',stop);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){if(presenting)stop();return;}if(!presenting)return;
+    if(e.key==='ArrowRight'||e.key===' '||e.key==='PageDown'){e.preventDefault();show(cur+1);}
+    if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();show(cur-1);}});
+})();
+</script>
+</body>
+</html>

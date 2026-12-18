@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!--
+  Ficha de sesión A3 · 120 min · Salvaguardas (ejemplo reducido)
+  Origen: ficha_sesion_salvaguardas.html (MF0486_3 UA4, 5 h / 270 min lectivos, 6 bloques)
+  Versión: 120 min = 98 lectivos + 10 descanso + 12 imprevistos (10 %)
+  Regenerar PDF A3 horizontal 1 página:
+    sed 's|<body>|<body class="pdf">|' ficha_sesion_A3_120min_salvaguardas.html > /tmp/fichaA3.html
+    wkhtmltopdf --enable-local-file-access -q -O Landscape -s A3 -T 8mm -B 8mm -L 8mm -R 8mm /tmp/fichaA3.html ficha_sesion_A3_120min_salvaguardas.pdf
+-->
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ficha de sesión A3 · 120 min · Salvaguardas y tecnologías de seguridad · MF0486_3 UA4</title>
+<meta name="description" content="Ficha de sesión reducida en folio A3 (120 min): salvaguardas y tecnologías de seguridad. Objetivo principal, objetivos y contenidos conceptuales, procedimentales y actitudinales, metodología, actividades, temporalización con 10 % de imprevistos y descanso, recursos y evaluación.">
+<meta name="author" content="Aj Fonts"><meta name="theme-color" content="#2563eb"><meta name="color-scheme" content="light">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:12.5px;line-height:1.45;color:#1a2332;background:#eef1f5;padding:18px 12px 36px}
+.hoja{max-width:1400px;margin:0 auto;background:#fff;border:1px solid #e4e8ec;border-radius:10px;padding:26px 28px 22px;box-shadow:0 1px 2px rgba(15,23,42,.05)}
+body.pdf{background:#fff;padding:0}body.pdf .hoja{max-width:none;margin:0;padding:0;border:0;border-radius:0;box-shadow:none}
+.cab{border-left:6px solid #2563eb;padding-left:14px;margin-bottom:12px}.cab .et{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#2563eb;font-weight:700;margin-bottom:4px}
+.cab h1{font-size:24px;line-height:1.2;font-weight:700;margin-bottom:5px}.cab .sub{font-size:12px;color:#5a6676}
+.obj{border:1px solid #bfdbfe;background:#eff6ff;border-radius:8px;padding:10px 14px;margin-bottom:12px}.obj h2{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#1d4ed8;margin-bottom:6px}.obj p{font-size:13.5px}
+.datos{display:table;width:100%;border:1px solid #e4e8ec;border-radius:8px;margin-bottom:12px;overflow:hidden}.datos .c{display:table-cell;width:20%;padding:7px 10px;vertical-align:top;border-right:1px solid #e4e8ec;font-size:11px;color:#5a6676}.datos .c:last-child{border-right:0}.datos b{display:block;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:#1a2332;margin-bottom:2px}
+table.cuadro{width:100%;border-collapse:collapse;table-layout:fixed;font-size:11.5px;line-height:1.34}
+table.cuadro th{background:#1a2332;color:#fff;text-align:left;vertical-align:bottom;padding:8px 6px;font-size:9.5px;letter-spacing:.04em;text-transform:uppercase}
+table.cuadro th small{display:block;font-size:8px;font-weight:400;letter-spacing:0;text-transform:none;color:#c8d2e0}
+table.cuadro td{border:1px solid #e4e8ec;padding:8px 7px;vertical-align:top}
+table.cuadro td.tipo{font-weight:700;font-size:12px;background:#f4f6f8;border-left:5px solid #2563eb}table.cuadro td.tipo span{display:block;font-weight:400;font-size:9px;color:#5a6676}
+tr.hacer td.tipo{border-left-color:#0f766e}tr.ser td.tipo{border-left-color:#b91c74}
+table.cuadro ul{list-style:none}table.cuadro li{padding-left:8px;position:relative;margin-bottom:2px}table.cuadro li::before{content:"·";position:absolute;left:1px;color:#8a97a8}
+.v{font-weight:700;color:#2563eb}tr.hacer .v{color:#0f766e}tr.ser .v{color:#b91c74}
+.cron{display:table;width:100%;margin-top:12px;border:1px solid #e4e8ec;border-radius:8px;overflow:hidden}.cron .c{display:table-cell;width:14.28%;padding:7px 8px;vertical-align:top;border-right:1px solid #e4e8ec;font-size:10.5px;color:#5a6676}.cron .c:last-child{border-right:0}.cron b{display:block;font-size:8.5px;letter-spacing:.06em;text-transform:uppercase;color:#2563eb;margin-bottom:2px}.cron .d b{color:#1a2332}
+.notas{margin-top:12px;border-top:1px solid #e4e8ec;padding-top:9px;font-size:9.5px;color:#5a6676}.notas b{color:#1a2332}.notas .fila{display:table;width:100%}.notas .c{display:table-cell;width:25%;padding-right:10px;vertical-align:top}
+body.pdf{font-size:9px;line-height:1.22}body.pdf .cab{margin-bottom:6px}body.pdf .cab h1{font-size:16px;margin-bottom:2px}body.pdf .cab .sub{font-size:9.5px}
+body.pdf .obj{padding:6px 9px;margin-bottom:6px}body.pdf .obj p{font-size:10.5px}
+body.pdf .datos{margin-bottom:6px}body.pdf .datos .c{padding:4px 6px;font-size:9px}
+body.pdf table.cuadro{font-size:9px;line-height:1.2}body.pdf table.cuadro th{padding:4px 4px;font-size:8px}body.pdf table.cuadro td{padding:4px 4px}body.pdf table.cuadro td.tipo{font-size:10px}
+body.pdf .cron{margin-top:5px}body.pdf .cron .c{padding:4px 5px;font-size:8px}body.pdf .notas{margin-top:5px;padding-top:4px;font-size:7.8px}
+@page{size:A3 landscape;margin:8mm}@media print{body{background:#fff;padding:0}.hoja{border:0;box-shadow:none;padding:0}}
+</style></head><body><div class="hoja">
+<div class="cab"><div class="et">Ficha de sesión formativa · MF0486_3 · UA4 · Versión reducida</div>
+<h1>Salvaguardas y tecnologías de seguridad más habituales</h1>
+<div class="sub">Seguridad de recursos humanos · ambiental · física · acceso lógico — Nivel básico · 120 min · Folio A3</div></div>
+<div class="obj"><h2>Objetivo principal</h2>
+<p><b>Identificar y aplicar las salvaguardas y tecnologías de seguridad más habituales</b> —distinguiendo los cuatro ámbitos: recursos humanos, ambiental, físico y acceso lógico— <b>justificando la elección de cada medida según el riesgo que reduce</b> (tipos: preventiva, detectiva y correctiva). Al cierre, cada persona se compromete a <b>una medida aplicable mañana en su puesto</b>.</p></div>
+<div class="datos"><div class="c"><b>Módulo / sesión</b>MF0486_3 · Gestión de la seguridad informática en la empresa · UA4 · Sesión 1 · Nivel básico</div><div class="c"><b>Duración</b>120 min = <b>98 lectivos</b> + <b>10 descanso</b> + <b>12 imprevistos</b> (10 %)</div><div class="c"><b>Espacio</b>Aula con mesas agrupables, pizarra y ordenador portátil del docente con proyector</div><div class="c"><b>Grupo</b>Grupos de 3–4, parejas y grupo completo</div><div class="c"><b>Reducción</b>Original: 5 h / 270 min lectivos, 6 bloques hiperdesglosados → esta versión fusiona los 6 bloques en <b>4 bloques</b> sin quitar ningún ámbito</div></div>
+<table class="cuadro"><colgroup><col style="width:9%"><col style="width:16.5%"><col style="width:18.5%"><col style="width:15%"><col style="width:17%"><col style="width:11%"><col style="width:13%"></colgroup>
+<thead><tr><th>Tipo<small>de saber</small></th><th>Objetivos<small>¿para qué? Verbo + Bloom</small></th><th>Contenidos<small>¿qué? Sustantivos</small></th><th>Metodología<small>¿cómo?</small></th><th>Actividades<small>¿qué hace el alumnado?</small></th><th>Temporalización<small>¿cuándo?</small></th><th>Recursos didácticos<small>¿con qué?</small></th></tr></thead>
+<tbody>
+<tr><td class="tipo">Conceptual<span>saber</span></td>
+<td><span class="v">Identificar (1) · explicar (2) · diferenciar (4) · clasificar (4)</span><ul><li>Identificar los conceptos de riesgo y salvaguarda.</li><li>Diferenciar los 4 ámbitos (RH, ambiental, físico y lógico).</li><li>Clasificar medidas preventivas, detectivas y correctivas.</li></ul></td>
+<td><ul><li><b>Conceptos de partida:</b> amenaza, vulnerabilidad, impacto y salvaguarda; defensa en profundidad.</li><li><b>Los 4 ámbitos en una línea cada uno:</b> RH (concienciación, altas/bajas) · ambiental (ubicación, SAI, incendios) · físico (acceso, vigilancia) · lógico (autenticación, copias).</li><li><b>Normativa (solo nombrar, nivel básico):</b> ISO 27001, ENS, RGPD.</li></ul></td>
+<td><b>Expositivo + Interrogativo</b> — Bloques 1–2.<ul><li><b>Formador:</b> presenta y pregunta; reconduce con ejemplos de la empresa.</li><li><b>Alumnado:</b> escucha, responde y clasifica.</li><li><b>Cuándo:</b> contenidos nuevos y densos; antes de la práctica en grupo.</li></ul></td>
+<td><ul><li>Lluvia de ideas con 4 incidentes: robo del portátil, uso de usuario ajeno, corte de luz y USB perdido.</li><li>Clasifica 12 tarjetas preventiva / detectiva / correctiva e identifica la que no es salvaguarda (contraseña compartida).</li></ul></td>
+<td><b>Bloques 1–2</b><ul><li>B1 · Introducción y encuadre — 10 min.</li><li>B2 · Del riesgo a la salvaguarda — 25 min.</li><li>Total: <b>35 min</b> (35/98).</li></ul></td>
+<td><ul><li><b>Ordenador portátil del docente + proyector.</b></li><li>12 tarjetas + hoja de respuestas.</li><li>Pizarra y rotuladores.</li></ul></td></tr>
+<tr class="hacer"><td class="tipo">Procedimental<span>saber hacer</span></td>
+<td><span class="v">Aplicar (3) · diferenciar (4) · justificar (5)</span><ul><li>Aplicar el protocolo de alta y baja y la auditoría ambiental.</li><li>Diferenciar un fallo físico y su medida.</li><li>Justificar la medida elegida según el riesgo.</li></ul></td>
+<td><ul><li><b>RH:</b> concienciación, mínimo privilegio, altas, bajas y cambios de puesto.</li><li><b>Ambiental:</b> zonificación, climatización, SAI, incendios, agua y orden.</li><li><b>Físico:</b> zonas y tarjetas, barreras, CCTV y destrucción de soportes.</li><li><b>Lógico:</b> cuentas nominativas, doble factor, mínimo privilegio y copias 3-2-1.</li></ul></td>
+<td><b>Demostrativo + Cooperativo + Estudio de caso</b> — Bloques 2–4.<ul><li><b>Formador:</b> modela (fotos/checklist), reparte roles y tutela el caso.</li><li><b>Alumnado:</b> observa, audita, propone y decide.</li><li><b>Cuándo:</b> destrezas, producción de equipo y desempeño real.</li></ul></td>
+<td><ul><li>Auditoría del propio aula con checklist de 8 puntos: marca cumplimiento y propone una mejora por fallo.</li><li>En grupos: protocolo de alta y baja en 6 pasos (usuario, permisos, equipo, formación, revocación, devolución).</li><li>Detecta 4 fallos en el plano del aula-oficina y propone la medida de cada uno.</li></ul></td>
+<td><b>Bloques 2–4</b><ul><li>B2 · Riesgo y salvaguarda — 25 min (embebido).</li><li>B3 · RH + ambiental (auditoría) — 28 min.</li><li>B4 · Físico + lógico (plano y caso) — 25 min.</li><li>Total: <b>53 min</b> (53/98, con B2 embebido).</li></ul></td>
+<td><ul><li><b>Ordenador portátil + proyector</b> (fotos de casos reales).</li><li>Checklist ambiental de 8 puntos.</li><li>Plantilla de protocolo + plano A4 del aula-oficina.</li></ul></td></tr>
+<tr class="ser"><td class="tipo">Actitudinal<span>saber ser y estar</span></td>
+<td><span class="v">Colaborar · asumir · respetar</span><ul><li>Colaborar en grupo con roles y plazos.</li><li>Asumir la custodia de equipos, soportes y credenciales.</li><li>Respetar la prohibición de usar cuentas ajenas.</li></ul></td>
+<td><ul><li>Trabajo cooperativo y reparto de roles.</li><li>Responsabilidad: no compartir credenciales, bloquear la sesión, escritorio limpio.</li><li>Cautela: no conectar USB desconocidos ni usar Wi-Fi pública para datos de la empresa.</li></ul></td>
+<td><b>Cooperativo + Estudio de caso</b> — transversal, sin bloque propio.<ul><li><b>Formador:</b> contrato de equipo al inicio y caso con dilema.</li><li><b>Alumnado:</b> construye con otros y justifica la decisión.</li><li><b>Cuándo:</b> competencia de equipo y normas de conducta.</li></ul></td>
+<td><ul><li>Acuerda roles y plazos en el grupo (B1).</li><li>Resuelve el caso: «el administrador comparte la cuenta con la persona becaria» y elige 3 medidas (B4).</li><li>Se compromete a una medida aplicable mañana en su puesto (cierre).</li></ul></td>
+<td><b>Transversal · 15 min embebidos</b><ul><li>B1: contrato y roles — 3 min.</li><li>B3: roles en la auditoría — 6 min.</li><li>B4: normas de conducta en el caso — 4 min.</li><li>Cierre: compromiso individual — 2 min.</li><li>Forman parte de los 98 min; no son tiempo extra.</li></ul></td>
+<td><ul><li>Contrato de equipo.</li><li>Enunciado del caso impreso.</li><li>Lista de control de observación.</li></ul></td></tr>
+</tbody></table>
+<div class="cron"><div class="c"><b>0–10 min · B1 Introducción</b>Encuadre, objetivos y contrato de equipo. Lluvia de ideas con 4 incidentes.</div><div class="c"><b>10–35 min · B2 Riesgo y salvaguarda</b>Conceptos, defensa en profundidad y clasificación de 12 tarjetas.</div><div class="c"><b>35–63 min · B3 RH + ambiental</b>Protocolo de alta y baja (6 pasos) y auditoría del aula (8 puntos).</div><div class="c d"><b>63–73 min · Descanso</b>10 min tras 63 min de clase (pedagógicamente después de 45–60 min).</div><div class="c"><b>73–98 min · B4 Físico + lógico</b>Plano del aula-oficina (4 fallos) y caso de la cuenta compartida + 3 medidas.</div><div class="c"><b>98–110 min · Cierre + 10 %</b>Compromiso individual, síntesis y recuperación de imprevistos.</div><div class="c"><b>110–120 min · Evaluación</b>Revisión de producciones y test de comprobación. Total: 98 + 10 + 12 = 120.</div></div>
+<div class="notas"><div class="fila"><div class="c"><b>Evaluación (instrumento + evidencia).</b> <span style="color:#2563eb">Prueba objetiva:</span> test de 10 preguntas, nota ≥ 5/10 (30 %). <span style="color:#0f766e">Prueba de ejecución:</span> checklist y plano del grupo, ≥ 5/10, no compensable (40 %). <span style="color:#b91c74">Lista de comprobación + escala de observación:</span> conductas (no compartir credenciales, bloqueo de sesión) y caso de grupo (30 %). Evidencia mínima: 8/12 tarjetas, protocolo con 6 pasos, 2 mejoras y 4 fallos con su medida.</div><div class="c"><b>Cálculo de tiempos.</b> 120 × (1 − 0,10) = 108 → 98 lectivos + 10 descanso + 12 imprevistos. Si un bloque se alarga, se recorta la puesta en común, nunca el cierre. El 10 % restante se recupera dentro del bloque 98–110.</div><div class="c"><b>Materiales únicos.</b> Ordenador portátil + proyector · 12 tarjetas + hoja de respuestas · checklist de 8 puntos · plantilla de protocolo · plano A4 del aula-oficina · enunciado del caso · pizarra y rotuladores. Las tarjetas, checklist y caso cuentan como recursos didácticos impresos, no como herramientas digitales.</div><div class="c"><b>Fuentes y reducción.</b> Ficha original <i>ficha_sesion_salvaguardas.html</i> (5 h / 270 min lectivos, 6 bloques, formato hiperdesglosado por bloque) y <i>ficha_sesion_formativa_2h.html</i>. Reducción: 6 bloques → 4 bloques; lectura por filas de saber (no por bloques); glosa de cada columna en una frase, sin duplicar. Nivel básico: normativa solo nombrada.</div></div></div>
+
+
+</div></body></html>

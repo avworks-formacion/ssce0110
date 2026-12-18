@@ -1,0 +1,290 @@
+{
+ "slides": [
+  {
+   "name": "Portada",
+   "shapes": {
+    "fondo": "",
+    "r2": "",
+    "r3": "",
+    "r4": "",
+    "r8": "",
+    "r10": "",
+    "r12": ""
+   }
+  },
+  {
+   "name": "QueEs",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "r10": "",
+    "r11": "",
+    "r14": "",
+    "r15": "",
+    "r18": "",
+    "r19": ""
+   }
+  },
+  {
+   "name": "Piezas",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "piezas-c0-0": "",
+    "piezas-c0-1": "",
+    "piezas-c1-0": "",
+    "piezas-c1-1": "",
+    "piezas-c2-0": "",
+    "piezas-c2-1": "",
+    "piezas-c3-0": "",
+    "piezas-c3-1": "",
+    "piezas-c4-0": "",
+    "piezas-c4-1": "",
+    "r26": "",
+    "r27": ""
+   }
+  },
+  {
+   "name": "CeroComplementos",
+   "shapes": {
+    "fondo": "",
+    "r2": "",
+    "r3": "",
+    "r7": "",
+    "r9": "",
+    "r11": ""
+   }
+  },
+  {
+   "name": "SinComplementos",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "r10": "",
+    "r11": "",
+    "r14": "",
+    "r15": "",
+    "r18": "",
+    "r19": ""
+   }
+  },
+  {
+   "name": "ComplementosOpcionales",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "opcionales-c0-0": "",
+    "opcionales-c0-1": "",
+    "opcionales-c0-2": "",
+    "opcionales-c1-0": "",
+    "opcionales-c1-1": "",
+    "opcionales-c1-2": "",
+    "opcionales-c2-0": "",
+    "opcionales-c2-1": "",
+    "opcionales-c2-2": "",
+    "opcionales-c3-0": "",
+    "opcionales-c3-1": "",
+    "opcionales-c3-2": "",
+    "opcionales-c4-0": "",
+    "opcionales-c4-1": "",
+    "opcionales-c4-2": "",
+    "opcionales-c5-0": "",
+    "opcionales-c5-1": "",
+    "opcionales-c5-2": ""
+   }
+  },
+  {
+   "name": "CuentaRol",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "r10": "",
+    "r11": "",
+    "r14": "",
+    "r15": "",
+    "r18": "",
+    "r19": ""
+   }
+  },
+  {
+   "name": "CarpetaDrive",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "r11": "",
+    "r12": "",
+    "r16": "",
+    "r17": "",
+    "r21": "",
+    "r22": ""
+   }
+  },
+  {
+   "name": "SubirOriginales",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "r10": "",
+    "r11": "",
+    "r14": "",
+    "r15": "",
+    "r17": "",
+    "r18": ""
+   }
+  },
+  {
+   "name": "ConvertirSlides",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "r11": "",
+    "r12": "",
+    "r16": "",
+    "r17": "",
+    "r21": "",
+    "r22": "",
+    "r26": "",
+    "r27": ""
+   }
+  },
+  {
+   "name": "CompartirCarpeta",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "r11": "",
+    "r12": "",
+    "r16": "",
+    "r17": "",
+    "r21": "",
+    "r22": ""
+   }
+  },
+  {
+   "name": "Roles",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "roles-c0-0": "",
+    "roles-c0-1": "",
+    "roles-c0-2": "",
+    "roles-c1-0": "",
+    "roles-c1-1": "",
+    "roles-c1-2": "",
+    "roles-c2-0": "",
+    "roles-c2-1": "",
+    "roles-c2-2": "",
+    "roles-c3-0": "",
+    "roles-c3-1": "",
+    "roles-c3-2": "",
+    "r30": "",
+    "r31": ""
+   }
+  },
+  {
+   "name": "AntesDeEntrar",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "r11": "",
+    "r12": "",
+    "r16": "",
+    "r17": "",
+    "r21": "",
+    "r22": "",
+    "r26": "",
+    "r27": ""
+   }
+  },
+  {
+   "name": "EnClase",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "r10": "",
+    "r11": "",
+    "r14": "",
+    "r15": ""
+   }
+  },
+  {
+   "name": "Classroom",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "r11": "",
+    "r12": "",
+    "r16": "",
+    "r17": "",
+    "r21": "",
+    "r22": "",
+    "r26": "",
+    "r27": ""
+   }
+  },
+  {
+   "name": "Regenerar",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "bloque-codigo": "",
+    "r8": "",
+    "r9": ""
+   }
+  },
+  {
+   "name": "Checklist",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": "",
+    "r10": "",
+    "r11": "",
+    "r14": "",
+    "r15": ""
+   }
+  },
+  {
+   "name": "Enlaces",
+   "shapes": {
+    "barra-superior": "",
+    "antetitulo-fondo": "",
+    "r6": "",
+    "r7": ""
+   }
+  },
+  {
+   "name": "Cierre",
+   "shapes": {
+    "fondo": "",
+    "r2": "",
+    "r3": "",
+    "r4": "",
+    "r8": "",
+    "r10": "",
+    "r12": ""
+   }
+  }
+ ]
+}
